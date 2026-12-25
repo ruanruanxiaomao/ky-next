@@ -1,0 +1,78 @@
+/* 精读模块自有样式：报刊来源胶囊、点句问 VC 与窄分屏抽屉（不改壳层 styles） */
+
+.paper-eyebrow-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.paper-eyebrow-row .paper-eyebrow {
+  flex-wrap: wrap;
+}
+
+.btn.paper-origin-chip {
+  display: inline-block;
+  min-height: 32px;
+  max-width: min(100%, 340px);
+  padding: 4px 12px;
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 12px;
+  letter-spacing: 0;
+  text-align: left;
+  text-transform: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.btn.paper-origin-chip:hover {
+  border-color: var(--accent);
+}
+
+.detail-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn.detail-ask-vc {
+  min-height: 32px;
+}
+
+.btn.reader-vocab-add {
+  min-height: 32px;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.lib-filter-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 4px;
+}
+
+.btn.lib-filter {
+  min-height: 32px;
+}
+
+.lib-filter.btn.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--on-ink);
+}
+
+@media (max-width: 980px) {
+  .reader-side,
+  .rail-panel {
+    max-height: 45vh;
+    max-height: 45dvh;
+  }
+}

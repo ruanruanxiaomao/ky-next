@@ -1,0 +1,550 @@
+{
+  "articles": [
+    {
+      "id": "2005-text4",
+      "category": "exam",
+      "year": "2005",
+      "paper": "英语一 Text 4",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2005年 Text 4",
+      "date": "2005年真题",
+      "readMin": "15",
+      "tagline": "Language · Culture · Linguistics · 2005",
+      "mastheadSub": ["The Evolution of English", "正式英语的衰落：是退化还是自然演变？"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 4",
+      "headline": "The Evolution of English:",
+      "headlineEm": "The Decline of Formal English.",
+      "deck": "Americans no longer expect public figures, whether in speech or in writing, to command the English language with skill and gift. Nor do they aspire to such command themselves. In his latest book, John McWhorter sees the triumph of 1960s counter-culture as responsible for the decline of formal English.",
+      "byline": "2005年全国硕士研究生入学统一考试英语试题 · Text 4",
+      "stamp": "真题精读",
+      "footer": "Language · Culture · Linguistics · Argumentation",
+      "pageNum": "— Text 4 —",
+      "pullQuotes": {
+        "after": 3,
+        "quote": "We now take our English \"on paper plates instead of china.\" A shame, perhaps, but probably an inevitable one.",
+        "cite": "— On the decline of formal English"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 词义 / 推理 / 态度 / 类比",
+        "intro": "2005年英语一 Text 4 原题。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "According to McWhorter, the decline of formal English ______.",
+            "options": [
+              "is inevitable in radical education reforms",
+              "is but all too natural in language development",
+              "has caused the controversy over the counter-culture",
+              "brought about changes in public attitudes in the 1960s"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 双重否定）：</strong>定位 Para.2: \"Mr. McWhorter's academic speciality is language history and change, and he sees the gradual disappearance of 'whom,' for example, to be <strong>natural and no more regrettable than the loss of the case-endings of Old English</strong>.\" 正确项把 natural 和 no more regrettable than 概括为 <strong>is but all too natural in language development</strong>。注意：but 在此处意为“仅仅/只不过”（=only），all too natural 意为“再自然不过”，合起来即“在语言发展中再自然不过”。<br><br><strong>干扰项 A（偷换概念）：</strong>原文说语言变化是自然的，而非“教育改革中不可避免”。<br><strong>干扰项 C（因果倒置）：</strong>原文说的是反文化运动导致了正式英语的衰落，而非正式英语衰落引起了反文化争议。<br><strong>干扰项 D（张冠李戴）：</strong>1960年代公众态度的变化是反文化运动的结果，而非正式英语衰落带来的。",
+            "gene": "双重否定·but 的特殊含义误读",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "词义题",
+            "stem": "The word \"talking\" (Line 6, Paragraph 3) denotes ______.",
+            "options": [
+              "modesty",
+              "personality",
+              "liveliness",
+              "informality"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（语境推断）：</strong>定位 Para.3 末句：\"In both oral and written English, <strong>talking is triumphing over speaking</strong>, spontaneity over craft.\" 前半句\"talking is triumphing over speaking\"与后半句\"spontaneity over craft\"构成平行对比结构——spontaneity（即兴/随意）对应 talking，craft（精心准备）对应 speaking。因此 talking 指的是<strong>非正式、随意的言谈方式</strong>，即 informality。<br><br><strong>干扰项 A（无中生有）：</strong>modesty 未被提及。<br><strong>干扰项 B（偷换概念）：</strong>personality 是“个性”，原文强调的是正式与非正式的对立，而非个性表达。<br><strong>干扰项 C（张冠李戴）：</strong>liveliness 是诗歌中\"highly personal, performative genre\"的特征，与 talking 的语境不同。",
+            "gene": "词义推测·平行结构线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "推理题",
+            "stem": "To which of the following statements would McWhorter most likely agree?",
+            "options": [
+              "Logical thinking is not necessarily related to the way we talk.",
+              "Black English can be more expressive than standard English.",
+              "Non-standard varieties of human language are just as entertaining.",
+              "Of all the varieties, standard English can best convey complex ideas."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换 + 逻辑推理）：</strong>定位 Para.4: \"He is not arguing, as many do, that we can no longer <strong>think straight</strong> because we do not <strong>talk proper</strong>.\" 原文的否定表达\"他不认为说话不规范就导致思维不清晰\"，等价于肯定表达\"<strong>逻辑思维与说话方式之间没有必然联系</strong>\"。<br><br><strong>干扰项 B（过度推断）：</strong>原文说 all varieties can be powerfully expressive（都具有强大表达力），并非说 Black English 比标准英语更强。<br><strong>干扰项 C（偷换概念）：</strong>entertaining 在原文中是形容 examples（例子），而非非标准语言变体本身。<br><strong>干扰项 D（反向干扰）：</strong>原文说世界上所有语言和方言都能表达复杂思想，与\"标准英语最佳\"相反。",
+            "gene": "否定表达·同义转换失误",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "态度题",
+            "stem": "The description of Russians' love of memorizing poetry shows the author's ______.",
+            "options": [
+              "interest in their language",
+              "appreciation of their efforts",
+              "admiration for their memory",
+              "contempt for their old-fashionedness"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（态度判断）：</strong>定位 Para.5: \"Russians have a deep love for their own language and carry large chunks of memorized poetry in their heads, while Italian politicians tend to elaborate speech that would seem old-fashioned to most English-speakers.\" 作者将俄国人和意大利政治家对语言遗产的珍视，与英语使用者\"on paper plates instead of china\"形成对照，流露出<strong>赞赏</strong>之情——他们努力维护本民族语言遗产值得肯定。<br><br><strong>干扰项 A（偷换概念）：</strong>interest 意为“兴趣”，无法传达作者的褒扬立场。<br><strong>干扰项 C（偷换概念）：</strong>作者赞赏的是维护语言的努力，而非“记忆力”。<br><strong>干扰项 D（反向干扰）：</strong>contempt 与原文赞赏语气完全相反。",
+            "gene": "态度倾向·褒贬判断失误",
+            "skill": "作者态度"
+          },
+          {
+            "tag": "类比题",
+            "stem": "According to the last paragraph, \"paper plates\" is to \"china\" as ______.",
+            "options": [
+              "sequential to series",
+              "radical to conservative",
+              "functional to artistic",
+              "temporary to permanent"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（类比推理）：</strong>定位 Para.5: \"We now take our English 'on paper plates instead of china.'\" 纸盘（paper plates）代表随意、日常、功能性；瓷器（china）代表正式、精致、讲究审美。作者将语言的非正式化比作“用纸盘代替瓷器”，类比关系是<strong>功能性 vs. 审美性</strong>。<br><br><strong>干扰项 A（无中生有）：</strong>sequential 和 series 的对应关系在原文中没有依据。<br><strong>干扰项 B（偷换概念）：</strong>radical 和 conservative 是政治立场，与语言正式程度无关。<br><strong>干扰项 D（过度引申）：</strong>temporary 和 permanent 是时间维度，原文强调的是功能与审美的对比，而非临时与永久。",
+            "gene": "类比题·本体喻体对应错误",
+            "skill": "类比推理"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "递进对比式论证结构：①Para.1 提出核心问题——美国人不再期待公众人物使用正式英语，引出 McWhorter 的新书观点（1960年代反文化运动导致正式英语衰落）；②Para.2 指出 McWhorter 的学术立场——语言变化是自然的，whom 的消失不值得惋惜；③Para.3 转折——但“做自己的事”的信条已导致正式演讲、写作、诗歌和音乐的消亡；④Para.4 对比论证——口语化压倒了正式表达（talking over speaking，spontaneity over craft）；⑤Para.5-6 深入分析——McWhorter 并不认为不规范语言导致思维不清晰，但他确实在为某种美好的事物（正式语言的精致与审美）的丧失而哀悼；⑥末段收束——用“纸盘与瓷器”的类比总结正式英语衰落的必然性与遗憾。",
+        "mainline": "作者的核心立场是：正式英语的衰落是一个复杂现象——语言学家 McWhorter 从学术角度认为这是语言发展的自然规律，但他个人情感上却对此深怀遗憾。全文在“理性分析（这是自然的）”与“情感态度（这是遗憾的）”之间形成张力，最终以“paper plates instead of china”收束——既承认其必然性，又表达审美上的惋惜。",
+        "recap": "本篇是考研英语一“态度题 + 类比题 + 推理题”的高阶综合范本。把握三点即可通吃：①抓住 Para.2 的双重否定\"no more...than\"，这是细节题的核心考点；②识别 Para.3 末句的平行对比结构\"talking over speaking, spontaneity over craft\"，这是词义题的关键线索；③留意 Para.5 末句的类比\"paper plates instead of china\"，把握“功能性 vs. 审美性”的对应关系。全文态度的落点在末句\"A shame, perhaps, but probably an inevitable one\"——审慎的遗憾。",
+        "questions": [
+          {
+            "qIdx": 1,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 1 },
+            "quote": "Mr. McWhorter's academic speciality is language history and change, and he sees the gradual disappearance of \"whom,\" for example, to be natural and no more regrettable than the loss of the case-endings of Old English.",
+            "path": "题干 According to McWhorter 定位到第二段；McWhorter 说 whom 的消失是 natural，且 no more regrettable than 古英语格尾缀的消失——双重否定表达“和……一样不值得惋惜”，即“再自然不过”。正确项 B 的 but 意为 only，all too natural 意为“再自然不过”。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "原文说语言变化是自然的，而非“教育改革中不可避免”。" },
+              { "opt": "C", "trap": "因果倒置", "why": "反文化运动导致了正式英语衰落，而非正式英语衰落引起反文化争议。" },
+              { "opt": "D", "trap": "张冠李戴", "why": "1960年代公众态度变化是反文化运动的结果，而非正式英语衰落带来的。" }
+            ],
+            "gene": "双重否定·but 的特殊含义误读",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 2,
+            "type": "词义题",
+            "answer": "D",
+            "locate": { "para": 2, "sent": 7 },
+            "quote": "In both oral and written English, talking is triumphing over speaking, spontaneity over craft.",
+            "path": "定位第三段末句；talking is triumphing over speaking 与 spontaneity over craft 构成平行对比。spontaneity（即兴/随意）对应 talking，craft（精心准备）对应 speaking，因此 talking 指“非正式、随意的言谈方式”，即 informality。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "modesty 未被提及。" },
+              { "opt": "B", "trap": "偷换概念", "why": "personality 是“个性”，原文强调正式与非正式的对立。" },
+              { "opt": "C", "trap": "张冠李戴", "why": "liveliness 是诗歌中“highly personal, performative genre”的特征。" }
+            ],
+            "gene": "词义推测·平行结构线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 3,
+            "type": "推理题",
+            "answer": "A",
+            "locate": { "para": 3, "sent": 5 },
+            "quote": "He is not arguing, as many do, that we can no longer think straight because we do not talk proper.",
+            "path": "定位第四段末句；原文的否定表达“他不认为说话不规范就导致思维不清晰”，等价于肯定表达“逻辑思维与说话方式之间没有必然联系”。正确项 A 是对原文否定表达的肯定式同义转换。",
+            "distractors": [
+              { "opt": "B", "trap": "过度推断", "why": "原文说 all varieties can be powerfully expressive，并非说 Black English 比标准英语更强。" },
+              { "opt": "C", "trap": "偷换概念", "why": "entertaining 形容 examples，而非非标准语言变体本身。" },
+              { "opt": "D", "trap": "反向干扰", "why": "原文说世界上所有语言都能表达复杂思想，与“标准英语最佳”相反。" }
+            ],
+            "gene": "否定表达·同义转换失误",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 4,
+            "type": "态度题",
+            "answer": "B",
+            "locate": { "para": 4, "sent": 0 },
+            "quote": "Russians have a deep love for their own language and carry large chunks of memorized poetry in their heads, while Italian politicians tend to elaborate speech that would seem old-fashioned to most English-speakers.",
+            "path": "定位第五段；作者将俄国人和意大利政治家对语言遗产的珍视，与英语使用者“on paper plates instead of china”形成对照，流露出赞赏之情——他们努力维护本民族语言遗产值得肯定。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "interest 意为“兴趣”，无法传达作者的褒扬立场。" },
+              { "opt": "C", "trap": "偷换概念", "why": "作者赞赏的是维护语言的努力，而非“记忆力”。" },
+              { "opt": "D", "trap": "反向干扰", "why": "contempt 与原文赞赏语气完全相反。" }
+            ],
+            "gene": "态度倾向·褒贬判断失误",
+            "skill": "作者态度"
+          },
+          {
+            "qIdx": 5,
+            "type": "类比题",
+            "answer": "C",
+            "locate": { "para": 4, "sent": 2 },
+            "quote": "We now take our English \"on paper plates instead of china.\"",
+            "path": "定位第五段末句；纸盘（paper plates）代表随意、日常、功能性；瓷器（china）代表正式、精致、讲究审美。作者将语言的非正式化比作“用纸盘代替瓷器”，类比关系是功能性 vs. 审美性。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "sequential 和 series 的对应关系在原文中没有依据。" },
+              { "opt": "B", "trap": "偷换概念", "why": "radical 和 conservative 是政治立场，与语言正式程度无关。" },
+              { "opt": "D", "trap": "过度引申", "why": "temporary 和 permanent 是时间维度，原文强调的是功能与审美的对比。" }
+            ],
+            "gene": "类比题·本体喻体对应错误",
+            "skill": "类比推理"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Americans no longer expect public figures, whether in speech or in writing, to command the English language with skill and gift.",
+            "cn": "美国人不再期望公众人物在演讲或写作中能运用技巧和文采来驾驭英语。",
+            "vocab": [
+              {"w": "public figure", "ipa": "", "pos": "n.", "cn": "公众人物", "gk": true},
+              {"w": "whether...or...", "ipa": "", "pos": "phr.", "cn": "无论……还是……", "gk": true},
+              {"w": "command", "ipa": "/kəˈmænd/", "pos": "v.", "cn": "驾驭；掌握", "gk": true},
+              {"w": "skill", "ipa": "/skɪl/", "pos": "n.", "cn": "技巧", "gk": true},
+              {"w": "gift", "ipa": "/ɡɪft/", "pos": "n.", "cn": "天赋；才能", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Americans no longer expect public figures to command the English language</strong>。",
+              "<strong>whether in speech or in writing</strong> 是 whether...or... 引导的让步状语，插入在 expect 和 public figures 之间。",
+              "<strong>with skill and gift</strong> 是介词短语作方式状语，修饰 command。"
+            ]
+          },
+          {
+            "en": "Nor do they aspire to such command themselves.",
+            "cn": "而公众人物自己也不渴望这样。",
+            "vocab": [
+              {"w": "nor", "ipa": "/nɔːr/", "pos": "conj.", "cn": "也不", "gk": true},
+              {"w": "aspire", "ipa": "/əˈspaɪər/", "pos": "v.", "cn": "渴望；追求", "gk": true},
+              {"w": "such", "ipa": "/sʌtʃ/", "pos": "adj.", "cn": "这样的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Nor do they aspire...</strong> 是 Nor 位于句首引起的部分倒装，do 为助动词，主语 they 后置。",
+              "<strong>such command</strong> 指代上句中的 command the English language with skill and gift。"
+            ]
+          },
+          {
+            "en": "In his latest book, Doing Our Own Thing: The Degradation of Language and Music and Why We Should, Like, Care, John McWhorter, a linguist and controversialist of mixed liberal and conservative views, sees the triumph of 1960s counter-culture as responsible for the decline of formal English.",
+            "cn": "约翰·麦克沃特在他的最新著作《做我们自己的事：语言和音乐的退化，以及为什么我们应该喜欢或在意？》中认为，20世纪60年代反文化运动的胜利应对正式英语的衰落负责。约翰·麦克沃特本人是一位语言学家，也是一位持有混合自由派和保守派观点的辩论家。",
+            "vocab": [
+              {"w": "latest", "ipa": "/ˈleɪtɪst/", "pos": "adj.", "cn": "最新的", "gk": true},
+              {"w": "degradation", "ipa": "/ˌdeɡrəˈdeɪʃn/", "pos": "n.", "cn": "退化；堕落", "gk": true},
+              {"w": "linguist", "ipa": "/ˈlɪŋɡwɪst/", "pos": "n.", "cn": "语言学家", "gk": true},
+              {"w": "controversialist", "ipa": "/ˌkɑːntrəˈvɜːrʃəlɪst/", "pos": "n.", "cn": "辩论家；善辩者", "gk": false},
+              {"w": "liberal", "ipa": "/ˈlɪbərəl/", "pos": "adj.", "cn": "自由派的", "gk": true},
+              {"w": "conservative", "ipa": "/kənˈsɜːrvətɪv/", "pos": "adj.", "cn": "保守派的", "gk": true},
+              {"w": "triumph", "ipa": "/ˈtraɪʌmf/", "pos": "n.", "cn": "胜利", "gk": true},
+              {"w": "counter-culture", "ipa": "", "pos": "n.", "cn": "反文化", "gk": false},
+              {"w": "responsible for", "ipa": "", "pos": "phr.", "cn": "对……负责；是……的原因", "gk": true},
+              {"w": "decline", "ipa": "/dɪˈklaɪn/", "pos": "n.", "cn": "衰落；下降", "gk": true},
+              {"w": "formal", "ipa": "/ˈfɔːrml/", "pos": "adj.", "cn": "正式的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>John McWhorter sees the triumph of 1960s counter-culture as responsible for the decline of formal English</strong>。",
+              "<strong>In his latest book, Doing Our Own Thing: ...</strong> 是介词短语作状语，斜体部分是书名，冒号后是副标题。",
+              "<strong>a linguist and controversialist of mixed liberal and conservative views</strong> 是 John McWhorter 的同位语，补充说明其身份。",
+              "<strong>see A as B</strong> 意为“把 A 看作 B；认为 A 是 B”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Blaming the permissive 1960s is nothing new, but this is not yet another criticism against the decline in education.",
+            "cn": "指责放纵的60年代并不是什么新鲜事，但这并不是对教育衰落的又一次批评。",
+            "vocab": [
+              {"w": "blame", "ipa": "/bleɪm/", "pos": "v.", "cn": "指责；归咎于", "gk": true},
+              {"w": "permissive", "ipa": "/pərˈmɪsɪv/", "pos": "adj.", "cn": "放纵的；宽容的", "gk": true},
+              {"w": "criticism", "ipa": "/ˈkrɪtɪsɪzəm/", "pos": "n.", "cn": "批评", "gk": true},
+              {"w": "decline", "ipa": "/dɪˈklaɪn/", "pos": "n.", "cn": "衰落", "gk": true},
+              {"w": "education", "ipa": "/ˌedʒuˈkeɪʃn/", "pos": "n.", "cn": "教育", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Blaming the permissive 1960s</strong> 是动名词短语作主语。",
+              "本句由 but 连接两个转折分句：① Blaming...is nothing new ② this is not yet another criticism...。"
+            ]
+          },
+          {
+            "en": "Mr. McWhorter's academic speciality is language history and change, and he sees the gradual disappearance of \"whom,\" for example, to be natural and no more regrettable than the loss of the case-endings of Old English.",
+            "cn": "麦克沃特先生的学术专长是语言史及其演变，他认为诸如 whom 这一类词的逐渐消失是自然而然的，正如古英语中表示格的词缀的消失一样，没什么可惋惜的。",
+            "vocab": [
+              {"w": "academic", "ipa": "/ˌækəˈdemɪk/", "pos": "adj.", "cn": "学术的", "gk": true},
+              {"w": "speciality", "ipa": "/ˌspeʃiˈæləti/", "pos": "n.", "cn": "专长；专业", "gk": true},
+              {"w": "gradual", "ipa": "/ˈɡrædʒuəl/", "pos": "adj.", "cn": "逐渐的", "gk": true},
+              {"w": "disappearance", "ipa": "/ˌdɪsəˈpɪrəns/", "pos": "n.", "cn": "消失", "gk": true},
+              {"w": "regrettable", "ipa": "/rɪˈɡretəbl/", "pos": "adj.", "cn": "令人遗憾的", "gk": true},
+              {"w": "case-ending", "ipa": "", "pos": "n.", "cn": "格尾缀（语法术语）", "gk": false},
+              {"w": "Old English", "ipa": "", "pos": "n.", "cn": "古英语", "gk": false}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>Mr. McWhorter's academic speciality is language history and change</strong> 是主系表结构。",
+              "第二分句主干：<strong>he sees the gradual disappearance of \"whom\" to be natural and no more regrettable than...</strong>，see A to be B 意为“认为 A 是 B”。",
+              "<strong>no more...than...</strong> 是“和……一样不……”的双重否定结构，意为“whom 的消失和古英语格尾缀的消失一样不值得惋惜”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "But the cult of the authentic and the personal, \"doing our own thing,\" has spelt the death of formal speech, writing, poetry and music.",
+            "cn": "然而，“做自己的事”这一对事务真实性和个人性的崇高信条，已经导致了正式演讲、写作、诗歌及音乐的消亡。",
+            "vocab": [
+              {"w": "cult", "ipa": "/kʌlt/", "pos": "n.", "cn": "狂热崇拜；信条", "gk": true},
+              {"w": "authentic", "ipa": "/ɔːˈθentɪk/", "pos": "adj.", "cn": "真实的；真正的", "gk": true},
+              {"w": "personal", "ipa": "/ˈpɜːrsənl/", "pos": "adj.", "cn": "个人的", "gk": true},
+              {"w": "spell", "ipa": "/spel/", "pos": "v.", "cn": "意味着；招致", "gk": true},
+              {"w": "formal", "ipa": "/ˈfɔːrml/", "pos": "adj.", "cn": "正式的", "gk": true},
+              {"w": "poetry", "ipa": "/ˈpoʊətri/", "pos": "n.", "cn": "诗歌", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the cult of the authentic and the personal has spelt the death of formal speech, writing, poetry and music</strong>。",
+              "<strong>\"doing our own thing\"</strong> 是 the cult of the authentic and the personal 的同位语，解释其内涵。",
+              "<strong>spell</strong> 在此意为“意味着；招致”，是及物动词。"
+            ]
+          },
+          {
+            "en": "While even the modestly educated sought an elevated tone when they put pen to paper before the 1960s, even the most well regarded writing since then has sought to capture spoken English on the page.",
+            "cn": "在20世纪60年代以前，即使是受过一般教育的人在下笔时也会寻求一种高雅的语调；而自那以后，即使是最受赞誉的文章也开始力求在纸面上捕捉口语化的英语。",
+            "vocab": [
+              {"w": "modestly", "ipa": "/ˈmɑːdɪstli/", "pos": "adv.", "cn": "适度地；一般地", "gk": true},
+              {"w": "educated", "ipa": "/ˈedʒukeɪtɪd/", "pos": "adj.", "cn": "受过教育的", "gk": true},
+              {"w": "seek", "ipa": "/siːk/", "pos": "v.", "cn": "寻求（sought 为过去式）", "gk": true},
+              {"w": "elevated", "ipa": "/ˈelɪveɪtɪd/", "pos": "adj.", "cn": "高雅的；提高的", "gk": true},
+              {"w": "tone", "ipa": "/toʊn/", "pos": "n.", "cn": "语调；腔调", "gk": true},
+              {"w": "put pen to paper", "ipa": "", "pos": "phr.", "cn": "动笔；下笔", "gk": false},
+              {"w": "well regarded", "ipa": "", "pos": "adj.", "cn": "备受赞誉的", "gk": false},
+              {"w": "capture", "ipa": "/ˈkæptʃər/", "pos": "v.", "cn": "捕捉；再现", "gk": true},
+              {"w": "spoken English", "ipa": "", "pos": "n.", "cn": "口语英语", "gk": true}
+            ],
+            "syntax": [
+              "本句由 While 引导的对比状语从句 + 主句构成。",
+              "While 从句：<strong>even the modestly educated sought an elevated tone when they put pen to paper before the 1960s</strong>，其中 when 引导时间状语从句，before the 1960s 是时间状语。",
+              "主句：<strong>even the most well regarded writing since then has sought to capture spoken English on the page</strong>，since then 是时间状语，then 指代前文的 before the 1960s。"
+            ]
+          },
+          {
+            "en": "Equally, in poetry, the highly personal, performative genre is the only form that could claim real liveliness.",
+            "cn": "同样地，在诗歌中，高度个人化、富有表现力的创作风格是唯一能宣称具有真正生动性的形式。",
+            "vocab": [
+              {"w": "equally", "ipa": "/ˈiːkwəli/", "pos": "adv.", "cn": "同样地", "gk": true},
+              {"w": "performative", "ipa": "/pərˈfɔːrmətɪv/", "pos": "adj.", "cn": "表现力的；述行的", "gk": false},
+              {"w": "genre", "ipa": "/ˈʒɑːnrə/", "pos": "n.", "cn": "体裁；风格", "gk": true},
+              {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；宣称", "gk": true},
+              {"w": "liveliness", "ipa": "/ˈlaɪvlinəs/", "pos": "n.", "cn": "生动；活泼", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the highly personal, performative genre is the only form</strong>。",
+              "<strong>that could claim real liveliness</strong> 是 that 引导的定语从句，修饰 the only form。"
+            ]
+          },
+          {
+            "en": "In both oral and written English, talking is triumphing over speaking, spontaneity over craft.",
+            "cn": "无论是口语还是书面语，随意言谈胜过雅致的言辞，即兴发挥也压过了精心准备。",
+            "vocab": [
+              {"w": "oral", "ipa": "/ˈɔːrəl/", "pos": "adj.", "cn": "口头的；口语的", "gk": true},
+              {"w": "triumph over", "ipa": "", "pos": "phr.", "cn": "战胜；胜过", "gk": true},
+              {"w": "spontaneity", "ipa": "/ˌspɑːntəˈneɪəti/", "pos": "n.", "cn": "即兴；自发性", "gk": false},
+              {"w": "craft", "ipa": "/kræft/", "pos": "n.", "cn": "工艺；精心准备", "gk": true}
+            ],
+            "syntax": [
+              "本句是平行对比结构：<strong>talking is triumphing over speaking</strong> 与 <strong>spontaneity over craft</strong> 并列，后者省略了 is triumphing。",
+              "这种平行结构是理解 talking 含义的关键——spontaneity（即兴/随意）对应 talking，craft（精心准备）对应 speaking。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Illustrated with an entertaining array of examples from both high and low culture, the trend that Mr. McWhorter documents is unmistakable.",
+            "cn": "麦克沃特先生从上层和下层文化中列举了一系列有趣的例子，从而说明他记录的这种趋势是确凿无误的。",
+            "vocab": [
+              {"w": "illustrate", "ipa": "/ˈɪləstreɪt/", "pos": "v.", "cn": "说明；举例说明", "gk": true},
+              {"w": "entertaining", "ipa": "/ˌentərˈteɪnɪŋ/", "pos": "adj.", "cn": "有趣的；娱乐性的", "gk": true},
+              {"w": "array", "ipa": "/əˈreɪ/", "pos": "n.", "cn": "一系列；大量", "gk": true},
+              {"w": "high and low culture", "ipa": "", "pos": "n.", "cn": "高雅文化和通俗文化", "gk": false},
+              {"w": "document", "ipa": "/ˈdɑːkjumənt/", "pos": "v.", "cn": "记录；记载", "gk": true},
+              {"w": "unmistakable", "ipa": "/ˌʌnmɪˈsteɪkəbl/", "pos": "adj.", "cn": "确凿无误的；明显的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Illustrated with an entertaining array of examples from both high and low culture</strong> 是过去分词短语作状语。",
+              "主干：<strong>the trend that Mr. McWhorter documents is unmistakable</strong>。",
+              "<strong>that Mr. McWhorter documents</strong> 是 that 引导的定语从句，修饰 the trend。"
+            ]
+          },
+          {
+            "en": "But it is less clear, to take the question of his subtitle, why we should, like, care.",
+            "cn": "但就书中副标题中的疑问——为什么我们应该、喜欢或在意——答案却不够明确。",
+            "vocab": [
+              {"w": "clear", "ipa": "/klɪr/", "pos": "adj.", "cn": "清楚的；明确的", "gk": true},
+              {"w": "subtitle", "ipa": "/ˈsʌbtaɪtl/", "pos": "n.", "cn": "副标题", "gk": true},
+              {"w": "care", "ipa": "/ker/", "pos": "v.", "cn": "在意；关心", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>it is less clear why we should care</strong>，it 是形式主语，why 引导主语从句。",
+              "<strong>to take the question of his subtitle</strong> 是插入语，意为“以他副标题中的问题为例”。",
+              "<strong>like</strong> 在此处是口语化的插入语，无实义，体现作者对原书副标题中口语化风格的戏仿。"
+            ]
+          },
+          {
+            "en": "As a linguist, he acknowledges that all varieties of human language, including non-standard ones like Black English, can be powerfully expressive — there exists no language or dialect in the world that cannot convey complex ideas.",
+            "cn": "作为语言学家，麦克沃特认为各种各样的人类语言，包括像黑人英语这样的非标准语言，都具有强大的表达力——世上没有一种语言或方言不能传达复杂的思想。",
+            "vocab": [
+              {"w": "acknowledge", "ipa": "/əkˈnɑːlɪdʒ/", "pos": "v.", "cn": "承认；认为", "gk": true},
+              {"w": "variety", "ipa": "/vəˈraɪəti/", "pos": "n.", "cn": "种类；变体", "gk": true},
+              {"w": "non-standard", "ipa": "", "pos": "adj.", "cn": "非标准的", "gk": false},
+              {"w": "Black English", "ipa": "", "pos": "n.", "cn": "黑人英语", "gk": false},
+              {"w": "expressive", "ipa": "/ɪkˈspresɪv/", "pos": "adj.", "cn": "富有表现力的", "gk": true},
+              {"w": "dialect", "ipa": "/ˈdaɪəlekt/", "pos": "n.", "cn": "方言", "gk": true},
+              {"w": "convey", "ipa": "/kənˈveɪ/", "pos": "v.", "cn": "传达；表达", "gk": true},
+              {"w": "complex", "ipa": "/kəmˈpleks/", "pos": "adj.", "cn": "复杂的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>he acknowledges that all varieties of human language... can be powerfully expressive</strong>，that 引导宾语从句。",
+              "<strong>including non-standard ones like Black English</strong> 是插入语，补充说明 varieties。",
+              "破折号后 <strong>there exists no language or dialect in the world that cannot convey complex ideas</strong> 是存在句 + 双重否定（no...cannot），加强肯定语气，意为“所有语言和方言都能传达复杂思想”。"
+            ]
+          },
+          {
+            "en": "He is not arguing, as many do, that we can no longer think straight because we do not talk proper.",
+            "cn": "不像其他大多数人，麦克沃特先生并不认为我们说话方式不再规范就会使我们不能够准确地思考。",
+            "vocab": [
+              {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "主张；认为", "gk": true},
+              {"w": "think straight", "ipa": "", "pos": "phr.", "cn": "清晰思考", "gk": false},
+              {"w": "talk proper", "ipa": "", "pos": "phr.", "cn": "规范地说话", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>He is not arguing that we can no longer think straight</strong>，that 引导宾语从句。",
+              "<strong>as many do</strong> 是插入语，意为“像许多人那样”。",
+              "<strong>because we do not talk proper</strong> 是 because 引导的原因状语从句，修饰 think straight。",
+              "注意：talk proper 中的 proper 是副词用法（口语化表达），相当于 properly。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Russians have a deep love for their own language and carry large chunks of memorized poetry in their heads, while Italian politicians tend to elaborate speech that would seem old-fashioned to most English-speakers.",
+            "cn": "俄国人深爱自己的语言，脑中记着大量诗歌；而意大利政治家则倾向于发表精心雕琢的演讲，这在大多数英语使用者看来显得过时。",
+            "vocab": [
+              {"w": "chunk", "ipa": "/tʃʌŋk/", "pos": "n.", "cn": "大块；大量", "gk": true},
+              {"w": "memorize", "ipa": "/ˈmeməraɪz/", "pos": "v.", "cn": "记忆；背诵", "gk": true},
+              {"w": "elaborate", "ipa": "/ɪˈlæbərət/", "pos": "v.", "cn": "精心制作；详细阐述", "gk": true},
+              {"w": "old-fashioned", "ipa": "", "pos": "adj.", "cn": "过时的；老派的", "gk": true},
+              {"w": "English-speaker", "ipa": "", "pos": "n.", "cn": "英语使用者", "gk": false}
+            ],
+            "syntax": [
+              "本句由 while 连接两个对比分句。",
+              "第一分句：<strong>Russians have a deep love for their own language and carry large chunks of memorized poetry in their heads</strong>。",
+              "第二分句：<strong>Italian politicians tend to elaborate speech that would seem old-fashioned to most English-speakers</strong>，that 引导定语从句修饰 speech。"
+            ]
+          },
+          {
+            "en": "Mr. McWhorter acknowledges that formal language is not strictly necessary, and proposes no radical education reforms — he is really grieving over the loss of something beautiful more than useful.",
+            "cn": "麦克沃特先生承认正式语言并非严格必需，也没有提出激进的教育改革方案——他真正哀悼的是某种美好而非实用的事物的丧失。",
+            "vocab": [
+              {"w": "acknowledge", "ipa": "/əkˈnɑːlɪdʒ/", "pos": "v.", "cn": "承认", "gk": true},
+              {"w": "strictly", "ipa": "/ˈstrɪktli/", "pos": "adv.", "cn": "严格地；绝对地", "gk": true},
+              {"w": "necessary", "ipa": "/ˈnesəseri/", "pos": "adj.", "cn": "必要的", "gk": true},
+              {"w": "propose", "ipa": "/prəˈpoʊz/", "pos": "v.", "cn": "提出；提议", "gk": true},
+              {"w": "radical", "ipa": "/ˈrædɪkl/", "pos": "adj.", "cn": "激进的；根本的", "gk": true},
+              {"w": "grieve", "ipa": "/ɡriːv/", "pos": "v.", "cn": "哀悼；悲伤", "gk": true},
+              {"w": "useful", "ipa": "/ˈjuːsfl/", "pos": "adj.", "cn": "有用的；实用的", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列谓语：<strong>acknowledges that...and proposes no radical education reforms</strong>。",
+              "破折号后 <strong>he is really grieving over the loss of something beautiful more than useful</strong> 是补充说明，more than useful 意为“与其说是实用的，不如说是美好的”。"
+            ]
+          },
+          {
+            "en": "We now take our English \"on paper plates instead of china.\"",
+            "cn": "我们现在使用的是“纸盘而非瓷器”式的英语。",
+            "vocab": [
+              {"w": "paper plate", "ipa": "", "pos": "n.", "cn": "纸盘", "gk": false},
+              {"w": "instead of", "ipa": "", "pos": "phr.", "cn": "而不是", "gk": true},
+              {"w": "china", "ipa": "/ˈtʃaɪnə/", "pos": "n.", "cn": "瓷器", "gk": true}
+            ],
+            "syntax": [
+              "本句是比喻句：纸盘代表随意、日常、功能性；瓷器代表正式、精致、讲究审美。作者将语言的非正式化比作“用纸盘代替瓷器”。"
+            ]
+          },
+          {
+            "en": "A shame, perhaps, but probably an inevitable one.",
+            "cn": "这或许是一种遗憾，但很可能是一种不可避免的遗憾。",
+            "vocab": [
+              {"w": "shame", "ipa": "/ʃeɪm/", "pos": "n.", "cn": "遗憾；羞耻", "gk": true},
+              {"w": "perhaps", "ipa": "/pərˈhæps/", "pos": "adv.", "cn": "或许", "gk": true},
+              {"w": "inevitable", "ipa": "/ɪnˈevɪtəbl/", "pos": "adj.", "cn": "不可避免的", "gk": true}
+            ],
+            "syntax": [
+              "省略句，完整形式为 It is a shame, perhaps, but (it is) probably an inevitable one。",
+              "one 指代 a shame，避免重复。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "academic", "ipa": "/ˌækəˈdemɪk/", "pos": "adj.", "cn": "学术的"},
+        {"w": "acknowledge", "ipa": "/əkˈnɑːlɪdʒ/", "pos": "v.", "cn": "承认；认为"},
+        {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "主张；认为"},
+        {"w": "array", "ipa": "/əˈreɪ/", "pos": "n.", "cn": "一系列；大量"},
+        {"w": "aspire", "ipa": "/əˈspaɪər/", "pos": "v.", "cn": "渴望；追求"},
+        {"w": "authentic", "ipa": "/ɔːˈθentɪk/", "pos": "adj.", "cn": "真实的；真正的"},
+        {"w": "blame", "ipa": "/bleɪm/", "pos": "v.", "cn": "指责；归咎于"},
+        {"w": "capture", "ipa": "/ˈkæptʃər/", "pos": "v.", "cn": "捕捉；再现"},
+        {"w": "care", "ipa": "/ker/", "pos": "v.", "cn": "在意；关心"},
+        {"w": "china", "ipa": "/ˈtʃaɪnə/", "pos": "n.", "cn": "瓷器"},
+        {"w": "chunk", "ipa": "/tʃʌŋk/", "pos": "n.", "cn": "大块；大量"},
+        {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；宣称"},
+        {"w": "command", "ipa": "/kəˈmænd/", "pos": "v.", "cn": "驾驭；掌握"},
+        {"w": "complex", "ipa": "/kəmˈpleks/", "pos": "adj.", "cn": "复杂的"},
+        {"w": "conservative", "ipa": "/kənˈsɜːrvətɪv/", "pos": "adj.", "cn": "保守派的"},
+        {"w": "convey", "ipa": "/kənˈveɪ/", "pos": "v.", "cn": "传达；表达"},
+        {"w": "craft", "ipa": "/kræft/", "pos": "n.", "cn": "工艺；精心准备"},
+        {"w": "criticism", "ipa": "/ˈkrɪtɪsɪzəm/", "pos": "n.", "cn": "批评"},
+        {"w": "cult", "ipa": "/kʌlt/", "pos": "n.", "cn": "狂热崇拜；信条"},
+        {"w": "decline", "ipa": "/dɪˈklaɪn/", "pos": "n.", "cn": "衰落；下降"},
+        {"w": "degradation", "ipa": "/ˌdeɡrəˈdeɪʃn/", "pos": "n.", "cn": "退化；堕落"},
+        {"w": "dialect", "ipa": "/ˈdaɪəlekt/", "pos": "n.", "cn": "方言"},
+        {"w": "disappearance", "ipa": "/ˌdɪsəˈpɪrəns/", "pos": "n.", "cn": "消失"},
+        {"w": "document", "ipa": "/ˈdɑːkjumənt/", "pos": "v.", "cn": "记录；记载"},
+        {"w": "educated", "ipa": "/ˈedʒukeɪtɪd/", "pos": "adj.", "cn": "受过教育的"},
+        {"w": "education", "ipa": "/ˌedʒuˈkeɪʃn/", "pos": "n.", "cn": "教育"},
+        {"w": "elaborate", "ipa": "/ɪˈlæbərət/", "pos": "v.", "cn": "精心制作；详细阐述"},
+        {"w": "elevated", "ipa": "/ˈelɪveɪtɪd/", "pos": "adj.", "cn": "高雅的；提高的"},
+        {"w": "entertaining", "ipa": "/ˌentərˈteɪnɪŋ/", "pos": "adj.", "cn": "有趣的；娱乐性的"},
+        {"w": "equally", "ipa": "/ˈiːkwəli/", "pos": "adv.", "cn": "同样地"},
+        {"w": "expressive", "ipa": "/ɪkˈspresɪv/", "pos": "adj.", "cn": "富有表现力的"},
+        {"w": "formal", "ipa": "/ˈfɔːrml/", "pos": "adj.", "cn": "正式的"},
+        {"w": "genre", "ipa": "/ˈʒɑːnrə/", "pos": "n.", "cn": "体裁；风格"},
+        {"w": "gift", "ipa": "/ɡɪft/", "pos": "n.", "cn": "天赋；才能"},
+        {"w": "gradual", "ipa": "/ˈɡrædʒuəl/", "pos": "adj.", "cn": "逐渐的"},
+        {"w": "grieve", "ipa": "/ɡriːv/", "pos": "v.", "cn": "哀悼；悲伤"},
+        {"w": "illustrate", "ipa": "/ˈɪləstreɪt/", "pos": "v.", "cn": "说明；举例说明"},
+        {"w": "inevitable", "ipa": "/ɪnˈevɪtəbl/", "pos": "adj.", "cn": "不可避免的"},
+        {"w": "instead of", "ipa": "", "pos": "phr.", "cn": "而不是"},
+        {"w": "latest", "ipa": "/ˈleɪtɪst/", "pos": "adj.", "cn": "最新的"},
+        {"w": "liberal", "ipa": "/ˈlɪbərəl/", "pos": "adj.", "cn": "自由派的"},
+        {"w": "linguist", "ipa": "/ˈlɪŋɡwɪst/", "pos": "n.", "cn": "语言学家"},
+        {"w": "liveliness", "ipa": "/ˈlaɪvlinəs/", "pos": "n.", "cn": "生动；活泼"},
+        {"w": "memorize", "ipa": "/ˈmeməraɪz/", "pos": "v.", "cn": "记忆；背诵"},
+        {"w": "modestly", "ipa": "/ˈmɑːdɪstli/", "pos": "adv.", "cn": "适度地；一般地"},
+        {"w": "necessary", "ipa": "/ˈnesəseri/", "pos": "adj.", "cn": "必要的"},
+        {"w": "nor", "ipa": "/nɔːr/", "pos": "conj.", "cn": "也不"},
+        {"w": "old-fashioned", "ipa": "", "pos": "adj.", "cn": "过时的；老派的"},
+        {"w": "oral", "ipa": "/ˈɔːrəl/", "pos": "adj.", "cn": "口头的；口语的"},
+        {"w": "perhaps", "ipa": "/pərˈhæps/", "pos": "adv.", "cn": "或许"},
+        {"w": "permissive", "ipa": "/pərˈmɪsɪv/", "pos": "adj.", "cn": "放纵的；宽容的"},
+        {"w": "personal", "ipa": "/ˈpɜːrsənl/", "pos": "adj.", "cn": "个人的"},
+        {"w": "poetry", "ipa": "/ˈpoʊətri/", "pos": "n.", "cn": "诗歌"},
+        {"w": "propose", "ipa": "/prəˈpoʊz/", "pos": "v.", "cn": "提出；提议"},
+        {"w": "public figure", "ipa": "", "pos": "n.", "cn": "公众人物"},
+        {"w": "radical", "ipa": "/ˈrædɪkl/", "pos": "adj.", "cn": "激进的；根本的"},
+        {"w": "regrettable", "ipa": "/rɪˈɡretəbl/", "pos": "adj.", "cn": "令人遗憾的"},
+        {"w": "responsible for", "ipa": "", "pos": "phr.", "cn": "对……负责；是……的原因"},
+        {"w": "seek", "ipa": "/siːk/", "pos": "v.", "cn": "寻求"},
+        {"w": "shame", "ipa": "/ʃeɪm/", "pos": "n.", "cn": "遗憾；羞耻"},
+        {"w": "skill", "ipa": "/skɪl/", "pos": "n.", "cn": "技巧"},
+        {"w": "speciality", "ipa": "/ˌspeʃiˈæləti/", "pos": "n.", "cn": "专长；专业"},
+        {"w": "spell", "ipa": "/spel/", "pos": "v.", "cn": "意味着；招致"},
+        {"w": "spoken English", "ipa": "", "pos": "n.", "cn": "口语英语"},
+        {"w": "strictly", "ipa": "/ˈstrɪktli/", "pos": "adv.", "cn": "严格地；绝对地"},
+        {"w": "subtitle", "ipa": "/ˈsʌbtaɪtl/", "pos": "n.", "cn": "副标题"},
+        {"w": "such", "ipa": "/sʌtʃ/", "pos": "adj.", "cn": "这样的"},
+        {"w": "tone", "ipa": "/toʊn/", "pos": "n.", "cn": "语调；腔调"},
+        {"w": "triumph", "ipa": "/ˈtraɪʌmf/", "pos": "n.", "cn": "胜利"},
+        {"w": "triumph over", "ipa": "", "pos": "phr.", "cn": "战胜；胜过"},
+        {"w": "useful", "ipa": "/ˈjuːsfl/", "pos": "adj.", "cn": "有用的；实用的"},
+        {"w": "variety", "ipa": "/vəˈraɪəti/", "pos": "n.", "cn": "种类；变体"},
+        {"w": "whether...or...", "ipa": "", "pos": "phr.", "cn": "无论……还是……"}
+      ]
+    }
+  ]
+}

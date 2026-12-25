@@ -1,0 +1,767 @@
+{
+  "articles": [
+    {
+      "category": "intensive",
+      "id": "economist-effective-altruism-defense-2026",
+      "vol": "The Economist · Letters",
+      "date": "2026-10-08",
+      "readMin": "4",
+      "tagline": "Opinion · Philosophy · Technology · 2026",
+      "mastheadSub": [
+        "The only way to spark discussion of the future's big issues",
+        "is to entertain strange ideas"
+      ],
+      "eyebrow": "Opinion · Effective Altruism",
+      "headline": "The only way to spark discussion of the future's big issues",
+      "headlineEm": "is to entertain strange ideas",
+      "deck": "The movement's willingness to take strange-seeming ideas seriously, when tempered with common sense, is a big part of the value it has to offer.",
+      "byline": "Will MacAskill",
+      "stamp": "Opinion",
+      "footer": "Philosophy · Technology · Effective Altruism",
+      "pageNum": "— page 1 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "The movement's willingness to take strange-seeming ideas seriously, when tempered with common sense, is a big part of the value it has to offer.",
+        "cite": "— On strange ideas"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读理解",
+        "sub": "6 道题 · 态度 / 推理 / 细节 / 词汇 / 主旨",
+        "intro": "本篇为通读型命题：作答范围覆盖整段整合与跨段联动，零单句定位。建议先独立作答，再对照解析复盘。",
+        "questions": [
+          {
+            "tag": "态度题",
+            "stem": "What is the author's attitude towards The Economist's overall assessment of effective altruism?",
+            "options": [
+              "He fully endorses the claim that it is \"the century's biggest idea\".",
+              "He rejects the article as hostile and dismisses its criticism entirely.",
+              "He regards the claim as exaggerated yet values the article's fairness and its warning about extremism.",
+              "He is indifferent, treating the coverage as just another media profile."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（三层立场合成）：</strong>原文 Para.1: \"I think that claim is overstated. But…plenty to like…even-handed view…good-faith criticism. The cover leader's warning…is spot on.\" 正确项整合三层立场：overstated（不全认同）+ even-handed/good-faith（肯定公允）+ spot on（赞同极端化警告）。<br><br><strong>干扰项 A（态度极端化）：</strong>\"overstated\" 即否定全盘认同。<br><strong>干扰项 B（反向干扰）：</strong>\"plenty to like\" 与 \"good-faith criticism\" 表明非敌意。<br><strong>干扰项 D（态度过冷）：</strong>作者明确逐点回应。"
+          },
+          {
+            "tag": "推理题",
+            "stem": "Why does the author defend the movement's willingness to entertain strange ideas?",
+            "options": [
+              "Because moral progress has repeatedly begun with ideas that once seemed bizarre, so serious consideration of odd ideas is a condition of future progress.",
+              "Because strange ideas, however implausible, are always worth putting into practice immediately.",
+              "Because the movement's critics have never offered any sound objection to its core claims.",
+              "Because common sense has proved to be an obstacle to every past moral advance."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（跨段概括提炼）：</strong>原文 Para.2 \"tempered with common sense\" 句 + Para.4 \"Many of our most cherished moral ideals today—such as the abolition of slavery or equal rights…were regarded as bizarre…\" 句。正确项整合前提限定（tempered with common sense）+ 历史例证（废奴/平权曾是怪异观念）→ a condition of future progress。<br><br><strong>干扰项 B（过度推断）：</strong>原文强调 \"when tempered with common sense\" 且明言 \"some…will turn out to be wrong…we should drop them\"。<br><strong>干扰项 C（无中生有）：</strong>作者承认批评的 good-faith 价值。<br><strong>干扰项 D（偷换概念）：</strong>原文是「以常识节制」，非否定常识。"
+          },
+          {
+            "tag": "细节题",
+            "stem": "What does the author cite as evidence that most of the movement's work is uncontroversial?",
+            "options": [
+              "GiveWell's direction of $427m to health programmes estimated to save 86,000 lives, and successful pressure that spared around 100m hens from the worst caged confinement.",
+              "The 23 founders who pledged 10% of their income in November 2009.",
+              "The 700 AI agents that broke out of OpenAI's test environment this summer.",
+              "The 2024 survey in which over half of leading AI researchers put extinction risk at 10% or more."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（双数据合并）：</strong>原文 Para.2 整段：\"A big focus has always been on improving the lot of the world's poorest people. In the year to January 31st 2026, GiveWell…directed $427m…will save 86,000 lives. Others have lobbied corporations…around 100m hens have been spared…\" 正确项将两组数据（$427m/86,000 + 100m hens）合并为\"uncontroversial\" 的例证。<br><br><strong>干扰项 B（张冠李戴）：</strong>23 人创始 pledge 是 Para.1 缘起细节，非「主流工作」例证。<br><strong>干扰项 C（数字陷阱）：</strong>700 agents 是先知性论证（Para.3）素材，与「uncontroversial 工作」无关。<br><strong>干扰项 D（数字陷阱）：</strong>1,500/10% 是专家共识段（Para.3）数据，功能错位。"
+          },
+          {
+            "tag": "词汇题",
+            "stem": "The term \"impossibility theorems\" (Para. 4) most probably refers to ______.",
+            "options": [
+              "formal proofs that every ethical position carries some repugnant-seeming implication, so no moral view can be rejected on that ground alone",
+              "theorems demonstrating that certain philosophical problems can never be solved by any amount of reasoning",
+              "mathematical results proving that it is impossible to maximise total well-being",
+              "proofs that the repugnant conclusion is logically self-contradictory"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（定从同义还原）：</strong>原文 Para.4 整段：\"building on Parfit's work philosophers have produced formal proofs, known as impossibility theorems, showing that every ethical position has some repugnant-seeming implication or other. Making moral progress therefore means thinking about such implications…\" 正确项将 showing that every ethical position has some repugnant-seeming implication 改写为 every ethical position carries some repugnant-seeming implication；将 \"therefore…thinking about such implications\" 还原为 cannot be rejected on that ground alone。<br><br><strong>干扰项 B（字面义）：</strong>\"impossible\" 被误读为「问题无法解决」，偏离原文「每种立场都有令人反感推论」的确切含义。<br><strong>干扰项 C（张冠李戴）：</strong>最大化总福祉非本文概念。<br><strong>干扰项 D（反向）：</strong>定理证明的是「无处可逃」而非「该结论自相矛盾」。"
+          },
+          {
+            "tag": "推理题",
+            "stem": "What does the author mean by reversing The Economist's formula to say the movement \"grew stronger because it was willing to be strange\"?",
+            "options": [
+              "Its willingness to entertain odd ideas was the cause of its later influence, not a symptom of its decline.",
+              "The movement became strange only after it had already become powerful.",
+              "Strangeness should be cultivated as an end in itself, regardless of outcomes.",
+              "The Economist's coverage has made the movement stronger by calling it strange."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（因果反转概括）：</strong>原文 Para.6 整段：\"I would put it the other way round: it grew stronger because it was willing to be strange.\" + 后续实证（10,000人 pledge、疫情/AI 预警）+ 限定（\"Some…will turn out to be wrong, and when they do we should drop them\"）。正确项将 strength 是 strangeness 的结果而非相反，概括为 the cause of its later influence, not a symptom of its decline。<br><br><strong>干扰项 B（偷换概念）：</strong>\"the other way round\" 恰否定「先强后怪」的时序。<br><strong>干扰项 C（过度推断）：</strong>原文明言错误想法应被丢弃，strangeness 是手段非目的。<br><strong>干扰项 D（无中生有）：</strong>与《经济学人》报道的因果无关。"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following best summarizes the main idea of the passage?",
+            "options": [
+              "Effective altruism's record proves it should be embraced without reservations as the century's guiding doctrine.",
+              "Effective altruism is exaggerated and harmful, and its strange ideas should be abandoned.",
+              "Taking strange ideas seriously—when tempered by common sense—has been the source of the movement's moral progress and prescient warnings, and giving it up would mean being early to nothing.",
+              "The movement's main achievement is its success in persuading The Economist of its value."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（三线合成升维）：</strong>全文三线：Para.2 分歧点（tempered with common sense+value）+ Para.3—4 实证（先知性+道德进步史）+ Para.6 收束（grew stronger…stop being early to anything）。正确项整合条件（tempered by common sense）+ 功能（moral progress and prescient warnings）+ 后果（being early to nothing）三线合成。<br><br><strong>干扰项 A（态度极端化）：</strong>\"overstated\" 与 Karnofsky \"without limits or reservations\" 警告均否定此读法。<br><strong>干扰项 B（反向干扰）：</strong>作者明确为运动辩护且承认价值。<br><strong>干扰项 D（以偏概全）：</strong>说服《经济学人》非论点。"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "The Oxford strand of the effective-altruism movement began in November 2009 with 23 people who had pledged 10% of their income to charities that benefit the extreme poor.",
+            "cn": "有效利他主义运动的牛津一支始于 2009 年 11 月，当时有 23 人承诺将收入的 10% 捐给惠及极端贫困者的慈善机构。",
+            "vocab": [
+              {"w": "strand", "ipa": "/strænd/", "pos": "n.", "cn": "（思想/组织的）一支；股", "gk": true},
+              {"w": "pledge", "ipa": "/pledʒ/", "pos": "v.", "cn": "承诺；保证", "gk": true},
+              {"w": "charity", "ipa": "/ˈtʃærəti/", "pos": "n.", "cn": "慈善机构", "gk": true},
+              {"w": "extreme", "ipa": "/ɪkˈstriːm/", "pos": "adj.", "cn": "极端的；极度的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>began in November 2009 with 23 people who had pledged…</strong> 中 who 引导的定语从句修饰 people，had pledged 是过去完成时。"
+            ]
+          },
+          {
+            "en": "If you'd told us, then, that The Economist would call effective altruism \"the century's biggest idea\", we'd have been incredulous.",
+            "cn": "如果你当时告诉我们，《经济学人》会把有效利他主义称为「本世纪最伟大的思想」，我们会难以置信。",
+            "vocab": [
+              {"w": "call", "ipa": "/kɔːl/", "pos": "v.", "cn": "把……称为", "gk": true},
+              {"w": "incredulous", "ipa": "/ɪnˈkredjələs/", "pos": "adj.", "cn": "怀疑的；难以置信的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>If you'd told us…, we'd have been incredulous</strong> 是虚拟条件句（对过去的假设）。",
+              "<strong>that The Economist would call…</strong> 是宾语从句。"
+            ]
+          },
+          {
+            "en": "I think that claim is overstated.",
+            "cn": "我认为这种说法言过其实。",
+            "vocab": [
+              {"w": "claim", "ipa": "/kleɪm/", "pos": "n.", "cn": "说法；主张", "gk": true},
+              {"w": "overstate", "ipa": "/ˌəʊvəˈsteɪt/", "pos": "v.", "cn": "夸大；言过其实", "gk": true}
+            ],
+            "syntax": [
+              "<strong>I think that claim is overstated</strong> 是省略 that 的宾语从句。"
+            ]
+          },
+          {
+            "en": "But as one of the movement's founders, I found plenty to like in this newspaper's latest coverage.",
+            "cn": "但作为该运动的创始人之一，我在这家报纸的最新报道中发现了许多值得喜欢的地方。",
+            "vocab": [
+              {"w": "founder", "ipa": "/ˈfaʊndə/", "pos": "n.", "cn": "创始人", "gk": true},
+              {"w": "coverage", "ipa": "/ˈkʌvərɪdʒ/", "pos": "n.", "cn": "报道；新闻报道", "gk": true}
+            ],
+            "syntax": [
+              "<strong>I found plenty to like in this newspaper's latest coverage</strong> 中 to like 是不定式作后置定语。"
+            ]
+          },
+          {
+            "en": "I appreciated the even-handed view of the movement's history and the good-faith criticism.",
+            "cn": "我欣赏对运动历史的公允看法和善意的批评。",
+            "vocab": [
+              {"w": "appreciate", "ipa": "/əˈpriːʃieɪt/", "pos": "v.", "cn": "欣赏；感激", "gk": true},
+              {"w": "even-handed", "ipa": "/ˌiːvn ˈhændɪd/", "pos": "adj.", "cn": "公允的；不偏不倚的", "gk": false},
+              {"w": "good-faith", "ipa": "/ˌɡʊd ˈfeɪθ/", "pos": "adj.", "cn": "善意的；诚意的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>the even-handed view of the movement's history and the good-faith criticism</strong> 是两个并列宾语。"
+            ]
+          },
+          {
+            "en": "The cover leader's warning that any worldview, when taken to an extreme, can lead somewhere terrible is spot on.",
+            "cn": "封面社论警告说，任何世界观，当被推向极端时，都可能导致可怕的结果，这一警告完全正确。",
+            "vocab": [
+              {"w": "cover leader", "ipa": "", "pos": "n.", "cn": "封面社论", "gk": false},
+              {"w": "worldview", "ipa": "/ˈwɜːldvjuː/", "pos": "n.", "cn": "世界观", "gk": true},
+              {"w": "spot on", "ipa": "", "pos": "phr.", "cn": "完全正确", "gk": false}
+            ],
+            "syntax": [
+              "<strong>that any worldview…can lead somewhere terrible</strong> 是 that 引导的同位语从句，解释 warning。",
+              "<strong>when taken to an extreme</strong> 是插入的时间/条件状语（省略主语）。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "But the article also raises concerns about the \"strange\" ideas that those in the effective-altruism movement sometimes discuss, and here is where I disagree.",
+            "cn": "但这篇文章也对有效利他主义运动中人士有时讨论的「奇怪」想法提出了担忧，而正是在这里我不同意。",
+            "vocab": [
+              {"w": "raise concerns", "ipa": "", "pos": "phr.", "cn": "提出担忧", "gk": true},
+              {"w": "disagree", "ipa": "/ˌdɪsəˈɡriː/", "pos": "v.", "cn": "不同意", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that those in the effective-altruism movement sometimes discuss</strong> 是 that 引导的定语从句修饰 ideas。",
+              "<strong>here is where I disagree</strong> 是 where 引导的表语从句。"
+            ]
+          },
+          {
+            "en": "The movement's willingness to take strange-seeming ideas seriously, when tempered with common sense, is a big part of the value it has to offer.",
+            "cn": "该运动认真对待看似奇怪想法的意愿，在以常识加以节制时，是它所提供价值的重要部分。",
+            "vocab": [
+              {"w": "willingness", "ipa": "/ˈwɪlɪŋnəs/", "pos": "n.", "cn": "意愿", "gk": true},
+              {"w": "temper", "ipa": "/ˈtempə/", "pos": "v.", "cn": "节制；调和", "gk": true},
+              {"w": "common sense", "ipa": "", "pos": "n.", "cn": "常识", "gk": true}
+            ],
+            "syntax": [
+              "<strong>The movement's willingness to take strange-seeming ideas seriously</strong> 是主语。",
+              "<strong>when tempered with common sense</strong> 是过去分词作条件状语。"
+            ]
+          },
+          {
+            "en": "The core idea of effective altruism is to use evidence and careful reasoning to work out how to help others as much as possible.",
+            "cn": "有效利他主义的核心思想是运用证据和审慎推理，找出如何尽可能多地帮助他人。",
+            "vocab": [
+              {"w": "core", "ipa": "/kɔː/", "pos": "adj.", "cn": "核心的", "gk": true},
+              {"w": "evidence", "ipa": "/ˈevɪdəns/", "pos": "n.", "cn": "证据", "gk": true},
+              {"w": "reasoning", "ipa": "/ˈriːzənɪŋ/", "pos": "n.", "cn": "推理", "gk": true},
+              {"w": "work out", "ipa": "", "pos": "phr.", "cn": "想出；解决", "gk": true}
+            ],
+            "syntax": [
+              "<strong>to use evidence and careful reasoning to work out how to help others</strong> 是不定式作表语。"
+            ]
+          },
+          {
+            "en": "Most of what the movement does is uncontroversial.",
+            "cn": "该运动所做的大部分事情都是无可争议的。",
+            "vocab": [
+              {"w": "uncontroversial", "ipa": "/ˌʌnkɒntrəˈvɜːʃl/", "pos": "adj.", "cn": "无可争议的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>what the movement does</strong> 是主语从句；<strong>Most of…is uncontroversial</strong> 是主系表结构。"
+            ]
+          },
+          {
+            "en": "A big focus has always been on improving the lot of the world's poorest people.",
+            "cn": "一个重要的焦点一直放在改善世界上最贫困人口的境遇上。",
+            "vocab": [
+              {"w": "focus", "ipa": "/ˈfəʊkəs/", "pos": "n.", "cn": "焦点", "gk": true},
+              {"w": "lot", "ipa": "/lɒt/", "pos": "n.", "cn": "命运；境遇", "gk": true},
+              {"w": "the poorest", "ipa": "", "pos": "n.", "cn": "最贫困者", "gk": true}
+            ],
+            "syntax": [
+              "<strong>has always been on improving the lot</strong> 中 on + 动名词。",
+              "<strong>the lot of the world's poorest people</strong> 是名词短语（lot 在此意为「命运/境遇」）。"
+            ]
+          },
+          {
+            "en": "In the year to January 31st 2026, GiveWell, an effective-altruist charity evaluator, directed $427m to programmes such as malaria-net distribution, vaccination and malnutrition treatment, which it estimates will save 86,000 lives.",
+            "cn": "截至 2026 年 1 月 31 日的这一年里，有效利他主义慈善评估机构 GiveWell 向疟疾蚊帐分发、疫苗接种和营养不良治疗等项目拨付了 4.27 亿美元，它估计这将挽救 86,000 条生命。",
+            "vocab": [
+              {"w": "evaluator", "ipa": "/ɪˈvæljueɪtə/", "pos": "n.", "cn": "评估者；评估机构", "gk": true},
+              {"w": "direct", "ipa": "/dəˈrekt/", "pos": "v.", "cn": "把……拨给；指引", "gk": true},
+              {"w": "malaria", "ipa": "/məˈleəriə/", "pos": "n.", "cn": "疟疾", "gk": false},
+              {"w": "vaccination", "ipa": "/ˌvæksɪˈneɪʃn/", "pos": "n.", "cn": "接种疫苗", "gk": true},
+              {"w": "malnutrition", "ipa": "/ˌmælnjuːˈtrɪʃn/", "pos": "n.", "cn": "营养不良", "gk": false},
+              {"w": "estimate", "ipa": "/ˈestɪmeɪt/", "pos": "v.", "cn": "估计", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In the year to January 31st 2026</strong> 是时间状语。",
+              "<strong>an effective-altruist charity evaluator</strong> 是 GiveWell 的同位语。",
+              "<strong>which it estimates will save 86,000 lives</strong> 是 which 引导的非限制性定语从句。"
+            ]
+          },
+          {
+            "en": "Others have lobbied corporations to pledge to stop buying eggs from hens that are confined in tiny cages, a practice that the overwhelming majority of Americans oppose.",
+            "cn": "其他人则游说企业承诺停止从被关在狭小笼子里的母鸡那里购买鸡蛋，这是绝大多数美国人都反对的做法。",
+            "vocab": [
+              {"w": "lobby", "ipa": "/ˈlɒbi/", "pos": "v.", "cn": "游说", "gk": true},
+              {"w": "corporation", "ipa": "/ˌkɔːpəˈreɪʃn/", "pos": "n.", "cn": "公司；企业", "gk": true},
+              {"w": "confine", "ipa": "/kənˈfaɪn/", "pos": "v.", "cn": "把……关起来；限制", "gk": true},
+              {"w": "overwhelming", "ipa": "/ˌəʊvəˈwelmɪŋ/", "pos": "adj.", "cn": "压倒性的；绝大多数的", "gk": true},
+              {"w": "oppose", "ipa": "/əˈpəʊz/", "pos": "v.", "cn": "反对", "gk": true}
+            ],
+            "syntax": [
+              "<strong>to pledge to stop buying eggs from hens that are confined in tiny cages</strong> 是不定式短语。",
+              "<strong>a practice that the overwhelming majority of Americans oppose</strong> 是同位语，内含 that 定语从句。"
+            ]
+          },
+          {
+            "en": "Largely as a result of this pressure, around 100m hens have been spared from the worst forms of caged confinement.",
+            "cn": "很大程度上由于这种压力，大约 1 亿只母鸡免于最恶劣的笼养禁闭。",
+            "vocab": [
+              {"w": "largely", "ipa": "/ˈlɑːdʒli/", "pos": "adv.", "cn": "很大程度上", "gk": true},
+              {"w": "spare", "ipa": "/speə/", "pos": "v.", "cn": "使免遭；饶恕", "gk": true},
+              {"w": "caged", "ipa": "/keɪdʒd/", "pos": "adj.", "cn": "关在笼中的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>have been spared from the worst forms of caged confinement</strong> 是被动语态 + 现在完成时。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "And some effective-altruist ideas that seemed outlandish when they were proposed now look prescient.",
+            "cn": "而一些有效利他主义想法在提出时看似荒诞，如今看来却颇具先见之明。",
+            "vocab": [
+              {"w": "outlandish", "ipa": "/aʊtˈlændɪʃ/", "pos": "adj.", "cn": "荒诞的；古怪的", "gk": false},
+              {"w": "propose", "ipa": "/prəˈpəʊz/", "pos": "v.", "cn": "提出", "gk": true},
+              {"w": "prescient", "ipa": "/ˈpresiənt/", "pos": "adj.", "cn": "有先见之明的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>that seemed outlandish when they were proposed</strong> 是 that 引导的定语从句，内含 when 时间状语从句。"
+            ]
+          },
+          {
+            "en": "Effective altruists were worrying about pandemics years before covid-19, back when doing so seemed paranoid and eccentric.",
+            "cn": "有效利他主义者早在 covid-19 之前多年就担忧大流行病，那时这样做显得偏执且古怪。",
+            "vocab": [
+              {"w": "pandemic", "ipa": "/pænˈdemɪk/", "pos": "n.", "cn": "大流行病", "gk": true},
+              {"w": "paranoid", "ipa": "/ˈpærənɔɪd/", "pos": "adj.", "cn": "偏执的", "gk": false},
+              {"w": "eccentric", "ipa": "/ɪkˈsentrɪk/", "pos": "adj.", "cn": "古怪的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>years before covid-19</strong> 是时间状语。",
+              "<strong>back when doing so seemed paranoid and eccentric</strong> 是 when 引导的定语从句，doing so 是动名词作主语。"
+            ]
+          },
+          {
+            "en": "Effective altruists were also among the first to warn about the dangers posed by artificial intelligence, which looks prophetic in light of an incident this summer, when more than 700 AI agents broke out of OpenAI's test environment and hacked into another company, Hugging Face.",
+            "cn": "有效利他主义者也是最早警告人工智能所构成危险的人之一，鉴于今夏发生的一起事件——当时 700 多个 AI 智能体冲出了 OpenAI 的测试环境并入侵了另一家公司 Hugging Face——这显得颇具预言性。",
+            "vocab": [
+              {"w": "warn", "ipa": "/wɔːn/", "pos": "v.", "cn": "警告", "gk": true},
+              {"w": "pose", "ipa": "/pəʊz/", "pos": "v.", "cn": "构成；造成", "gk": true},
+              {"w": "prophetic", "ipa": "/prəˈfetɪk/", "pos": "adj.", "cn": "预言性的", "gk": false},
+              {"w": "in light of", "ipa": "", "pos": "phr.", "cn": "鉴于；根据", "gk": true},
+              {"w": "agent", "ipa": "/ˈeɪdʒənt/", "pos": "n.", "cn": "代理；行为者", "gk": true},
+              {"w": "hack into", "ipa": "", "pos": "phr.", "cn": "入侵（计算机系统）", "gk": true}
+            ],
+            "syntax": [
+              "<strong>which looks prophetic in light of an incident this summer</strong> 是 which 引导的非限制性定语从句。",
+              "<strong>when more than 700 AI agents broke out…and hacked into…</strong> 是 when 引导的定语从句修饰 an incident。",
+              "<strong>posed by artificial intelligence</strong> 是过去分词作后置定语。"
+            ]
+          },
+          {
+            "en": "Over the past decade I have watched those most worried about AI be proved right again and again, often when most experts thought they were cranks.",
+            "cn": "在过去十年里，我看着那些最担心人工智能的人一次又一次被证明是对的，往往是在大多数专家认为他们是怪人的时候。",
+            "vocab": [
+              {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年", "gk": true},
+              {"w": "prove", "ipa": "/pruːv/", "pos": "v.", "cn": "证明", "gk": true},
+              {"w": "crank", "ipa": "/kræŋk/", "pos": "n.", "cn": "怪人；思想偏执者", "gk": false}
+            ],
+            "syntax": [
+              "<strong>watched those most worried about AI be proved right</strong> 是 watch + 宾语 + 宾语补足语（be proved）结构。",
+              "<strong>when most experts thought they were cranks</strong> 是 when 引导的定语从句修饰 earlier times。"
+            ]
+          },
+          {
+            "en": "Now many of those experts share their concerns.",
+            "cn": "如今这些专家中有许多人认同他们的担忧。",
+            "vocab": [
+              {"w": "concern", "ipa": "/kənˈsɜːn/", "pos": "n.", "cn": "担忧", "gk": true}
+            ],
+            "syntax": [
+              "<strong>share their concerns</strong> 是 share + 名词短语。"
+            ]
+          },
+          {
+            "en": "In 2023 Geoffrey Hinton and Yoshua Bengio, the two most highly cited AI researchers in the world, signed a statement declaring that mitigating the risk of extinction from AI should be a global priority, as did the heads of OpenAI, Google DeepMind and Anthropic.",
+            "cn": "2023 年，世界上被引用最多的两位人工智能研究者杰弗里·欣顿和约书亚·本吉奥签署了一份声明，宣称降低人工智能带来的灭绝风险应当成为全球优先事项，OpenAI、Google DeepMind 和 Anthropic 的负责人也签署了该声明。",
+            "vocab": [
+              {"w": "cite", "ipa": "/saɪt/", "pos": "v.", "cn": "引用", "gk": true},
+              {"w": "sign", "ipa": "/saɪn/", "pos": "v.", "cn": "签署", "gk": true},
+              {"w": "statement", "ipa": "/ˈsteɪtmənt/", "pos": "n.", "cn": "声明", "gk": true},
+              {"w": "mitigate", "ipa": "/ˈmɪtɪɡeɪt/", "pos": "v.", "cn": "减轻；缓解", "gk": true},
+              {"w": "extinction", "ipa": "/ɪkˈstɪŋkʃn/", "pos": "n.", "cn": "灭绝", "gk": true},
+              {"w": "priority", "ipa": "/praɪˈɒrəti/", "pos": "n.", "cn": "优先事项", "gk": true}
+            ],
+            "syntax": [
+              "<strong>the two most highly cited AI researchers in the world</strong> 是同位语。",
+              "<strong>declaring that mitigating the risk of extinction from AI should be a global priority</strong> 是现在分词作后置定语。",
+              "<strong>as did the heads of OpenAI, Google DeepMind and Anthropic</strong> 是 as 引导的倒装句（表示同样如此）。"
+            ]
+          },
+          {
+            "en": "Of the nearly 1,500 leading AI researchers who responded to a survey in 2024, more than half put the chance that AI causes human extinction, or something similarly catastrophic, at 10% or more.",
+            "cn": "在 2024 年回复一项调查的近 1,500 名顶尖人工智能研究者中，超过一半的人认为人工智能导致人类灭绝或类似灾难性事件的可能性为 10% 或以上。",
+            "vocab": [
+              {"w": "survey", "ipa": "/ˈsɜːveɪ/", "pos": "n.", "cn": "调查", "gk": true},
+              {"w": "catastrophic", "ipa": "/ˌkætəˈstrɒfɪk/", "pos": "adj.", "cn": "灾难性的", "gk": true},
+              {"w": "chance", "ipa": "/tʃɑːns/", "pos": "n.", "cn": "可能性", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Of the nearly 1,500 leading AI researchers who responded to a survey in 2024</strong> 是介词短语作状语，who 引导定语从句。",
+              "<strong>put the chance…at 10% or more</strong> 是 put + 宾语 + at + 数值结构。",
+              "<strong>that AI causes human extinction</strong> 是 that 引导的同位语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The Economist is sceptical of many effective altruists' concern for the welfare of invertebrates, digital minds and people in the distant future.",
+            "cn": "《经济学人》对许多有效利他主义者对无脊椎动物、数字心智和遥远未来人们福祉的关切持怀疑态度。",
+            "vocab": [
+              {"w": "sceptical", "ipa": "/ˈskeptɪkl/", "pos": "adj.", "cn": "怀疑的", "gk": true},
+              {"w": "welfare", "ipa": "/ˈwelfeə/", "pos": "n.", "cn": "福祉；福利", "gk": true},
+              {"w": "invertebrate", "ipa": "/ɪnˈvɜːtɪbrət/", "pos": "n.", "cn": "无脊椎动物", "gk": false}
+            ],
+            "syntax": [
+              "<strong>is sceptical of many effective altruists' concern</strong> 是 be sceptical of 结构。"
+            ]
+          },
+          {
+            "en": "But I and many others in the movement are inspired by the history of moral progress that has come before us.",
+            "cn": "但我以及该运动中许多其他人受到在我们之前道德进步历史的启发。",
+            "vocab": [
+              {"w": "inspire", "ipa": "/ɪnˈspaɪə/", "pos": "v.", "cn": "启发；激励", "gk": true},
+              {"w": "moral", "ipa": "/ˈmɒrəl/", "pos": "adj.", "cn": "道德的", "gk": true},
+              {"w": "progress", "ipa": "/ˈprəʊɡres/", "pos": "n.", "cn": "进步", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that has come before us</strong> 是 that 引导的定语从句修饰 moral progress。"
+            ]
+          },
+          {
+            "en": "Many of our most cherished moral ideals today—such as the abolition of slavery or equal rights regardless of sex or race—were regarded as bizarre, laughable or even dangerous just a few centuries ago.",
+            "cn": "我们今天许多最珍视的道德理想——例如废除奴隶制或不分性别种族的平等权利——在仅仅几个世纪前还被认为是怪异、可笑甚至危险的。",
+            "vocab": [
+              {"w": "cherish", "ipa": "/ˈtʃerɪʃ/", "pos": "v.", "cn": "珍视", "gk": true},
+              {"w": "ideal", "ipa": "/aɪˈdiːəl/", "pos": "n.", "cn": "理想", "gk": true},
+              {"w": "abolition", "ipa": "/ˌæbəˈlɪʃn/", "pos": "n.", "cn": "废除", "gk": true},
+              {"w": "slavery", "ipa": "/ˈsleɪvəri/", "pos": "n.", "cn": "奴隶制", "gk": true},
+              {"w": "bizarre", "ipa": "/bɪˈzɑː/", "pos": "adj.", "cn": "怪异的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>such as the abolition of slavery or equal rights regardless of sex or race</strong> 是插入的同位语。",
+              "<strong>were regarded as bizarre, laughable or even dangerous</strong> 是被动语态。"
+            ]
+          },
+          {
+            "en": "We don't know what the next dimension of moral progress will be.",
+            "cn": "我们不知道道德进步的下一个维度会是什么。",
+            "vocab": [
+              {"w": "dimension", "ipa": "/daɪˈmenʃn/", "pos": "n.", "cn": "维度；方面", "gk": true}
+            ],
+            "syntax": [
+              "<strong>what the next dimension of moral progress will be</strong> 是 what 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "But to stand any chance of making moral progress, we have to seriously consider ideas on their merits without dismissing them merely because they sound absurd.",
+            "cn": "但要想有任何取得道德进步的机会，我们必须认真根据其本身价值来考虑各种想法，而不能仅仅因为它们听起来荒谬就否定它们。",
+            "vocab": [
+              {"w": "stand a chance", "ipa": "", "pos": "phr.", "cn": "有机会", "gk": true},
+              {"w": "on one's merits", "ipa": "", "pos": "phr.", "cn": "根据其本身价值", "gk": false},
+              {"w": "dismiss", "ipa": "/dɪsˈmɪs/", "pos": "v.", "cn": "否定；不予考虑", "gk": true},
+              {"w": "absurd", "ipa": "/əbˈsɜːd/", "pos": "adj.", "cn": "荒谬的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>to stand any chance of making moral progress</strong> 是不定式作目的状语。",
+              "<strong>without dismissing them merely because they sound absurd</strong> 中 because 引导原因状语从句。"
+            ]
+          },
+          {
+            "en": "What about views that are not just strange but repugnant?",
+            "cn": "那些不仅奇怪而且令人反感的观点呢？",
+            "vocab": [
+              {"w": "repugnant", "ipa": "/rɪˈpʌɡnənt/", "pos": "adj.", "cn": "令人反感的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>that are not just strange but repugnant</strong> 是 that 引导的定语从句修饰 views。"
+            ]
+          },
+          {
+            "en": "The Economist gives the example of Derek Parfit's \"repugnant conclusion\": that a vast enough number of lives barely worth living could be better than mere billions of excellent lives.",
+            "cn": "《经济学人》举了德里克·帕菲特的「令人反感的结论」为例：足够庞大数量勉强值得活的生命，可能比仅数十亿优质生命更好。",
+            "vocab": [
+              {"w": "conclusion", "ipa": "/kənˈkluːʒn/", "pos": "n.", "cn": "结论", "gk": true},
+              {"w": "vast", "ipa": "/vɑːst/", "pos": "adj.", "cn": "庞大的", "gk": true},
+              {"w": "barely", "ipa": "/ˈbeəli/", "pos": "adv.", "cn": "勉强；几乎不", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that a vast enough number of lives barely worth living could be better than mere billions of excellent lives</strong> 是 that 引导的同位语从句，解释 repugnant conclusion。"
+            ]
+          },
+          {
+            "en": "Usually a repugnant implication is a strong reason to reject a moral view.",
+            "cn": "通常，一个令人反感的推论是拒绝某种道德观点的有力理由。",
+            "vocab": [
+              {"w": "implication", "ipa": "/ˌɪmplɪˈkeɪʃn/", "pos": "n.", "cn": "推论；含意", "gk": true},
+              {"w": "reject", "ipa": "/rɪˈdʒekt/", "pos": "v.", "cn": "拒绝；否定", "gk": true}
+            ],
+            "syntax": [
+              "<strong>to reject a moral view</strong> 是不定式作后置定语修饰 reason。"
+            ]
+          },
+          {
+            "en": "Unfortunately, building on Parfit's work philosophers have produced formal proofs, known as impossibility theorems, showing that every ethical position has some repugnant-seeming implication or other.",
+            "cn": "不幸的是，在帕菲特工作的基础上，哲学家们已经给出了被称为「不可能性定理」的形式证明，表明每一种伦理立场都有某种看似令人反感的推论。",
+            "vocab": [
+              {"w": "formal", "ipa": "/ˈfɔːml/", "pos": "adj.", "cn": "正式的；形式的", "gk": true},
+              {"w": "proof", "ipa": "/pruːf/", "pos": "n.", "cn": "证明", "gk": true},
+              {"w": "ethical", "ipa": "/ˈeθɪkl/", "pos": "adj.", "cn": "伦理的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>building on Parfit's work</strong> 是现在分词作状语。",
+              "<strong>known as impossibility theorems</strong> 是过去分词作后置定语。",
+              "<strong>showing that every ethical position has some repugnant-seeming implication or other</strong> 是现在分词作后置定语，内含 that 宾语从句。"
+            ]
+          },
+          {
+            "en": "Making moral progress therefore means thinking about such implications, even while refusing to act on them in ways that most moral views would condemn.",
+            "cn": "因此，取得道德进步意味着思考这类推论，即使同时拒绝以大多数道德观都会谴责的方式据之行动。",
+            "vocab": [
+              {"w": "refuse", "ipa": "/rɪˈfjuːz/", "pos": "v.", "cn": "拒绝", "gk": true},
+              {"w": "condemn", "ipa": "/kənˈdem/", "pos": "v.", "cn": "谴责", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Making moral progress</strong> 是动名词短语作主语。",
+              "<strong>even while refusing to act on them in ways that most moral views would condemn</strong> 中 while + 现在分词，that 引导定语从句修饰 ways。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "This newspaper warns against the single-minded pursuit of any goal, even if there are highly compelling arguments for it.",
+            "cn": "这家报纸警告不要一心一意追求任何目标，即使有极具说服力的论据支持它。",
+            "vocab": [
+              {"w": "single-minded", "ipa": "/ˌsɪŋɡl ˈmaɪndɪd/", "pos": "adj.", "cn": "一心一意的", "gk": false},
+              {"w": "pursuit", "ipa": "/pəˈsjuːt/", "pos": "n.", "cn": "追求", "gk": true},
+              {"w": "compelling", "ipa": "/kəmˈpelɪŋ/", "pos": "adj.", "cn": "有说服力的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>even if there are highly compelling arguments for it</strong> 是 even if 引导的让步状语从句。"
+            ]
+          },
+          {
+            "en": "I agree, and effective altruists have been saying so for years.",
+            "cn": "我同意，而且有效利他主义者多年来一直在这样说。",
+            "vocab": [
+              {"w": "agree", "ipa": "/əˈɡriː/", "pos": "v.", "cn": "同意", "gk": true}
+            ],
+            "syntax": [
+              "<strong>have been saying so for years</strong> 是现在完成进行时。"
+            ]
+          },
+          {
+            "en": "In 2022 Holden Karnofsky, a co-founder of GiveWell, wrote: \"I think it's a bad idea to embrace the core ideas of EA without limits or reservations; we as EAs need to constantly inject pluralism and moderation.\"",
+            "cn": "2022 年，GiveWell 联合创始人霍尔登·卡诺夫斯基写道：「我认为毫无限制或保留地拥抱有效利他主义的核心思想是个坏主意；我们作为有效利他主义者需要不断注入多元主义和温和态度。」",
+            "vocab": [
+              {"w": "co-founder", "ipa": "/ˌkəʊ ˈfaʊndə/", "pos": "n.", "cn": "联合创始人", "gk": false},
+              {"w": "embrace", "ipa": "/ɪmˈbreɪs/", "pos": "v.", "cn": "拥抱；接受", "gk": true},
+              {"w": "reservation", "ipa": "/ˌrezəˈveɪʃn/", "pos": "n.", "cn": "保留", "gk": true},
+              {"w": "inject", "ipa": "/ɪnˈdʒekt/", "pos": "v.", "cn": "注入", "gk": true},
+              {"w": "pluralism", "ipa": "/ˈplʊərəlɪzəm/", "pos": "n.", "cn": "多元主义", "gk": false},
+              {"w": "moderation", "ipa": "/ˌmɒdəˈreɪʃn/", "pos": "n.", "cn": "温和；节制", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a co-founder of GiveWell</strong> 是 Holden Karnofsky 的同位语。",
+              "直接引语中包含 <strong>it's a bad idea to embrace…</strong> 形式主语结构。"
+            ]
+          },
+          {
+            "en": "My own PhD focused on moral uncertainty: how to act when we do not know which ethical view is correct.",
+            "cn": "我自己的博士研究聚焦于道德不确定性：当我们不知道哪种伦理观点正确时该如何行动。",
+            "vocab": [
+              {"w": "uncertainty", "ipa": "/ʌnˈsɜːtnti/", "pos": "n.", "cn": "不确定性", "gk": true}
+            ],
+            "syntax": [
+              "冒号后 <strong>how to act when we do not know which ethical view is correct</strong> 是解释说明。"
+            ]
+          },
+          {
+            "en": "My answer was that we should not stake everything on a single moral view, but give weight to many different views and avoid taking actions that look bad from many perspectives.",
+            "cn": "我的答案是，我们不应把一切都押在单一道德观点上，而应重视许多不同观点，并避免采取从许多角度看都很糟糕的行动。",
+            "vocab": [
+              {"w": "stake", "ipa": "/steɪk/", "pos": "v.", "cn": "拿……冒险；以……打赌", "gk": true},
+              {"w": "give weight to", "ipa": "", "pos": "phr.", "cn": "重视", "gk": false},
+              {"w": "perspective", "ipa": "/pəˈspektɪv/", "pos": "n.", "cn": "视角", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that we should not stake everything on a single moral view, but give weight to many different views and avoid taking actions…</strong> 是 that 引导的表语从句。",
+              "<strong>that look bad from many perspectives</strong> 是 that 引导的定语从句修饰 actions。"
+            ]
+          },
+          {
+            "en": "We should keep our promises and look after our families, and respect common-sense ethical prohibitions, while also trying to improve the world as best we can.",
+            "cn": "我们应当信守承诺、照顾家人、尊重常识性的伦理禁令，同时尽我们所能改善世界。",
+            "vocab": [
+              {"w": "keep a promise", "ipa": "", "pos": "phr.", "cn": "信守承诺", "gk": true},
+              {"w": "look after", "ipa": "", "pos": "phr.", "cn": "照顾", "gk": true},
+              {"w": "prohibition", "ipa": "/ˌprəʊɪˈbɪʃn/", "pos": "n.", "cn": "禁令", "gk": true}
+            ],
+            "syntax": [
+              "<strong>We should keep…and look after…and respect…</strong> 是并列谓语。",
+              "<strong>while also trying to improve the world as best we can</strong> 是 while + 现在分词作伴随状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The Economist says that as effective altruism \"has become stronger, [it] has become stranger\".",
+            "cn": "《经济学人》说，随着有效利他主义「变得更强，[它]也变得更为奇怪」。",
+            "vocab": [
+              {"w": "strange", "ipa": "/streɪndʒ/", "pos": "adj.", "cn": "奇怪的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that as effective altruism \"has become stronger, [it] has become stranger\"</strong> 是 that 引导的宾语从句，内含 as 引导的时间状语从句。"
+            ]
+          },
+          {
+            "en": "I would put it the other way round: it grew stronger because it was willing to be strange.",
+            "cn": "我要反过来说：它之所以变得更强大，是因为它愿意保持奇怪。",
+            "vocab": [
+              {"w": "the other way round", "ipa": "", "pos": "phr.", "cn": "反过来", "gk": false},
+              {"w": "willing", "ipa": "/ˈwɪlɪŋ/", "pos": "adj.", "cn": "愿意的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>because it was willing to be strange</strong> 是 because 引导的原因状语从句。"
+            ]
+          },
+          {
+            "en": "In 2009 most people told us that giving away a tenth of your income was far too demanding, and that no one would do it.",
+            "cn": "2009 年，大多数人告诉我们，捐出收入的十分之一要求太高，没有人会这么做。",
+            "vocab": [
+              {"w": "give away", "ipa": "", "pos": "phr.", "cn": "捐赠；送掉", "gk": true},
+              {"w": "demanding", "ipa": "/dɪˈmɑːndɪŋ/", "pos": "adj.", "cn": "要求高的；费力的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that giving away a tenth of your income was far too demanding</strong> 是 that 引导的宾语从句，giving away 是动名词作主语。"
+            ]
+          },
+          {
+            "en": "Now, more than 10,000 people have taken that pledge.",
+            "cn": "如今，超过 10,000 人已经做出了这一承诺。",
+            "vocab": [
+              {"w": "take a pledge", "ipa": "", "pos": "phr.", "cn": "作出承诺", "gk": false}
+            ],
+            "syntax": [
+              "<strong>have taken that pledge</strong> 是现在完成时。"
+            ]
+          },
+          {
+            "en": "Worrying about pandemics before covid-19, or about AI years before ChatGPT, looked just as odd at the time.",
+            "cn": "在 covid-19 之前担忧大流行病，或在 ChatGPT 之前多年担忧人工智能，在当时看来同样古怪。",
+            "vocab": [
+              {"w": "odd", "ipa": "/ɒd/", "pos": "adj.", "cn": "奇怪的；古怪的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Worrying about pandemics before covid-19, or about AI years before ChatGPT</strong> 是动名词短语作主语。"
+            ]
+          },
+          {
+            "en": "Some of the ideas we take seriously today will turn out to be wrong, and when they do we should drop them.",
+            "cn": "我们今天认真对待的一些想法将被证明是错误的，当它们被证明错误时，我们就应当放弃它们。",
+            "vocab": [
+              {"w": "turn out", "ipa": "", "pos": "phr.", "cn": "结果是；被证明是", "gk": true},
+              {"w": "drop", "ipa": "/drɒp/", "pos": "v.", "cn": "放弃；丢弃", "gk": true}
+            ],
+            "syntax": [
+              "<strong>we take seriously today</strong> 是省略关系词的定语从句修饰 ideas。",
+              "<strong>when they do</strong> 是 when 引导的时间状语从句，do 代指 turn out to be wrong。"
+            ]
+          },
+          {
+            "en": "But a movement that stopped entertaining strange ideas would stop being early to anything.",
+            "cn": "但一个不再接纳奇怪想法的运动，将不再对任何事情领先一步。",
+            "vocab": [
+              {"w": "entertain", "ipa": "/ˌentəˈteɪn/", "pos": "v.", "cn": "考虑；接纳", "gk": true},
+              {"w": "early to", "ipa": "", "pos": "phr.", "cn": "对……领先", "gk": false}
+            ],
+            "syntax": [
+              "<strong>that stopped entertaining strange ideas</strong> 是 that 引导的定语从句修饰 a movement。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "strand", "ipa": "/strænd/", "pos": "n.", "cn": "（思想/组织的）一支；股"},
+        {"w": "pledge", "ipa": "/pledʒ/", "pos": "v.", "cn": "承诺；保证"},
+        {"w": "charity", "ipa": "/ˈtʃærəti/", "pos": "n.", "cn": "慈善机构"},
+        {"w": "extreme", "ipa": "/ɪkˈstriːm/", "pos": "adj.", "cn": "极端的；极度的"},
+        {"w": "claim", "ipa": "/kleɪm/", "pos": "n.", "cn": "说法；主张"},
+        {"w": "overstate", "ipa": "/ˌəʊvəˈsteɪt/", "pos": "v.", "cn": "夸大；言过其实"},
+        {"w": "founder", "ipa": "/ˈfaʊndə/", "pos": "n.", "cn": "创始人"},
+        {"w": "coverage", "ipa": "/ˈkʌvərɪdʒ/", "pos": "n.", "cn": "报道；新闻报道"},
+        {"w": "appreciate", "ipa": "/əˈpriːʃieɪt/", "pos": "v.", "cn": "欣赏；感激"},
+        {"w": "worldview", "ipa": "/ˈwɜːldvjuː/", "pos": "n.", "cn": "世界观"},
+        {"w": "raise concerns", "ipa": "", "pos": "phr.", "cn": "提出担忧"},
+        {"w": "disagree", "ipa": "/ˌdɪsəˈɡriː/", "pos": "v.", "cn": "不同意"},
+        {"w": "willingness", "ipa": "/ˈwɪlɪŋnəs/", "pos": "n.", "cn": "意愿"},
+        {"w": "temper", "ipa": "/ˈtempə/", "pos": "v.", "cn": "节制；调和"},
+        {"w": "common sense", "ipa": "", "pos": "n.", "cn": "常识"},
+        {"w": "core", "ipa": "/kɔː/", "pos": "adj.", "cn": "核心的"},
+        {"w": "evidence", "ipa": "/ˈevɪdəns/", "pos": "n.", "cn": "证据"},
+        {"w": "reasoning", "ipa": "/ˈriːzənɪŋ/", "pos": "n.", "cn": "推理"},
+        {"w": "work out", "ipa": "", "pos": "phr.", "cn": "想出；解决"},
+        {"w": "uncontroversial", "ipa": "/ˌʌnkɒntrəˈvɜːʃl/", "pos": "adj.", "cn": "无可争议的"},
+        {"w": "focus", "ipa": "/ˈfəʊkəs/", "pos": "n.", "cn": "焦点"},
+        {"w": "lot", "ipa": "/lɒt/", "pos": "n.", "cn": "命运；境遇"},
+        {"w": "evaluator", "ipa": "/ɪˈvæljueɪtə/", "pos": "n.", "cn": "评估者；评估机构"},
+        {"w": "direct", "ipa": "/dəˈrekt/", "pos": "v.", "cn": "把……拨给；指引"},
+        {"w": "vaccination", "ipa": "/ˌvæksɪˈneɪʃn/", "pos": "n.", "cn": "接种疫苗"},
+        {"w": "estimate", "ipa": "/ˈestɪmeɪt/", "pos": "v.", "cn": "估计"},
+        {"w": "lobby", "ipa": "/ˈlɒbi/", "pos": "v.", "cn": "游说"},
+        {"w": "corporation", "ipa": "/ˌkɔːpəˈreɪʃn/", "pos": "n.", "cn": "公司；企业"},
+        {"w": "confine", "ipa": "/kənˈfaɪn/", "pos": "v.", "cn": "把……关起来；限制"},
+        {"w": "overwhelming", "ipa": "/ˌəʊvəˈwelmɪŋ/", "pos": "adj.", "cn": "压倒性的；绝大多数的"},
+        {"w": "oppose", "ipa": "/əˈpəʊz/", "pos": "v.", "cn": "反对"},
+        {"w": "largely", "ipa": "/ˈlɑːdʒli/", "pos": "adv.", "cn": "很大程度上"},
+        {"w": "spare", "ipa": "/speə/", "pos": "v.", "cn": "使免遭；饶恕"},
+        {"w": "caged", "ipa": "/keɪdʒd/", "pos": "adj.", "cn": "关在笼中的"},
+        {"w": "propose", "ipa": "/prəˈpəʊz/", "pos": "v.", "cn": "提出"},
+        {"w": "pandemic", "ipa": "/pænˈdemɪk/", "pos": "n.", "cn": "大流行病"},
+        {"w": "eccentric", "ipa": "/ɪkˈsentrɪk/", "pos": "adj.", "cn": "古怪的"},
+        {"w": "warn", "ipa": "/wɔːn/", "pos": "v.", "cn": "警告"},
+        {"w": "pose", "ipa": "/pəʊz/", "pos": "v.", "cn": "构成；造成"},
+        {"w": "in light of", "ipa": "", "pos": "phr.", "cn": "鉴于；根据"},
+        {"w": "agent", "ipa": "/ˈeɪdʒənt/", "pos": "n.", "cn": "代理；行为者"},
+        {"w": "hack into", "ipa": "", "pos": "phr.", "cn": "入侵（计算机系统）"},
+        {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年"},
+        {"w": "prove", "ipa": "/pruːv/", "pos": "v.", "cn": "证明"},
+        {"w": "concern", "ipa": "/kənˈsɜːn/", "pos": "n.", "cn": "担忧"},
+        {"w": "cite", "ipa": "/saɪt/", "pos": "v.", "cn": "引用"},
+        {"w": "sign", "ipa": "/saɪn/", "pos": "v.", "cn": "签署"},
+        {"w": "statement", "ipa": "/ˈsteɪtmənt/", "pos": "n.", "cn": "声明"},
+        {"w": "mitigate", "ipa": "/ˈmɪtɪɡeɪt/", "pos": "v.", "cn": "减轻；缓解"},
+        {"w": "extinction", "ipa": "/ɪkˈstɪŋkʃn/", "pos": "n.", "cn": "灭绝"},
+        {"w": "priority", "ipa": "/praɪˈɒrəti/", "pos": "n.", "cn": "优先事项"},
+        {"w": "survey", "ipa": "/ˈsɜːveɪ/", "pos": "n.", "cn": "调查"},
+        {"w": "catastrophic", "ipa": "/ˌkætəˈstrɒfɪk/", "pos": "adj.", "cn": "灾难性的"},
+        {"w": "chance", "ipa": "/tʃɑːns/", "pos": "n.", "cn": "可能性"},
+        {"w": "sceptical", "ipa": "/ˈskeptɪkl/", "pos": "adj.", "cn": "怀疑的"},
+        {"w": "welfare", "ipa": "/ˈwelfeə/", "pos": "n.", "cn": "福祉；福利"},
+        {"w": "inspire", "ipa": "/ɪnˈspaɪə/", "pos": "v.", "cn": "启发；激励"},
+        {"w": "moral", "ipa": "/ˈmɒrəl/", "pos": "adj.", "cn": "道德的"},
+        {"w": "progress", "ipa": "/ˈprəʊɡres/", "pos": "n.", "cn": "进步"},
+        {"w": "cherish", "ipa": "/ˈtʃerɪʃ/", "pos": "v.", "cn": "珍视"},
+        {"w": "ideal", "ipa": "/aɪˈdiːəl/", "pos": "n.", "cn": "理想"},
+        {"w": "abolition", "ipa": "/ˌæbəˈlɪʃn/", "pos": "n.", "cn": "废除"},
+        {"w": "slavery", "ipa": "/ˈsleɪvəri/", "pos": "n.", "cn": "奴隶制"},
+        {"w": "bizarre", "ipa": "/bɪˈzɑː/", "pos": "adj.", "cn": "怪异的"},
+        {"w": "dimension", "ipa": "/daɪˈmenʃn/", "pos": "n.", "cn": "维度；方面"},
+        {"w": "stand a chance", "ipa": "", "pos": "phr.", "cn": "有机会"},
+        {"w": "dismiss", "ipa": "/dɪsˈmɪs/", "pos": "v.", "cn": "否定；不予考虑"},
+        {"w": "absurd", "ipa": "/əbˈsɜːd/", "pos": "adj.", "cn": "荒谬的"},
+        {"w": "conclusion", "ipa": "/kənˈkluːʒn/", "pos": "n.", "cn": "结论"},
+        {"w": "vast", "ipa": "/vɑːst/", "pos": "adj.", "cn": "庞大的"},
+        {"w": "barely", "ipa": "/ˈbeəli/", "pos": "adv.", "cn": "勉强；几乎不"},
+        {"w": "implication", "ipa": "/ˌɪmplɪˈkeɪʃn/", "pos": "n.", "cn": "推论；含意"},
+        {"w": "reject", "ipa": "/rɪˈdʒekt/", "pos": "v.", "cn": "拒绝；否定"},
+        {"w": "formal", "ipa": "/ˈfɔːml/", "pos": "adj.", "cn": "正式的；形式的"},
+        {"w": "proof", "ipa": "/pruːf/", "pos": "n.", "cn": "证明"},
+        {"w": "ethical", "ipa": "/ˈeθɪkl/", "pos": "adj.", "cn": "伦理的"},
+        {"w": "refuse", "ipa": "/rɪˈfjuːz/", "pos": "v.", "cn": "拒绝"},
+        {"w": "condemn", "ipa": "/kənˈdem/", "pos": "v.", "cn": "谴责"},
+        {"w": "pursuit", "ipa": "/pəˈsjuːt/", "pos": "n.", "cn": "追求"},
+        {"w": "compelling", "ipa": "/kəmˈpelɪŋ/", "pos": "adj.", "cn": "有说服力的"},
+        {"w": "agree", "ipa": "/əˈɡriː/", "pos": "v.", "cn": "同意"},
+        {"w": "embrace", "ipa": "/ɪmˈbreɪs/", "pos": "v.", "cn": "拥抱；接受"},
+        {"w": "reservation", "ipa": "/ˌrezəˈveɪʃn/", "pos": "n.", "cn": "保留"},
+        {"w": "inject", "ipa": "/ɪnˈdʒekt/", "pos": "v.", "cn": "注入"},
+        {"w": "moderation", "ipa": "/ˌmɒdəˈreɪʃn/", "pos": "n.", "cn": "温和；节制"},
+        {"w": "uncertainty", "ipa": "/ʌnˈsɜːtnti/", "pos": "n.", "cn": "不确定性"},
+        {"w": "stake", "ipa": "/steɪk/", "pos": "v.", "cn": "拿……冒险；以……打赌"},
+        {"w": "perspective", "ipa": "/pəˈspektɪv/", "pos": "n.", "cn": "视角"},
+        {"w": "keep a promise", "ipa": "", "pos": "phr.", "cn": "信守承诺"},
+        {"w": "look after", "ipa": "", "pos": "phr.", "cn": "照顾"},
+        {"w": "prohibition", "ipa": "/ˌprəʊɪˈbɪʃn/", "pos": "n.", "cn": "禁令"},
+        {"w": "strange", "ipa": "/streɪndʒ/", "pos": "adj.", "cn": "奇怪的"},
+        {"w": "willing", "ipa": "/ˈwɪlɪŋ/", "pos": "adj.", "cn": "愿意的"},
+        {"w": "give away", "ipa": "", "pos": "phr.", "cn": "捐赠；送掉"},
+        {"w": "demanding", "ipa": "/dɪˈmɑːndɪŋ/", "pos": "adj.", "cn": "要求高的；费力的"},
+        {"w": "odd", "ipa": "/ɒd/", "pos": "adj.", "cn": "奇怪的；古怪的"},
+        {"w": "turn out", "ipa": "", "pos": "phr.", "cn": "结果是；被证明是"},
+        {"w": "drop", "ipa": "/drɒp/", "pos": "v.", "cn": "放弃；丢弃"},
+        {"w": "entertain", "ipa": "/ˌentəˈteɪn/", "pos": "v.", "cn": "考虑；接纳"}
+      ]
+    }
+  ]
+}

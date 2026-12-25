@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>框架 · 速记目录</title>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --accent:#b45f06; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+  .wrap { max-width: 760px; margin:0 auto; padding:26px 16px 90px; }
+  h1 { font-size:1.4rem; margin:.2em 0 .2em; }
+  p.sub { color:var(--soft); margin:0 0 1.4em; font-size:.92rem; }
+  a.item { display:block; padding:13px 15px; margin:9px 0; background:#fffdf8; border:1px solid var(--line);
+    border-radius:12px; text-decoration:none; color:var(--ink); }
+  a.item:active { background:#f4ecd8; }
+  a.item small { display:block; color:var(--soft); margin-top:2px; font-size:.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>框架 · 速记</h1>
+  <p class="sub">高数框架合集、各科知识点总表与章节考点速记、公式大全与技巧库（离线）</p>
+  <a class="item" href="./doc-01.html">高数框架合集（详解与完善）<small>高数框架合集.md</small></a>
+  <a class="item" href="./doc-02.html">前置知识总表<small>考研数学一-前置知识总表.md</small></a>
+  <a class="item" href="./doc-03.html">高数上册 · 知识点总表<small>高数上册-知识点总表.md</small></a>
+  <a class="item" href="./doc-04.html">高数上册 · 章节考点速记<small>高数上册-章节考点速记.md</small></a>
+  <a class="item" href="./doc-05.html">高数下册 · 知识点总表<small>高数下册-知识点总表.md</small></a>
+  <a class="item" href="./doc-06.html">高数下册 · 章节考点速记<small>高数下册-章节考点速记.md</small></a>
+  <a class="item" href="./doc-07.html">线性代数 · 知识点总表<small>线性代数-知识点总表.md</small></a>
+  <a class="item" href="./doc-08.html">线性代数 · 章节考点速记<small>线性代数-章节考点速记.md</small></a>
+  <a class="item" href="./doc-09.html">概率论 · 知识点总表<small>概率论-知识点总表.md</small></a>
+  <a class="item" href="./doc-10.html">概率论 · 章节考点速记<small>概率论-章节考点速记.md</small></a>
+  <a class="item" href="./doc-11.html">公式大全（数学一）<small>考研数学一-公式大全.md</small></a>
+  <a class="item" href="./doc-12.html">冷门技巧公式库<small>考研数学一-冷门技巧公式库.md</small></a>
+  <a class="item" href="./doc-13.html">同济版目录与错题模板<small>考研数学一-同济版目录与错题模板.md</small></a>
+  <a class="item" href="./doc-14.html">同济版总目录<small>考研数学一-同济版总目录.md</small></a>
+  <a class="item" href="./doc-15.html">总索引<small>考研数学一-总索引.md</small></a>
+</div>
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,862 @@
+{
+  "articles": [
+    {
+      "category": "intensive",
+      "id": "economist-effective-altruism-rebuttal-2026",
+      "vol": "The Economist · Comment",
+      "date": "2026-10-08",
+      "readMin": "5",
+      "tagline": "Comment · Philosophy · Technology · 2026",
+      "mastheadSub": [
+        "What's good in effective altruism isn't new,",
+        "and what's new isn't good"
+      ],
+      "eyebrow": "Comment · Effective Altruism",
+      "headline": "What's good in effective altruism isn't new,",
+      "headlineEm": "and what's new isn't good.",
+      "deck": "My fellow readers of The Economist may be bemused to hear that the effective altruists now have this century's biggest idea. You mean, the folks who can look at our fractious and bedraggled world and declare, \"We must save the shrimp\"?",
+      "byline": "Leif Wenar",
+      "stamp": "Comment",
+      "footer": "Philosophy · Technology · Effective Altruism",
+      "pageNum": "— page 1 —",
+      "pullQuotes": {
+        "after": 4,
+        "quote": "What effective altruists love is portentous pronouncements. What they don't tend to love is accountability.",
+        "cite": "— On accountability"
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Buddha, Jesus and Mo Tzu lived among the poor and taught compassion for all.",
+            "cn": "佛陀、耶稣和墨子生活在穷人中间，教导对所有人的慈悲。",
+            "vocab": [
+              {"w": "Buddha", "ipa": "/ˈbʊdə/", "pos": "n.", "cn": "佛陀", "gk": false},
+              {"w": "Jesus", "ipa": "/ˈdʒiːzəs/", "pos": "n.", "cn": "耶稣", "gk": false},
+              {"w": "Mo Tzu", "ipa": "", "pos": "n.", "cn": "墨子", "gk": false},
+              {"w": "compassion", "ipa": "/kəmˈpæʃn/", "pos": "n.", "cn": "慈悲；同情", "gk": true}
+            ],
+            "syntax": [
+              "<strong>lived among the poor and taught compassion for all</strong> 是并列谓语，为全文立起「道德传统源远流长」的正面参照系。"
+            ]
+          },
+          {
+            "en": "The early British utilitarians championed human equality, as they campaigned to end slavery and win equal rights for women.",
+            "cn": "早期英国功利主义者倡导人类平等，他们为终结奴隶制和争取女性平等权利而奔走。",
+            "vocab": [
+              {"w": "utilitarian", "ipa": "/ˌjuːtɪlɪˈteəriən/", "pos": "n.", "cn": "功利主义者", "gk": false},
+              {"w": "champion", "ipa": "/ˈtʃæmpiən/", "pos": "v.", "cn": "倡导；拥护", "gk": true},
+              {"w": "equality", "ipa": "/iˈkwɒləti/", "pos": "n.", "cn": "平等", "gk": true},
+              {"w": "campaign", "ipa": "/kæmˈpeɪn/", "pos": "v.", "cn": "开展运动；奔走", "gk": true},
+              {"w": "slavery", "ipa": "/ˈsleɪvəri/", "pos": "n.", "cn": "奴隶制", "gk": true}
+            ],
+            "syntax": [
+              "<strong>as they campaigned to end slavery and win equal rights for women</strong> 是 as 引导的时间/伴随状语从句。"
+            ]
+          },
+          {
+            "en": "My fellow readers of The Economist may be bemused to hear that the effective altruists now have this century's biggest idea.",
+            "cn": "与我同为《经济学人》读者的各位，听到有效利他主义者如今拥有了本世纪最伟大的思想，也许会感到困惑。",
+            "vocab": [
+              {"w": "fellow", "ipa": "/ˈfeləʊ/", "pos": "adj.", "cn": "同类的；同伴的", "gk": true},
+              {"w": "bemused", "ipa": "/bɪˈmjuːzd/", "pos": "adj.", "cn": "困惑的；茫然的", "gk": false},
+              {"w": "effective altruist", "ipa": "", "pos": "n.", "cn": "有效利他主义者", "gk": false}
+            ],
+            "syntax": [
+              "<strong>may be bemused to hear that…</strong> 中 to hear that… 是不定式作原因状语，that 引导宾语从句。"
+            ]
+          },
+          {
+            "en": "You mean, the folks who can look at our fractious and bedraggled world and declare, \"We must save the shrimp\"?",
+            "cn": "你说的，就是那些看着我们纷争不断、满目疮痍的世界，却能宣布「我们必须拯救虾」的人？",
+            "vocab": [
+              {"w": "fractious", "ipa": "/ˈfrækʃəs/", "pos": "adj.", "cn": "易怒的；纷争不断的", "gk": false},
+              {"w": "bedraggled", "ipa": "/bɪˈdræɡld/", "pos": "adj.", "cn": "破败的；邋遢的", "gk": false},
+              {"w": "declare", "ipa": "/dɪˈkleə/", "pos": "v.", "cn": "宣布；宣称", "gk": true},
+              {"w": "shrimp", "ipa": "/ʃrɪmp/", "pos": "n.", "cn": "虾", "gk": false}
+            ],
+            "syntax": [
+              "<strong>You mean, the folks who…and declare…?</strong> 是反问句，who 引导定语从句修饰 the folks。",
+              "引号内的直接引语是讽刺性引用，展示 EA 议题的「反常识」色彩。"
+            ]
+          },
+          {
+            "en": "What's good in effective altruism isn't new, and what's new isn't good.",
+            "cn": "有效利他主义中好的部分并不新，而新的部分并不好。",
+            "vocab": [
+              {"w": "effective altruism", "ipa": "", "pos": "n.", "cn": "有效利他主义", "gk": false}
+            ],
+            "syntax": [
+              "<strong>What's good…isn't new, and what's new isn't good</strong> 是两个 What 引导的主语从句并列，构成全文的论题句（警句）。"
+            ]
+          },
+          {
+            "en": "Yet some effective altruists have power over artificial intelligence, and that's a problem for us all.",
+            "cn": "然而，一些有效利他主义者对人工智能拥有影响力，这对我们所有人来说都是个问题。",
+            "vocab": [
+              {"w": "power over", "ipa": "", "pos": "phr.", "cn": "对……的控制/影响力", "gk": true},
+              {"w": "artificial intelligence", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Yet some effective altruists have power over artificial intelligence, and that's a problem for us all</strong> 是 and 连接的并列句，that 指代前一分句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "For years I have watched the growth of effective altruism with concern.",
+            "cn": "多年来，我一直忧心忡忡地关注着有效利他主义的成长。",
+            "vocab": [
+              {"w": "concern", "ipa": "/kənˈsɜːn/", "pos": "n.", "cn": "担忧；关切", "gk": true}
+            ],
+            "syntax": [
+              "<strong>have watched the growth…with concern</strong> 是现在完成时 + with 短语作状语。"
+            ]
+          },
+          {
+            "en": "I head Stanford University's ethics centre; we run many programmes to help technologists think through the social impacts of what they are building.",
+            "cn": "我领导斯坦福大学的伦理中心；我们运行着许多项目，帮助技术专家深入思考他们所构建之物的社会影响。",
+            "vocab": [
+              {"w": "head", "ipa": "/hed/", "pos": "v.", "cn": "领导；主管", "gk": true},
+              {"w": "ethics", "ipa": "/ˈeθɪks/", "pos": "n.", "cn": "伦理学", "gk": true},
+              {"w": "technologist", "ipa": "/tekˈnɒlədʒɪst/", "pos": "n.", "cn": "技术专家", "gk": true},
+              {"w": "social impact", "ipa": "", "pos": "n.", "cn": "社会影响", "gk": true},
+              {"w": "build", "ipa": "/bɪld/", "pos": "v.", "cn": "构建；建造", "gk": true}
+            ],
+            "syntax": [
+              "分号连接两个并列分句，第二句用 <strong>think through the social impacts of what they are building</strong>，what 引导宾语从句。"
+            ]
+          },
+          {
+            "en": "Part of our challenge is getting through to the students who just want to get rich.",
+            "cn": "我们的挑战之一，是让那些只想发财的学生听进去。",
+            "vocab": [
+              {"w": "challenge", "ipa": "/ˈtʃælɪndʒ/", "pos": "n.", "cn": "挑战", "gk": true},
+              {"w": "get through to", "ipa": "", "pos": "phr.", "cn": "让……理解；与……沟通", "gk": false},
+              {"w": "get rich", "ipa": "", "pos": "phr.", "cn": "发财", "gk": true}
+            ],
+            "syntax": [
+              "<strong>getting through to the students who just want to get rich</strong> 是动名词短语作表语，who 引导定语从句。"
+            ]
+          },
+          {
+            "en": "Sometimes more challenging still are the effective altruists, who want to save the world.",
+            "cn": "有时更具挑战性的，是那些想要拯救世界的有效利他主义者。",
+            "vocab": [
+              {"w": "challenging", "ipa": "/ˈtʃælɪndʒɪŋ/", "pos": "adj.", "cn": "有挑战性的", "gk": true},
+              {"w": "save the world", "ipa": "", "pos": "phr.", "cn": "拯救世界", "gk": true}
+            ],
+            "syntax": [
+              "表语 <strong>more challenging still</strong> 前置构成倒装；who 引导非限制性定语从句。"
+            ]
+          },
+          {
+            "en": "Moral ambition is great.",
+            "cn": "道德抱负是伟大的。",
+            "vocab": [
+              {"w": "moral", "ipa": "/ˈmɒrəl/", "pos": "adj.", "cn": "道德的", "gk": true},
+              {"w": "ambition", "ipa": "/æmˈbɪʃn/", "pos": "n.", "cn": "抱负；野心", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Moral ambition is great</strong> 是主系表结构，短句作让步句。"
+            ]
+          },
+          {
+            "en": "Good judgment is more important.",
+            "cn": "良好的判断力更为重要。",
+            "vocab": [
+              {"w": "judgment", "ipa": "/ˈdʒʌdʒmənt/", "pos": "n.", "cn": "判断力", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Good judgment is more important</strong> 是主系表结构，为下文批判 EA 判断力埋下伏笔。"
+            ]
+          },
+          {
+            "en": "If you visit an EA message board, you'll see many solemn declarations of civilisational importance, often presented in a goulash of mathy jargon.",
+            "cn": "如果你访问一个有效利他主义留言板，你会看到许多关于「文明重要性」的庄严宣告，往往用一堆数学化行话的大杂烩来呈现。",
+            "vocab": [
+              {"w": "message board", "ipa": "", "pos": "n.", "cn": "留言板", "gk": false},
+              {"w": "solemn", "ipa": "/ˈsɒləm/", "pos": "adj.", "cn": "庄严的", "gk": true},
+              {"w": "declaration", "ipa": "/ˌdekləˈreɪʃn/", "pos": "n.", "cn": "宣告；声明", "gk": true},
+              {"w": "civilisational", "ipa": "/ˌsɪvəlaɪˈzeɪʃənl/", "pos": "adj.", "cn": "文明的", "gk": false},
+              {"w": "goulash", "ipa": "/ˈɡuːlæʃ/", "pos": "n.", "cn": "大杂烩；炖菜", "gk": false},
+              {"w": "mathy", "ipa": "/ˈmæθi/", "pos": "adj.", "cn": "数学味儿的", "gk": false},
+              {"w": "jargon", "ipa": "/ˈdʒɑːɡən/", "pos": "n.", "cn": "行话；术语", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If you visit an EA message board</strong> 是 if 条件状语从句。",
+              "<strong>presented in a goulash of mathy jargon</strong> 是过去分词作后置定语。"
+            ]
+          },
+          {
+            "en": "What you won't see is much common sense about how the world works, or about the impact of policies on real people's lives.",
+            "cn": "你看不到的是关于世界如何运作、或政策对真实人们生活影响的多少常识。",
+            "vocab": [
+              {"w": "common sense", "ipa": "", "pos": "n.", "cn": "常识", "gk": true},
+              {"w": "policy", "ipa": "/ˈpɒləsi/", "pos": "n.", "cn": "政策", "gk": true},
+              {"w": "impact", "ipa": "/ˈɪmpækt/", "pos": "n.", "cn": "影响", "gk": true}
+            ],
+            "syntax": [
+              "<strong>What you won't see</strong> 是 What 引导的主语从句；<strong>how the world works</strong> 与 <strong>the impact of policies on real people's lives</strong> 并列作 about 的宾语。"
+            ]
+          },
+          {
+            "en": "You might not come away from the message board thinking that you'd want an effective altruist to babysit your kids.",
+            "cn": "你从留言板离开时，也许不会觉得你愿意让一位有效利他主义者替你照看孩子。",
+            "vocab": [
+              {"w": "come away", "ipa": "", "pos": "phr.", "cn": "离开时（带着某种印象）", "gk": false},
+              {"w": "babysit", "ipa": "/ˈbeɪbisɪt/", "pos": "v.", "cn": "照看孩子", "gk": false}
+            ],
+            "syntax": [
+              "<strong>come away…thinking that…</strong> 中 thinking 是现在分词作伴随状语，that 引导宾语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "My worry is the effective altruists who become too attached to being the hero.",
+            "cn": "我担心的是那些过于迷恋成为英雄的有效利他主义者。",
+            "vocab": [
+              {"w": "worry", "ipa": "/ˈwʌri/", "pos": "n.", "cn": "担忧", "gk": true},
+              {"w": "attached to", "ipa": "", "pos": "phr.", "cn": "依恋；迷恋", "gk": true},
+              {"w": "hero", "ipa": "/ˈhɪərəʊ/", "pos": "n.", "cn": "英雄", "gk": true}
+            ],
+            "syntax": [
+              "<strong>who become too attached to being the hero</strong> 是 who 引导的定语从句修饰 effective altruists。"
+            ]
+          },
+          {
+            "en": "One popular EA book, Will MacAskill's \"What We Owe The Future\", tells you that \"you can shape the course of history,\" and explains how to \"structure global society\".",
+            "cn": "一本流行的有效利他主义著作——威廉·麦卡斯基尔的《我们对未来负有什么》——告诉你「你能够塑造历史进程」，并解释如何「构建全球社会」。",
+            "vocab": [
+              {"w": "shape", "ipa": "/ʃeɪp/", "pos": "v.", "cn": "塑造", "gk": true},
+              {"w": "course of history", "ipa": "", "pos": "n.", "cn": "历史进程", "gk": false},
+              {"w": "structure", "ipa": "/ˈstrʌktʃə/", "pos": "v.", "cn": "构建；构造", "gk": true},
+              {"w": "global society", "ipa": "", "pos": "n.", "cn": "全球社会", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Will MacAskill's \"What We Owe The Future\"</strong> 是同位语，解释 One popular EA book。",
+              "<strong>tells you that…and explains how to…</strong> 是并列谓语。"
+            ]
+          },
+          {
+            "en": "But if you check the footnotes on the climate change charity that the book calls \"extremely cost-effective\", you may be surprised by how shaky the book's guesswork is and how shoddy its research.",
+            "cn": "但如果你去查看书中称之为「极具成本效益」的气候变化慈善机构的脚注，你可能会惊讶于该书的推测有多么站不住脚，研究有多么粗劣。",
+            "vocab": [
+              {"w": "footnote", "ipa": "/ˈfʊtnəʊt/", "pos": "n.", "cn": "脚注", "gk": true},
+              {"w": "cost-effective", "ipa": "/ˌkɒst ɪˈfektɪv/", "pos": "adj.", "cn": "成本效益高的", "gk": false},
+              {"w": "shaky", "ipa": "/ˈʃeɪki/", "pos": "adj.", "cn": "站不住脚的；摇晃的", "gk": true},
+              {"w": "guesswork", "ipa": "/ˈɡeswɜːk/", "pos": "n.", "cn": "猜测；推测", "gk": false},
+              {"w": "shoddy", "ipa": "/ˈʃɒdi/", "pos": "adj.", "cn": "粗制滥造的；劣质的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>if you check the footnotes on the climate change charity that the book calls \"extremely cost-effective\"</strong> 中 that 引导定语从句修饰 climate change charity。",
+              "<strong>by how shaky the book's guesswork is and how shoddy its research</strong> 是 by + 两个 how 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "Or consider the EA poverty-relief charity, GiveWell.",
+            "cn": "或者看看有效利他主义的扶贫慈善机构 GiveWell。",
+            "vocab": [
+              {"w": "poverty-relief", "ipa": "", "pos": "n.", "cn": "扶贫；救济贫困", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Or consider the EA poverty-relief charity, GiveWell</strong> 是祈使句，GiveWell 是同位语。"
+            ]
+          },
+          {
+            "en": "Its front-page pitch is that its grants \"will save over 340,000 lives\" in poor countries.",
+            "cn": "它首页的宣传语是，它的拨款将在贫困国家「挽救超过 34 万条生命」。",
+            "vocab": [
+              {"w": "front-page", "ipa": "", "pos": "adj.", "cn": "首页的", "gk": false},
+              {"w": "pitch", "ipa": "/pɪtʃ/", "pos": "n.", "cn": "推销话术；宣传", "gk": true},
+              {"w": "grant", "ipa": "/ɡrɑːnt/", "pos": "n.", "cn": "拨款；补助金", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Its front-page pitch is that its grants \"will save over 340,000 lives\"</strong> 是 that 引导的表语从句。"
+            ]
+          },
+          {
+            "en": "When you dig into GiveWell's calculations, you'll see that they omit many negative factors well known to development economists.",
+            "cn": "当你深入查看 GiveWell 的计算时，你会发现它们省略了发展经济学家熟知的许多负面因素。",
+            "vocab": [
+              {"w": "dig into", "ipa": "", "pos": "phr.", "cn": "深入查看；钻研", "gk": false},
+              {"w": "calculation", "ipa": "/ˌkælkjuˈleɪʃn/", "pos": "n.", "cn": "计算", "gk": true},
+              {"w": "omit", "ipa": "/əˈmɪt/", "pos": "v.", "cn": "省略；遗漏", "gk": true},
+              {"w": "negative", "ipa": "/ˈneɡətɪv/", "pos": "adj.", "cn": "负面的；消极的", "gk": true},
+              {"w": "development economist", "ipa": "", "pos": "n.", "cn": "发展经济学家", "gk": false}
+            ],
+            "syntax": [
+              "<strong>When you dig into GiveWell's calculations</strong> 是 when 引导的时间状语从句。",
+              "<strong>that they omit many negative factors well known to development economists</strong> 是 that 引导的宾语从句，well known to… 是过去分词短语作后置定语。"
+            ]
+          },
+          {
+            "en": "GiveWell's numbers also omit actual deaths.",
+            "cn": "GiveWell 的数字还省略了实际死亡人数。",
+            "vocab": [
+              {"w": "actual", "ipa": "/ˈæktʃuəl/", "pos": "adj.", "cn": "实际的", "gk": true},
+              {"w": "death", "ipa": "/deθ/", "pos": "n.", "cn": "死亡", "gk": true}
+            ],
+            "syntax": [
+              "<strong>omit actual deaths</strong> 是主谓宾结构。"
+            ]
+          },
+          {
+            "en": "For example, a top-rated GiveWell charity that gives out cash in northern Nigeria reported that one of the many armed bandits who confronted its staff killed two people while looking for the cash.",
+            "cn": "例如，一家在尼日利亚北部发放现金的、评级最高的 GiveWell 慈善机构报告称，在其工作人员遭遇的众多武装匪徒中，有一人在寻找现金时杀死了两个人。",
+            "vocab": [
+              {"w": "top-rated", "ipa": "", "pos": "adj.", "cn": "评级最高的", "gk": false},
+              {"w": "give out", "ipa": "", "pos": "phr.", "cn": "发放", "gk": true},
+              {"w": "bandit", "ipa": "/ˈbændɪt/", "pos": "n.", "cn": "匪徒；强盗", "gk": false},
+              {"w": "confront", "ipa": "/kənˈfrʌnt/", "pos": "v.", "cn": "遭遇；面对", "gk": true},
+              {"w": "staff", "ipa": "/stɑːf/", "pos": "n.", "cn": "工作人员", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that gives out cash in northern Nigeria</strong> 是 that 引导的定语从句修饰 charity。",
+              "<strong>that one of the many armed bandits who confronted its staff killed two people while looking for the cash</strong> 是 that 引导的宾语从句，内含 who 引导的定语从句和 while 时间状语。"
+            ]
+          },
+          {
+            "en": "Those deaths are not counted as \"minus two\" in GiveWell's \"total lives saved\" calculations, as by the charity's own cost-effectiveness reasoning they should be.",
+            "cn": "在 GiveWell 的「总挽救生命数」计算中，这些死亡并没有被算作「负二」，而按照该慈善机构自身的成本效益推理，它们本应被如此计算。",
+            "vocab": [
+              {"w": "count as", "ipa": "", "pos": "phr.", "cn": "算作", "gk": true},
+              {"w": "minus", "ipa": "/ˈmaɪnəs/", "pos": "prep.", "cn": "减去；负", "gk": true},
+              {"w": "cost-effectiveness", "ipa": "/ˌkɒst ɪˈfektɪvnəs/", "pos": "n.", "cn": "成本效益", "gk": false},
+              {"w": "reasoning", "ipa": "/ˈriːzənɪŋ/", "pos": "n.", "cn": "推理", "gk": true}
+            ],
+            "syntax": [
+              "<strong>as by the charity's own cost-effectiveness reasoning they should be</strong> 是 as 引导的方式状语从句（倒装，正常语序为 as they should be by…）。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "What effective altruists love is portentous pronouncements.",
+            "cn": "有效利他主义者所爱的是装腔作势的宣告。",
+            "vocab": [
+              {"w": "portentous", "ipa": "/pɔːˈtentəs/", "pos": "adj.", "cn": "装腔作势的；不祥的", "gk": false},
+              {"w": "pronouncement", "ipa": "/prəˈnaʊnsmənt/", "pos": "n.", "cn": "宣告；声明", "gk": false}
+            ],
+            "syntax": [
+              "<strong>What effective altruists love</strong> 是 What 引导的主语从句；<strong>is portentous pronouncements</strong> 是表语。"
+            ]
+          },
+          {
+            "en": "What they don't tend to love is accountability.",
+            "cn": "他们不太爱的则是问责。",
+            "vocab": [
+              {"w": "tend to", "ipa": "", "pos": "phr.", "cn": "倾向于", "gk": true},
+              {"w": "accountability", "ipa": "/əˌkaʊntəˈbɪləti/", "pos": "n.", "cn": "问责；责任追究", "gk": true}
+            ],
+            "syntax": [
+              "<strong>What they don't tend to love</strong> 是 What 引导的主语从句，与上一句构成对称。"
+            ]
+          },
+          {
+            "en": "GiveWell may grant a billion dollars this year—but it has never published its \"lives saved\" claim in a peer-reviewed journal, and the people targeted by its grants seem to have few rights to redress if things go badly.",
+            "cn": "GiveWell 今年可能拨出十亿美元——但它从未在同行评审期刊上发表其「挽救生命」的说法，而如果情况变糟，其拨款所针对的人们似乎几乎没有寻求补救的权利。",
+            "vocab": [
+              {"w": "grant", "ipa": "/ɡrɑːnt/", "pos": "v.", "cn": "拨给；授予", "gk": true},
+              {"w": "peer-reviewed", "ipa": "/ˌpɪə rɪˈvjuːd/", "pos": "adj.", "cn": "同行评审的", "gk": false},
+              {"w": "journal", "ipa": "/ˈdʒɜːnl/", "pos": "n.", "cn": "期刊", "gk": true},
+              {"w": "redress", "ipa": "/rɪˈdres/", "pos": "n.", "cn": "补救；赔偿", "gk": false}
+            ],
+            "syntax": [
+              "破折号连接两个对比分句：<strong>it has never published…</strong> 与 <strong>the people targeted by its grants seem to have few rights to redress…</strong>。",
+              "<strong>targeted by its grants</strong> 是过去分词作后置定语；<strong>if things go badly</strong> 是 if 条件状语从句。"
+            ]
+          },
+          {
+            "en": "I sometimes wonder whether effective altruists have begun to pronounce so much about the \"long-term\" future because they know they'll be dead long before they're proved wrong.",
+            "cn": "我有时怀疑，有效利他主义者之所以开始对「长期」未来如此高谈阔论，是因为他们知道自己早在被证明错误之前就死了。",
+            "vocab": [
+              {"w": "pronounce", "ipa": "/prəˈnaʊns/", "pos": "v.", "cn": "宣告；发表意见", "gk": true},
+              {"w": "long-term", "ipa": "/ˌlɒŋ ˈtɜːm/", "pos": "adj.", "cn": "长期的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>whether effective altruists have begun to pronounce so much about the \"long-term\" future</strong> 是 whether 引导的宾语从句。",
+              "<strong>because they know they'll be dead long before they're proved wrong</strong> 是 because 引导的原因状语从句，内含 before 时间状语从句。"
+            ]
+          },
+          {
+            "en": "Effective altruism may be ending as a coherent movement.",
+            "cn": "作为一个连贯的运动，有效利他主义也许正在走向终结。",
+            "vocab": [
+              {"w": "coherent", "ipa": "/kəʊˈhɪərənt/", "pos": "adj.", "cn": "连贯的；一致的", "gk": true},
+              {"w": "movement", "ipa": "/ˈmuːvmənt/", "pos": "n.", "cn": "运动", "gk": true}
+            ],
+            "syntax": [
+              "<strong>as a coherent movement</strong> 是介词短语作状语。"
+            ]
+          },
+          {
+            "en": "The proponent who most fully lived out its credo to do the most good with the resources available was the crypto whizz-kid Sam Bankman-Fried.",
+            "cn": "最彻底践行其「用可用资源做最多好事」信条的拥护者，是加密货币神童山姆·班克曼-弗里德。",
+            "vocab": [
+              {"w": "proponent", "ipa": "/prəˈpəʊnənt/", "pos": "n.", "cn": "拥护者；支持者", "gk": true},
+              {"w": "live out", "ipa": "", "pos": "phr.", "cn": "践行；实现", "gk": false},
+              {"w": "credo", "ipa": "/ˈkriːdəʊ/", "pos": "n.", "cn": "信条", "gk": false},
+              {"w": "crypto", "ipa": "/ˈkrɪptəʊ/", "pos": "n.", "cn": "加密货币", "gk": false},
+              {"w": "whizz-kid", "ipa": "/ˈwɪz kɪd/", "pos": "n.", "cn": "神童；天才少年", "gk": false}
+            ],
+            "syntax": [
+              "<strong>who most fully lived out its credo to do the most good with the resources available</strong> 是 who 引导的定语从句修饰 proponent。"
+            ]
+          },
+          {
+            "en": "He quite logically saw other people as resources to be used, and he's now serving 25 years in federal prison for fraud.",
+            "cn": "他相当合乎逻辑地把他人视为可利用的资源，而现在他因欺诈正在联邦监狱服刑 25 年。",
+            "vocab": [
+              {"w": "logically", "ipa": "/ˈlɒdʒɪkli/", "pos": "adv.", "cn": "合乎逻辑地", "gk": true},
+              {"w": "see as", "ipa": "", "pos": "phr.", "cn": "把……视为", "gk": true},
+              {"w": "serve", "ipa": "/sɜːv/", "pos": "v.", "cn": "服（刑）", "gk": true},
+              {"w": "federal prison", "ipa": "", "pos": "n.", "cn": "联邦监狱", "gk": false},
+              {"w": "fraud", "ipa": "/frɔːd/", "pos": "n.", "cn": "欺诈", "gk": true}
+            ],
+            "syntax": [
+              "<strong>quite logically</strong> 是反讽性插入语，暗示「按 EA 逻辑推下去，必然如此」。",
+              "<strong>and he's now serving 25 years in federal prison for fraud</strong> 是现在进行时表持续状态。"
+            ]
+          },
+          {
+            "en": "The old EA leaders who clustered around him have been discredited by their consistently bad judgment.",
+            "cn": "围绕在他身边的老一代有效利他主义领袖们，因其一贯糟糕的判断力而名誉扫地。",
+            "vocab": [
+              {"w": "cluster around", "ipa": "", "pos": "phr.", "cn": "聚集在……周围", "gk": false},
+              {"w": "discredit", "ipa": "/dɪsˈkredɪt/", "pos": "v.", "cn": "使名誉扫地", "gk": false},
+              {"w": "consistently", "ipa": "/kənˈsɪstəntli/", "pos": "adv.", "cn": "一贯地", "gk": true}
+            ],
+            "syntax": [
+              "<strong>who clustered around him</strong> 是 who 引导的定语从句修饰 leaders。",
+              "<strong>have been discredited by their consistently bad judgment</strong> 是被动语态 + 现在完成时。"
+            ]
+          },
+          {
+            "en": "(As the economist Tyler Cowen said, how can we trust their predictions about humanity's future when they couldn't even see the risks of Mr Bankman-Fried to their own organisation?)",
+            "cn": "（正如经济学家泰勒·考恩所说：当他们连班克曼-弗里德先生对自己组织的风险都看不到时，我们又如何能信任他们关于人类未来的预测？）",
+            "vocab": [
+              {"w": "economist", "ipa": "/ɪˈkɒnəmɪst/", "pos": "n.", "cn": "经济学家", "gk": true},
+              {"w": "trust", "ipa": "/trʌst/", "pos": "v.", "cn": "信任", "gk": true},
+              {"w": "prediction", "ipa": "/prɪˈdɪkʃn/", "pos": "n.", "cn": "预测", "gk": true},
+              {"w": "humanity", "ipa": "/hjuːˈmænəti/", "pos": "n.", "cn": "人类", "gk": true},
+              {"w": "organisation", "ipa": "/ˌɔːɡənaɪˈzeɪʃn/", "pos": "n.", "cn": "组织", "gk": true}
+            ],
+            "syntax": [
+              "括号内为插入语，<strong>how can we trust…when…</strong> 是 when 引导的时间/条件状语从句，含反问语气。"
+            ]
+          },
+          {
+            "en": "My brightest students now see effective altruism as a bit cringeworthy.",
+            "cn": "我最聪明的学生现在觉得有效利他主义有点令人难堪。",
+            "vocab": [
+              {"w": "bright", "ipa": "/braɪt/", "pos": "adj.", "cn": "聪明的", "gk": true},
+              {"w": "see as", "ipa": "", "pos": "phr.", "cn": "把……视为", "gk": true},
+              {"w": "cringeworthy", "ipa": "/ˈkrɪndʒwɜːði/", "pos": "adj.", "cn": "令人尴尬的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>see effective altruism as a bit cringeworthy</strong> 是 see + 宾语 + as + 宾语补足语结构。"
+            ]
+          },
+          {
+            "en": "If the movement is mostly over, its legacy will not be all bad.",
+            "cn": "如果这场运动大体上已经结束，其遗产也并非全是坏的。",
+            "vocab": [
+              {"w": "legacy", "ipa": "/ˈleɡəsi/", "pos": "n.", "cn": "遗产；遗留物", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If the movement is mostly over</strong> 是 if 条件状语从句；<strong>its legacy will not be all bad</strong> 是部分否定。"
+            ]
+          },
+          {
+            "en": "Effective altruism's main funders are now speaking in public more like reasonable adults.",
+            "cn": "有效利他主义的主要资助者如今在公开场合讲话更像理智的成年人了。",
+            "vocab": [
+              {"w": "funder", "ipa": "/ˈfʌndə/", "pos": "n.", "cn": "资助者", "gk": true},
+              {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "理智的；合理的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>more like reasonable adults</strong> 是 more like 结构，作状语。"
+            ]
+          },
+          {
+            "en": "And some of their money is going to fund basic science and public health, just as governments cut back.",
+            "cn": "而且他们的一些资金正被用于资助基础科学和公共卫生，而此时政府恰好在削减开支。",
+            "vocab": [
+              {"w": "fund", "ipa": "/fʌnd/", "pos": "v.", "cn": "资助", "gk": true},
+              {"w": "basic science", "ipa": "", "pos": "n.", "cn": "基础科学", "gk": false},
+              {"w": "public health", "ipa": "", "pos": "n.", "cn": "公共卫生", "gk": true},
+              {"w": "cut back", "ipa": "", "pos": "phr.", "cn": "削减；减少", "gk": true}
+            ],
+            "syntax": [
+              "<strong>just as governments cut back</strong> 是 just as 引导的时间状语从句，表对照。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Yet what really matters now is the effective altruists building AI.",
+            "cn": "但真正重要的，是那些正在构建人工智能的有效利他主义者。",
+            "vocab": [
+              {"w": "matter", "ipa": "/ˈmætə/", "pos": "v.", "cn": "重要；有关系", "gk": true}
+            ],
+            "syntax": [
+              "<strong>what really matters now</strong> 是 What 引导的主语从句；<strong>building AI</strong> 是现在分词作后置定语修饰 effective altruists。"
+            ]
+          },
+          {
+            "en": "Their creed has always played well in Silicon Valley, where the vibe is permanently Peter Pan.",
+            "cn": "他们的信条在硅谷一向吃得开，那里的氛围永远像彼得潘。",
+            "vocab": [
+              {"w": "creed", "ipa": "/kriːd/", "pos": "n.", "cn": "信条", "gk": false},
+              {"w": "play well", "ipa": "", "pos": "phr.", "cn": "吃得开；受欢迎", "gk": false},
+              {"w": "vibe", "ipa": "/vaɪb/", "pos": "n.", "cn": "氛围；感觉", "gk": false},
+              {"w": "permanently", "ipa": "/ˈpɜːmənəntli/", "pos": "adv.", "cn": "永久地", "gk": true}
+            ],
+            "syntax": [
+              "<strong>where the vibe is permanently Peter Pan</strong> 是 where 引导的非限制性定语从句，修饰 Silicon Valley。"
+            ]
+          },
+          {
+            "en": "Many effective altruists have joined big tech firms, particularly frontier AI labs such as Anthropic.",
+            "cn": "许多有效利他主义者已加入大型科技公司，尤其是像 Anthropic 这样的前沿人工智能实验室。",
+            "vocab": [
+              {"w": "tech firm", "ipa": "", "pos": "n.", "cn": "科技公司", "gk": false},
+              {"w": "frontier", "ipa": "/ˈfrʌntɪə/", "pos": "n.", "cn": "前沿；边疆", "gk": true},
+              {"w": "lab", "ipa": "/læb/", "pos": "n.", "cn": "实验室", "gk": true}
+            ],
+            "syntax": [
+              "<strong>particularly frontier AI labs such as Anthropic</strong> 是同位语补充说明 big tech firms。"
+            ]
+          },
+          {
+            "en": "AI is powerful and poorly understood.",
+            "cn": "人工智能既强大又鲜为人理解。",
+            "vocab": [
+              {"w": "powerful", "ipa": "/ˈpaʊəfl/", "pos": "adj.", "cn": "强大的", "gk": true},
+              {"w": "poorly", "ipa": "/ˈpɔːli/", "pos": "adv.", "cn": "差地；不充分地", "gk": true}
+            ],
+            "syntax": [
+              "<strong>is powerful and poorly understood</strong> 是并列的表语，后者是被动式形容词化表达。"
+            ]
+          },
+          {
+            "en": "To guide its future, nothing can substitute for good judgment.",
+            "cn": "要引导它的未来，没有什么能替代良好的判断力。",
+            "vocab": [
+              {"w": "guide", "ipa": "/ɡaɪd/", "pos": "v.", "cn": "引导", "gk": true},
+              {"w": "substitute for", "ipa": "", "pos": "phr.", "cn": "替代", "gk": true}
+            ],
+            "syntax": [
+              "<strong>To guide its future</strong> 是不定式作目的状语；<strong>nothing can substitute for good judgment</strong> 是主谓宾结构。"
+            ]
+          },
+          {
+            "en": "People of good judgment know the dangers of self-deception and groupthink.",
+            "cn": "有良好判断力的人知道自欺和群体思维的危险。",
+            "vocab": [
+              {"w": "self-deception", "ipa": "/ˌself dɪˈsepʃn/", "pos": "n.", "cn": "自欺", "gk": false},
+              {"w": "groupthink", "ipa": "/ˈɡruːpθɪŋk/", "pos": "n.", "cn": "群体思维", "gk": false}
+            ],
+            "syntax": [
+              "<strong>People of good judgment</strong> 中 of good judgment 是介词短语作后置定语。"
+            ]
+          },
+          {
+            "en": "They want to be held accountable, because they want to keep contact with reality.",
+            "cn": "他们想要被问责，因为他们想与现实保持接触。",
+            "vocab": [
+              {"w": "hold accountable", "ipa": "", "pos": "phr.", "cn": "使承担责任；问责", "gk": true},
+              {"w": "keep contact with", "ipa": "", "pos": "phr.", "cn": "与……保持接触", "gk": true}
+            ],
+            "syntax": [
+              "<strong>want to be held accountable</strong> 是不定式被动式；because 引导原因状语从句。"
+            ]
+          },
+          {
+            "en": "They respect the rules and institutions that have evolved to check man's hubris.",
+            "cn": "他们尊重那些演化出来以制约人类傲慢的规则和制度。",
+            "vocab": [
+              {"w": "institution", "ipa": "/ˌɪnstɪˈtjuːʃn/", "pos": "n.", "cn": "制度；机构", "gk": true},
+              {"w": "evolve", "ipa": "/ɪˈvɒlv/", "pos": "v.", "cn": "演化；发展", "gk": true},
+              {"w": "check", "ipa": "/tʃek/", "pos": "v.", "cn": "制约；制止", "gk": true},
+              {"w": "hubris", "ipa": "/ˈhjuːbrɪs/", "pos": "n.", "cn": "傲慢；狂妄", "gk": false}
+            ],
+            "syntax": [
+              "<strong>that have evolved to check man's hubris</strong> 是 that 引导的定语从句修饰 rules and institutions。"
+            ]
+          },
+          {
+            "en": "Do the effective altruists in AI have good judgment?",
+            "cn": "人工智能领域的有效利他主义者有良好的判断力吗？",
+            "vocab": [
+              {"w": "judgment", "ipa": "/ˈdʒʌdʒmənt/", "pos": "n.", "cn": "判断力", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Do the effective altruists in AI have good judgment?</strong> 是一般疑问句。"
+            ]
+          },
+          {
+            "en": "Anthropic's recent safety problems are being investigated by groups with close ties to the boss's EA friends and family.",
+            "cn": "Anthropic 近期的安全问题正由与老板的有效利他主义朋友和家人关系密切的团体来调查。",
+            "vocab": [
+              {"w": "safety", "ipa": "/ˈseɪfti/", "pos": "n.", "cn": "安全", "gk": true},
+              {"w": "investigate", "ipa": "/ɪnˈvestɪɡeɪt/", "pos": "v.", "cn": "调查", "gk": true},
+              {"w": "ties", "ipa": "/taɪz/", "pos": "n.", "cn": "关系；联系", "gk": true}
+            ],
+            "syntax": [
+              "<strong>are being investigated by groups with close ties to the boss's EA friends and family</strong> 是被动语态现在进行时，with 短语作后置定语。"
+            ]
+          },
+          {
+            "en": "The main author of the moral \"constitution\" of Anthropic's Claude has long intellectual and personal involvement in effective altruism.",
+            "cn": "Anthropic 的 Claude 道德「宪法」的主要作者，长期以来在智识和个人层面都参与有效利他主义。",
+            "vocab": [
+              {"w": "constitution", "ipa": "/ˌkɒnstɪˈtjuːʃn/", "pos": "n.", "cn": "宪法；章程", "gk": true},
+              {"w": "intellectual", "ipa": "/ˌɪntəˈlektʃuəl/", "pos": "adj.", "cn": "智识的", "gk": true},
+              {"w": "involvement", "ipa": "/ɪnˈvɒlvmənt/", "pos": "n.", "cn": "参与；牵涉", "gk": true}
+            ],
+            "syntax": [
+              "<strong>The main author of the moral \"constitution\" of Anthropic's Claude</strong> 是主语；<strong>has long intellectual and personal involvement in effective altruism</strong> 是谓语部分。"
+            ]
+          },
+          {
+            "en": "As far as I can see, there aren't many external forces that will check such people's choices.",
+            "cn": "在我看来，没有多少外部力量会制约这类人的选择。",
+            "vocab": [
+              {"w": "as far as I can see", "ipa": "", "pos": "phr.", "cn": "在我看来", "gk": true},
+              {"w": "external", "ipa": "/ɪkˈstɜːnl/", "pos": "adj.", "cn": "外部的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>As far as I can see</strong> 是插入语；<strong>that will check such people's choices</strong> 是 that 引导的定语从句修饰 forces。"
+            ]
+          },
+          {
+            "en": "Whether they have a real understanding of human affairs and human lives may soon become clear.",
+            "cn": "他们是否对人类事务和人类生活有真正的理解，可能很快就会清楚。",
+            "vocab": [
+              {"w": "understanding", "ipa": "/ˌʌndəˈstændɪŋ/", "pos": "n.", "cn": "理解", "gk": true},
+              {"w": "human affairs", "ipa": "", "pos": "n.", "cn": "人类事务", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Whether they have a real understanding of human affairs and human lives</strong> 是 Whether 引导的主语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "My hope, as always, is for my students.",
+            "cn": "我一如既往的希望，寄托在我的学生身上。",
+            "vocab": [
+              {"w": "as always", "ipa": "", "pos": "phr.", "cn": "一如既往", "gk": true},
+              {"w": "hope", "ipa": "/həʊp/", "pos": "n.", "cn": "希望", "gk": true}
+            ],
+            "syntax": [
+              "<strong>as always</strong> 是插入语。"
+            ]
+          },
+          {
+            "en": "They are so admirable in wanting to use their gifts to better the world.",
+            "cn": "他们想用自己的天赋改善世界，这一点非常令人敬佩。",
+            "vocab": [
+              {"w": "admirable", "ipa": "/ˈædmərəbl/", "pos": "adj.", "cn": "令人敬佩的", "gk": true},
+              {"w": "gift", "ipa": "/ɡɪft/", "pos": "n.", "cn": "天赋；礼物", "gk": true},
+              {"w": "better", "ipa": "/ˈbetə/", "pos": "v.", "cn": "改善；使更好", "gk": true}
+            ],
+            "syntax": [
+              "<strong>in wanting to use their gifts to better the world</strong> 是介词 + 动名词作状语，better 在此为动词。"
+            ]
+          },
+          {
+            "en": "I tell them to start by living among the people they want to help.",
+            "cn": "我告诉他们，要先从生活在他们想帮助的人们中间开始。",
+            "vocab": [
+              {"w": "start by", "ipa": "", "pos": "phr.", "cn": "从……开始", "gk": true}
+            ],
+            "syntax": [
+              "<strong>living among the people they want to help</strong> 是动名词短语作 by 的宾语，they want to help 是省略关系词的定语从句。"
+            ]
+          },
+          {
+            "en": "Then get deep expertise—and dwell on the human consequences when some brainy scheme goes wrong.",
+            "cn": "然后获得深厚的专业知识——并仔细思考当某个聪明方案出错时对人产生的后果。",
+            "vocab": [
+              {"w": "expertise", "ipa": "/ˌekspɜːˈtiːz/", "pos": "n.", "cn": "专业知识", "gk": true},
+              {"w": "dwell on", "ipa": "", "pos": "phr.", "cn": "仔细思考；详述", "gk": true},
+              {"w": "consequence", "ipa": "/ˈkɒnsɪkwəns/", "pos": "n.", "cn": "后果", "gk": true},
+              {"w": "brainy", "ipa": "/ˈbreɪni/", "pos": "adj.", "cn": "聪明的；脑力强的", "gk": false},
+              {"w": "scheme", "ipa": "/skiːm/", "pos": "n.", "cn": "方案；计划", "gk": true}
+            ],
+            "syntax": [
+              "<strong>when some brainy scheme goes wrong</strong> 是 when 引导的时间状语从句。"
+            ]
+          },
+          {
+            "en": "For simple life experience, maybe go into local politics.",
+            "cn": "为了获得简单的生活经验，也许可以去参与地方政治。",
+            "vocab": [
+              {"w": "life experience", "ipa": "", "pos": "n.", "cn": "生活经验", "gk": true},
+              {"w": "go into", "ipa": "", "pos": "phr.", "cn": "进入；从事", "gk": true},
+              {"w": "local politics", "ipa": "", "pos": "n.", "cn": "地方政治", "gk": true}
+            ],
+            "syntax": [
+              "<strong>For simple life experience</strong> 是目的状语。"
+            ]
+          },
+          {
+            "en": "Or mentor a neighbour's struggling kid.",
+            "cn": "或者去指导邻居家那个在困境中挣扎的孩子。",
+            "vocab": [
+              {"w": "mentor", "ipa": "/ˈmentɔː/", "pos": "v.", "cn": "指导；辅导", "gk": true},
+              {"w": "struggling", "ipa": "/ˈstrʌɡlɪŋ/", "pos": "adj.", "cn": "挣扎的；困境中的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a neighbour's struggling kid</strong> 是 mentor 的宾语。"
+            ]
+          },
+          {
+            "en": "It's probably too late for the effective altruists in AI to do any of this.",
+            "cn": "对人工智能领域的有效利他主义者来说，做这些事情大概已经太晚了。",
+            "vocab": [
+              {"w": "too late", "ipa": "", "pos": "phr.", "cn": "太晚", "gk": true}
+            ],
+            "syntax": [
+              "<strong>It's probably too late for…to do any of this</strong> 是 it 作形式主语的句型。"
+            ]
+          },
+          {
+            "en": "Their movement's final legacy may indeed be measured in human lives—just not in ways that they ever imagined.",
+            "cn": "他们运动的最终遗产确实可能会以人命来衡量——只是并非以他们曾想象的方式。",
+            "vocab": [
+              {"w": "final", "ipa": "/ˈfaɪnl/", "pos": "adj.", "cn": "最终的", "gk": true},
+              {"w": "measure", "ipa": "/ˈmeʒə/", "pos": "v.", "cn": "衡量", "gk": true},
+              {"w": "imagine", "ipa": "/ɪˈmædʒɪn/", "pos": "v.", "cn": "想象", "gk": true}
+            ],
+            "syntax": [
+              "<strong>may indeed be measured in human lives</strong> 是被动语态。",
+              "<strong>just not in ways that they ever imagined</strong> 是补充说明，that 引导定语从句修饰 ways，含反讽意味（measured in human lives 双关：既可以指「拯救的人命」，也可以指「损害的人命」）。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "compassion", "ipa": "/kəmˈpæʃn/", "pos": "n.", "cn": "慈悲；同情"},
+        {"w": "champion", "ipa": "/ˈtʃæmpiən/", "pos": "v.", "cn": "倡导；拥护"},
+        {"w": "equality", "ipa": "/iˈkwɒləti/", "pos": "n.", "cn": "平等"},
+        {"w": "campaign", "ipa": "/kæmˈpeɪn/", "pos": "v.", "cn": "开展运动；奔走"},
+        {"w": "slavery", "ipa": "/ˈsleɪvəri/", "pos": "n.", "cn": "奴隶制"},
+        {"w": "fellow", "ipa": "/ˈfeləʊ/", "pos": "adj.", "cn": "同类的；同伴的"},
+        {"w": "declare", "ipa": "/dɪˈkleə/", "pos": "v.", "cn": "宣布；宣称"},
+        {"w": "power over", "ipa": "", "pos": "phr.", "cn": "对……的控制/影响力"},
+        {"w": "artificial intelligence", "ipa": "", "pos": "n.", "cn": "人工智能"},
+        {"w": "concern", "ipa": "/kənˈsɜːn/", "pos": "n.", "cn": "担忧；关切"},
+        {"w": "head", "ipa": "/hed/", "pos": "v.", "cn": "领导；主管"},
+        {"w": "ethics", "ipa": "/ˈeθɪks/", "pos": "n.", "cn": "伦理学"},
+        {"w": "technologist", "ipa": "/tekˈnɒlədʒɪst/", "pos": "n.", "cn": "技术专家"},
+        {"w": "social impact", "ipa": "", "pos": "n.", "cn": "社会影响"},
+        {"w": "build", "ipa": "/bɪld/", "pos": "v.", "cn": "构建；建造"},
+        {"w": "challenge", "ipa": "/ˈtʃælɪndʒ/", "pos": "n.", "cn": "挑战"},
+        {"w": "get rich", "ipa": "", "pos": "phr.", "cn": "发财"},
+        {"w": "challenging", "ipa": "/ˈtʃælɪndʒɪŋ/", "pos": "adj.", "cn": "有挑战性的"},
+        {"w": "save the world", "ipa": "", "pos": "phr.", "cn": "拯救世界"},
+        {"w": "moral", "ipa": "/ˈmɒrəl/", "pos": "adj.", "cn": "道德的"},
+        {"w": "ambition", "ipa": "/æmˈbɪʃn/", "pos": "n.", "cn": "抱负；野心"},
+        {"w": "judgment", "ipa": "/ˈdʒʌdʒmənt/", "pos": "n.", "cn": "判断力"},
+        {"w": "solemn", "ipa": "/ˈsɒləm/", "pos": "adj.", "cn": "庄严的"},
+        {"w": "declaration", "ipa": "/ˌdekləˈreɪʃn/", "pos": "n.", "cn": "宣告；声明"},
+        {"w": "jargon", "ipa": "/ˈdʒɑːɡən/", "pos": "n.", "cn": "行话；术语"},
+        {"w": "common sense", "ipa": "", "pos": "n.", "cn": "常识"},
+        {"w": "policy", "ipa": "/ˈpɒləsi/", "pos": "n.", "cn": "政策"},
+        {"w": "impact", "ipa": "/ˈɪmpækt/", "pos": "n.", "cn": "影响"},
+        {"w": "worry", "ipa": "/ˈwʌri/", "pos": "n.", "cn": "担忧"},
+        {"w": "attached to", "ipa": "", "pos": "phr.", "cn": "依恋；迷恋"},
+        {"w": "hero", "ipa": "/ˈhɪərəʊ/", "pos": "n.", "cn": "英雄"},
+        {"w": "shape", "ipa": "/ʃeɪp/", "pos": "v.", "cn": "塑造"},
+        {"w": "structure", "ipa": "/ˈstrʌktʃə/", "pos": "v.", "cn": "构建；构造"},
+        {"w": "global society", "ipa": "", "pos": "n.", "cn": "全球社会"},
+        {"w": "footnote", "ipa": "/ˈfʊtnəʊt/", "pos": "n.", "cn": "脚注"},
+        {"w": "shaky", "ipa": "/ˈʃeɪki/", "pos": "adj.", "cn": "站不住脚的；摇晃的"},
+        {"w": "pitch", "ipa": "/pɪtʃ/", "pos": "n.", "cn": "推销话术；宣传"},
+        {"w": "grant", "ipa": "/ɡrɑːnt/", "pos": "n.", "cn": "拨款；补助金"},
+        {"w": "calculation", "ipa": "/ˌkælkjuˈleɪʃn/", "pos": "n.", "cn": "计算"},
+        {"w": "omit", "ipa": "/əˈmɪt/", "pos": "v.", "cn": "省略；遗漏"},
+        {"w": "negative", "ipa": "/ˈneɡətɪv/", "pos": "adj.", "cn": "负面的；消极的"},
+        {"w": "actual", "ipa": "/ˈæktʃuəl/", "pos": "adj.", "cn": "实际的"},
+        {"w": "death", "ipa": "/deθ/", "pos": "n.", "cn": "死亡"},
+        {"w": "give out", "ipa": "", "pos": "phr.", "cn": "发放"},
+        {"w": "confront", "ipa": "/kənˈfrʌnt/", "pos": "v.", "cn": "遭遇；面对"},
+        {"w": "staff", "ipa": "/stɑːf/", "pos": "n.", "cn": "工作人员"},
+        {"w": "count as", "ipa": "", "pos": "phr.", "cn": "算作"},
+        {"w": "minus", "ipa": "/ˈmaɪnəs/", "pos": "prep.", "cn": "减去；负"},
+        {"w": "reasoning", "ipa": "/ˈriːzənɪŋ/", "pos": "n.", "cn": "推理"},
+        {"w": "tend to", "ipa": "", "pos": "phr.", "cn": "倾向于"},
+        {"w": "accountability", "ipa": "/əˌkaʊntəˈbɪləti/", "pos": "n.", "cn": "问责；责任追究"},
+        {"w": "grant", "ipa": "/ɡrɑːnt/", "pos": "v.", "cn": "拨给；授予"},
+        {"w": "journal", "ipa": "/ˈdʒɜːnl/", "pos": "n.", "cn": "期刊"},
+        {"w": "pronounce", "ipa": "/prəˈnaʊns/", "pos": "v.", "cn": "宣告；发表意见"},
+        {"w": "long-term", "ipa": "/ˌlɒŋ ˈtɜːm/", "pos": "adj.", "cn": "长期的"},
+        {"w": "coherent", "ipa": "/kəʊˈhɪərənt/", "pos": "adj.", "cn": "连贯的；一致的"},
+        {"w": "movement", "ipa": "/ˈmuːvmənt/", "pos": "n.", "cn": "运动"},
+        {"w": "proponent", "ipa": "/prəˈpəʊnənt/", "pos": "n.", "cn": "拥护者；支持者"},
+        {"w": "logically", "ipa": "/ˈlɒdʒɪkli/", "pos": "adv.", "cn": "合乎逻辑地"},
+        {"w": "see as", "ipa": "", "pos": "phr.", "cn": "把……视为"},
+        {"w": "serve", "ipa": "/sɜːv/", "pos": "v.", "cn": "服（刑）"},
+        {"w": "fraud", "ipa": "/frɔːd/", "pos": "n.", "cn": "欺诈"},
+        {"w": "consistently", "ipa": "/kənˈsɪstəntli/", "pos": "adv.", "cn": "一贯地"},
+        {"w": "economist", "ipa": "/ɪˈkɒnəmɪst/", "pos": "n.", "cn": "经济学家"},
+        {"w": "trust", "ipa": "/trʌst/", "pos": "v.", "cn": "信任"},
+        {"w": "prediction", "ipa": "/prɪˈdɪkʃn/", "pos": "n.", "cn": "预测"},
+        {"w": "humanity", "ipa": "/hjuːˈmænəti/", "pos": "n.", "cn": "人类"},
+        {"w": "organisation", "ipa": "/ˌɔːɡənaɪˈzeɪʃn/", "pos": "n.", "cn": "组织"},
+        {"w": "bright", "ipa": "/braɪt/", "pos": "adj.", "cn": "聪明的"},
+        {"w": "legacy", "ipa": "/ˈleɡəsi/", "pos": "n.", "cn": "遗产；遗留物"},
+        {"w": "funder", "ipa": "/ˈfʌndə/", "pos": "n.", "cn": "资助者"},
+        {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "理智的；合理的"},
+        {"w": "fund", "ipa": "/fʌnd/", "pos": "v.", "cn": "资助"},
+        {"w": "public health", "ipa": "", "pos": "n.", "cn": "公共卫生"},
+        {"w": "cut back", "ipa": "", "pos": "phr.", "cn": "削减；减少"},
+        {"w": "matter", "ipa": "/ˈmætə/", "pos": "v.", "cn": "重要；有关系"},
+        {"w": "permanently", "ipa": "/ˈpɜːmənəntli/", "pos": "adv.", "cn": "永久地"},
+        {"w": "frontier", "ipa": "/ˈfrʌntɪə/", "pos": "n.", "cn": "前沿；边疆"},
+        {"w": "lab", "ipa": "/læb/", "pos": "n.", "cn": "实验室"},
+        {"w": "powerful", "ipa": "/ˈpaʊəfl/", "pos": "adj.", "cn": "强大的"},
+        {"w": "poorly", "ipa": "/ˈpɔːli/", "pos": "adv.", "cn": "差地；不充分地"},
+        {"w": "guide", "ipa": "/ɡaɪd/", "pos": "v.", "cn": "引导"},
+        {"w": "substitute for", "ipa": "", "pos": "phr.", "cn": "替代"},
+        {"w": "hold accountable", "ipa": "", "pos": "phr.", "cn": "使承担责任；问责"},
+        {"w": "keep contact with", "ipa": "", "pos": "phr.", "cn": "与……保持接触"},
+        {"w": "institution", "ipa": "/ˌɪnstɪˈtjuːʃn/", "pos": "n.", "cn": "制度；机构"},
+        {"w": "evolve", "ipa": "/ɪˈvɒlv/", "pos": "v.", "cn": "演化；发展"},
+        {"w": "check", "ipa": "/tʃek/", "pos": "v.", "cn": "制约；制止"},
+        {"w": "safety", "ipa": "/ˈseɪfti/", "pos": "n.", "cn": "安全"},
+        {"w": "investigate", "ipa": "/ɪnˈvestɪɡeɪt/", "pos": "v.", "cn": "调查"},
+        {"w": "ties", "ipa": "/taɪz/", "pos": "n.", "cn": "关系；联系"},
+        {"w": "constitution", "ipa": "/ˌkɒnstɪˈtjuːʃn/", "pos": "n.", "cn": "宪法；章程"},
+        {"w": "intellectual", "ipa": "/ˌɪntəˈlektʃuəl/", "pos": "adj.", "cn": "智识的"},
+        {"w": "involvement", "ipa": "/ɪnˈvɒlvmənt/", "pos": "n.", "cn": "参与；牵涉"},
+        {"w": "as far as I can see", "ipa": "", "pos": "phr.", "cn": "在我看来"},
+        {"w": "external", "ipa": "/ɪkˈstɜːnl/", "pos": "adj.", "cn": "外部的"},
+        {"w": "understanding", "ipa": "/ˌʌndəˈstændɪŋ/", "pos": "n.", "cn": "理解"},
+        {"w": "as always", "ipa": "", "pos": "phr.", "cn": "一如既往"},
+        {"w": "hope", "ipa": "/həʊp/", "pos": "n.", "cn": "希望"},
+        {"w": "admirable", "ipa": "/ˈædmərəbl/", "pos": "adj.", "cn": "令人敬佩的"},
+        {"w": "gift", "ipa": "/ɡɪft/", "pos": "n.", "cn": "天赋；礼物"},
+        {"w": "better", "ipa": "/ˈbetə/", "pos": "v.", "cn": "改善；使更好"},
+        {"w": "start by", "ipa": "", "pos": "phr.", "cn": "从……开始"},
+        {"w": "expertise", "ipa": "/ˌekspɜːˈtiːz/", "pos": "n.", "cn": "专业知识"},
+        {"w": "dwell on", "ipa": "", "pos": "phr.", "cn": "仔细思考；详述"},
+        {"w": "consequence", "ipa": "/ˈkɒnsɪkwəns/", "pos": "n.", "cn": "后果"},
+        {"w": "scheme", "ipa": "/skiːm/", "pos": "n.", "cn": "方案；计划"},
+        {"w": "life experience", "ipa": "", "pos": "n.", "cn": "生活经验"},
+        {"w": "go into", "ipa": "", "pos": "phr.", "cn": "进入；从事"},
+        {"w": "local politics", "ipa": "", "pos": "n.", "cn": "地方政治"},
+        {"w": "mentor", "ipa": "/ˈmentɔː/", "pos": "v.", "cn": "指导；辅导"},
+        {"w": "struggling", "ipa": "/ˈstrʌɡlɪŋ/", "pos": "adj.", "cn": "挣扎的；困境中的"},
+        {"w": "too late", "ipa": "", "pos": "phr.", "cn": "太晚"},
+        {"w": "final", "ipa": "/ˈfaɪnl/", "pos": "adj.", "cn": "最终的"},
+        {"w": "measure", "ipa": "/ˈmeʒə/", "pos": "v.", "cn": "衡量"},
+        {"w": "imagine", "ipa": "/ɪˈmædʒɪn/", "pos": "v.", "cn": "想象"}
+      ]
+    }
+  ]
+}

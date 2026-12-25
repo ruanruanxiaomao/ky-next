@@ -1,0 +1,603 @@
+{
+  "articles": [
+    {
+      "id": "2006-text4",
+      "category": "exam",
+      "year": "2006",
+      "paper": "英语一 Text 4",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2006年 Text 4",
+      "date": "2006年真题",
+      "readMin": "14",
+      "tagline": "Art · Culture · Happiness · 2006",
+      "mastheadSub": ["The Art of Unhappiness", "艺术的不快乐：为何艺术家聚焦负面情感"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 4",
+      "headline": "The Art of Unhappiness:",
+      "headlineEm": "Why Artists Focus on the Ones That Feel Bad.",
+      "deck": "Many things make people think artists are weird. But the weirdest may be this: artists' only job is to explore emotions, and yet they choose to focus on the ones that feel bad.",
+      "byline": "2006年全国硕士研究生入学统一考试英语试题 · Text 4",
+      "stamp": "真题精读",
+      "footer": "Art · Culture · Happiness · Ideology",
+      "pageNum": "— Text 4 —",
+      "pullQuotes": {
+        "after": 5,
+        "quote": "It's a message even more bitter than a clove cigarette, yet, somehow, a breath of fresh air.",
+        "cite": "— On the necessary bitterness of art"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 例证 / 词义 / 推理 / 态度 / 主旨",
+        "intro": "2006年英语一 Text 4 原题。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "例证题",
+            "stem": "By citing the examples of poets Wordsworth and Baudelaire, the author intends to show that ______.",
+            "options": [
+              "poetry is not as expressive of joy as painting or music",
+              "art grows out of both positive and negative feeling",
+              "poets today are less skeptical of happiness",
+              "artists have changed their focus of interest"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（论据→论点）：</strong>定位 Para.2: \"But somewhere from the 19th century onward, more artists began seeing happiness as meaningless, phony or, worst of all, boring, <strong>as we went from Wordsworth's daffodils to Baudelaire's flowers of evil</strong>.\" 华兹华斯的水仙花代表对自然与欢乐的赞美，波德莱尔的恶之花代表对颓废与病态之美的开掘。作者用这两位诗人作为论据，服务于本段论点——<strong>艺术家的关注焦点发生了根本性转变</strong>：从表达欢乐转向关注痛苦与虚无。正确项 D 概括了这一论点。<br><br><strong>干扰项 A（偷换概念）：</strong>原文说绘画和音乐是最适合表达快乐的形式，但引用两位诗人是为了说明艺术焦点的转变，而非诗歌与绘画在表达欢乐能力上的高下。<br><strong>干扰项 B（无中生有）：</strong>原文讨论的是艺术家关注的焦点从快乐转向了痛苦，并未讨论艺术是否同时来源于正面和负面情感。<br><strong>干扰项 C（反向干扰）：</strong>原文说艺术家 began seeing happiness as meaningless，即对幸福变得<strong>更加怀疑</strong>，选项说 less skeptical，与原文相反。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "词义题",
+            "stem": "The word \"bummer\" (Line 5, Paragraph 5) most probably means something ______.",
+            "options": [
+              "religious",
+              "unpleasant",
+              "entertaining",
+              "commercial"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（语境推断）：</strong>定位 Para.5: \"Given all this, they did not exactly need their art to be a <strong>bummer</strong> too.\" 上文说早期人们被苦难所包围——worked until exhausted, lived with few protections and died young，教堂提醒他们 souls were in danger 和 meat for worms。因此他们不需要艺术再成为某种<strong>令人不快的</strong>东西。bummer 在口语中意为“令人失望或沮丧的事物”，正确项 unpleasant 是对其的准确释义。<br><br><strong>干扰项 A（张冠李戴）：</strong>religious 是上文 church 的属性，而非 bummer 的含义。<br><strong>干扰项 C（反向干扰）：</strong>entertaining 意为“令人愉快的”，与 bummer 的负面含义完全相反。<br><strong>干扰项 D（张冠李戴）：</strong>commercial 是下文 Today the messages...are not religious but commercial 的内容，与 bummer 的语境无关。",
+            "gene": "词义推测·上下文线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "推理题",
+            "stem": "In the author's opinion, advertising ______.",
+            "options": [
+              "emerges in the wake of the anti-happy art",
+              "is a cause of disappointment for the general public",
+              "replaces the church as a major source of information",
+              "creates an illusion of happiness rather than happiness itself"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换 + 概括提炼）：</strong>定位 Para.6: \"And since these messages have an agenda — to lure us to open our wallets — they make the very idea of happiness seem unreliable. 'Celebrate!' commanded the ads for the arthritis drug Celebrex, before we found out it could increase the risk of heart attacks.\" 作者以 Celebrex 广告为例，说明广告鼓吹的“快乐”本质上是虚假的——广告告诉你“庆祝吧”，但药物实际上会增加心脏病风险。正确项 D 把 make the very idea of happiness seem unreliable 和 Celebrex 的例证概括为 <strong>creates an illusion of happiness rather than happiness itself</strong>。<br><br><strong>干扰项 A（因果倒置）：</strong>原文说 The rise of anti-happy art almost exactly tracks the emergence of mass media，反快乐艺术与大众传媒同步出现，而非广告在反快乐艺术之后才出现。<br><strong>干扰项 B（偷换概念）：</strong>广告本身不是失望的原因，它<strong>制造虚假的快乐</strong>，而真正的快乐本身携带失望的潜在可能（The things that bring the greatest joy carry the greatest potential for loss and disappointment），这是两个不同的命题。<br><strong>干扰项 C（偷换概念）：</strong>广告与教堂的对比在于<strong>信息内容</strong>（商业快乐 vs. 宗教苦难），而非“取代教堂成为信息源”。",
+            "gene": "推理判断·概括提炼失误",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "态度题",
+            "stem": "We can learn from the last paragraph that the author believes ______.",
+            "options": [
+              "happiness more often than not ends in sadness",
+              "the anti-happy art is distasteful but refreshing",
+              "misery should be enjoyed rather than denied",
+              "the anti-happy art flourishes when economy booms"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 比喻解读）：</strong>定位 Para.7 末句：\"It's a message even more bitter than a <strong>clove cigarette</strong>, yet, somehow, a <strong>breath of fresh air</strong>.\" 作者把艺术传达的“记住你会死”这一信息比作丁香香烟——苦涩（bitter/distasteful），但同时又是一股清新的空气（refreshing）。正确项 B 精准对应了这一比喻：<strong>distasteful but refreshing</strong>。<br><br><strong>干扰项 A（过度引申）：</strong>原文说 The things that bring the greatest joy carry the greatest potential for loss，意为“最大的快乐携带着最大的失去的潜在可能”，不等于“快乐往往以悲伤告终”。<br><strong>干扰项 C（偷换概念）：</strong>原文说 happiness comes not in denying this but in living with it，意为“幸福不在于否认痛苦，而在于<strong>与之共处</strong>”，而非“苦难应当被享受”。<br><strong>干扰项 D（无中生有）：</strong>原文未讨论反快乐艺术与经济繁荣之间的关系。",
+            "gene": "态度倾向·比喻解读失误",
+            "skill": "作者态度"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following is true of the text?",
+            "options": [
+              "Religion once functioned as a reminder of misery.",
+              "Art provides a balance between expectation and reality.",
+              "People feel disappointed at the realities of modern society.",
+              "Mass media are inclined to cover disasters and deaths."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.4: \"In the West, before mass communication and literacy, the most powerful mass medium was <strong>the church</strong>, which <strong>reminded</strong> worshippers that their souls were in danger and that they would someday be meat for worms.\" 正确项 A 把 the church reminded worshippers that their souls were in danger 概括为 <strong>religion once functioned as a reminder of misery</strong>，完全符合原文。<br><br><strong>干扰项 B（无中生有）：</strong>文章讨论的是艺术焦点的历史转变，并未提及艺术在期望与现实之间提供平衡。<br><strong>干扰项 C（反向干扰）：</strong>Para.6 指出人们被包围在商业幸福感中（forever happy），而非对现实感到失望。<br><strong>干扰项 D（无中生有）：</strong>文章提到大众传媒与商业文化传播的是“永远快乐”的信息，但并未说它们<strong>倾向于掩盖</strong>灾难和死亡，只是它们不承担提醒苦难的功能。",
+            "gene": "主旨判断·细节与主旨混淆",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "历史对比式论证结构：①Para.1 提出核心现象——艺术家为何聚焦负面情感；②Para.2 提出论点——19世纪以来艺术表达发生根本转向（从华兹华斯的水仙花到波德莱尔的恶之花）；③Para.3 排除常见解释并给出真正原因——不是苦难增多，而是当今世界“该死的快乐”太多；④Para.4 论证——广告是唯一几乎完全致力于描绘快乐的现代表达形式，反快乐艺术与大众传媒同步兴起；⑤Para.5 历史对比——早期人们被苦难包围，无需艺术再添苦涩；⑥Para.6 当代批判——商业信息制造虚假快乐，使幸福概念本身变得不可靠；⑦Para.7 收束升华——艺术应如宗教般提醒人们死亡与有限，幸福不在于否认痛苦而在于与之共处。",
+        "mainline": "作者的核心立场是：当代艺术对快乐的怀疑并非病态，而是对商业文化中“幸福意识形态”的必要解毒剂。全文通过历史对比（早期 vs. 当代）和媒介对比（教堂 vs. 广告），揭示了一个深刻悖论——当世界被“永远快乐”的商业信息包围时，艺术反而需要提醒我们苦难与死亡的真实性。最终以“丁香香烟”的比喻收束：苦涩，却是清新的空气。",
+        "recap": "本篇是考研英语一“例证题 + 词义题 + 态度题”的高阶综合范本。把握三点即可通吃：①抓住 Para.2 的文学典故（Wordsworth's daffodils vs. Baudelaire's flowers of evil），理解其为艺术焦点转变的核心论据；②识别 Para.5 中 bummer 的上下文线索——前文铺陈的 exhausted、few protections、died young、souls in danger 等负面信息共同指向“令人不快”的含义；③留意 Para.7 末句的双重比喻（clove cigarette → bitter，breath of fresh air → refreshing），这是态度题的关键定位。全文态度的落点在“distasteful but refreshing”——对反快乐艺术价值的辩证肯定。",
+        "questions": [
+          {
+            "qIdx": 36,
+            "type": "例证题",
+            "answer": "D",
+            "locate": { "para": 1, "sent": 2 },
+            "quote": "But somewhere from the 19th century onward, more artists began seeing happiness as meaningless, phony or, worst of all, boring, as we went from Wordsworth's daffodils to Baudelaire's flowers of evil.",
+            "path": "定位第二段；华兹华斯的水仙花代表对欢乐的赞美，波德莱尔的恶之花代表对颓废之美的开掘。作者用这两位诗人作为论据，服务于本段论点——艺术家的关注焦点发生了根本性转变。正确项 D 概括了这一论点。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "引用诗人是为了说明艺术焦点的转变，而非诗歌与绘画在表达欢乐能力上的高下。" },
+              { "opt": "B", "trap": "无中生有", "why": "原文讨论的是焦点从快乐转向痛苦，未讨论艺术是否同时来源于正负情感。" },
+              { "opt": "C", "trap": "反向干扰", "why": "原文说艺术家 began seeing happiness as meaningless，即对幸福更加怀疑，而非 less skeptical。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 37,
+            "type": "词义题",
+            "answer": "B",
+            "locate": { "para": 4, "sent": 4 },
+            "quote": "Given all this, they did not exactly need their art to be a bummer too.",
+            "path": "定位第五段；上文说早期人们被苦难包围——exhausted、few protections、died young，教堂提醒 souls in danger 和 meat for worms。因此他们不需要艺术再成为某种令人不快的东西。bummer 在口语中意为“令人失望或沮丧的事物”。",
+            "distractors": [
+              { "opt": "A", "trap": "张冠李戴", "why": "religious 是上文 church 的属性，而非 bummer 的含义。" },
+              { "opt": "C", "trap": "反向干扰", "why": "entertaining 意为“令人愉快的”，与 bummer 的负面含义相反。" },
+              { "opt": "D", "trap": "张冠李戴", "why": "commercial 是下文 Today...are not religious but commercial 的内容。" }
+            ],
+            "gene": "词义推测·上下文线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 38,
+            "type": "推理题",
+            "answer": "D",
+            "locate": { "para": 5, "sent": 1 },
+            "quote": "And since these messages have an agenda — to lure us to open our wallets — they make the very idea of happiness seem unreliable.",
+            "path": "定位第六段；作者以 Celebrex 广告为例，广告鼓吹“庆祝吧”，但药物实际会增加心脏病风险。广告制造的“快乐”本质上是虚假的。正确项 D 概括为 creates an illusion of happiness rather than happiness itself。",
+            "distractors": [
+              { "opt": "A", "trap": "因果倒置", "why": "反快乐艺术与大众传媒同步出现，而非广告在反快乐艺术之后才出现。" },
+              { "opt": "B", "trap": "偷换概念", "why": "广告制造虚假的快乐，而真正的快乐携带失望的潜在可能，这是两个不同的命题。" },
+              { "opt": "C", "trap": "偷换概念", "why": "广告与教堂的对比在于信息内容（商业快乐 vs. 宗教苦难），而非“取代教堂成为信息源”。" }
+            ],
+            "gene": "推理判断·概括提炼失误",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 39,
+            "type": "态度题",
+            "answer": "B",
+            "locate": { "para": 6, "sent": 4 },
+            "quote": "It's a message even more bitter than a clove cigarette, yet, somehow, a breath of fresh air.",
+            "path": "定位第七段末句；作者把艺术传达的“记住你会死”比作丁香香烟——苦涩（bitter/distasteful），但同时又是一股清新的空气（refreshing）。正确项 B 精准对应了这一比喻。",
+            "distractors": [
+              { "opt": "A", "trap": "过度引申", "why": "原文说最大的快乐携带最大的失去的潜在可能，不等于“快乐往往以悲伤告终”。" },
+              { "opt": "C", "trap": "偷换概念", "why": "原文说幸福不在于否认痛苦，而在于与之共处，而非“苦难应当被享受”。" },
+              { "opt": "D", "trap": "无中生有", "why": "原文未讨论反快乐艺术与经济繁荣之间的关系。" }
+            ],
+            "gene": "态度倾向·比喻解读失误",
+            "skill": "作者态度"
+          },
+          {
+            "qIdx": 40,
+            "type": "主旨题",
+            "answer": "A",
+            "locate": { "para": 3, "sent": 2 },
+            "quote": "In the West, before mass communication and literacy, the most powerful mass medium was the church, which reminded worshippers that their souls were in danger and that they would someday be meat for worms.",
+            "path": "定位第四段；原文说 the church reminded worshippers that their souls were in danger，正确项 A 概括为 religion once functioned as a reminder of misery。",
+            "distractors": [
+              { "opt": "B", "trap": "无中生有", "why": "文章未提及艺术在期望与现实之间提供平衡。" },
+              { "opt": "C", "trap": "反向干扰", "why": "Para.6 指出人们被包围在商业幸福感中，而非对现实感到失望。" },
+              { "opt": "D", "trap": "无中生有", "why": "文章提到大众传媒传播“永远快乐”的信息，但未说它们倾向于掩盖灾难和死亡。" }
+            ],
+            "gene": "主旨判断·细节与主旨混淆",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Many things make people think artists are weird.",
+            "cn": "很多事情让人们觉得艺术家很古怪。",
+            "vocab": [
+              {"w": "weird", "ipa": "/wɪrd/", "pos": "adj.", "cn": "古怪的；怪异的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Many things make people think artists are weird</strong> 是 make sb do sth 结构，think 后省略了 that，引导宾语从句 artists are weird。"
+            ]
+          },
+          {
+            "en": "But the weirdest may be this: artists' only job is to explore emotions, and yet they choose to focus on the ones that feel bad.",
+            "cn": "但最古怪的可能是这一点：艺术家的唯一工作就是探索情感，然而他们却选择关注那些令人感觉糟糕的情感。",
+            "vocab": [
+              {"w": "explore", "ipa": "/ɪkˈsplɔːr/", "pos": "v.", "cn": "探索；探究", "gk": true},
+              {"w": "emotion", "ipa": "/ɪˈmoʊʃn/", "pos": "n.", "cn": "情感；情绪", "gk": true},
+              {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "关注；聚焦于", "gk": true}
+            ],
+            "syntax": [
+              "冒号后是两个并列分句：① <strong>artists' only job is to explore emotions</strong>；② <strong>and yet they choose to focus on the ones that feel bad</strong>。",
+              "<strong>that feel bad</strong> 是 that 引导的定语从句，修饰 the ones，the ones 指代 emotions。",
+              "<strong>and yet</strong> 是转折连词，强调艺术家工作性质与关注焦点之间的矛盾。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "This wasn't always so.",
+            "cn": "事情并非总是如此。",
+            "vocab": [
+              {"w": "always", "ipa": "/ˈɔːlweɪz/", "pos": "adv.", "cn": "总是；一直", "gk": true}
+            ],
+            "syntax": [
+              "<strong>so</strong> 指代上文提到的“艺术家选择关注负面情感”这一现象。"
+            ]
+          },
+          {
+            "en": "The earliest forms of art, like painting and music, are those best suited for expressing joy.",
+            "cn": "最早的艺术形式，如绘画和音乐，是最适合表达快乐的形式。",
+            "vocab": [
+              {"w": "form", "ipa": "/fɔːrm/", "pos": "n.", "cn": "形式；类型", "gk": true},
+              {"w": "suit", "ipa": "/suːt/", "pos": "v.", "cn": "适合；适宜", "gk": true},
+              {"w": "express", "ipa": "/ɪkˈspres/", "pos": "v.", "cn": "表达；表现", "gk": true},
+              {"w": "joy", "ipa": "/dʒɔɪ/", "pos": "n.", "cn": "快乐；喜悦", "gk": true}
+            ],
+            "syntax": [
+              "<strong>like painting and music</strong> 是插入语，补充说明 the earliest forms of art。",
+              "<strong>best suited for expressing joy</strong> 是过去分词短语作后置定语，修饰 those。"
+            ]
+          },
+          {
+            "en": "But somewhere from the 19th century onward, more artists began seeing happiness as meaningless, phony or, worst of all, boring, as we went from Wordsworth's daffodils to Baudelaire's flowers of evil.",
+            "cn": "但从19世纪的某个时候开始，越来越多的艺术家开始把快乐视为无意义的、虚假的，或者最糟糕的——无聊的；我们正从华兹华斯的水仙花转向波德莱尔的恶之花。",
+            "vocab": [
+              {"w": "onward", "ipa": "/ˈɑːnwərd/", "pos": "adv.", "cn": "向前；从……起", "gk": true},
+              {"w": "meaningless", "ipa": "/ˈmiːnɪŋləs/", "pos": "adj.", "cn": "无意义的", "gk": true},
+              {"w": "phony", "ipa": "/ˈfoʊni/", "pos": "adj.", "cn": "虚假的；伪造的", "gk": false},
+              {"w": "worst of all", "ipa": "", "pos": "phr.", "cn": "最糟糕的是", "gk": true},
+              {"w": "bore", "ipa": "/bɔːr/", "pos": "v.", "cn": "使厌烦；使无聊", "gk": true},
+              {"w": "daffodil", "ipa": "/ˈdæfədɪl/", "pos": "n.", "cn": "水仙花", "gk": false},
+              {"w": "flowers of evil", "ipa": "", "pos": "n.", "cn": "恶之花（波德莱尔诗集）", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>more artists began seeing happiness as meaningless, phony or, worst of all, boring</strong>。",
+              "<strong>somewhere from the 19th century onward</strong> 是时间状语，somewhere 在此表示时间轴上的某一点。",
+              "<strong>as we went from Wordsworth's daffodils to Baudelaire's flowers of evil</strong> 是 as 引导的时间状语从句，用文学典故形象说明艺术焦点的转变。",
+              "<strong>seeing happiness as...</strong> 是 see A as B 结构（认为 A 是 B）。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "You could argue that art became more skeptical of happiness because modern times have seen so much misery.",
+            "cn": "你可能会辩称，艺术对快乐变得更加怀疑，是因为现代见证了太多的苦难。",
+            "vocab": [
+              {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "主张；辩称", "gk": true},
+              {"w": "skeptical", "ipa": "/ˈskeptɪkl/", "pos": "adj.", "cn": "怀疑的", "gk": true},
+              {"w": "misery", "ipa": "/ˈmɪzəri/", "pos": "n.", "cn": "苦难；痛苦", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>You could argue that...</strong>，that 引导宾语从句。",
+              "宾语从句内部：<strong>art became more skeptical of happiness</strong> 是主句，<strong>because modern times have seen so much misery</strong> 是 because 引导的原因状语从句。"
+            ]
+          },
+          {
+            "en": "But it's not as if earlier times didn't know perpetual war, disaster and the massacre of innocents.",
+            "cn": "但这并不是说早期时代不了解持久的战争、灾难和对无辜者的大屠杀。",
+            "vocab": [
+              {"w": "perpetual", "ipa": "/pərˈpetʃuəl/", "pos": "adj.", "cn": "永久的；持续的", "gk": true},
+              {"w": "disaster", "ipa": "/dɪˈzæstər/", "pos": "n.", "cn": "灾难", "gk": true},
+              {"w": "massacre", "ipa": "/ˈmæsəkər/", "pos": "n.", "cn": "大屠杀", "gk": false},
+              {"w": "innocent", "ipa": "/ˈɪnəsnt/", "pos": "n.", "cn": "无辜者", "gk": true}
+            ],
+            "syntax": [
+              "<strong>it's not as if...</strong> 是“并不是说……”的句式。",
+              "<strong>earlier times didn't know...</strong> 是双重否定，didn't know 实际表达肯定含义——早期时代同样经历了这些苦难。"
+            ]
+          },
+          {
+            "en": "The reason, in fact, may be just the opposite: there is too much damn happiness in the world today.",
+            "cn": "事实上，原因可能恰恰相反：今天世界上有太多该死的快乐。",
+            "vocab": [
+              {"w": "opposite", "ipa": "/ˈɑːpəzɪt/", "pos": "adj.", "cn": "相反的", "gk": true},
+              {"w": "damn", "ipa": "/dæm/", "pos": "adj.", "cn": "该死的（强调语气）", "gk": true}
+            ],
+            "syntax": [
+              "<strong>The reason, in fact, may be just the opposite</strong> 是主句，in fact 是插入语。",
+              "冒号后 <strong>there is too much damn happiness in the world today</strong> 是 there be 存在句，冒号后的内容解释 the opposite。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "After all, what is the one modern form of expression almost completely dedicated to depicting happiness?",
+            "cn": "毕竟，几乎完全致力于描绘快乐的现代表达形式是什么？",
+            "vocab": [
+              {"w": "after all", "ipa": "", "pos": "phr.", "cn": "毕竟；终究", "gk": true},
+              {"w": "dedicate to", "ipa": "", "pos": "phr.", "cn": "致力于；献身于", "gk": true},
+              {"w": "depict", "ipa": "/dɪˈpɪkt/", "pos": "v.", "cn": "描绘；描述", "gk": true}
+            ],
+            "syntax": [
+              "<strong>what is the one modern form of expression...</strong> 是特殊疑问句，what 是疑问词。",
+              "<strong>almost completely dedicated to depicting happiness</strong> 是过去分词短语作后置定语，修饰 the one modern form of expression。"
+            ]
+          },
+          {
+            "en": "Advertising.",
+            "cn": "广告。",
+            "vocab": [
+              {"w": "advertising", "ipa": "/ˈædvərtaɪzɪŋ/", "pos": "n.", "cn": "广告；广告业", "gk": true}
+            ],
+            "syntax": [
+              "省略句，完整形式为 It is advertising，以短句回答上句的设问。"
+            ]
+          },
+          {
+            "en": "The rise of anti-happy art almost exactly tracks the emergence of mass media, and with it, a commercial culture in which happiness is not just an ideal but an ideology.",
+            "cn": "反快乐艺术的兴起几乎完全与大众传媒的出现同步，随之而来的是一种商业文化，在这种文化中，快乐不仅是一种理想，更是一种意识形态。",
+            "vocab": [
+              {"w": "anti-happy", "ipa": "", "pos": "adj.", "cn": "反快乐的", "gk": false},
+              {"w": "track", "ipa": "/træk/", "pos": "v.", "cn": "与……同步；追踪", "gk": true},
+              {"w": "emergence", "ipa": "/ɪˈmɜːrdʒəns/", "pos": "n.", "cn": "出现；兴起", "gk": true},
+              {"w": "mass media", "ipa": "", "pos": "n.", "cn": "大众传媒", "gk": true},
+              {"w": "commercial", "ipa": "/kəˈmɜːrʃl/", "pos": "adj.", "cn": "商业的", "gk": true},
+              {"w": "ideology", "ipa": "/ˌaɪdiˈɑːlədʒi/", "pos": "n.", "cn": "意识形态", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The rise of anti-happy art almost exactly tracks the emergence of mass media</strong>。",
+              "<strong>and with it, a commercial culture...</strong> 是并列结构，with it 意为“随之”，a commercial culture 与 the emergence 并列，省略了谓语动词 tracks。",
+              "<strong>in which happiness is not just an ideal but an ideology</strong> 是 in which 引导的定语从句，修饰 a commercial culture。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "People in earlier eras were surrounded by reminders of misery.",
+            "cn": "早期时代的人们被苦难的提醒物所包围。",
+            "vocab": [
+              {"w": "era", "ipa": "/ˈɪrə/", "pos": "n.", "cn": "时代；年代", "gk": true},
+              {"w": "reminder", "ipa": "/rɪˈmaɪndər/", "pos": "n.", "cn": "提醒物；暗示", "gk": true}
+            ],
+            "syntax": [
+              "<strong>were surrounded by</strong> 是被动语态，reminders of misery 是动作的执行者（隐喻用法）。"
+            ]
+          },
+          {
+            "en": "They worked until exhausted, lived with few protections and died young.",
+            "cn": "他们工作到筋疲力尽，生活几乎没有保障，年纪轻轻就死去了。",
+            "vocab": [
+              {"w": "exhausted", "ipa": "/ɪɡˈzɔːstɪd/", "pos": "adj.", "cn": "精疲力竭的", "gk": true},
+              {"w": "protection", "ipa": "/prəˈtekʃn/", "pos": "n.", "cn": "保护；保障", "gk": true}
+            ],
+            "syntax": [
+              "本句由三个并列谓语构成：<strong>worked until exhausted</strong>、<strong>lived with few protections</strong>、<strong>died young</strong>。",
+              "<strong>until exhausted</strong> 是 until + 过去分词（省略 they were），表示“直到筋疲力尽”。",
+              "<strong>died young</strong> 中 young 是形容词作主语补足语。"
+            ]
+          },
+          {
+            "en": "In the West, before mass communication and literacy, the most powerful mass medium was the church, which reminded worshippers that their souls were in danger and that they would someday be meat for worms.",
+            "cn": "在西方，在大众传播和读写能力普及之前，最强大的大众媒介是教堂，它提醒信徒们，他们的灵魂处于危险之中，他们总有一天会成为蛆虫的食物。",
+            "vocab": [
+              {"w": "literacy", "ipa": "/ˈlɪtərəsi/", "pos": "n.", "cn": "读写能力", "gk": true},
+              {"w": "medium", "ipa": "/ˈmiːdiəm/", "pos": "n.", "cn": "媒介（复数 media）", "gk": true},
+              {"w": "church", "ipa": "/tʃɜːrtʃ/", "pos": "n.", "cn": "教堂；教会", "gk": true},
+              {"w": "worshipper", "ipa": "/ˈwɜːrʃɪpər/", "pos": "n.", "cn": "信徒；礼拜者", "gk": false}
+            ],
+            "syntax": [
+              "<strong>In the West, before mass communication and literacy</strong> 是两个时间/地点状语。",
+              "主干：<strong>the most powerful mass medium was the church</strong>。",
+              "<strong>which reminded worshippers that their souls were in danger and that they would someday be meat for worms</strong> 是 which 引导的非限制性定语从句，修饰 the church，含两个并列的 that 宾语从句。"
+            ]
+          },
+          {
+            "en": "Given all this, they did not exactly need their art to be a bummer too.",
+            "cn": "鉴于这一切，他们并不十分需要艺术也成为一种令人不快的东西。",
+            "vocab": [
+              {"w": "given", "ipa": "/ˈɡɪvn/", "pos": "prep.", "cn": "考虑到；鉴于", "gk": true},
+              {"w": "bummer", "ipa": "/ˈbʌmər/", "pos": "n.", "cn": "令人不快的事物（口语）", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Given all this</strong> 是过去分词短语作条件状语，意为“考虑到这一切”。",
+              "<strong>did not exactly need</strong> 是委婉的否定表达，意为“并不十分需要”。",
+              "<strong>to be a bummer too</strong> 是动词不定式作宾语补足语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Today the messages the average Westerner is surrounded with are not religious but commercial, and forever happy.",
+            "cn": "今天，普通西方人被包围的信息不是宗教的，而是商业的，而且永远是快乐的。",
+            "vocab": [
+              {"w": "average", "ipa": "/ˈævərɪdʒ/", "pos": "adj.", "cn": "普通的；平均的", "gk": true},
+              {"w": "westerner", "ipa": "/ˈwestərnər/", "pos": "n.", "cn": "西方人", "gk": true},
+              {"w": "religious", "ipa": "/rɪˈlɪdʒəs/", "pos": "adj.", "cn": "宗教的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the messages...are not religious but commercial, and forever happy</strong>。",
+              "<strong>the average Westerner is surrounded with</strong> 是省略关系代词的定语从句，修饰 the messages。",
+              "<strong>not...but...</strong> 是“不是……而是……”的并列结构。"
+            ]
+          },
+          {
+            "en": "Fast-food eaters, news anchors, text messengers, all smiling, smiling, smiling.",
+            "cn": "快餐食客、新闻主播、发短信的人，都在微笑，微笑，微笑。",
+            "vocab": [
+              {"w": "fast-food", "ipa": "", "pos": "adj.", "cn": "快餐的", "gk": true},
+              {"w": "anchor", "ipa": "/ˈæŋkər/", "pos": "n.", "cn": "主播；主持人", "gk": true},
+              {"w": "text messenger", "ipa": "", "pos": "n.", "cn": "发短信者", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Fast-food eaters, news anchors, text messengers</strong> 是三个并列名词短语，列举不同人群。",
+              "<strong>all smiling, smiling, smiling</strong> 是独立主格结构（代词 all + 现在分词），三个 smiling 的重复使用营造了商业文化中“永远微笑”的虚假感。"
+            ]
+          },
+          {
+            "en": "Our magazines feature beaming celebrities and happy families in perfect homes.",
+            "cn": "我们的杂志突出刊登满面春风的名人和住在完美家庭中的幸福家庭。",
+            "vocab": [
+              {"w": "feature", "ipa": "/ˈfiːtʃər/", "pos": "v.", "cn": "突出；以……为特色", "gk": true},
+              {"w": "beaming", "ipa": "/ˈbiːmɪŋ/", "pos": "adj.", "cn": "满面春风的；笑容满面的", "gk": false},
+              {"w": "celebrity", "ipa": "/səˈlebrəti/", "pos": "n.", "cn": "名人", "gk": true}
+            ],
+            "syntax": [
+              "<strong>feature</strong> 在此作及物动词，意为“突出刊登/展示”。",
+              "<strong>beaming celebrities and happy families in perfect homes</strong> 是 feature 的宾语。"
+            ]
+          },
+          {
+            "en": "And since these messages have an agenda — to lure us to open our wallets — they make the very idea of happiness seem unreliable.",
+            "cn": "而且既然这些信息都有一个目的——引诱我们打开钱包——它们就使快乐这一概念本身显得不可靠。",
+            "vocab": [
+              {"w": "agenda", "ipa": "/əˈdʒendə/", "pos": "n.", "cn": "目的；议程", "gk": true},
+              {"w": "lure", "ipa": "/lʊr/", "pos": "v.", "cn": "引诱；诱惑", "gk": true},
+              {"w": "wallet", "ipa": "/ˈwɑːlɪt/", "pos": "n.", "cn": "钱包", "gk": true},
+              {"w": "unreliable", "ipa": "/ˌʌnrɪˈlaɪəbl/", "pos": "adj.", "cn": "不可靠的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>since these messages have an agenda</strong> 是 since 引导的原因状语从句。",
+              "双破折号之间 <strong>to lure us to open our wallets</strong> 是 agenda 的同位语，解释其内容。",
+              "主干：<strong>they make the very idea of happiness seem unreliable</strong>，make A seem B 结构。"
+            ]
+          },
+          {
+            "en": "\"Celebrate!\" commanded the ads for the arthritis drug Celebrex, before we found out it could increase the risk of heart attacks.",
+            "cn": "“庆祝吧！”治疗关节炎的药物西乐葆的广告这样命令道——后来我们才发现它会增加心脏病发作的风险。",
+            "vocab": [
+              {"w": "command", "ipa": "/kəˈmænd/", "pos": "v.", "cn": "命令；指挥", "gk": true},
+              {"w": "arthritis", "ipa": "/ɑːrˈθraɪtɪs/", "pos": "n.", "cn": "关节炎", "gk": false},
+              {"w": "risk", "ipa": "/rɪsk/", "pos": "n.", "cn": "风险", "gk": true},
+              {"w": "heart attack", "ipa": "", "pos": "n.", "cn": "心脏病发作", "gk": true}
+            ],
+            "syntax": [
+              "<strong>\"Celebrate!\" commanded the ads...</strong> 是倒装句，直接引语置于句首，主语 the ads 后置。",
+              "<strong>before we found out it could increase the risk of heart attacks</strong> 是 before 引导的时间状语从句，形成强烈的讽刺——广告让我们庆祝，但我们后来才知道药物有致命风险。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "But what we forget — what our economy depends on us forgetting — is that happiness is more than pleasure without pain.",
+            "cn": "但我们所忘记的——我们的经济依赖于我们的忘记——是：快乐不仅仅是无痛的愉悦。",
+            "vocab": [
+              {"w": "forget", "ipa": "/fərˈɡet/", "pos": "v.", "cn": "忘记", "gk": true},
+              {"w": "economy", "ipa": "/ɪˈkɑːnəmi/", "pos": "n.", "cn": "经济", "gk": true},
+              {"w": "depend on", "ipa": "", "pos": "phr.", "cn": "依赖；取决于", "gk": true},
+              {"w": "pleasure", "ipa": "/ˈpleʒər/", "pos": "n.", "cn": "愉悦；快乐", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>what we forget...is that happiness is more than pleasure without pain</strong>。",
+              "<strong>what we forget</strong> 是主语从句，<strong>what our economy depends on us forgetting</strong> 是插入语，进一步强调“忘记”这一行为的经济功能。",
+              "<strong>that happiness is more than pleasure without pain</strong> 是 that 引导的表语从句。"
+            ]
+          },
+          {
+            "en": "The things that bring the greatest joy carry the greatest potential for loss and disappointment.",
+            "cn": "带来最大快乐的事物也携带着最大的失去和失望的潜在可能。",
+            "vocab": [
+              {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "n.", "cn": "潜在可能；潜力", "gk": true},
+              {"w": "loss", "ipa": "/lɔːs/", "pos": "n.", "cn": "失去；丧失", "gk": true},
+              {"w": "disappointment", "ipa": "/ˌdɪsəˈpɔɪntmənt/", "pos": "n.", "cn": "失望", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The things...carry the greatest potential for loss and disappointment</strong>。",
+              "<strong>that bring the greatest joy</strong> 是 that 引导的定语从句，修饰 The things。"
+            ]
+          },
+          {
+            "en": "Today, surrounded by promises of easy happiness, we need art to tell us as religion once did, Memento mori: remember that you will die, that everything ends, and that happiness comes not in denying this but in living with it.",
+            "cn": "今天，被轻松获得幸福的承诺所包围，我们需要艺术像宗教曾经做过的那样告诉我们“死亡的象征”：记住你会死，一切都会结束，幸福不在于否认这一点，而在于与之共处。",
+            "vocab": [
+              {"w": "surround", "ipa": "/səˈraʊnd/", "pos": "v.", "cn": "包围；环绕", "gk": true},
+              {"w": "promise", "ipa": "/ˈprɑːmɪs/", "pos": "n.", "cn": "承诺；许诺", "gk": true},
+              {"w": "deny", "ipa": "/dɪˈnaɪ/", "pos": "v.", "cn": "否认；拒绝承认", "gk": true},
+              {"w": "Memento mori", "ipa": "", "pos": "n.", "cn": "死亡的象征（拉丁语）", "gk": false}
+            ],
+            "syntax": [
+              "<strong>surrounded by promises of easy happiness</strong> 是过去分词短语作伴随状语。",
+              "主干：<strong>we need art to tell us...</strong>。",
+              "<strong>as religion once did</strong> 是 as 引导的方式状语从句，did 代替 told us。",
+              "<strong>Memento mori</strong> 是 tell us 的宾语（拉丁语，意为“记住你会死”），冒号后是对其的解释。",
+              "冒号后含三个并列的 that 宾语从句：① <strong>that you will die</strong>；② <strong>that everything ends</strong>；③ <strong>that happiness comes not in denying this but in living with it</strong>，第三个从句中含 not...but... 结构。"
+            ]
+          },
+          {
+            "en": "It's a message even more bitter than a clove cigarette, yet, somehow, a breath of fresh air.",
+            "cn": "这是一个比丁香香烟还要苦涩的信息，然而不知何故，它又是一股清新的空气。",
+            "vocab": [
+              {"w": "bitter", "ipa": "/ˈbɪtər/", "pos": "adj.", "cn": "苦涩的；痛苦的", "gk": true},
+              {"w": "clove", "ipa": "/kloʊv/", "pos": "n.", "cn": "丁香", "gk": false},
+              {"w": "cigarette", "ipa": "/ˌsɪɡəˈret/", "pos": "n.", "cn": "香烟", "gk": true},
+              {"w": "somehow", "ipa": "/ˈsʌmhaʊ/", "pos": "adv.", "cn": "不知何故；以某种方式", "gk": true},
+              {"w": "breath", "ipa": "/breθ/", "pos": "n.", "cn": "呼吸；一股（空气）", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>It's a message</strong>。",
+              "<strong>even more bitter than a clove cigarette</strong> 是形容词比较结构作后置定语，修饰 a message。",
+              "<strong>yet, somehow, a breath of fresh air</strong> 是省略结构，完整形式为 yet it is somehow a breath of fresh air，与前半句形成转折对比。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "advertising", "ipa": "/ˈædvərtaɪzɪŋ/", "pos": "n.", "cn": "广告；广告业"},
+        {"w": "after all", "ipa": "", "pos": "phr.", "cn": "毕竟；终究"},
+        {"w": "agenda", "ipa": "/əˈdʒendə/", "pos": "n.", "cn": "目的；议程"},
+        {"w": "always", "ipa": "/ˈɔːlweɪz/", "pos": "adv.", "cn": "总是；一直"},
+        {"w": "anchor", "ipa": "/ˈæŋkər/", "pos": "n.", "cn": "主播；主持人"},
+        {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "主张；辩称"},
+        {"w": "average", "ipa": "/ˈævərɪdʒ/", "pos": "adj.", "cn": "普通的；平均的"},
+        {"w": "beaming", "ipa": "/ˈbiːmɪŋ/", "pos": "adj.", "cn": "满面春风的"},
+        {"w": "bitter", "ipa": "/ˈbɪtər/", "pos": "adj.", "cn": "苦涩的；痛苦的"},
+        {"w": "breath", "ipa": "/breθ/", "pos": "n.", "cn": "呼吸；一股"},
+        {"w": "celebrity", "ipa": "/səˈlebrəti/", "pos": "n.", "cn": "名人"},
+        {"w": "church", "ipa": "/tʃɜːrtʃ/", "pos": "n.", "cn": "教堂；教会"},
+        {"w": "cigarette", "ipa": "/ˌsɪɡəˈret/", "pos": "n.", "cn": "香烟"},
+        {"w": "command", "ipa": "/kəˈmænd/", "pos": "v.", "cn": "命令；指挥"},
+        {"w": "commercial", "ipa": "/kəˈmɜːrʃl/", "pos": "adj.", "cn": "商业的"},
+        {"w": "damn", "ipa": "/dæm/", "pos": "adj.", "cn": "该死的（强调语气）"},
+        {"w": "dedicate to", "ipa": "", "pos": "phr.", "cn": "致力于；献身于"},
+        {"w": "deny", "ipa": "/dɪˈnaɪ/", "pos": "v.", "cn": "否认；拒绝承认"},
+        {"w": "depend on", "ipa": "", "pos": "phr.", "cn": "依赖；取决于"},
+        {"w": "depict", "ipa": "/dɪˈpɪkt/", "pos": "v.", "cn": "描绘；描述"},
+        {"w": "disappointment", "ipa": "/ˌdɪsəˈpɔɪntmənt/", "pos": "n.", "cn": "失望"},
+        {"w": "disaster", "ipa": "/dɪˈzæstər/", "pos": "n.", "cn": "灾难"},
+        {"w": "economy", "ipa": "/ɪˈkɑːnəmi/", "pos": "n.", "cn": "经济"},
+        {"w": "emergence", "ipa": "/ɪˈmɜːrdʒəns/", "pos": "n.", "cn": "出现；兴起"},
+        {"w": "emotion", "ipa": "/ɪˈmoʊʃn/", "pos": "n.", "cn": "情感；情绪"},
+        {"w": "era", "ipa": "/ˈɪrə/", "pos": "n.", "cn": "时代；年代"},
+        {"w": "exhausted", "ipa": "/ɪɡˈzɔːstɪd/", "pos": "adj.", "cn": "精疲力竭的"},
+        {"w": "explore", "ipa": "/ɪkˈsplɔːr/", "pos": "v.", "cn": "探索；探究"},
+        {"w": "express", "ipa": "/ɪkˈspres/", "pos": "v.", "cn": "表达；表现"},
+        {"w": "fast-food", "ipa": "", "pos": "adj.", "cn": "快餐的"},
+        {"w": "feature", "ipa": "/ˈfiːtʃər/", "pos": "v.", "cn": "突出；以……为特色"},
+        {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "关注；聚焦于"},
+        {"w": "form", "ipa": "/fɔːrm/", "pos": "n.", "cn": "形式；类型"},
+        {"w": "forget", "ipa": "/fərˈɡet/", "pos": "v.", "cn": "忘记"},
+        {"w": "given", "ipa": "/ˈɡɪvn/", "pos": "prep.", "cn": "考虑到；鉴于"},
+        {"w": "heart attack", "ipa": "", "pos": "n.", "cn": "心脏病发作"},
+        {"w": "ideology", "ipa": "/ˌaɪdiˈɑːlədʒi/", "pos": "n.", "cn": "意识形态"},
+        {"w": "innocent", "ipa": "/ˈɪnəsnt/", "pos": "n.", "cn": "无辜者"},
+        {"w": "joy", "ipa": "/dʒɔɪ/", "pos": "n.", "cn": "快乐；喜悦"},
+        {"w": "literacy", "ipa": "/ˈlɪtərəsi/", "pos": "n.", "cn": "读写能力"},
+        {"w": "loss", "ipa": "/lɔːs/", "pos": "n.", "cn": "失去；丧失"},
+        {"w": "lure", "ipa": "/lʊr/", "pos": "v.", "cn": "引诱；诱惑"},
+        {"w": "mass media", "ipa": "", "pos": "n.", "cn": "大众传媒"},
+        {"w": "massacre", "ipa": "/ˈmæsəkər/", "pos": "n.", "cn": "大屠杀"},
+        {"w": "meaningless", "ipa": "/ˈmiːnɪŋləs/", "pos": "adj.", "cn": "无意义的"},
+        {"w": "medium", "ipa": "/ˈmiːdiəm/", "pos": "n.", "cn": "媒介"},
+        {"w": "misery", "ipa": "/ˈmɪzəri/", "pos": "n.", "cn": "苦难；痛苦"},
+        {"w": "onward", "ipa": "/ˈɑːnwərd/", "pos": "adv.", "cn": "向前；从……起"},
+        {"w": "opposite", "ipa": "/ˈɑːpəzɪt/", "pos": "adj.", "cn": "相反的"},
+        {"w": "perpetual", "ipa": "/pərˈpetʃuəl/", "pos": "adj.", "cn": "永久的；持续的"},
+        {"w": "phony", "ipa": "/ˈfoʊni/", "pos": "adj.", "cn": "虚假的；伪造的"},
+        {"w": "pleasure", "ipa": "/ˈpleʒər/", "pos": "n.", "cn": "愉悦；快乐"},
+        {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "n.", "cn": "潜在可能；潜力"},
+        {"w": "promise", "ipa": "/ˈprɑːmɪs/", "pos": "n.", "cn": "承诺；许诺"},
+        {"w": "protection", "ipa": "/prəˈtekʃn/", "pos": "n.", "cn": "保护；保障"},
+        {"w": "religious", "ipa": "/rɪˈlɪdʒəs/", "pos": "adj.", "cn": "宗教的"},
+        {"w": "reminder", "ipa": "/rɪˈmaɪndər/", "pos": "n.", "cn": "提醒物；暗示"},
+        {"w": "risk", "ipa": "/rɪsk/", "pos": "n.", "cn": "风险"},
+        {"w": "skeptical", "ipa": "/ˈskeptɪkl/", "pos": "adj.", "cn": "怀疑的"},
+        {"w": "somehow", "ipa": "/ˈsʌmhaʊ/", "pos": "adv.", "cn": "不知何故；以某种方式"},
+        {"w": "suit", "ipa": "/suːt/", "pos": "v.", "cn": "适合；适宜"},
+        {"w": "surround", "ipa": "/səˈraʊnd/", "pos": "v.", "cn": "包围；环绕"},
+        {"w": "track", "ipa": "/træk/", "pos": "v.", "cn": "与……同步；追踪"},
+        {"w": "unreliable", "ipa": "/ˌʌnrɪˈlaɪəbl/", "pos": "adj.", "cn": "不可靠的"},
+        {"w": "wallet", "ipa": "/ˈwɑːlɪt/", "pos": "n.", "cn": "钱包"},
+        {"w": "weird", "ipa": "/wɪrd/", "pos": "adj.", "cn": "古怪的；怪异的"},
+        {"w": "westerner", "ipa": "/ˈwestərnər/", "pos": "n.", "cn": "西方人"},
+        {"w": "worst of all", "ipa": "", "pos": "phr.", "cn": "最糟糕的是"},
+        {"w": "worshipper", "ipa": "/ˈwɜːrʃɪpər/", "pos": "n.", "cn": "信徒；礼拜者"}
+      ]
+    }
+  ]
+}

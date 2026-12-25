@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>高数上册 · 章节考点速记 · 数学框架</title>
+<script>
+window.MathJax = {
+  startup: { typeset: false },
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="../vendor/mathjax/tex-svg.js"></script>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --card:#fffdf8; --accent:#b45f06; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 22px 16px 90px; }
+  .bar { position: sticky; top:0; z-index:5; display:flex; align-items:center; gap:10px;
+    padding:10px 4px; margin:-22px -16px 14px; background:rgba(250,247,240,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar a { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:.2em 0 .6em; }
+  h2 { font-size:1.22rem; margin:1.6em 0 .5em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.06rem; margin:1.3em 0 .4em; }
+  h4 { font-size:1rem; margin:1.1em 0 .35em; color:var(--soft); }
+  p, li { color:var(--ink); }
+  a { color:var(--accent); }
+  code { background:rgba(180,95,6,.09); padding:.1em .35em; border-radius:4px; font-size:.92em; }
+  pre { background:#2b2419; color:#f4ecd8; padding:12px 14px; border-radius:10px; overflow:auto; }
+  pre code { background:none; color:inherit; padding:0; }
+  blockquote { margin:1em 0; padding:.4em 1em; border-left:3px solid var(--accent);
+    background:rgba(180,95,6,.05); color:var(--soft); }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { background:rgba(180,95,6,.08); }
+  hr { border:0; border-top:1px solid var(--line); margin:1.6em 0; }
+  mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; }
+</style>
+</head>
+<body data-ky-doc="doc-04">
+<div class="wrap">
+  <div class="bar"><a href="./index.html">← 框架·速记目录</a> <span style="color:var(--soft);font-size:13px">高数上册 · 章节考点速记</span></div>
+<h1 id="_1">高数上册·章节考点速记</h1>
+<h2 id="1">第1章 函数与极限</h2>
+<ul>
+<li>考点：极限计算、等价无穷小、左右极限、连续性、分段函数参数、极限存在性</li>
+<li>速记：先判型，再选“代入/等价无穷小/夹逼/洛必达”；做完必须回查定义域和左右极限</li>
+<li>练法：先刷基础极限，再做连续性判断和参数题，最后补 5 道极限证明题</li>
+</ul>
+<h2 id="2">第2章 导数与微分</h2>
+<ul>
+<li>考点：导数定义、求导法则、复合/隐函数、参数方程、高阶导、相关变化率、微分近似</li>
+<li>速记：先背求导公式表，再练链式法则；遇到隐函数先把 y 看成 x 的函数</li>
+<li>练法：切线法线、隐函数、相关变化率各做一组，直到能一眼写出求导路线</li>
+</ul>
+<h2 id="3">第3章 微分中值定理与导数应用</h2>
+<ul>
+<li>考点：罗尔/拉格朗日/柯西中值定理、洛必达、泰勒、单调凹凸、极值最值、图像分析</li>
+<li>速记：先检查定理条件，再代公式；图像题先看一阶导，后看二阶导</li>
+<li>练法：把“定理条件”做成清单，证明题和极值题分开刷，防止方法混用</li>
+</ul>
+<h2 id="4">第4章 不定积分</h2>
+<ul>
+<li>考点：原函数、换元、分部、有理函数积分、常用积分公式</li>
+<li>速记：看到“复合结构”先想换元，看到“一乘一导”先想分部，看到分式先拆</li>
+<li>练法：每类题至少各练 10 题，形成“看结构→选方法→回代”的固定动作</li>
+</ul>
+<h2 id="5">第5章 定积分</h2>
+<ul>
+<li>考点：定积分定义、性质、牛顿-莱布尼茨公式、换元分部、反常积分、审敛</li>
+<li>速记：先看区间与奇偶/对称，再选换元或分部；反常积分先找“无穷上限/无界点”</li>
+<li>练法：定积分先做性质题，再做计算题，最后专刷反常积分判敛</li>
+</ul>
+<h2 id="6">第6章 定积分的应用</h2>
+<ul>
+<li>考点：面积、体积、弧长、功、压力、引力、微元法建模</li>
+<li>速记：先画图再写积分；每道题先确定“切片方向”和“微元表达”</li>
+<li>练法：把面积、体积、弧长三类题各做一页总结，统一微元模板</li>
+</ul>
+<h2 id="7">第7章 微分方程</h2>
+<ul>
+<li>考点：方程阶数、可分离、齐次、可化为齐次、一阶线性、伯努利、常系数高阶、欧拉方程</li>
+<li>速记：先识别方程类型，再套对应解法；特征方程根的类型决定通解形式</li>
+<li>练法：每种方程各刷一组模板题，重点练“识别类型→写通解→代初值”</li>
+</ul>
+</div>
+<script>
+/* 分块渐进排版（KY-Toolkit）*/
+(function(){
+  var CHUNK = 30;
+  function groups(){
+    var root=document.querySelector(".wrap")||document.body;
+    var kids=[],all=root.children,i,t;
+    for(i=0;i<all.length;i++){var tg=all[i].tagName;if(tg!=="SCRIPT"&&tg!=="STYLE")kids.push(all[i]);}
+    var out=[],cur=[],cnt=0,d2=0,br=0;
+    function flush(){if(cur.length){out.push(cur);cur=[];cnt=0;d2=0;br=0;}}
+    for(i=0;i<kids.length;i++){
+      t=kids[i].textContent||"";
+      cur.push(kids[i]);
+      cnt+=t.split("$").length-1;
+      d2+=(t.split("$$").length-1)%2;
+      br+=(t.split("\\[").length-1)-(t.split("\\]").length-1);
+      if(cnt>=CHUNK&&d2%2===0&&br===0)flush();
+    }
+    flush();return out;
+  }
+  function run(){
+    var gs=groups(),i=0;
+    function step(){
+      if(i>=gs.length)return;
+      var batch=gs[i++],p=null;
+      try{p=MathJax.typesetPromise(batch);}catch(e){p=null;}
+      if(p&&p.then)p.then(function(){setTimeout(step,0);},function(){setTimeout(step,30);});
+      else setTimeout(step,30);
+    }
+    step();
+  }
+  function boot(){
+    try{
+      if(window.MathJax&&window.MathJax.startup&&window.MathJax.startup.promise){window.MathJax.startup.promise.then(run,run);return;}
+    }catch(e){}
+    setTimeout(boot,150);
+  }
+  boot();
+})();
+</script>
+
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+<script src="ky-fbridge.js"></script>
+</body>
+</html>

@@ -1,0 +1,553 @@
+{
+  "articles": [
+    {
+      "id": "2010-text1",
+      "category": "exam",
+      "year": "2010",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2010年 Text 1",
+      "date": "2010年真题",
+      "readMin": "18",
+      "tagline": "Culture · Journalism · Arts Criticism · 2010",
+      "mastheadSub": ["The Decline of Arts Criticism", "报纸艺术评论的不可逆衰落"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "The Decline of Arts Criticism:",
+      "headlineEm": "The Inexorable Erosion of Serious Arts Coverage.",
+      "deck": "Of all the changes that have taken place in English-language newspapers during the past quarter-century, perhaps the most far-reaching has been the inexorable decline in the scope and seriousness of their arts coverage.",
+      "byline": "2010年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Culture · Journalism · Arts Criticism · Argumentation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "So few authors have brains enough or literary gift enough to keep their own end up in journalism that I am tempted to define 'journalism' as 'a term of contempt applied by writers who are not read to writers who are.'",
+        "cite": "— Ernest Newman, on journalism as a calling"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 例证 / 人物观点 / 推理 / 词义",
+        "intro": "2010年英语一 Text 1 原题。本篇难度标注为「难」，细节题带有推理题杀伤力。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "It is indicated in Paragraphs 1 and 2 that ______.",
+            "options": [
+              "arts criticism has disappeared from big-city newspapers",
+              "English-language newspapers used to carry more arts reviews",
+              "high-quality newspapers retain a large body of readers",
+              "young readers doubt the suitability of criticism on dailies"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 段落概括）：</strong>Para.1 首句即点明核心论点：\"the inexorable decline in the scope and seriousness of their arts coverage\"——艺术报道的<strong>范围和严肃性不可逆转地衰落</strong>。Para.2 进一步以事实支撑：20 世纪最重要的评论文集\"consisted in large part of newspaper reviews\"（大部分由报纸评论组成），如今读来令人惊叹——\"learned contents were once deemed suitable for publication in general-circulation dailies\"。综合两段可知，<strong>英文报纸过去刊登的艺术评论比现在多得多</strong>。正确项 B 是对 decline 和 a considerable number 的概括。<br><br><strong>干扰项 A（程度偏差·核心陷阱）：</strong>原文用的是 <strong>decline</strong>（下降/衰落），选项偷换成 <strong>disappeared</strong>（消失）。衰落不等于消失，命题人利用程度词的替换制造强干扰。<br><strong>干扰项 C（无中生有）：</strong>原文未讨论高质量报纸的读者数量。<br><strong>干扰项 D（反向干扰·强干扰）：</strong>原文第三句说 To read such books today is to <strong>marvel</strong> at the fact that their learned contents were once deemed suitable...，marvel 意为\"大为惊叹（常含赞叹之意）\"，表明<strong>读者是赞同/惊叹</strong>，而非 doubt（怀疑）。选项 D 与 marvel 的语义正好相反。",
+            "gene": "细节题·程度词偷换（decline→disappear）",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "例证题",
+            "stem": "Why do the critics like Neville Cardus and other reviewers mentioned in Paragraph 3 fail to gain public attention today?",
+            "options": [
+              "Their works are considered outdated and low-quality.",
+              "They wrote exclusively on music and cricket.",
+              "The public's taste in journalism has fundamentally changed.",
+              "They were amateur critics without professional training."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换）：</strong>定位 Para.4（对应传统分段的第三段后半部分及第四段）：\"<strong>Journalistic tastes had changed long before his death</strong>, and postmodern readers have little use for the richly upholstered Vicwardian prose in which he specialized.\" 正确项把 Journalistic tastes had changed 和 postmodern readers have little use for 概括为 <strong>the public's taste in journalism has fundamentally changed</strong>。<br><br><strong>干扰项 A（反向干扰）：</strong>原文说 Cardus 是\"one of England's foremost classical-music critics\"（英国最杰出的古典音乐评论家之一），作品是高质量的，选项说 low-quality，与原文相反。<br><strong>干扰项 B（缩小范围）：</strong>Cardus 确实写过板球评论，但原文说他\"also one of England's foremost classical-music critics\"，选项用 exclusively（仅仅）缩小了范围。<br><strong>干扰项 D（偷换概念）：</strong>原文第四段末句提到\"the amateur tradition in music criticism has been in headlong retreat\"，但这是说<strong>业余传统</strong>在衰落，而非说这些批评家本身是\"没有受过专业训练的业余评论家\"。",
+            "gene": "例证题·原因定位偏差",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "人物观点题",
+            "stem": "What does the author suggest about George Bernard Shaw and Ernest Newman?",
+            "options": [
+              "They were the most learned critics of their time.",
+              "They believed journalism was a serious and respectable calling.",
+              "They preferred writing essays to working for daily newspapers.",
+              "They were less serious than other critics of their era."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 人物观点概括）：</strong>定位 Para.2：\"These men <strong>believed in journalism as a calling</strong>, and were <strong>proud to be published in the daily press</strong>.\" 正确项把 believed in journalism as a calling 和 were proud 概括为 <strong>believed journalism was a serious and respectable calling</strong>。注意 calling 在原文中意为\"使命/天职\"，带有强烈的严肃性和荣誉感。<br><br><strong>干扰项 A（无中生有）：</strong>原文说他们\"wore their learning lightly\"（学问广博却不张扬），并未说他们是最博学的批评家。<br><strong>干扰项 C（反向干扰）：</strong>原文说他们\"were proud to be published in the daily press\"，选项说他们更喜欢写随笔而非为日报工作，与原文相反。<br><strong>干扰项 D（反向干扰）：</strong>原文说\"Theirs was a serious business\"（他们从事的是一项严肃的工作），and even those reviewers who wore their learning lightly... could be trusted to know what they were about（即使文笔轻松的评论家也清楚自己在做什么），选项说 they were less serious，与原文相反。",
+            "gene": "人物观点·态度方向误判",
+            "skill": "观点态度"
+          },
+          {
+            "tag": "推理题",
+            "stem": "What can be inferred from the last paragraph about Cardus's criticism?",
+            "options": [
+              "It will enjoy a revival in the near future.",
+              "It is unlikely to regain its former popularity.",
+              "It has been rediscovered by postmodern readers.",
+              "It is still widely read by the general public."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼 + 推理）：</strong>定位 Para.4（末段）：\"Is there any chance that Cardus's criticism will enjoy a revival? The prospect <strong>seems remote</strong>. Journalistic tastes had changed... postmodern readers have little use for... Moreover, the amateur tradition... has been in <strong>headlong retreat</strong>.\" 作者以\"复兴前景渺茫\"直接定调，随后给出两个理由：读者品味已变、业余传统急速衰落。正确项 B 的 <strong>unlikely to regain its former popularity</strong> 是对 The prospect seems remote 和 headlong retreat 的准确推理。<br><br><strong>干扰项 A（反向干扰）：</strong>原文说 The prospect seems remote（前景似乎渺茫），选项说 enjoy a revival，与原文相反。<br><strong>干扰项 C（反向干扰）：</strong>原文说 postmodern readers have <strong>little use for</strong>，选项说已被后现代读者重新发现，与原文相反。<br><strong>干扰项 D（反向干扰）：</strong>原文说 his vast body of writings on music is <strong>unknown save to specialists</strong>（除专业人士外无人知晓），选项说 still widely read by the general public，与原文相反。",
+            "gene": "推理判断·正反方向混淆",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "词义题",
+            "stem": "The word \"upholstered\" (Line 7, Paragraph 4) most probably means ______.",
+            "options": [
+              "ornamented",
+              "old-fashioned",
+              "imaginative",
+              "simple"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（语境推断 + 词义对应）：</strong>定位 Para.4：\"postmodern readers have little use for the <strong>richly upholstered</strong> Vicwardian prose in which he specialized.\" upholster 本义为\"为（沙发、椅子）装上垫子/装饰\"，此处 <strong>richly upholstered prose</strong> 是比喻用法。关键线索在 Para.2：当时\"stylish arts criticism was considered an <strong>ornament</strong> to the publications in which it appeared\"——艺术评论被视为出版物的\"装饰品\"。ornament（装饰/点缀）与 upholstered（经过华丽修饰的）构成语义呼应。正确项 A 的 ornamented 既表达了\"经过修饰的\"核心含义，又与原文的 ornament 形成词汇层面的对应。<br><br><strong>干扰项 B（张冠李戴）：</strong>old-fashioned 是 Vicwardian（维多利亚-爱德华七世时期的）这一时代标签的含义，而非 upholstered 本身的含义。<br><strong>干扰项 C（无中生有）：</strong>imaginative 在原文中未被提及。<br><strong>干扰项 D（反向干扰）：</strong>simple 与 richly upholstered 的\"华丽修饰\"含义正好相反。",
+            "gene": "词义推测·比喻义与字面义混淆",
+            "skill": "词义推测"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "今昔对比 + 因果分析式论证结构：①Para.1 开门见山提出核心论点——过去25年英文报纸最深刻的变化是艺术报道在范围和严肃性上的不可逆衰落（inexorable decline）；②Para.2 回溯\"黄金时代\"（20世纪初至二战前）——报纸艺术评论被视为严肃写作，学术专著都依赖报纸评论，Shaw 和 Newman 等评论家以新闻为使命；③Para.3 以 Neville Cardus 为核心案例——他曾是英国最杰出的音乐评论家之一，获骑士头衔，如今只有板球评论为人所知，音乐评论除专家外无人问津；④Para.4 解释衰落原因——新闻品味早已改变，后现代读者对华丽修饰的散文不感兴趣，业余评论传统已急速衰落，复兴前景渺茫。",
+        "mainline": "作者的核心立场是：英语报纸的艺术评论经历了从\"严肃的文学事业\"到\"无人问津的边缘存在\"的不可逆衰落。这一衰落不是质量下降所致，而是新闻品味和读者习惯的根本性变迁——后现代读者不再需要、也无法欣赏那种精心修饰的严肃艺术评论。全文以今昔对比为框架，以具体人物（Cardus, Shaw, Newman）为证据，构建了一幅文化衰退的挽歌式图景。",
+        "recap": "本篇是考研英语一\"细节题 + 例证题 + 人物观点题 + 推理题\"的综合范本，被普遍列为2010年英语一最难篇目。把握三点即可通吃：①抓住 Para.1 首句的\"the most far-reaching + inexorable decline\"——这是全文的定调句，所有细节都围绕\"衰落\"展开；②识别 Para.2 的\"转折信号\"——Yet a considerable number... 是第21题的定位依据，marvel 与 doubt 的语义对立是强干扰项 D 的破解关键；③留意 Para.4 的\"原因链\"——Journalistic tastes had changed → postmodern readers have little use for → amateur tradition has been in headlong retreat，三层原因共同支撑\"复兴无望\"的推理。",
+        "questions": [
+          {
+            "qIdx": 21,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 0, "sent": 0 },
+            "quote": "Of all the changes that have taken place in English-language newspapers during the past quarter-century, perhaps the most far-reaching has been the inexorable decline in the scope and seriousness of their arts coverage.",
+            "path": "定位第一段至第二段；Para.1 首句点明 decline in scope and seriousness；Para.2 用 a considerable number of the most significant collections... consisted in large part of newspaper reviews 以及 learned contents were once deemed suitable 支撑\"过去报纸刊登的艺术评论更多\"。",
+            "distractors": [
+              { "opt": "A", "trap": "程度偏差", "why": "decline（衰落）被偷换为 disappear（消失）。" },
+              { "opt": "C", "trap": "无中生有", "why": "原文未讨论高质量报纸的读者数量。" },
+              { "opt": "D", "trap": "反向干扰", "why": "marvel（惊叹/赞叹）与 doubt（怀疑）语义相反。" }
+            ],
+            "gene": "细节题·程度词偷换（decline→disappear）",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 22,
+            "type": "例证题",
+            "answer": "C",
+            "locate": { "para": 3, "sent": 3 },
+            "quote": "Journalistic tastes had changed long before his death, and postmodern readers have little use for the richly upholstered Vicwardian prose in which he specialized.",
+            "path": "定位末段；Cardus 如今无人问津的原因是 Journalistic tastes had changed 和 postmodern readers have little use for。正确项概括为 the public's taste in journalism has fundamentally changed。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说 Cardus 是最杰出的评论家之一，作品高质量。" },
+              { "opt": "B", "trap": "缩小范围", "why": "Cardus 也写音乐评论，exclusively 缩小了范围。" },
+              { "opt": "D", "trap": "偷换概念", "why": "amateur tradition 在衰落，而非说评论家本身是业余的。" }
+            ],
+            "gene": "例证题·原因定位偏差",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 23,
+            "type": "人物观点题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 5 },
+            "quote": "These men believed in journalism as a calling, and were proud to be published in the daily press.",
+            "path": "定位第二段末；Shaw 和 Newman 被描述为 believed in journalism as a calling 和 proud to be published。calling 意为\"使命/天职\"，带有严肃性和荣誉感。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "原文说他们 wore their learning lightly（不张扬），未说最博学。" },
+              { "opt": "C", "trap": "反向干扰", "why": "他们 was proud to be published in the daily press。" },
+              { "opt": "D", "trap": "反向干扰", "why": "Theirs was a serious business，他们从事的是严肃工作。" }
+            ],
+            "gene": "人物观点·态度方向误判",
+            "skill": "观点态度"
+          },
+          {
+            "qIdx": 24,
+            "type": "推理题",
+            "answer": "B",
+            "locate": { "para": 3, "sent": 0 },
+            "quote": "Is there any chance that Cardus's criticism will enjoy a revival? The prospect seems remote.",
+            "path": "定位末段；The prospect seems remote 直接定调\"复兴渺茫\"，随后给出两个理由：读者品味已变（Journalistic tastes had changed）、业余传统急速衰落（headlong retreat）。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "The prospect seems remote，与 enjoy a revival 相反。" },
+              { "opt": "C", "trap": "反向干扰", "why": "postmodern readers have little use for，与 rediscovered 相反。" },
+              { "opt": "D", "trap": "反向干扰", "why": "unknown save to specialists，与 widely read by the general public 相反。" }
+            ],
+            "gene": "推理判断·正反方向混淆",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 25,
+            "type": "词义题",
+            "answer": "A",
+            "locate": { "para": 3, "sent": 2 },
+            "quote": "postmodern readers have little use for the richly upholstered Vicwardian prose in which he specialized.",
+            "path": "定位末段；upholster 本义为\"装饰/装垫\"，richly upholstered prose 是比喻。关键线索在 Para.2：stylish arts criticism was considered an ornament（艺术评论被视为装饰品），ornament 与 upholstered 构成语义呼应。",
+            "distractors": [
+              { "opt": "B", "trap": "张冠李戴", "why": "old-fashioned 是 Vicwardian 的时代标签含义。" },
+              { "opt": "C", "trap": "无中生有", "why": "imaginative 未被提及。" },
+              { "opt": "D", "trap": "反向干扰", "why": "simple 与 richly upholstered 的\"华丽修饰\"相反。" }
+            ],
+            "gene": "词义推测·比喻义与字面义混淆",
+            "skill": "词义推测"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Of all the changes that have taken place in English-language newspapers during the past quarter-century, perhaps the most far-reaching has been the inexorable decline in the scope and seriousness of their arts coverage.",
+            "cn": "在英文报纸过去二十五年间发生的诸多变化之中，影响最为深远的也许莫过于这些报纸中艺术报道范围的缩小以及严肃性的减弱，而这一趋势已无法遏制。",
+            "vocab": [
+              {"w": "far-reaching", "ipa": "/ˌfɑːrˈriːtʃɪŋ/", "pos": "adj.", "cn": "影响深远的", "gk": true},
+              {"w": "inexorable", "ipa": "/ɪnˈeksərəbl/", "pos": "adj.", "cn": "不可阻挡的；无法改变的", "gk": false},
+              {"w": "decline", "ipa": "/dɪˈklaɪn/", "pos": "n.", "cn": "衰落；下降", "gk": true},
+              {"w": "scope", "ipa": "/skoʊp/", "pos": "n.", "cn": "范围", "gk": true},
+              {"w": "seriousness", "ipa": "/ˈsɪriəsnəs/", "pos": "n.", "cn": "严肃性", "gk": true},
+              {"w": "coverage", "ipa": "/ˈkʌvərɪdʒ/", "pos": "n.", "cn": "报道；新闻报道", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Of all the changes</strong> 是介词短语作范围状语，表示\"在所有的变化中\"。",
+              "<strong>that have taken place in English-language newspapers during the past quarter-century</strong> 是 that 引导的定语从句，修饰 changes。",
+              "主干：<strong>the most far-reaching has been the inexorable decline</strong>，the most far-reaching 后省略了 change，完整形式为 the most far-reaching (change)。",
+              "<strong>in the scope and seriousness of their arts coverage</strong> 是介词短语作后置定语，修饰 decline，说明在哪方面衰落。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "It is difficult to the point of impossibility for the average reader under the age of forty to imagine a time when high-quality arts criticism could be found in most big-city newspapers.",
+            "cn": "对于四十岁以下的普通读者而言，他们难以，甚至根本无法想象在过去曾有一个能够在大多数大都市的报纸上读到高质量艺术评论的时代。",
+            "vocab": [
+              {"w": "to the point of", "ipa": "", "pos": "phr.", "cn": "达到……的程度", "gk": true},
+              {"w": "impossibility", "ipa": "/ɪmˌpɑːsəˈbɪləti/", "pos": "n.", "cn": "不可能", "gk": true},
+              {"w": "average", "ipa": "/ˈævərɪdʒ/", "pos": "adj.", "cn": "普通的；一般的", "gk": true},
+              {"w": "high-quality", "ipa": "", "pos": "adj.", "cn": "高质量的", "gk": true},
+              {"w": "criticism", "ipa": "/ˈkrɪtɪsɪzəm/", "pos": "n.", "cn": "评论；批评", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>It is difficult...for the average reader...to imagine a time</strong>，it 是形式主语，真正的主语是 to imagine a time。",
+              "<strong>to the point of impossibility</strong> 是程度状语，意为\"达到不可能的程度\"，加强 difficult 的语气。",
+              "<strong>under the age of forty</strong> 是介词短语作后置定语，修饰 the average reader。",
+              "<strong>when high-quality arts criticism could be found in most big-city newspapers</strong> 是 when 引导的定语从句，修饰 a time。"
+            ]
+          },
+          {
+            "en": "Yet a considerable number of the most significant collections of criticism published in the 20th century consisted in large part of newspaper reviews.",
+            "cn": "然而，20世纪出版的许多具有重要意义的评论文集中，大部分都是报纸评论。",
+            "vocab": [
+              {"w": "yet", "ipa": "/jet/", "pos": "conj.", "cn": "然而", "gk": true},
+              {"w": "considerable", "ipa": "/kənˈsɪdərəbl/", "pos": "adj.", "cn": "相当多的", "gk": true},
+              {"w": "significant", "ipa": "/sɪɡˈnɪfɪkənt/", "pos": "adj.", "cn": "重要的", "gk": true},
+              {"w": "collection", "ipa": "/kəˈlekʃn/", "pos": "n.", "cn": "文集；收藏", "gk": true},
+              {"w": "consist of", "ipa": "", "pos": "phr.", "cn": "由……组成", "gk": true},
+              {"w": "in large part", "ipa": "", "pos": "phr.", "cn": "大部分地", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>a considerable number of...collections...consisted...of newspaper reviews</strong>。",
+              "<strong>published in the 20th century</strong> 是过去分词短语作后置定语，修饰 collections。",
+              "<strong>in large part</strong> 是程度状语，修饰 consisted of。"
+            ]
+          },
+          {
+            "en": "To read such books today is to marvel at the fact that their learned contents were once deemed suitable for publication in general-circulation dailies.",
+            "cn": "如今再来阅读这些评论作品，人们肯定会惊叹于这样一个事实：里面这些博大精深的内容竟然曾被认为是适合刊登在面向大众发行的日报上的。",
+            "vocab": [
+              {"w": "marvel at", "ipa": "", "pos": "phr.", "cn": "对……感到惊叹", "gk": true},
+              {"w": "learned", "ipa": "/ˈlɜːrnɪd/", "pos": "adj.", "cn": "博学的；学术性的", "gk": true},
+              {"w": "deem", "ipa": "/diːm/", "pos": "v.", "cn": "认为；视为", "gk": true},
+              {"w": "general-circulation", "ipa": "", "pos": "adj.", "cn": "面向大众发行的", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>To read such books today is to marvel at the fact</strong>，两个不定式分别作主语和表语。",
+              "<strong>that their learned contents were once deemed suitable for publication in general-circulation dailies</strong> 是 that 引导的同位语从句，解释 the fact 的内容。",
+              "<strong>were once deemed suitable</strong> 是被动语态，deem A suitable 意为\"认为 A 是合适的\"。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "We are even farther removed from the unfocused newspaper reviews published in England between the turn of the 20th century and the eve of World War II, at a time when newsprint was dirt-cheap and stylish arts criticism was considered an ornament to the publications in which it appeared.",
+            "cn": "从20世纪初至二战前夕，英国报纸上刊登的评论包罗万象，与现在更是截然不同。当时新闻用纸廉价如土，风格独特的艺术评论被看作是对刊登它的出版物的一种装饰。",
+            "vocab": [
+              {"w": "removed from", "ipa": "", "pos": "phr.", "cn": "远离；与……不同", "gk": true},
+              {"w": "unfocused", "ipa": "/ʌnˈfoʊkəst/", "pos": "adj.", "cn": "不聚焦的；包罗万象的", "gk": false},
+              {"w": "eve", "ipa": "/iːv/", "pos": "n.", "cn": "前夕", "gk": true},
+              {"w": "newsprint", "ipa": "/ˈnuːzprɪnt/", "pos": "n.", "cn": "新闻纸", "gk": false},
+              {"w": "dirt-cheap", "ipa": "", "pos": "adj.", "cn": "极便宜的", "gk": false},
+              {"w": "stylish", "ipa": "/ˈstaɪlɪʃ/", "pos": "adj.", "cn": "风格独特的", "gk": true},
+              {"w": "ornament", "ipa": "/ˈɔːrnəmənt/", "pos": "n.", "cn": "装饰；点缀", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>We are even farther removed from the unfocused newspaper reviews</strong>，be removed from 意为\"与……相距/不同\"。",
+              "<strong>published in England between the turn of the 20th century and the eve of World War II</strong> 是过去分词短语作后置定语，修饰 newspaper reviews。",
+              "<strong>at a time when newsprint was dirt-cheap and stylish arts criticism was considered an ornament</strong> 是 at a time 引导的时间状语，含 when 定语从句修饰 time。",
+              "<strong>to the publications in which it appeared</strong> 中 in which 是\"介词 + 关系代词\"引导的定语从句，修饰 the publications。"
+            ]
+          },
+          {
+            "en": "In those far-off days, it was taken for granted that the critics of major papers would write in detail and at length about the events they covered.",
+            "cn": "在那个遥远的年代，人们理所当然地认为各大报纸的评论家们会对报道的事件撰写十分详尽的评论。",
+            "vocab": [
+              {"w": "far-off", "ipa": "", "pos": "adj.", "cn": "遥远的", "gk": true},
+              {"w": "take for granted", "ipa": "", "pos": "phr.", "cn": "认为理所当然", "gk": true},
+              {"w": "in detail", "ipa": "", "pos": "phr.", "cn": "详细地", "gk": true},
+              {"w": "at length", "ipa": "", "pos": "phr.", "cn": "详尽地；长篇大论地", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In those far-off days</strong> 是时间状语。",
+              "主干：<strong>it was taken for granted that...</strong>，it 是形式主语，that 引导主语从句。",
+              "主语从句：<strong>the critics of major papers would write in detail and at length about the events</strong>，<strong>they covered</strong> 是省略关系代词的定语从句，修饰 the events。"
+            ]
+          },
+          {
+            "en": "Theirs was a serious business, and even those reviewers who wore their learning lightly, like George Bernard Shaw and Ernest Newman, could be trusted to know what they were about.",
+            "cn": "他们从事的是一项严肃的工作，人们相信，即使是像乔治·萧伯纳和欧内斯特·纽曼这样文笔轻松活泼的评论家们，也清楚自己在做什么。",
+            "vocab": [
+              {"w": "theirs", "ipa": "/ðerz/", "pos": "pron.", "cn": "他们的（东西/事业）", "gk": true},
+              {"w": "serious", "ipa": "/ˈsɪriəs/", "pos": "adj.", "cn": "严肃的", "gk": true},
+              {"w": "reviewer", "ipa": "/rɪˈvjuːər/", "pos": "n.", "cn": "评论家", "gk": true},
+              {"w": "wear learning lightly", "ipa": "", "pos": "phr.", "cn": "学问广博却不张扬", "gk": false},
+              {"w": "trust", "ipa": "/trʌst/", "pos": "v.", "cn": "相信；信任", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>Theirs was a serious business</strong>，Theirs 指代 the critics' work。",
+              "第二分句主干：<strong>those reviewers could be trusted to know what they were about</strong>，被动语态，trust sb to do sth 意为\"相信某人会做某事\"。",
+              "<strong>who wore their learning lightly</strong> 是 who 引导的定语从句，修饰 reviewers。",
+              "<strong>like George Bernard Shaw and Ernest Newman</strong> 是插入语，举例说明。",
+              "<strong>what they were about</strong> 是 what 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "These men believed in journalism as a calling, and were proud to be published in the daily press.",
+            "cn": "这些人把新闻写作当作是他们的使命，并为自己的文章能够发表在日报上而感到自豪。",
+            "vocab": [
+              {"w": "believe in", "ipa": "", "pos": "phr.", "cn": "信仰；信奉", "gk": true},
+              {"w": "journalism", "ipa": "/ˈdʒɜːrnəlɪzəm/", "pos": "n.", "cn": "新闻业；新闻写作", "gk": true},
+              {"w": "calling", "ipa": "/ˈkɔːlɪŋ/", "pos": "n.", "cn": "使命；天职", "gk": true},
+              {"w": "proud", "ipa": "/praʊd/", "pos": "adj.", "cn": "自豪的", "gk": true},
+              {"w": "the daily press", "ipa": "", "pos": "n.", "cn": "日报", "gk": false}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列谓语：<strong>believed in journalism as a calling</strong> 和 <strong>were proud to be published in the daily press</strong>。",
+              "<strong>believe in A as B</strong> 意为\"把 A 当作 B 来信仰/信奉\"。"
+            ]
+          },
+          {
+            "en": "\"So few authors have brains enough or literary gift enough to keep their own end up in journalism,\" Newman wrote, \"that I am tempted to define 'journalism' as 'a term of contempt applied by writers who are not read to writers who are.'\"",
+            "cn": "“拥有聪慧的头脑或文学天赋，并且能够在新闻写作中一路坚持下去的作家，可谓是凤毛麟角，”纽曼说道，“我不禁想把‘新闻写作’定义为‘平庸作家对杰出作家的蔑称’。”",
+            "vocab": [
+              {"w": "literary", "ipa": "/ˈlɪtəreri/", "pos": "adj.", "cn": "文学的", "gk": true},
+              {"w": "gift", "ipa": "/ɡɪft/", "pos": "n.", "cn": "天赋；才能", "gk": true},
+              {"w": "keep one's end up", "ipa": "", "pos": "phr.", "cn": "坚持下去；不落人后", "gk": false},
+              {"w": "tempted", "ipa": "/ˈtemptɪd/", "pos": "adj.", "cn": "想要（做某事）的", "gk": true},
+              {"w": "contempt", "ipa": "/kənˈtempt/", "pos": "n.", "cn": "轻蔑；蔑视", "gk": true},
+              {"w": "apply to", "ipa": "", "pos": "phr.", "cn": "适用于；施加于", "gk": true}
+            ],
+            "syntax": [
+              "本句是 <strong>so...that...</strong> 结构：<strong>So few authors have...that I am tempted to...</strong>，意为\"如此少的作家拥有……以至于我忍不住……\"。",
+              "主干：<strong>few authors have brains enough or literary gift enough to keep their own end up in journalism</strong>，enough 作后置修饰语修饰 brains 和 literary gift。",
+              "<strong>Newman wrote</strong> 是插入语，标明说话人。",
+              "<strong>a term of contempt applied by writers who are not read to writers who are</strong> 中 applied by...to... 是过去分词短语作后置定语，修饰 a term of contempt；两个 who 引导的定语从句分别修饰 writers。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Unfortunately, these critics are virtually forgotten.",
+            "cn": "令人遗憾的是，这些评论家几乎都被淡忘了。",
+            "vocab": [
+              {"w": "unfortunately", "ipa": "/ʌnˈfɔːrtʃənətli/", "pos": "adv.", "cn": "不幸的是；令人遗憾的是", "gk": true},
+              {"w": "virtually", "ipa": "/ˈvɜːrtʃuəli/", "pos": "adv.", "cn": "几乎；实际上", "gk": true},
+              {"w": "forgotten", "ipa": "/fərˈɡɑːtn/", "pos": "adj.", "cn": "被遗忘的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Unfortunately</strong> 是句子副词，修饰整句。",
+              "主干：<strong>these critics are virtually forgotten</strong>，被动语态。"
+            ]
+          },
+          {
+            "en": "Neville Cardus, who wrote for the Manchester Guardian from 1917 until shortly before his death in 1975, is now known solely as a writer of essays on the game of cricket.",
+            "cn": "内维尔·卡达斯从1917年到1975年去世前不久，一直都在为《曼彻斯特卫报》撰写评论文章，但是人们现在只知道他是一位板球比赛评论作家。",
+            "vocab": [
+              {"w": "solely", "ipa": "/ˈsoʊlli/", "pos": "adv.", "cn": "仅仅；唯一地", "gk": true},
+              {"w": "essay", "ipa": "/ˈeseɪ/", "pos": "n.", "cn": "文章；随笔", "gk": true},
+              {"w": "cricket", "ipa": "/ˈkrɪkɪt/", "pos": "n.", "cn": "板球", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Neville Cardus is now known solely as a writer of essays on the game of cricket</strong>。",
+              "<strong>who wrote for the Manchester Guardian from 1917 until shortly before his death in 1975</strong> 是 who 引导的非限制性定语从句，修饰 Neville Cardus。",
+              "<strong>be known as</strong> 意为\"作为……而闻名\"。"
+            ]
+          },
+          {
+            "en": "During his lifetime, though, he was also one of England's foremost classical-music critics, a stylist so widely admired that his Autobiography (1947) became a best-seller.",
+            "cn": "然而，他生前曾是英国最杰出的古典音乐评论家之一，不仅如此，他还是一位广受赞誉的文体家，其1947年出版的《自传》成为畅销书。",
+            "vocab": [
+              {"w": "lifetime", "ipa": "/ˈlaɪftaɪm/", "pos": "n.", "cn": "一生；生前", "gk": true},
+              {"w": "foremost", "ipa": "/ˈfɔːrmoʊst/", "pos": "adj.", "cn": "最杰出的；最重要的", "gk": true},
+              {"w": "classical-music", "ipa": "", "pos": "n.", "cn": "古典音乐", "gk": true},
+              {"w": "stylist", "ipa": "/ˈstaɪlɪst/", "pos": "n.", "cn": "文体家", "gk": false},
+              {"w": "admire", "ipa": "/ədˈmaɪər/", "pos": "v.", "cn": "钦佩；赞赏", "gk": true},
+              {"w": "best-seller", "ipa": "", "pos": "n.", "cn": "畅销书", "gk": true}
+            ],
+            "syntax": [
+              "<strong>During his lifetime, though</strong> 是时间状语 + 转折词。",
+              "主干：<strong>he was also one of England's foremost classical-music critics</strong>。",
+              "<strong>a stylist so widely admired that his Autobiography (1947) became a best-seller</strong> 是同位语，补充说明 he，内含 <strong>so...that...</strong> 结果状语从句，widely admired 是过去分词短语作后置定语修饰 stylist。"
+            ]
+          },
+          {
+            "en": "He was knighted in 1967, the first music critic to be so honored.",
+            "cn": "他于1967年被封为爵士，是第一位获此殊荣的音乐评论家。",
+            "vocab": [
+              {"w": "knight", "ipa": "/naɪt/", "pos": "v.", "cn": "封……为爵士", "gk": true},
+              {"w": "honor", "ipa": "/ˈɑːnər/", "pos": "v.", "cn": "授予荣誉；尊敬", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>He was knighted in 1967</strong>，被动语态。",
+              "<strong>the first music critic to be so honored</strong> 是同位语，解释说明 he 的身份，不定式 to be so honored 作后置定语修饰 the first music critic。"
+            ]
+          },
+          {
+            "en": "Yet only one of his books is now in print, and his vast body of writings on music is unknown save to specialists.",
+            "cn": "然而，如今他的著作只有一本还在印行，他关于音乐的大量作品除专业人士外无人知晓。",
+            "vocab": [
+              {"w": "in print", "ipa": "", "pos": "phr.", "cn": "在印行；可买到的", "gk": false},
+              {"w": "vast", "ipa": "/væst/", "pos": "adj.", "cn": "大量的；广阔的", "gk": true},
+              {"w": "body", "ipa": "/ˈbɑːdi/", "pos": "n.", "cn": "大量；主体", "gk": true},
+              {"w": "unknown", "ipa": "/ʌnˈnoʊn/", "pos": "adj.", "cn": "未知的；无人知晓的", "gk": true},
+              {"w": "save", "ipa": "/seɪv/", "pos": "prep.", "cn": "除……之外", "gk": true},
+              {"w": "specialist", "ipa": "/ˈspeʃəlɪst/", "pos": "n.", "cn": "专家；专业人士", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>only one of his books is now in print</strong>，in print 意为\"在印行\"。",
+              "第二分句：<strong>his vast body of writings on music is unknown save to specialists</strong>，save 在此作介词，意为\"除……之外\"，save to specialists 即\"除专业人士外\"。"
+            ]
+          },
+          {
+            "en": "Is there any chance that Cardus's criticism will enjoy a revival?",
+            "cn": "卡达斯的评论是否还会迎来复兴呢？",
+            "vocab": [
+              {"w": "chance", "ipa": "/tʃæns/", "pos": "n.", "cn": "可能性；机会", "gk": true},
+              {"w": "revival", "ipa": "/rɪˈvaɪvl/", "pos": "n.", "cn": "复兴；复苏", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Is there any chance that...</strong>，there be 结构的一般疑问句。",
+              "<strong>that Cardus's criticism will enjoy a revival</strong> 是 that 引导的同位语从句，解释 chance 的内容。"
+            ]
+          },
+          {
+            "en": "The prospect seems remote.",
+            "cn": "前景似乎渺茫。",
+            "vocab": [
+              {"w": "prospect", "ipa": "/ˈprɑːspekt/", "pos": "n.", "cn": "前景；可能性", "gk": true},
+              {"w": "remote", "ipa": "/rɪˈmoʊt/", "pos": "adj.", "cn": "渺茫的；遥远的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The prospect seems remote</strong>，主系表结构，直接对上面的设问作出回答。"
+            ]
+          },
+          {
+            "en": "Journalistic tastes had changed long before his death, and postmodern readers have little use for the richly upholstered Vicwardian prose in which he specialized.",
+            "cn": "早在卡达斯去世之前，新闻业的品味就已经改变了；并且，后现代的读者，对卡达斯所擅长的那种经过华丽修饰的文章（维多利亚-爱德华七世时期的散文风格）失去了兴趣。",
+            "vocab": [
+              {"w": "journalistic", "ipa": "/ˌdʒɜːrnəˈlɪstɪk/", "pos": "adj.", "cn": "新闻业的", "gk": true},
+              {"w": "taste", "ipa": "/teɪst/", "pos": "n.", "cn": "品味；喜好", "gk": true},
+              {"w": "postmodern", "ipa": "/ˌpoʊstˈmɑːdərn/", "pos": "adj.", "cn": "后现代的", "gk": false},
+              {"w": "have little use for", "ipa": "", "pos": "phr.", "cn": "对……不感兴趣；不需要", "gk": false},
+              {"w": "richly", "ipa": "/ˈrɪtʃli/", "pos": "adv.", "cn": "华丽地", "gk": true},
+              {"w": "upholstered", "ipa": "/ʌpˈhoʊlstərd/", "pos": "adj.", "cn": "经过修饰的（本义：装垫的）", "gk": false},
+              {"w": "prose", "ipa": "/proʊz/", "pos": "n.", "cn": "散文", "gk": true},
+              {"w": "specialize in", "ipa": "", "pos": "phr.", "cn": "专攻；擅长", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>Journalistic tastes had changed long before his death</strong>，用过去完成时强调\"在他去世之前就已经改变\"。",
+              "第二分句主干：<strong>postmodern readers have little use for the richly upholstered Vicwardian prose</strong>。",
+              "<strong>in which he specialized</strong> 是\"介词 + 关系代词\"引导的定语从句，修饰 the richly upholstered Vicwardian prose，specialize in 意为\"专攻\"。"
+            ]
+          },
+          {
+            "en": "Moreover, the amateur tradition in music criticism has been in headlong retreat.",
+            "cn": "此外，音乐评论中的业余传统已经迅猛地衰落。",
+            "vocab": [
+              {"w": "moreover", "ipa": "/mɔːrˈoʊvər/", "pos": "adv.", "cn": "此外；而且", "gk": true},
+              {"w": "amateur", "ipa": "/ˈæmətər/", "pos": "adj.", "cn": "业余的", "gk": true},
+              {"w": "headlong", "ipa": "/ˈhedlɔːŋ/", "pos": "adj.", "cn": "迅猛地；轻率的", "gk": false},
+              {"w": "retreat", "ipa": "/rɪˈtriːt/", "pos": "n.", "cn": "撤退；衰落", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Moreover</strong> 是递进连接词，引出第二个原因。",
+              "主干：<strong>the amateur tradition in music criticism has been in headlong retreat</strong>，in headlong retreat 意为\"处于急速衰落之中\"。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "admire", "ipa": "/ədˈmaɪər/", "pos": "v.", "cn": "钦佩；赞赏"},
+        {"w": "amateur", "ipa": "/ˈæmətər/", "pos": "adj.", "cn": "业余的"},
+        {"w": "at length", "ipa": "", "pos": "phr.", "cn": "详尽地；长篇大论地"},
+        {"w": "average", "ipa": "/ˈævərɪdʒ/", "pos": "adj.", "cn": "普通的；一般的"},
+        {"w": "believe in", "ipa": "", "pos": "phr.", "cn": "信仰；信奉"},
+        {"w": "best-seller", "ipa": "", "pos": "n.", "cn": "畅销书"},
+        {"w": "body", "ipa": "/ˈbɑːdi/", "pos": "n.", "cn": "大量；主体"},
+        {"w": "calling", "ipa": "/ˈkɔːlɪŋ/", "pos": "n.", "cn": "使命；天职"},
+        {"w": "chance", "ipa": "/tʃæns/", "pos": "n.", "cn": "可能性；机会"},
+        {"w": "classical-music", "ipa": "", "pos": "n.", "cn": "古典音乐"},
+        {"w": "collection", "ipa": "/kəˈlekʃn/", "pos": "n.", "cn": "文集；收藏"},
+        {"w": "considerable", "ipa": "/kənˈsɪdərəbl/", "pos": "adj.", "cn": "相当多的"},
+        {"w": "consist of", "ipa": "", "pos": "phr.", "cn": "由……组成"},
+        {"w": "contempt", "ipa": "/kənˈtempt/", "pos": "n.", "cn": "轻蔑；蔑视"},
+        {"w": "coverage", "ipa": "/ˈkʌvərɪdʒ/", "pos": "n.", "cn": "报道；新闻报道"},
+        {"w": "cricket", "ipa": "/ˈkrɪkɪt/", "pos": "n.", "cn": "板球"},
+        {"w": "criticism", "ipa": "/ˈkrɪtɪsɪzəm/", "pos": "n.", "cn": "评论；批评"},
+        {"w": "decline", "ipa": "/dɪˈklaɪn/", "pos": "n.", "cn": "衰落；下降"},
+        {"w": "deem", "ipa": "/diːm/", "pos": "v.", "cn": "认为；视为"},
+        {"w": "essay", "ipa": "/ˈeseɪ/", "pos": "n.", "cn": "文章；随笔"},
+        {"w": "eve", "ipa": "/iːv/", "pos": "n.", "cn": "前夕"},
+        {"w": "far-reaching", "ipa": "/ˌfɑːrˈriːtʃɪŋ/", "pos": "adj.", "cn": "影响深远的"},
+        {"w": "foremost", "ipa": "/ˈfɔːrmoʊst/", "pos": "adj.", "cn": "最杰出的；最重要的"},
+        {"w": "forgotten", "ipa": "/fərˈɡɑːtn/", "pos": "adj.", "cn": "被遗忘的"},
+        {"w": "gift", "ipa": "/ɡɪft/", "pos": "n.", "cn": "天赋；才能"},
+        {"w": "high-quality", "ipa": "", "pos": "adj.", "cn": "高质量的"},
+        {"w": "honor", "ipa": "/ˈɑːnər/", "pos": "v.", "cn": "授予荣誉；尊敬"},
+        {"w": "impossibility", "ipa": "/ɪmˌpɑːsəˈbɪləti/", "pos": "n.", "cn": "不可能"},
+        {"w": "in detail", "ipa": "", "pos": "phr.", "cn": "详细地"},
+        {"w": "in large part", "ipa": "", "pos": "phr.", "cn": "大部分地"},
+        {"w": "inexorable", "ipa": "/ɪnˈeksərəbl/", "pos": "adj.", "cn": "不可阻挡的；无法改变的"},
+        {"w": "journalism", "ipa": "/ˈdʒɜːrnəlɪzəm/", "pos": "n.", "cn": "新闻业；新闻写作"},
+        {"w": "journalistic", "ipa": "/ˌdʒɜːrnəˈlɪstɪk/", "pos": "adj.", "cn": "新闻业的"},
+        {"w": "knight", "ipa": "/naɪt/", "pos": "v.", "cn": "封……为爵士"},
+        {"w": "learned", "ipa": "/ˈlɜːrnɪd/", "pos": "adj.", "cn": "博学的；学术性的"},
+        {"w": "lifetime", "ipa": "/ˈlaɪftaɪm/", "pos": "n.", "cn": "一生；生前"},
+        {"w": "literary", "ipa": "/ˈlɪtəreri/", "pos": "adj.", "cn": "文学的"},
+        {"w": "marvel at", "ipa": "", "pos": "phr.", "cn": "对……感到惊叹"},
+        {"w": "moreover", "ipa": "/mɔːrˈoʊvər/", "pos": "adv.", "cn": "此外；而且"},
+        {"w": "ornament", "ipa": "/ˈɔːrnəmənt/", "pos": "n.", "cn": "装饰；点缀"},
+        {"w": "postmodern", "ipa": "/ˌpoʊstˈmɑːdərn/", "pos": "adj.", "cn": "后现代的"},
+        {"w": "proud", "ipa": "/praʊd/", "pos": "adj.", "cn": "自豪的"},
+        {"w": "prose", "ipa": "/proʊz/", "pos": "n.", "cn": "散文"},
+        {"w": "prospect", "ipa": "/ˈprɑːspekt/", "pos": "n.", "cn": "前景；可能性"},
+        {"w": "remote", "ipa": "/rɪˈmoʊt/", "pos": "adj.", "cn": "渺茫的；遥远的"},
+        {"w": "removed from", "ipa": "", "pos": "phr.", "cn": "远离；与……不同"},
+        {"w": "retreat", "ipa": "/rɪˈtriːt/", "pos": "n.", "cn": "撤退；衰落"},
+        {"w": "revival", "ipa": "/rɪˈvaɪvl/", "pos": "n.", "cn": "复兴；复苏"},
+        {"w": "reviewer", "ipa": "/rɪˈvjuːər/", "pos": "n.", "cn": "评论家"},
+        {"w": "richly", "ipa": "/ˈrɪtʃli/", "pos": "adv.", "cn": "华丽地"},
+        {"w": "save", "ipa": "/seɪv/", "pos": "prep.", "cn": "除……之外"},
+        {"w": "scope", "ipa": "/skoʊp/", "pos": "n.", "cn": "范围"},
+        {"w": "serious", "ipa": "/ˈsɪriəs/", "pos": "adj.", "cn": "严肃的"},
+        {"w": "seriousness", "ipa": "/ˈsɪriəsnəs/", "pos": "n.", "cn": "严肃性"},
+        {"w": "significant", "ipa": "/sɪɡˈnɪfɪkənt/", "pos": "adj.", "cn": "重要的"},
+        {"w": "solely", "ipa": "/ˈsoʊlli/", "pos": "adv.", "cn": "仅仅；唯一地"},
+        {"w": "specialist", "ipa": "/ˈspeʃəlɪst/", "pos": "n.", "cn": "专家；专业人士"},
+        {"w": "specialize in", "ipa": "", "pos": "phr.", "cn": "专攻；擅长"},
+        {"w": "stylish", "ipa": "/ˈstaɪlɪʃ/", "pos": "adj.", "cn": "风格独特的"},
+        {"w": "take for granted", "ipa": "", "pos": "phr.", "cn": "认为理所当然"},
+        {"w": "taste", "ipa": "/teɪst/", "pos": "n.", "cn": "品味；喜好"},
+        {"w": "tempted", "ipa": "/ˈtemptɪd/", "pos": "adj.", "cn": "想要（做某事）的"},
+        {"w": "theirs", "ipa": "/ðerz/", "pos": "pron.", "cn": "他们的（东西/事业）"},
+        {"w": "to the point of", "ipa": "", "pos": "phr.", "cn": "达到……的程度"},
+        {"w": "trust", "ipa": "/trʌst/", "pos": "v.", "cn": "相信；信任"},
+        {"w": "unfortunately", "ipa": "/ʌnˈfɔːrtʃənətli/", "pos": "adv.", "cn": "不幸的是；令人遗憾的是"},
+        {"w": "unknown", "ipa": "/ʌnˈnoʊn/", "pos": "adj.", "cn": "未知的；无人知晓的"},
+        {"w": "vast", "ipa": "/væst/", "pos": "adj.", "cn": "大量的；广阔的"},
+        {"w": "virtually", "ipa": "/ˈvɜːrtʃuəli/", "pos": "adv.", "cn": "几乎；实际上"},
+        {"w": "yet", "ipa": "/jet/", "pos": "conj.", "cn": "然而"}
+      ]
+    }
+  ]
+}

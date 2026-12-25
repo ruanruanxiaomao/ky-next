@@ -1,0 +1,532 @@
+{
+  "articles": [
+    {
+      "id": "2020-text2",
+      "category": "exam",
+      "year": "2020",
+      "paper": "英语一 Text 2",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2020年 Text 2",
+      "date": "2020年真题",
+      "readMin": "18",
+      "tagline": "Science · Publishing · Ethics · 2020",
+      "mastheadSub": ["The Guardian view on academic publishing", "学术出版的\"围墙花园\"——谁有权阅读科研？"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 2",
+      "headline": "The Paywall Problem in Academic Publishing:",
+      "headlineEm": "When Public Research Becomes Private Profit.",
+      "deck": "Scientific publishing has long been a licence to print money. Scientists need journals in which to publish their research, so they will supply the articles without monetary reward. Other scientists perform the specialised work of peer review also for free, because it is a central element in the acquisition of status and the production of scientific knowledge.",
+      "byline": "2020年全国硕士研究生入学统一考试英语试题 · Text 2",
+      "stamp": "真题精读",
+      "footer": "Science · Publishing · Ethics · Argumentation",
+      "pageNum": "— Text 2 —",
+      "pullQuotes": {
+        "after": 3,
+        "quote": "In both cases, we need a rebalancing of power.",
+        "cite": "— On the need for systemic change in academic publishing"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 推理 / 态度 / 推理 / 主旨",
+        "intro": "2020年英语一 Text 2 原题。核心陷阱在于第27题的推理方向与第28题的态度判断。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "Scientific publishing is seen as \"a licence to print money\" partly because ______.",
+            "options": [
+              "its funding has enjoyed a steady increase",
+              "its marketing strategy has been successful",
+              "its payment for peer review is reduced",
+              "its content acquisition costs nothing"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换）：</strong>定位 Para.1：\"Scientists need journals in which to publish their research, so they will <strong>supply the articles without monetary reward</strong>. Other scientists perform the specialised work of peer review <strong>also for free</strong>.\" 科学家无偿提供论文，同行评审也免费——出版商<strong>获取内容的成本为零</strong>。正确项 D 的 <strong>its content acquisition costs nothing</strong> 是对 supply the articles without monetary reward 和 also for free 的准确同义概括。<br><br><strong>干扰项 A（无中生有）：</strong>原文未讨论\"资助稳步增长\"，funding 的语境是大学图书馆的采购支出，而非出版商的收入。<br><strong>干扰项 B（无中生有）：</strong>原文未提及\"营销策略成功\"，出版商获利的原因是<strong>成本被转嫁给科学家和评审人</strong>，而非营销。<br><strong>干扰项 C（偷换概念）：</strong>原文说同行评审是 for free（完全免费），而非\"支付被减少\"（reduced）。命题人将\"免费\"偷换为\"减少\"。",
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "推理题",
+            "stem": "According to Paragraphs 2 and 3, scientific publishers Elsevier have ______.",
+            "options": [
+              "thrived mainly on university libraries",
+              "gone through an existential crisis",
+              "revived the publishing industry",
+              "financed researchers generously"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换 + 推理）：</strong>定位 Para.2：\"<strong>Until this century, university libraries were not very price sensitive.</strong> Scientific publishers routinely report <strong>profit margins approaching 40%</strong>...\" 以及 Para.3：\"The Dutch giant Elsevier... made <strong>profits of more than ￡900m</strong> last year, while <strong>UK universities alone spent more than ￡210m</strong> in 2016...\" 爱思唯尔的高额利润来自大学图书馆的巨额订阅支出。正确项 A 的 <strong>thrived mainly on university libraries</strong> 是对 university libraries were not very price sensitive 和 UK universities alone spent more than ￡210m 的准确推理。<br><br><strong>干扰项 B（张冠李戴·强干扰）：</strong>\"经历生存危机\"在原文中描述的是 <strong>the rest of the publishing industry</strong>（出版行业的其他部分），而非爱思唯尔本身。命题人利用同段中的 existential crisis 制造原词复现式干扰。<br><strong>干扰项 C（偷换概念）：</strong>\"复兴出版业\"与原文不符——爱思唯尔是<strong>利用垄断地位获利</strong>，而非\"复兴\"行业。<br><strong>干扰项 D（反向干扰）：</strong>\"慷慨资助研究人员\"与原文\"研究人员无偿供稿\"直接矛盾。",
+            "gene": "推理判断·张冠李戴与范围混淆",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "态度题",
+            "stem": "How does the author feel about the success of Sci-Hub?",
+            "options": [
+              "Relieved.",
+              "Puzzled.",
+              "Concerned.",
+              "Encouraged."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（态度判断 + 措辞分析）：</strong>定位 Para.4：\"The success of Sci-Hub... shows <strong>the legal ecosystem has lost legitimacy among its users and must be transformed</strong> so that it works for all participants.\" 作者用 <strong>must be transformed</strong>（必须被变革）和 <strong>works for all participants</strong>（为所有参与者服务）来表达对现行体制的批判，同时暗示 Sci-Hub 的出现<strong>印证了变革的必要性</strong>。正确项 D 的 <strong>Encouraged</strong>（受到鼓舞）是对作者立场的准确判断——Sci-Hub 的成功证明了变革的紧迫性和可能性。<br><br><strong>干扰项 A（程度不足）：</strong>Relieved（如释重负）无法体现作者<strong>对体制的批判性</strong>和<strong>变革的呼吁</strong>。作者不只是\"松了一口气\"，而是明确主张必须改变。<br><strong>干扰项 B（反向干扰）：</strong>Puzzled（困惑的）与原文作者明确的分析和判断矛盾。<br><strong>干扰项 C（反向干扰）：</strong>Concerned（担忧的）将作者置于<strong>维护现行体制</strong>的立场，与原文批判出版商垄断、呼吁权力再平衡的立场完全相反。",
+            "gene": "态度判断·情感倾向方向误判",
+            "skill": "作者态度"
+          },
+          {
+            "tag": "推理题",
+            "stem": "It can be learned from Paragraphs 5 and 6 that open access terms ______.",
+            "options": [
+              "allow publishers some room to make money",
+              "enable researchers to access their own publicly funded research",
+              "remove institutional barriers to scientific knowledge",
+              "make scientific research accessible to the general public"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换 + 推理）：</strong>定位 Para.5：\"More than half of all British scientific research is now published under open access terms: <strong>either freely available from the moment of publication, or paywalled for a year or more so that the publishers can make a profit</strong> before being placed on general release.\" 开放获取条款有两种形式，其中一种允许出版商<strong>在一年或更长时间内继续收费以获利</strong>。正确项 A 的 <strong>allow publishers some room to make money</strong> 是对 paywalled for a year or more so that the publishers can make a profit 的准确概括。<br><br><strong>干扰项 B（张冠李戴）：</strong>\"使研究人员能够获取自己的公共资助研究\"在 Para.3 中出现，描述的是<strong>改革前的问题</strong>（大学花巨资买回自己的研究成果），而非开放获取条款<strong>已经实现的结果</strong>。<br><strong>干扰项 C（过度推断）：</strong>\"消除制度障碍\"过于绝对——原文说开放获取运动\"在一定程度上非常成功\"，但\"并未让大学更便宜\"，说明障碍并未完全消除。<br><strong>干扰项 D（以偏概全）：</strong>\"让公众能够获取科研\"是开放获取的<strong>目标</strong>之一，但原文明确指出\"the new system has not worked out any cheaper for the universities\"，说明全面开放尚未实现。",
+            "gene": "推理判断·目标与现状混淆",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following would be the best title for the text?",
+            "options": [
+              "The Paywall Problem in Academic Publishing",
+              "The Disastrous Capitalism of Scientific Publishing",
+              "The Rise of Open Access and Its Hidden Costs",
+              "Sci-Hub: An Illegal but Necessary Revolution"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>全文论证主线：① Para.1 科学家无偿供稿、同行评审免费，出版商零成本获取内容；② Para.2-3 出版商利润率近 40%，爱思唯尔利润超 9 亿英镑，大学花巨资买回自己的研究成果；③ Para.4 Sci-Hub 的出现证明\"法律生态系统已失去合法性\"；④ Para.5-6 开放获取运动并未让大学更便宜，出版商转而向作者收费；⑤ 末句结论：\"we need a rebalancing of power\"。正确项 B 的 <strong>The Disastrous Capitalism of Scientific Publishing</strong> 精准概括了全文对学术出版垄断资本主义的批判——与原文出处标题 *The Guardian view on academic publishing: disastrous capitalism* 高度一致。<br><br><strong>干扰项 A（以偏概全）：</strong>\"付费墙问题\"只涉及文章前半部分，未能涵盖开放获取运动的困境和权力再平衡的呼吁。<br><strong>干扰项 C（以偏概全）：</strong>\"开放获取及其隐性成本\"只覆盖 Para.5-6，未能概括全文对出版商垄断体制的批判。<br><strong>干扰项 D（以偏概全）：</strong>\"Sci-Hub：一场非法但必要的革命\"只覆盖 Para.4 的单一论据，且原文并未称其为\"必要\"，只是说它\"证明了体制必须变革\"。",
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "问题揭示—数据论证—反抗案例—政策困境—权力收束式结构：①Para.1 揭示核心矛盾——科学家无偿供稿、同行评审免费，出版商零成本获取内容；②Para.2 用数据论证出版商的暴利——利润率近 40%，爱思唯尔年利润超 9 亿英镑，而英国大学花 2.1 亿英镑买回自己的研究成果；③Para.3 引入 Sci-Hub 的非法反抗——2012 年成立，声称提供 2015 年以来所有付费论文的访问；④Para.4 分析 Sci-Hub 成功的深层含义——\"法律生态系统已失去合法性\"，必须为所有参与者服务；⑤Para.5-6 讨论英国开放获取运动的困境——付费墙一年后可公开，但出版商转而向作者收取 500-5000 美元的文章准备费，成本反而上升；⑥末段以类比收束——科学出版模式类似于社会互联网经济，需要\"权力的再平衡\"。",
+        "mainline": "作者的核心立场是：学术出版已沦为垄断资本主义的摇钱树——科学家无偿提供论文和评审劳动，出版商零成本获取内容后以近 40% 的利润率向大学图书馆收取高额订阅费。Sci-Hub 的出现和英国开放获取运动的困境共同证明，现行体制已失去合法性，必须进行\"权力的再平衡\"。文章通过\"矛盾揭示—暴利数据—非法反抗—政策失败—结论呼吁\"的递进结构，系统批判了学术出版的垄断模式。",
+        "recap": "本篇是考研英语一\"细节题 + 推理题 + 态度题 + 主旨题\"的学术出版类经典范本。把握三点即可通吃：①抓住 Para.1 的 supply the articles without monetary reward 和 also for free——这是第26题的核心定位，\"免费\"对应 costs nothing；②识别 Para.3 的 made profits of more than ￡900m 和 UK universities alone spent more than ￡210m——这是第27题的关键数据，爱思唯尔的利润来自大学图书馆；③留意 Para.4 的 the legal ecosystem has lost legitimacy——这是第28题态度题的核心信号，Sci-Hub 的成功证明了变革的必要性，作者态度是 Encouraged。全文主旨的落点在末句：\"we need a rebalancing of power.\" 文章原出处标题为 *The Guardian view on academic publishing: disastrous capitalism*。",
+        "questions": [
+          {
+            "qIdx": 26,
+            "type": "细节题",
+            "answer": "D",
+            "locate": { "para": 0, "sent": 1 },
+            "quote": "Scientists need journals in which to publish their research, so they will supply the articles without monetary reward. Other scientists perform the specialised work of peer review also for free.",
+            "path": "定位第一段；科学家无偿提供论文，同行评审也免费——出版商获取内容的成本为零。content acquisition costs nothing 是对 without monetary reward 和 also for free 的概括。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "原文未讨论资助稳步增长。" },
+              { "opt": "B", "trap": "无中生有", "why": "原文未提及营销策略成功。" },
+              { "opt": "C", "trap": "偷换概念", "why": "原文说 for free（完全免费），而非 reduced（减少）。" }
+            ],
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 27,
+            "type": "推理题",
+            "answer": "A",
+            "locate": { "para": 2, "sent": 3 },
+            "quote": "The Dutch giant Elsevier, which claims to publish 25% of the scientific papers produced in the world, made profits of more than ￡900m last year, while UK universities alone spent more than ￡210m in 2016 to enable researchers to access their own publicly funded research.",
+            "path": "定位第二段至第三段；爱思唯尔的高额利润来自大学图书馆的巨额订阅支出。注意干扰项 B 的 existential crisis 描述的是 the rest of the publishing industry，而非爱思唯尔。",
+            "distractors": [
+              { "opt": "B", "trap": "张冠李戴", "why": "existential crisis 描述的是出版行业的其他部分。" },
+              { "opt": "C", "trap": "偷换概念", "why": "爱思唯尔是利用垄断获利，而非复兴行业。" },
+              { "opt": "D", "trap": "反向干扰", "why": "研究人员是无偿供稿，而非被资助。" }
+            ],
+            "gene": "推理判断·张冠李戴与范围混淆",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 28,
+            "type": "态度题",
+            "answer": "D",
+            "locate": { "para": 3, "sent": 4 },
+            "quote": "The success of Sci-Hub, which relies on researchers passing on copies they have themselves legally accessed, shows the legal ecosystem has lost legitimacy among its users and must be transformed so that it works for all participants.",
+            "path": "定位第四段；作者用 must be transformed 和 works for all participants 表达对现行体制的批判，Sci-Hub 的成功印证了变革的必要性。Encouraged 是对作者立场的准确判断。",
+            "distractors": [
+              { "opt": "A", "trap": "程度不足", "why": "Relieved 无法体现对体制的批判性和变革呼吁。" },
+              { "opt": "B", "trap": "反向干扰", "why": "Puzzled 与作者明确的分析和判断矛盾。" },
+              { "opt": "C", "trap": "反向干扰", "why": "Concerned 将作者置于维护现行体制的立场。" }
+            ],
+            "gene": "态度判断·情感倾向方向误判",
+            "skill": "作者态度"
+          },
+          {
+            "qIdx": 29,
+            "type": "推理题",
+            "answer": "A",
+            "locate": { "para": 4, "sent": 2 },
+            "quote": "More than half of all British scientific research is now published under open access terms: either freely available from the moment of publication, or paywalled for a year or more so that the publishers can make a profit before being placed on general release.",
+            "path": "定位第五段至第六段；开放获取条款允许出版商在一年或更长时间内继续收费以获利。allow publishers some room to make money 是对 paywalled for a year or more so that the publishers can make a profit 的概括。",
+            "distractors": [
+              { "opt": "B", "trap": "张冠李戴", "why": "使研究人员获取自己的研究描述的是改革前的问题。" },
+              { "opt": "C", "trap": "过度推断", "why": "原文说开放获取\"并未让大学更便宜\"，障碍并未完全消除。" },
+              { "opt": "D", "trap": "以偏概全", "why": "让公众获取科研是目标之一，但全面开放尚未实现。" }
+            ],
+            "gene": "推理判断·目标与现状混淆",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 30,
+            "type": "主旨题",
+            "answer": "B",
+            "locate": { "para": 5, "sent": 4 },
+            "quote": "In some ways the scientific publishing model resembles the economy of the social internet: labour is provided free in exchange for the hope of status, while huge profits are made by a few big firms who run the market places. In both cases, we need a rebalancing of power.",
+            "path": "主旨题需综合全文：Para.1 矛盾揭示；Para.2-3 暴利数据；Para.4 Sci-Hub 反抗；Para.5-6 开放获取困境；末段权力再平衡呼吁。核心主题是批判学术出版的垄断资本主义。",
+            "distractors": [
+              { "opt": "A", "trap": "以偏概全", "why": "付费墙问题只涉及文章前半部分。" },
+              { "opt": "C", "trap": "以偏概全", "why": "开放获取只覆盖 Para.5-6。" },
+              { "opt": "D", "trap": "以偏概全", "why": "Sci-Hub 只覆盖 Para.4 的单一论据。" }
+            ],
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Scientific publishing has long been a licence to print money.",
+            "cn": "科学出版长期以来一直是一张印钞许可证。",
+            "vocab": [
+              {"w": "scientific publishing", "ipa": "", "pos": "n.", "cn": "科学出版", "gk": true},
+              {"w": "a licence to print money", "ipa": "", "pos": "phr.", "cn": "印钞许可证（喻暴利行业）", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Scientific publishing has long been a licence to print money</strong>。",
+              "a licence to print money 是英语习语，字面意为\"印钞的许可证\"，比喻<strong>一本万利的暴利行业</strong>。本句是全文的定调句，直接点明学术出版行业的暴利性质。"
+            ]
+          },
+          {
+            "en": "Scientists need journals in which to publish their research, so they will supply the articles without monetary reward.",
+            "cn": "科学家需要期刊来发表他们的研究成果，因此他们会无偿提供论文。",
+            "vocab": [
+              {"w": "journal", "ipa": "/ˈdʒɜːrnl/", "pos": "n.", "cn": "期刊；杂志", "gk": true},
+              {"w": "publish", "ipa": "/ˈpʌblɪʃ/", "pos": "v.", "cn": "发表；出版", "gk": true},
+              {"w": "supply", "ipa": "/səˈplaɪ/", "pos": "v.", "cn": "提供；供应", "gk": true},
+              {"w": "monetary reward", "ipa": "", "pos": "n.", "cn": "金钱报酬", "gk": true}
+            ],
+            "syntax": [
+              "本句由 so 连接因果关系：<strong>Scientists need journals in which to publish their research</strong> 是原因，<strong>so they will supply the articles without monetary reward</strong> 是结果。",
+              "<strong>in which to publish their research</strong> 是\"介词 + which + 不定式\"结构，作后置定语修饰 journals。",
+              "<strong>without monetary reward</strong> 是介词短语作方式状语，意为\"没有金钱报酬\"。"
+            ]
+          },
+          {
+            "en": "Other scientists perform the specialised work of peer review also for free, because it is a central element in the acquisition of status and the production of scientific knowledge.",
+            "cn": "其他科学家也免费从事同行评审这一专业工作，因为它是获得地位和产出科学知识的核心要素。",
+            "vocab": [
+              {"w": "specialised", "ipa": "/ˈspeʃəlaɪzd/", "pos": "adj.", "cn": "专业的；专门的", "gk": true},
+              {"w": "peer review", "ipa": "", "pos": "n.", "cn": "同行评审", "gk": false},
+              {"w": "for free", "ipa": "", "pos": "phr.", "cn": "免费地", "gk": true},
+              {"w": "acquisition", "ipa": "/ˌækwɪˈzɪʃn/", "pos": "n.", "cn": "获得；取得", "gk": true},
+              {"w": "status", "ipa": "/ˈsteɪtəs/", "pos": "n.", "cn": "地位；身份", "gk": true},
+              {"w": "production", "ipa": "/prəˈdʌkʃn/", "pos": "n.", "cn": "产出；生产", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Other scientists perform the specialised work of peer review also for free</strong>。",
+              "<strong>because it is a central element in the acquisition of status and the production of scientific knowledge</strong> 是 because 引导的原因状语从句。",
+              "原因状语从句中含 <strong>in the acquisition of status and the production of scientific knowledge</strong> 两个并列的介词短语作后置定语，修饰 a central element。"
+            ]
+          },
+          {
+            "en": "With the content of papers secured for free, the publisher needs only find a market for its journal.",
+            "cn": "由于论文内容可以免费获得，出版商只需要为其期刊找到市场即可。",
+            "vocab": [
+              {"w": "secure", "ipa": "/sɪˈkjʊr/", "pos": "v.", "cn": "获得；确保", "gk": true},
+              {"w": "publisher", "ipa": "/ˈpʌblɪʃər/", "pos": "n.", "cn": "出版商", "gk": true},
+              {"w": "market", "ipa": "/ˈmɑːrkɪt/", "pos": "n.", "cn": "市场", "gk": true}
+            ],
+            "syntax": [
+              "<strong>With the content of papers secured for free</strong> 是 with 复合结构（with + 宾语 + 宾语补足语），作原因状语。secured 是过去分词作宾语补足语。",
+              "主干：<strong>the publisher needs only find a market for its journal</strong>，need only do sth 意为\"只需要做某事\"。"
+            ]
+          },
+          {
+            "en": "Until this century, university libraries were not very price sensitive.",
+            "cn": "在本世纪之前，大学图书馆对价格并不十分敏感。",
+            "vocab": [
+              {"w": "university library", "ipa": "", "pos": "n.", "cn": "大学图书馆", "gk": true},
+              {"w": "price sensitive", "ipa": "", "pos": "adj.", "cn": "对价格敏感的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Until this century</strong> 是时间状语，意为\"在本世纪之前\"。",
+              "主干：<strong>university libraries were not very price sensitive</strong>。",
+              "本句是理解全文逻辑的关键——大学图书馆\"不敏感\"意味着出版商可以<strong>随意定价</strong>。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Scientific publishers routinely report profit margins approaching 40% on their operations, at a time when the rest of the publishing industry is in an existential crisis.",
+            "cn": "科学出版商通常报告其业务的利润率接近 40%，而此时出版行业的其他部分正处于生存危机之中。",
+            "vocab": [
+              {"w": "routinely", "ipa": "/ruːˈtiːnli/", "pos": "adv.", "cn": "通常地；例行地", "gk": true},
+              {"w": "profit margin", "ipa": "", "pos": "n.", "cn": "利润率", "gk": true},
+              {"w": "approach", "ipa": "/əˈproʊtʃ/", "pos": "v.", "cn": "接近；靠近", "gk": true},
+              {"w": "operation", "ipa": "/ˌɑːpəˈreɪʃn/", "pos": "n.", "cn": "业务；运营", "gk": true},
+              {"w": "existential", "ipa": "/ˌeɡzɪˈstenʃl/", "pos": "adj.", "cn": "生存的；存在的", "gk": true},
+              {"w": "crisis", "ipa": "/ˈkraɪsɪs/", "pos": "n.", "cn": "危机", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Scientific publishers routinely report profit margins approaching 40% on their operations</strong>。",
+              "<strong>approaching 40%</strong> 是现在分词短语作后置定语，修饰 profit margins。",
+              "<strong>at a time when the rest of the publishing industry is in an existential crisis</strong> 是 at a time 引导的时间状语，含 when 定语从句修饰 time，形成<strong>科学出版暴利 vs. 其他出版业危机</strong>的鲜明对比。"
+            ]
+          },
+          {
+            "en": "The Dutch giant Elsevier, which claims to publish 25% of the scientific papers produced in the world, made profits of more than ￡900m last year, while UK universities alone spent more than ￡210m in 2016 to enable researchers to access their own publicly funded research; both figures seem to rise unstoppably despite increasingly desperate efforts to change them.",
+            "cn": "自称出版了全球 25% 科学论文的荷兰巨头爱思唯尔去年利润超过 9 亿英镑，而仅英国大学在 2016 年就花费了超过 2.1 亿英镑，以便研究人员能够获取他们自己的由公共资金资助的研究成果；尽管人们越来越拼命地努力改变这种状况，但这两个数字似乎都在不可阻挡地上涨。",
+            "vocab": [
+              {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；主张", "gk": true},
+              {"w": "make profits", "ipa": "", "pos": "phr.", "cn": "盈利；获利", "gk": true},
+              {"w": "enable", "ipa": "/ɪˈneɪbl/", "pos": "v.", "cn": "使能够；使成为可能", "gk": true},
+              {"w": "publicly funded", "ipa": "", "pos": "adj.", "cn": "公共资金资助的", "gk": false},
+              {"w": "unstoppably", "ipa": "/ʌnˈstɑːpəbli/", "pos": "adv.", "cn": "不可阻挡地", "gk": false},
+              {"w": "desperate", "ipa": "/ˈdespərət/", "pos": "adj.", "cn": "拼命的；不顾一切的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The Dutch giant Elsevier made profits of more than ￡900m last year</strong>。",
+              "<strong>which claims to publish 25% of the scientific papers produced in the world</strong> 是 which 引导的非限制性定语从句，修饰 Elsevier。",
+              "<strong>while UK universities alone spent more than ￡210m in 2016 to enable researchers to access their own publicly funded research</strong> 是 while 引导的对比状语从句，与主句形成<strong>出版商暴利 vs. 大学被迫买单</strong>的鲜明对比。",
+              "分号后 <strong>both figures seem to rise unstoppably despite increasingly desperate efforts to change them</strong> 是独立分句，both figures 指代 ￡900m 和 ￡210m。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The most drastic, and thoroughly illegal, reaction has been the emergence of Sci-Hub, a kind of global photocopier for scientific papers, set up in 2012, which now claims to offer access to every paywalled article published since 2015.",
+            "cn": "最激烈、也完全非法的反应是 Sci-Hub 的出现——它是一种全球性的科学论文复印机，于 2012 年建立，现在声称可以提供 2015 年以来发表的每篇付费文章的访问权限。",
+            "vocab": [
+              {"w": "drastic", "ipa": "/ˈdræstɪk/", "pos": "adj.", "cn": "激烈的；极端的", "gk": true},
+              {"w": "thoroughly", "ipa": "/ˈθɜːrəli/", "pos": "adv.", "cn": "完全地；彻底地", "gk": true},
+              {"w": "illegal", "ipa": "/ɪˈliːɡl/", "pos": "adj.", "cn": "非法的", "gk": true},
+              {"w": "emergence", "ipa": "/ɪˈmɜːrdʒəns/", "pos": "n.", "cn": "出现；兴起", "gk": true},
+              {"w": "photocopier", "ipa": "/ˈfoʊtoʊkɑːpiər/", "pos": "n.", "cn": "复印机", "gk": false},
+              {"w": "paywalled", "ipa": "/ˈpeɪwɔːld/", "pos": "adj.", "cn": "付费墙保护的", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>The most drastic, and thoroughly illegal, reaction has been the emergence of Sci-Hub</strong>。",
+              "<strong>a kind of global photocopier for scientific papers</strong> 是 Sci-Hub 的同位语。",
+              "<strong>set up in 2012</strong> 是过去分词短语作后置定语，修饰 Sci-Hub。",
+              "<strong>which now claims to offer access to every paywalled article published since 2015</strong> 是 which 引导的非限制性定语从句，修饰 Sci-Hub。"
+            ]
+          },
+          {
+            "en": "The success of Sci-Hub, which relies on researchers passing on copies they have themselves legally accessed, shows the legal ecosystem has lost legitimacy among its users and must be transformed so that it works for all participants.",
+            "cn": "Sci-Hub 的成功——它依赖于研究人员分享他们自己合法获取的副本——表明法律生态系统已在其用户中失去合法性，必须进行变革，以便为所有参与者服务。",
+            "vocab": [
+              {"w": "rely on", "ipa": "", "pos": "phr.", "cn": "依赖；依靠", "gk": true},
+              {"w": "pass on", "ipa": "", "pos": "phr.", "cn": "传递；分享", "gk": true},
+              {"w": "ecosystem", "ipa": "/ˈiːkoʊsɪstəm/", "pos": "n.", "cn": "生态系统", "gk": true},
+              {"w": "legitimacy", "ipa": "/lɪˈdʒɪtɪməsi/", "pos": "n.", "cn": "合法性；正当性", "gk": true},
+              {"w": "transform", "ipa": "/trænsˈfɔːrm/", "pos": "v.", "cn": "变革；改变", "gk": true},
+              {"w": "participant", "ipa": "/pɑːrˈtɪsɪpənt/", "pos": "n.", "cn": "参与者", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The success of Sci-Hub shows...</strong>，shows 后省略了 that，引导宾语从句。",
+              "<strong>which relies on researchers passing on copies they have themselves legally accessed</strong> 是 which 引导的非限制性定语从句，修饰 The success of Sci-Hub，其中 they have themselves legally accessed 是省略关系代词的定语从句修饰 copies。",
+              "宾语从句：<strong>the legal ecosystem has lost legitimacy among its users and must be transformed</strong>，含两个并列谓语。",
+              "<strong>so that it works for all participants</strong> 是 so that 引导的目的状语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "In Britain the move towards open access publishing has been driven by funding bodies.",
+            "cn": "在英国，向开放获取出版模式的转变是由资助机构推动的。",
+            "vocab": [
+              {"w": "move towards", "ipa": "", "pos": "phr.", "cn": "向……转变", "gk": true},
+              {"w": "open access", "ipa": "", "pos": "n.", "cn": "开放获取", "gk": false},
+              {"w": "funding body", "ipa": "", "pos": "n.", "cn": "资助机构", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>the move towards open access publishing has been driven by funding bodies</strong>，被动语态。",
+              "<strong>towards open access publishing</strong> 是介词短语作后置定语，修饰 the move。"
+            ]
+          },
+          {
+            "en": "In some ways it has been very successful.",
+            "cn": "在某些方面，它已经非常成功。",
+            "vocab": [
+              {"w": "in some ways", "ipa": "", "pos": "phr.", "cn": "在某些方面", "gk": true},
+              {"w": "successful", "ipa": "/səkˈsesfl/", "pos": "adj.", "cn": "成功的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>it has been very successful</strong>，it 指代 the move towards open access publishing。"
+            ]
+          },
+          {
+            "en": "More than half of all British scientific research is now published under open access terms: either freely available from the moment of publication, or paywalled for a year or more so that the publishers can make a profit before being placed on general release.",
+            "cn": "现在，超过一半的英国科学研究都是在开放获取条款下发表的：要么从发表那一刻起就免费可用，要么在付费墙后放置一年或更长时间，以便出版商在论文向公众全面开放之前能够获利。",
+            "vocab": [
+              {"w": "under...terms", "ipa": "", "pos": "phr.", "cn": "在……条件下", "gk": true},
+              {"w": "freely available", "ipa": "", "pos": "adj.", "cn": "免费可用的", "gk": true},
+              {"w": "paywalled", "ipa": "/ˈpeɪwɔːld/", "pos": "adj.", "cn": "付费墙保护的", "gk": false},
+              {"w": "general release", "ipa": "", "pos": "n.", "cn": "全面发布；公开发行", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>More than half of all British scientific research is now published under open access terms</strong>。",
+              "冒号后 <strong>either freely available from the moment of publication, or paywalled for a year or more so that the publishers can make a profit before being placed on general release</strong> 是同位语，解释 open access terms 的两种形式。",
+              "either...or... 连接两个并列的过去分词短语。",
+              "<strong>so that the publishers can make a profit</strong> 是目的状语从句。<strong>before being placed on general release</strong> 是时间状语。"
+            ]
+          },
+          {
+            "en": "Yet the new system has not worked out any cheaper for the universities.",
+            "cn": "然而，新体系并没有让大学变得更便宜。",
+            "vocab": [
+              {"w": "yet", "ipa": "/jet/", "pos": "conj.", "cn": "然而", "gk": true},
+              {"w": "work out", "ipa": "", "pos": "phr.", "cn": "结果是；发展成", "gk": true},
+              {"w": "cheaper", "ipa": "/ˈtʃiːpər/", "pos": "adj.", "cn": "更便宜的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the new system has not worked out any cheaper for the universities</strong>。",
+              "work out 在此意为\"结果是\"，any cheaper 是形容词比较级作结果状语。",
+              "本句是 Para.5-6 的转折句——开放获取运动虽然\"成功\"，但<strong>并未解决核心问题</strong>。"
+            ]
+          },
+          {
+            "en": "Publishers have responded to the demand that they make their product free to readers by charging their writers fees to cover the costs of preparing an article.",
+            "cn": "出版商对\"让产品对读者免费\"的要求做出了回应：向作者收取费用以覆盖准备文章的成本。",
+            "vocab": [
+              {"w": "respond to", "ipa": "", "pos": "phr.", "cn": "对……做出回应", "gk": true},
+              {"w": "demand", "ipa": "/dɪˈmænd/", "pos": "n.", "cn": "要求", "gk": true},
+              {"w": "charge", "ipa": "/tʃɑːrdʒ/", "pos": "v.", "cn": "收费", "gk": true},
+              {"w": "cover the costs", "ipa": "", "pos": "phr.", "cn": "覆盖成本", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Publishers have responded to the demand by charging their writers fees</strong>，by charging 是方式状语。",
+              "<strong>that they make their product free to readers</strong> 是 that 引导的同位语从句，解释 the demand 的内容。",
+              "<strong>to cover the costs of preparing an article</strong> 是目的状语。"
+            ]
+          },
+          {
+            "en": "These range from around ￡500 to $5,000.",
+            "cn": "这些费用从大约 500 英镑到 5000 美元不等。",
+            "vocab": [
+              {"w": "range from...to...", "ipa": "", "pos": "phr.", "cn": "从……到……不等", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>These range from around ￡500 to $5,000</strong>。",
+              "These 指代上文的 fees。"
+            ]
+          },
+          {
+            "en": "A report last year pointed out that the costs both of subscriptions and of these \"article preparation costs\" had been steadily rising at a rate above inflation.",
+            "cn": "去年的一份报告指出，订阅费和这些“文章准备费”都在以高于通货膨胀率的速度稳步上涨。",
+            "vocab": [
+              {"w": "point out", "ipa": "", "pos": "phr.", "cn": "指出", "gk": true},
+              {"w": "subscription", "ipa": "/səbˈskrɪpʃn/", "pos": "n.", "cn": "订阅；订阅费", "gk": true},
+              {"w": "steadily", "ipa": "/ˈstedɪli/", "pos": "adv.", "cn": "稳步地；持续地", "gk": true},
+              {"w": "inflation", "ipa": "/ɪnˈfleɪʃn/", "pos": "n.", "cn": "通货膨胀", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>A report last year pointed out that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>the costs both of subscriptions and of these \"article preparation costs\" had been steadily rising</strong>。",
+              "<strong>at a rate above inflation</strong> 是介词短语作方式状语，修饰 rising。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "In some ways the scientific publishing model resembles the economy of the social internet: labour is provided free in exchange for the hope of status, while huge profits are made by a few big firms who run the market places.",
+            "cn": "在某些方面，科学出版模式类似于社交互联网的经济：劳动力是免费提供的，以换取地位的希望，而经营市场的几家大公司却获得了巨额利润。",
+            "vocab": [
+              {"w": "resemble", "ipa": "/rɪˈzembl/", "pos": "v.", "cn": "类似于；像", "gk": true},
+              {"w": "in exchange for", "ipa": "", "pos": "phr.", "cn": "以换取", "gk": true},
+              {"w": "market place", "ipa": "", "pos": "n.", "cn": "市场", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the scientific publishing model resembles the economy of the social internet</strong>。",
+              "冒号后 <strong>labour is provided free in exchange for the hope of status, while huge profits are made by a few big firms who run the market places</strong> 是同位语，解释主句的类比。",
+              "同位语中含 <strong>while</strong> 引导的对比状语从句，以及 <strong>who run the market places</strong> 定语从句修饰 big firms。",
+              "本句是全文的核心类比句——科学出版模式 = 社交互联网经济，免费劳动 + 少数公司暴利。"
+            ]
+          },
+          {
+            "en": "In both cases, we need a rebalancing of power.",
+            "cn": "在这两种情况下，我们都需要权力的再平衡。",
+            "vocab": [
+              {"w": "rebalance", "ipa": "/ˌriːˈbæləns/", "pos": "v.", "cn": "重新平衡", "gk": false},
+              {"w": "power", "ipa": "/ˈpaʊər/", "pos": "n.", "cn": "权力", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>we need a rebalancing of power</strong>。",
+              "In both cases 指代上文的\"科学出版\"和\"社交互联网\"两种情况。",
+              "本句是全文的<strong>结论句</strong>——呼吁对学术出版领域的权力结构进行根本性变革。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "a licence to print money", "ipa": "", "pos": "phr.", "cn": "印钞许可证（喻暴利行业）"},
+        {"w": "acquisition", "ipa": "/ˌækwɪˈzɪʃn/", "pos": "n.", "cn": "获得；取得"},
+        {"w": "approach", "ipa": "/əˈproʊtʃ/", "pos": "v.", "cn": "接近；靠近"},
+        {"w": "charge", "ipa": "/tʃɑːrdʒ/", "pos": "v.", "cn": "收费"},
+        {"w": "cheaper", "ipa": "/ˈtʃiːpər/", "pos": "adj.", "cn": "更便宜的"},
+        {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；主张"},
+        {"w": "cover the costs", "ipa": "", "pos": "phr.", "cn": "覆盖成本"},
+        {"w": "crisis", "ipa": "/ˈkraɪsɪs/", "pos": "n.", "cn": "危机"},
+        {"w": "demand", "ipa": "/dɪˈmænd/", "pos": "n.", "cn": "要求"},
+        {"w": "desperate", "ipa": "/ˈdespərət/", "pos": "adj.", "cn": "拼命的；不顾一切的"},
+        {"w": "drastic", "ipa": "/ˈdræstɪk/", "pos": "adj.", "cn": "激烈的；极端的"},
+        {"w": "ecosystem", "ipa": "/ˈiːkoʊsɪstəm/", "pos": "n.", "cn": "生态系统"},
+        {"w": "emergence", "ipa": "/ɪˈmɜːrdʒəns/", "pos": "n.", "cn": "出现；兴起"},
+        {"w": "enable", "ipa": "/ɪˈneɪbl/", "pos": "v.", "cn": "使能够；使成为可能"},
+        {"w": "existential", "ipa": "/ˌeɡzɪˈstenʃl/", "pos": "adj.", "cn": "生存的；存在的"},
+        {"w": "for free", "ipa": "", "pos": "phr.", "cn": "免费地"},
+        {"w": "freely available", "ipa": "", "pos": "adj.", "cn": "免费可用的"},
+        {"w": "funding body", "ipa": "", "pos": "n.", "cn": "资助机构"},
+        {"w": "general release", "ipa": "", "pos": "n.", "cn": "全面发布；公开发行"},
+        {"w": "illegal", "ipa": "/ɪˈliːɡl/", "pos": "adj.", "cn": "非法的"},
+        {"w": "in exchange for", "ipa": "", "pos": "phr.", "cn": "以换取"},
+        {"w": "in some ways", "ipa": "", "pos": "phr.", "cn": "在某些方面"},
+        {"w": "inflation", "ipa": "/ɪnˈfleɪʃn/", "pos": "n.", "cn": "通货膨胀"},
+        {"w": "journal", "ipa": "/ˈdʒɜːrnl/", "pos": "n.", "cn": "期刊；杂志"},
+        {"w": "legitimacy", "ipa": "/lɪˈdʒɪtɪməsi/", "pos": "n.", "cn": "合法性；正当性"},
+        {"w": "make profits", "ipa": "", "pos": "phr.", "cn": "盈利；获利"},
+        {"w": "market", "ipa": "/ˈmɑːrkɪt/", "pos": "n.", "cn": "市场"},
+        {"w": "market place", "ipa": "", "pos": "n.", "cn": "市场"},
+        {"w": "monetary reward", "ipa": "", "pos": "n.", "cn": "金钱报酬"},
+        {"w": "move towards", "ipa": "", "pos": "phr.", "cn": "向……转变"},
+        {"w": "open access", "ipa": "", "pos": "n.", "cn": "开放获取"},
+        {"w": "operation", "ipa": "/ˌɑːpəˈreɪʃn/", "pos": "n.", "cn": "业务；运营"},
+        {"w": "participant", "ipa": "/pɑːrˈtɪsɪpənt/", "pos": "n.", "cn": "参与者"},
+        {"w": "pass on", "ipa": "", "pos": "phr.", "cn": "传递；分享"},
+        {"w": "paywalled", "ipa": "/ˈpeɪwɔːld/", "pos": "adj.", "cn": "付费墙保护的"},
+        {"w": "peer review", "ipa": "", "pos": "n.", "cn": "同行评审"},
+        {"w": "photocopier", "ipa": "/ˈfoʊtoʊkɑːpiər/", "pos": "n.", "cn": "复印机"},
+        {"w": "point out", "ipa": "", "pos": "phr.", "cn": "指出"},
+        {"w": "power", "ipa": "/ˈpaʊər/", "pos": "n.", "cn": "权力"},
+        {"w": "price sensitive", "ipa": "", "pos": "adj.", "cn": "对价格敏感的"},
+        {"w": "production", "ipa": "/prəˈdʌkʃn/", "pos": "n.", "cn": "产出；生产"},
+        {"w": "profit margin", "ipa": "", "pos": "n.", "cn": "利润率"},
+        {"w": "publicly funded", "ipa": "", "pos": "adj.", "cn": "公共资金资助的"},
+        {"w": "publish", "ipa": "/ˈpʌblɪʃ/", "pos": "v.", "cn": "发表；出版"},
+        {"w": "publisher", "ipa": "/ˈpʌblɪʃər/", "pos": "n.", "cn": "出版商"},
+        {"w": "range from...to...", "ipa": "", "pos": "phr.", "cn": "从……到……不等"},
+        {"w": "rebalance", "ipa": "/ˌriːˈbæləns/", "pos": "v.", "cn": "重新平衡"},
+        {"w": "rely on", "ipa": "", "pos": "phr.", "cn": "依赖；依靠"},
+        {"w": "resemble", "ipa": "/rɪˈzembl/", "pos": "v.", "cn": "类似于；像"},
+        {"w": "respond to", "ipa": "", "pos": "phr.", "cn": "对……做出回应"},
+        {"w": "routinely", "ipa": "/ruːˈtiːnli/", "pos": "adv.", "cn": "通常地；例行地"},
+        {"w": "scientific publishing", "ipa": "", "pos": "n.", "cn": "科学出版"},
+        {"w": "secure", "ipa": "/sɪˈkjʊr/", "pos": "v.", "cn": "获得；确保"},
+        {"w": "specialised", "ipa": "/ˈspeʃəlaɪzd/", "pos": "adj.", "cn": "专业的；专门的"},
+        {"w": "status", "ipa": "/ˈsteɪtəs/", "pos": "n.", "cn": "地位；身份"},
+        {"w": "steadily", "ipa": "/ˈstedɪli/", "pos": "adv.", "cn": "稳步地；持续地"},
+        {"w": "subscription", "ipa": "/səbˈskrɪpʃn/", "pos": "n.", "cn": "订阅；订阅费"},
+        {"w": "successful", "ipa": "/səkˈsesfl/", "pos": "adj.", "cn": "成功的"},
+        {"w": "supply", "ipa": "/səˈplaɪ/", "pos": "v.", "cn": "提供；供应"},
+        {"w": "thoroughly", "ipa": "/ˈθɜːrəli/", "pos": "adv.", "cn": "完全地；彻底地"},
+        {"w": "transform", "ipa": "/trænsˈfɔːrm/", "pos": "v.", "cn": "变革；改变"},
+        {"w": "under...terms", "ipa": "", "pos": "phr.", "cn": "在……条件下"},
+        {"w": "university library", "ipa": "", "pos": "n.", "cn": "大学图书馆"},
+        {"w": "unstoppably", "ipa": "/ʌnˈstɑːpəbli/", "pos": "adv.", "cn": "不可阻挡地"},
+        {"w": "work out", "ipa": "", "pos": "phr.", "cn": "结果是；发展成"},
+        {"w": "yet", "ipa": "/jet/", "pos": "conj.", "cn": "然而"}
+      ]
+    }
+  ]
+}

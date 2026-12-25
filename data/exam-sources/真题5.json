@@ -1,0 +1,530 @@
+{
+  "articles": [
+    {
+      "id": "2007-text1",
+      "category": "exam",
+      "year": "2007",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2007年 Text 1",
+      "date": "2007年真题",
+      "readMin": "13",
+      "tagline": "Science · Psychology · Expertise · 2007",
+      "mastheadSub": ["The Making of an Expert", "杰出表现者：是天生的还是造就的？"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "The Making of an Expert:",
+      "headlineEm": "Expert Performers Are Nearly Always Made, Not Born.",
+      "deck": "If you were to examine the birth certificates of every soccer player in 2006's World Cup tournament, you would most likely find a noteworthy quirk: elite soccer players are more likely to have been born in the earlier months of the year than in the later months.",
+      "byline": "2007年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Science · Psychology · Expertise · Argumentation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 4,
+        "quote": "The trait we commonly call talent is highly overrated. Expert performers — whether in memory or surgery, ballet or computer programming — are nearly always made, not born.",
+        "cite": "— On the myth of innate talent"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 例证 / 词义 / 细节 / 推理 / 主旨",
+        "intro": "2007年英语一 Text 1 原题。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "例证题",
+            "stem": "The birthday phenomenon found among soccer players is mentioned to ______.",
+            "options": [
+              "stress the importance of professional training",
+              "spotlight the soccer superstars in the World Cup",
+              "introduce the topic of what makes expert performance",
+              "explain why some soccer teams play better than others"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（论据→论点）：</strong>定位 Para.1 提出的“出生月份怪象”以及 Para.2 随之而来的设问\"What might account for this strange phenomenon?\" 作者并非要研究足球本身，而是用这一引人入胜的现象作为<strong>引子</strong>，引出全文核心议题——<strong>什么造就了杰出表现？</strong> Para.3 随即转入 Ericsson 的记忆实验，全文围绕“刻意练习 vs. 天赋”展开论证。正确项 C 精准概括了这一写作意图。<br><br><strong>干扰项 A（偷换概念）：</strong>职业训练的重要性是文章后文论证的结论之一，而非<strong>提及出生月份现象的目的</strong>。<br><strong>干扰项 B（停留表层）：</strong>世界杯球星只是引子的素材，作者关注的不是球星本身。<br><strong>干扰项 D（无中生有）：</strong>文章从未讨论球队成绩差异的原因。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "词义题",
+            "stem": "The word \"mania\" (Line 4, Paragraph 2) most probably means ______.",
+            "options": [
+              "fun",
+              "craze",
+              "hysteria",
+              "excitement"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（语境推断）：</strong>定位 Para.2 第三个猜测：\"soccer-mad parents are more likely to conceive children in springtime, at the annual peak of soccer mania\"。关键线索：① 前面的 soccer-mad（对足球狂热的）提供了语义场；② 后面的 peak（高峰）暗示这是一种<strong>周期性的狂热</strong>。craze 意为“狂热、热潮”，既表达了“疯狂”的语义，又暗含“一时风靡”的周期性，最为贴切。<br><br><strong>干扰项 A（程度不足）：</strong>fun 仅表示“乐趣”，远未达到 mania 的狂热程度。<br><strong>干扰项 C（过度推断）：</strong>hysteria 意为“歇斯底里”，带有病态、失控的贬义色彩，原文语境是中性的社会现象描述。<br><strong>干扰项 D（程度不足）：</strong>excitement 意为“兴奋”，也未达到“狂热到峰值”的程度。",
+            "gene": "词义推测·程度语义偏差",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "细节题",
+            "stem": "According to Ericsson, good memory ______.",
+            "options": [
+              "depends on meaningful processing of information",
+              "results from intuitive rather than cognitive exercises",
+              "is determined by genetic rather than psychological factors",
+              "requires immediate feedback and a high degree of concentration"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.4: \"the act of memorizing is more of a cognitive exercise than an intuitive one\" 以及 \"those differences are swamped by how well each person 'encodes' the information\" 和 \"the best way to learn how to encode information meaningfully...was a process known as deliberate practice\"。正确项把 encode information meaningfully 概括为 <strong>meaningful processing of information</strong>。<br><br><strong>干扰项 B（反向干扰）：</strong>原文说记忆是 more of a cognitive exercise than an intuitive one，即更偏认知而非直觉，选项恰好相反。<br><strong>干扰项 C（反向干扰）：</strong>原文明确说 memory itself is not genetically determined，选项说由基因决定，与原文直接矛盾。<br><strong>干扰项 D（张冠李戴）：</strong>immediate feedback 和 concentration 确实是 deliberate practice 的组成部分，但题干问的是“好记忆”，而非“刻意练习”的特征，混淆了上位概念与下位概念。",
+            "gene": "细节定位·概念层级混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "推理题",
+            "stem": "Ericsson and his colleagues believe that ______.",
+            "options": [
+              "talent is a dominating factor for professional success",
+              "biographical data provide the key to excellent performance",
+              "the role of talent tends to be overlooked",
+              "high achievers owe their success mostly to deliberate practice"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换 + 概括提炼）：</strong>定位 Para.5 末句：\"the trait we commonly call talent is highly overrated\" 以及 \"expert performers — whether in memory or surgery, ballet or computer programming — are nearly always made, not born\"。正确项把 are nearly always made 和 talent is highly overrated 概括为 <strong>high achievers owe their success mostly to deliberate practice</strong>。<br><br><strong>干扰项 A（反向干扰）：</strong>talent is highly overrated 意为“天赋被严重高估”，选项说天赋是主导因素，与原文相反。<br><strong>干扰项 B（偷换概念）：</strong>biographical data 是 Ericsson 收集的数据类型之一，而非他得出的结论。<br><strong>干扰项 C（反向干扰）：</strong>原文说天赋被<strong>高估</strong>（overrated），选项说天赋被<strong>忽视</strong>（overlooked），方向相反。",
+            "gene": "推理判断·正反方向混淆",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following proverbs is closest to the message the text tries to convey?",
+            "options": [
+              "\"Faith will move mountains.\"",
+              "\"One reaps what one sows.\"",
+              "\"Practice makes perfect.\"",
+              "\"Like father, like son.\""
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（概括提炼）：</strong>全文核心论点：Para.3 记忆实验证明可通过训练大幅提升；Para.4 deliberate practice entails setting specific goals, obtaining immediate feedback and concentrating on technique；Para.5 expert performers are nearly always made, not born。\"Practice makes perfect\"（熟能生巧）精准概括了全文主旨。<br><br><strong>干扰项 A（无关干扰）：</strong>“信仰能移山”强调信念的力量，与刻意练习无关。<br><strong>干扰项 B（偷换概念）：</strong>“种瓜得瓜”强调因果报应，与后天训练不是同一概念。<br><strong>干扰项 D（反向干扰）：</strong>“有其父必有其子”强调遗传决定论，恰与全文“天赋被高估、后天决定成就”的核心论点相反。",
+            "gene": "主旨归纳·谚语对应失误",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "现象—研究—结论式论证结构：①Para.1 以2006年世界杯足球运动员出生月份统计这一引人入胜的现象作为引子（elite soccer players are more likely to have been born in the earlier months）；②Para.2 列举四种可能解释（星象、冬季出生氧容量、父母狂热、以上皆非），随即引入Ericsson倾向于\"none of the above\"；③Para.3 转入Ericsson的记忆实验——经过200小时训练，被试者的数字记忆跨度从7个提升到80多个，证明记忆是可训练的；④Para.4 深入分析——记忆行为本质上是认知练习，核心在于\"编码信息\"的方式，即\"刻意练习\"（deliberate practice）；⑤Para.5 扩展研究范围至足球、外科手术、芭蕾、编程等多领域，得出最终结论：the trait we commonly call talent is highly overrated，杰出表现者几乎都是后天培养的。",
+        "mainline": "作者的核心立场是：所谓天赋被严重高估，杰出表现并非源于先天的才能，而是源于长期的刻意练习。文章通过足球运动员出生月份的\"怪象\"引出话题，以Ericsson的记忆实验和跨领域研究作为论据，最终得出\"expert performers are nearly always made, not born\"的结论。这一论证结构体现了科学研究从现象观察到实验验证再到理论概括的经典范式。",
+        "recap": "本篇是考研英语一\"例证题 + 词义题 + 推理题 + 主旨题\"的综合范本。把握三点即可通吃：①抓住Para.1-2的\"现象引出议题\"功能——出生月份怪象本身不是重点，重点在于引出\"什么造就了杰出表现\"；②识别Para.4的\"刻意练习\"定义——setting specific goals, obtaining immediate feedback, concentrating on technique是三个关键要素；③留意Para.5的结论句\"made, not born\"，这是主旨题的核心定位。全文论证的学术背景源自Ericsson的刻意练习理论（deliberate practice），其核心观点是专家级表现反映了长期的刻意练习而非先天能力。",
+        "questions": [
+          {
+            "qIdx": 21,
+            "type": "例证题",
+            "answer": "C",
+            "locate": { "para": 0, "sent": 0 },
+            "quote": "If you were to examine the birth certificates of every soccer player in 2006's World Cup tournament, you would most likely find a noteworthy quirk: elite soccer players are more likely to have been born in the earlier months of the year than in the later months.",
+            "path": "定位第一段至第二段；作者用出生月份现象作为引子，Para.2随即设问\"What might account for this strange phenomenon?\"，引出全文核心议题——什么造就了杰出表现。正确项C概括了这一写作意图。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "职业训练的重要性是后文论证的结论之一，而非提及出生月份现象的目的。" },
+              { "opt": "B", "trap": "停留表层", "why": "世界杯球星只是引子素材，作者关注的不是球星本身。" },
+              { "opt": "D", "trap": "无中生有", "why": "文章从未讨论球队成绩差异的原因。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 22,
+            "type": "词义题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 3 },
+            "quote": "soccer-mad parents are more likely to conceive children in springtime, at the annual peak of soccer mania",
+            "path": "定位第二段第三个猜测；关键线索：① soccer-mad 提供语义场；② peak 暗示周期性狂热。craze 意为\"狂热、热潮\"，既表达了\"疯狂\"的语义，又暗含周期性。",
+            "distractors": [
+              { "opt": "A", "trap": "程度不足", "why": "fun 仅表示\"乐趣\"，远未达到狂热程度。" },
+              { "opt": "C", "trap": "过度推断", "why": "hysteria 带有病态、失控的贬义色彩，原文语境是中性描述。" },
+              { "opt": "D", "trap": "程度不足", "why": "excitement 意为\"兴奋\"，也未达到\"狂热到峰值\"的程度。" }
+            ],
+            "gene": "词义推测·程度语义偏差",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 23,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 3, "sent": 1 },
+            "quote": "This success, coupled with later research showing that memory itself is not genetically determined, led Ericsson to conclude that the act of memorizing is more of a cognitive exercise than an intuitive one.",
+            "path": "定位第四段；原文说记忆行为更多是认知练习，核心在于encode information meaningfully。正确项把encode information meaningfully概括为meaningful processing of information。",
+            "distractors": [
+              { "opt": "B", "trap": "反向干扰", "why": "原文说更偏认知而非直觉，选项恰好相反。" },
+              { "opt": "C", "trap": "反向干扰", "why": "原文明确说记忆并非由基因决定。" },
+              { "opt": "D", "trap": "张冠李戴", "why": "immediate feedback 是deliberate practice的特征，而非\"好记忆\"的定义。" }
+            ],
+            "gene": "细节定位·概念层级混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 24,
+            "type": "推理题",
+            "answer": "D",
+            "locate": { "para": 4, "sent": 6 },
+            "quote": "Their work makes a rather startling assertion: the trait we commonly call talent is highly overrated. Or, put another way, expert performers — whether in memory or surgery, ballet or computer programming — are nearly always made, not born.",
+            "path": "定位第五段末句；原文说天赋被严重高估，杰出表现者几乎都是后天培养的。正确项把are nearly always made概括为owe their success mostly to deliberate practice。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说天赋被高估，选项说天赋是主导因素，与原文相反。" },
+              { "opt": "B", "trap": "偷换概念", "why": "biographical data 是收集的数据类型，而非结论。" },
+              { "opt": "C", "trap": "反向干扰", "why": "原文说天赋被高估（overrated），选项说被忽视（overlooked），方向相反。" }
+            ],
+            "gene": "推理判断·正反方向混淆",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 25,
+            "type": "主旨题",
+            "answer": "C",
+            "locate": { "para": 3, "sent": 4 },
+            "quote": "And the best way to learn how to encode information meaningfully, Ericsson determined, was a process known as deliberate practice.",
+            "path": "主旨题需综合全文：Para.3记忆实验证明训练有效；Para.4详述刻意练习三要素；Para.5结论\"made, not born\"。Practice makes perfect 精准概括全文主旨。",
+            "distractors": [
+              { "opt": "A", "trap": "无关干扰", "why": "\"信仰能移山\"强调信念的力量，与刻意练习无关。" },
+              { "opt": "B", "trap": "偷换概念", "why": "\"种瓜得瓜\"强调因果报应，与后天训练不是同一概念。" },
+              { "opt": "D", "trap": "反向干扰", "why": "\"有其父必有其子\"强调遗传决定论，恰与全文核心论点相反。" }
+            ],
+            "gene": "主旨归纳·谚语对应失误",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "If you were to examine the birth certificates of every soccer player in 2006's World Cup tournament, you would most likely find a noteworthy quirk: elite soccer players are more likely to have been born in the earlier months of the year than in the later months.",
+            "cn": "如果你去检查2006年世界杯锦标赛每一名足球运动员的出生证明，你很可能会发现一个值得注意的巧合（怪事）：优秀足球运动员更可能出生在某年的前几个月，而非后几个月。",
+            "vocab": [
+              {"w": "examine", "ipa": "/ɪɡˈzæmɪn/", "pos": "v.", "cn": "检查；审查", "gk": true},
+              {"w": "birth certificate", "ipa": "", "pos": "n.", "cn": "出生证明", "gk": false},
+              {"w": "tournament", "ipa": "/ˈtʊrnəmənt/", "pos": "n.", "cn": "锦标赛", "gk": true},
+              {"w": "noteworthy", "ipa": "/ˈnoʊtwɜːrði/", "pos": "adj.", "cn": "值得注意的", "gk": true},
+              {"w": "quirk", "ipa": "/kwɜːrk/", "pos": "n.", "cn": "怪事；巧合", "gk": false},
+              {"w": "elite", "ipa": "/eɪˈliːt/", "pos": "adj.", "cn": "精英的；优秀的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If you were to examine...</strong> 是 if 引导的虚拟条件句，were to 表示与将来事实相反的假设。",
+              "主句：<strong>you would most likely find a noteworthy quirk</strong>。",
+              "冒号后 <strong>elite soccer players are more likely to have been born in the earlier months of the year than in the later months</strong> 是同位语从句，解释 quirk 的具体内容，其中含 more likely...than... 比较结构。"
+            ]
+          },
+          {
+            "en": "If you then examined the European national youth teams that feed the World Cup and professional ranks, you would find this strange phenomenon to be even more pronounced.",
+            "cn": "如果你再检查一下为世界杯和职业联赛输送人才的欧洲国家青年队，你会发现这种奇怪的现象更加明显。",
+            "vocab": [
+              {"w": "national youth team", "ipa": "", "pos": "n.", "cn": "国家青年队", "gk": false},
+              {"w": "feed", "ipa": "/fiːd/", "pos": "v.", "cn": "输送；喂养", "gk": true},
+              {"w": "professional", "ipa": "/prəˈfeʃənl/", "pos": "adj.", "cn": "职业的", "gk": true},
+              {"w": "rank", "ipa": "/ræŋk/", "pos": "n.", "cn": "等级；行列", "gk": true},
+              {"w": "phenomenon", "ipa": "/fəˈnɑːmɪnən/", "pos": "n.", "cn": "现象", "gk": true},
+              {"w": "pronounced", "ipa": "/prəˈnaʊnst/", "pos": "adj.", "cn": "显著的；明显的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If you then examined the European national youth teams</strong> 是 if 引导的条件状语从句。",
+              "<strong>that feed the World Cup and professional ranks</strong> 是 that 引导的定语从句，修饰 teams。",
+              "主句：<strong>you would find this strange phenomenon to be even more pronounced</strong>，find A to be B 结构，pronounced 是形容词作宾语补足语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "What might account for this strange phenomenon?",
+            "cn": "什么可能解释这一奇怪的现象呢？",
+            "vocab": [
+              {"w": "account for", "ipa": "", "pos": "phr.", "cn": "解释；说明", "gk": true}
+            ],
+            "syntax": [
+              "<strong>What might account for this strange phenomenon?</strong> 是特殊疑问句，What 作主语。"
+            ]
+          },
+          {
+            "en": "Here are a few guesses: a) certain astrological signs confer superior soccer skills; b) winter-born babies tend to have higher oxygen capacity, which increases soccer stamina; c) soccer-mad parents are more likely to conceive children in springtime, at the annual peak of soccer mania; d) none of the above.",
+            "cn": "以下是几种猜测：a) 某些星座赋予了更优越的足球技能；b) 冬天出生的婴儿往往具有更高的氧气容量，这增强了足球耐力；c) 痴迷足球的父母更可能在春季怀孕，此时正值每年足球狂热的高峰期；d) 以上皆非。",
+            "vocab": [
+              {"w": "guess", "ipa": "/ɡes/", "pos": "n.", "cn": "猜测", "gk": true},
+              {"w": "astrological", "ipa": "/ˌæstrəˈlɑːdʒɪkl/", "pos": "adj.", "cn": "占星的；星座的", "gk": false},
+              {"w": "confer", "ipa": "/kənˈfɜːr/", "pos": "v.", "cn": "赋予；授予", "gk": true},
+              {"w": "superior", "ipa": "/suːˈpɪriər/", "pos": "adj.", "cn": "更优越的", "gk": true},
+              {"w": "oxygen capacity", "ipa": "", "pos": "n.", "cn": "氧气容量", "gk": false},
+              {"w": "stamina", "ipa": "/ˈstæmɪnə/", "pos": "n.", "cn": "耐力；持久力", "gk": false},
+              {"w": "soccer-mad", "ipa": "", "pos": "adj.", "cn": "痴迷足球的", "gk": false},
+              {"w": "conceive", "ipa": "/kənˈsiːv/", "pos": "v.", "cn": "怀孕；构想", "gk": true},
+              {"w": "mania", "ipa": "/ˈmeɪniə/", "pos": "n.", "cn": "狂热；热潮", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Here are a few guesses</strong> 是倒装句。",
+              "冒号后列举四种猜测，其中 b) 含 <strong>which increases soccer stamina</strong> 的 which 引导非限制性定语从句，修饰 higher oxygen capacity。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Anders Ericsson, a 58-year-old psychology professor at Florida State University, says he believes strongly in \"none of the above.\"",
+            "cn": "安德斯·埃里克松，佛罗里达州立大学一位58岁的心理学教授，说他坚信“以上皆非”。",
+            "vocab": [
+              {"w": "psychology", "ipa": "/saɪˈkɑːlədʒi/", "pos": "n.", "cn": "心理学", "gk": true},
+              {"w": "professor", "ipa": "/prəˈfesər/", "pos": "n.", "cn": "教授", "gk": true},
+              {"w": "strongly", "ipa": "/ˈstrɔːŋli/", "pos": "adv.", "cn": "坚定地；强烈地", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Anders Ericsson says...</strong>。",
+              "<strong>a 58-year-old psychology professor at Florida State University</strong> 是 Anders Ericsson 的同位语，补充说明其身份。",
+              "<strong>he believes strongly in \"none of the above\"</strong> 是省略 that 的宾语从句。"
+            ]
+          },
+          {
+            "en": "Ericsson grew up in Sweden, and studied nuclear engineering until he realized he would have more opportunity to conduct his own research if he switched to psychology.",
+            "cn": "埃里克松在瑞典长大，他曾学习核工程，直到他意识到如果转攻心理学，他将有更多机会进行自己的研究。",
+            "vocab": [
+              {"w": "grow up", "ipa": "", "pos": "phr.", "cn": "成长；长大", "gk": true},
+              {"w": "nuclear engineering", "ipa": "", "pos": "n.", "cn": "核工程", "gk": false},
+              {"w": "opportunity", "ipa": "/ˌɑːpərˈtuːnəti/", "pos": "n.", "cn": "机会", "gk": true},
+              {"w": "conduct", "ipa": "/kənˈdʌkt/", "pos": "v.", "cn": "进行；实施", "gk": true},
+              {"w": "switch", "ipa": "/swɪtʃ/", "pos": "v.", "cn": "转换；转向", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列谓语：<strong>grew up in Sweden</strong> 和 <strong>studied nuclear engineering</strong>。",
+              "<strong>until he realized...</strong> 是 until 引导的时间状语从句。",
+              "<strong>he would have more opportunity...if he switched to psychology</strong> 是省略 that 的宾语从句，内含 if 引导的条件状语从句。"
+            ]
+          },
+          {
+            "en": "His first experiment, nearly 30 years ago, involved memory: training a person to hear and then repeat a random series of numbers.",
+            "cn": "他的第一个实验是在大约30年前进行的，涉及记忆：训练一个人听并复述一串随机数字。",
+            "vocab": [
+              {"w": "experiment", "ipa": "/ɪkˈsperɪmənt/", "pos": "n.", "cn": "实验", "gk": true},
+              {"w": "involve", "ipa": "/ɪnˈvɑːlv/", "pos": "v.", "cn": "涉及；包含", "gk": true},
+              {"w": "random", "ipa": "/ˈrændəm/", "pos": "adj.", "cn": "随机的", "gk": true},
+              {"w": "series", "ipa": "/ˈsɪriːz/", "pos": "n.", "cn": "一系列", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>His first experiment involved memory</strong>。",
+              "<strong>nearly 30 years ago</strong> 是插入语，作时间状语。",
+              "冒号后 <strong>training a person to hear and then repeat a random series of numbers</strong> 是动名词短语，解释 memory 实验的具体内容。"
+            ]
+          },
+          {
+            "en": "\"With the first subject, after about 20 hours of training, his digit span had risen from 7 to 20,\" Ericsson recalls.",
+            "cn": "埃里克松回忆道：“就第一个被试者而言，经过约20小时的训练后，他的数字记忆跨度从7个上升到了20个。”",
+            "vocab": [
+              {"w": "subject", "ipa": "/ˈsʌbdʒɪkt/", "pos": "n.", "cn": "被试者；实验对象", "gk": true},
+              {"w": "digit span", "ipa": "", "pos": "n.", "cn": "数字记忆跨度", "gk": false},
+              {"w": "recall", "ipa": "/rɪˈkɔːl/", "pos": "v.", "cn": "回忆；回想", "gk": true}
+            ],
+            "syntax": [
+              "直接引语置于句首，<strong>Ericsson recalls</strong> 是主句。",
+              "引语内部：<strong>With the first subject, after about 20 hours of training</strong> 是两个状语，<strong>his digit span had risen from 7 to 20</strong> 是主干，用过去完成时表示在训练完成时已经发生的变化。"
+            ]
+          },
+          {
+            "en": "\"He kept improving, and after about 200 hours of training he had risen to over 80 numbers.\"",
+            "cn": "“他不断进步，经过约200小时的训练后，他已经能记住80多个数字了。”",
+            "vocab": [
+              {"w": "keep doing sth", "ipa": "", "pos": "phr.", "cn": "持续做某事", "gk": true},
+              {"w": "improve", "ipa": "/ɪmˈpruːv/", "pos": "v.", "cn": "改善；进步", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句：① <strong>He kept improving</strong>；② <strong>after about 200 hours of training he had risen to over 80 numbers</strong>。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "This success, coupled with later research showing that memory itself is not genetically determined, led Ericsson to conclude that the act of memorizing is more of a cognitive exercise than an intuitive one.",
+            "cn": "这一成功，以及后来表明记忆本身并非由基因决定的研究，使埃里克松得出结论：记忆行为更多是一种认知练习，而非直觉行为。",
+            "vocab": [
+              {"w": "coupled with", "ipa": "", "pos": "phr.", "cn": "加上；连同", "gk": true},
+              {"w": "genetically", "ipa": "/dʒəˈnetɪkli/", "pos": "adv.", "cn": "基因上；遗传上", "gk": true},
+              {"w": "determine", "ipa": "/dɪˈtɜːrmɪn/", "pos": "v.", "cn": "决定；确定", "gk": true},
+              {"w": "conclude", "ipa": "/kənˈkluːd/", "pos": "v.", "cn": "得出结论", "gk": true},
+              {"w": "cognitive", "ipa": "/ˈkɑːɡnətɪv/", "pos": "adj.", "cn": "认知的", "gk": true},
+              {"w": "intuitive", "ipa": "/ɪnˈtuːɪtɪv/", "pos": "adj.", "cn": "直觉的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>This success led Ericsson to conclude that...</strong>，lead sb to do sth 结构。",
+              "<strong>coupled with later research showing that memory itself is not genetically determined</strong> 是过去分词短语作后置定语，修饰 This success；showing that... 是现在分词短语作后置定语，修饰 research。",
+              "<strong>that the act of memorizing is more of a cognitive exercise than an intuitive one</strong> 是 that 引导的宾语从句，含 more...than... 比较结构。"
+            ]
+          },
+          {
+            "en": "In other words, whatever inborn differences two people may exhibit in their abilities to memorize, those differences are swamped by how well each person \"encodes\" the information.",
+            "cn": "换句话说，无论两个人在记忆能力上可能表现出多大的先天差异，这些差异都会被每个人对信息“编码”的好坏程度所淹没。",
+            "vocab": [
+              {"w": "in other words", "ipa": "", "pos": "phr.", "cn": "换句话说", "gk": true},
+              {"w": "inborn", "ipa": "/ˌɪnˈbɔːrn/", "pos": "adj.", "cn": "天生的；先天的", "gk": false},
+              {"w": "exhibit", "ipa": "/ɪɡˈzɪbɪt/", "pos": "v.", "cn": "表现出；展示", "gk": true},
+              {"w": "swamp", "ipa": "/swɑːmp/", "pos": "v.", "cn": "淹没；压倒", "gk": false},
+              {"w": "encode", "ipa": "/ɪnˈkoʊd/", "pos": "v.", "cn": "编码", "gk": false}
+            ],
+            "syntax": [
+              "<strong>whatever inborn differences two people may exhibit in their abilities to memorize</strong> 是 whatever 引导的让步状语从句，differences 后省略了关系代词 that。",
+              "主句：<strong>those differences are swamped by how well each person \"encodes\" the information</strong>，被动语态，by 后是 how 引导的宾语从句作介词宾语。"
+            ]
+          },
+          {
+            "en": "And the best way to learn how to encode information meaningfully, Ericsson determined, was a process known as deliberate practice.",
+            "cn": "而埃里克松认定，学习如何有意义地编码信息的最佳途径，就是一个被称为“刻意练习”的过程。",
+            "vocab": [
+              {"w": "meaningfully", "ipa": "/ˈmiːnɪŋfəli/", "pos": "adv.", "cn": "有意义地", "gk": true},
+              {"w": "deliberate", "ipa": "/dɪˈlɪbərət/", "pos": "adj.", "cn": "刻意的；故意的", "gk": true},
+              {"w": "deliberate practice", "ipa": "", "pos": "n.", "cn": "刻意练习", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>the best way to learn how to encode information meaningfully was a process known as deliberate practice</strong>。",
+              "<strong>Ericsson determined</strong> 是插入语，表示信息来源。",
+              "<strong>known as deliberate practice</strong> 是过去分词短语作后置定语，修饰 a process。"
+            ]
+          },
+          {
+            "en": "Deliberate practice entails more than simply repeating a task.",
+            "cn": "刻意练习不仅仅是简单地重复一项任务。",
+            "vocab": [
+              {"w": "entail", "ipa": "/ɪnˈteɪl/", "pos": "v.", "cn": "需要；包含", "gk": true},
+              {"w": "repeat", "ipa": "/rɪˈpiːt/", "pos": "v.", "cn": "重复", "gk": true}
+            ],
+            "syntax": [
+              "<strong>more than simply repeating a task</strong> 是 more than 结构，意为“不仅仅是”。"
+            ]
+          },
+          {
+            "en": "Rather, it involves setting specific goals, obtaining immediate feedback and concentrating as much on technique as on outcome.",
+            "cn": "相反，它涉及设定具体目标、获取即时反馈，以及在关注结果的同时同样关注技巧。",
+            "vocab": [
+              {"w": "rather", "ipa": "/ˈræðər/", "pos": "adv.", "cn": "相反；而是", "gk": true},
+              {"w": "specific", "ipa": "/spəˈsɪfɪk/", "pos": "adj.", "cn": "具体的；特定的", "gk": true},
+              {"w": "obtain", "ipa": "/əbˈteɪn/", "pos": "v.", "cn": "获得；获取", "gk": true},
+              {"w": "immediate", "ipa": "/ɪˈmiːdiət/", "pos": "adj.", "cn": "即时的；立即的", "gk": true},
+              {"w": "feedback", "ipa": "/ˈfiːdbæk/", "pos": "n.", "cn": "反馈", "gk": true},
+              {"w": "technique", "ipa": "/tekˈniːk/", "pos": "n.", "cn": "技巧；技术", "gk": true},
+              {"w": "outcome", "ipa": "/ˈaʊtkʌm/", "pos": "n.", "cn": "结果", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>it involves setting specific goals, obtaining immediate feedback and concentrating as much on technique as on outcome</strong>。",
+              "三个动名词短语并列作 involves 的宾语。",
+              "<strong>as much...as...</strong> 是同级比较结构，意为“与……一样多/同等程度”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Ericsson and his colleagues have thus taken to studying expert performers in a wide range of pursuits, including soccer.",
+            "cn": "埃里克松和他的同事由此开始研究众多领域（包括足球）中的杰出表现者。",
+            "vocab": [
+              {"w": "colleague", "ipa": "/ˈkɑːliːɡ/", "pos": "n.", "cn": "同事", "gk": true},
+              {"w": "thus", "ipa": "/ðʌs/", "pos": "adv.", "cn": "因此；由此", "gk": true},
+              {"w": "take to doing sth", "ipa": "", "pos": "phr.", "cn": "开始做某事；养成……的习惯", "gk": false},
+              {"w": "expert performer", "ipa": "", "pos": "n.", "cn": "杰出表现者", "gk": false},
+              {"w": "range", "ipa": "/reɪndʒ/", "pos": "n.", "cn": "范围；领域", "gk": true},
+              {"w": "pursuit", "ipa": "/pərˈsuːt/", "pos": "n.", "cn": "追求；事业", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Ericsson and his colleagues have thus taken to studying expert performers</strong>。",
+              "<strong>in a wide range of pursuits, including soccer</strong> 是介词短语作后置定语，修饰 expert performers。"
+            ]
+          },
+          {
+            "en": "They gather all the data they can, not just performance statistics and biographical details but also the results of their own laboratory experiments with high achievers.",
+            "cn": "他们竭尽所能收集所有数据，不仅包括表现统计数据和传记细节，还包括他们自己对高成就者进行的实验室实验结果。",
+            "vocab": [
+              {"w": "gather", "ipa": "/ˈɡæðər/", "pos": "v.", "cn": "收集；聚集", "gk": true},
+              {"w": "performance", "ipa": "/pərˈfɔːrməns/", "pos": "n.", "cn": "表现；表演", "gk": true},
+              {"w": "statistics", "ipa": "/stəˈtɪstɪks/", "pos": "n.", "cn": "统计数据", "gk": true},
+              {"w": "biographical", "ipa": "/ˌbaɪəˈɡræfɪkl/", "pos": "adj.", "cn": "传记的", "gk": true},
+              {"w": "laboratory", "ipa": "/ˈlæbrətɔːri/", "pos": "n.", "cn": "实验室", "gk": true},
+              {"w": "high achiever", "ipa": "", "pos": "n.", "cn": "高成就者", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>They gather all the data they can</strong>，they can 是省略关系代词的定语从句，修饰 data。",
+              "<strong>not just...but also...</strong> 是“不仅……而且……”的并列结构，作 data 的同位语补充说明。"
+            ]
+          },
+          {
+            "en": "Their work makes a rather startling assertion: the trait we commonly call talent is highly overrated.",
+            "cn": "他们的研究提出了一个相当令人吃惊的论断：我们通常称之为天赋的这种特质被严重高估了。",
+            "vocab": [
+              {"w": "startling", "ipa": "/ˈstɑːrtlɪŋ/", "pos": "adj.", "cn": "令人吃惊的", "gk": true},
+              {"w": "assertion", "ipa": "/əˈsɜːrʃn/", "pos": "n.", "cn": "论断；断言", "gk": true},
+              {"w": "trait", "ipa": "/treɪt/", "pos": "n.", "cn": "特质；特征", "gk": true},
+              {"w": "overrate", "ipa": "/ˌoʊvərˈreɪt/", "pos": "v.", "cn": "高估", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Their work makes a rather startling assertion</strong>。",
+              "冒号后 <strong>the trait we commonly call talent is highly overrated</strong> 是同位语从句，解释 assertion 的内容；<strong>we commonly call talent</strong> 是省略关系代词的定语从句，修饰 the trait。"
+            ]
+          },
+          {
+            "en": "Or, put another way, expert performers — whether in memory or surgery, ballet or computer programming — are nearly always made, not born.",
+            "cn": "或者换句话说，杰出表现者——无论是在记忆还是外科手术领域，在芭蕾还是计算机编程领域——几乎总是后天造就的，而非天生如此。",
+            "vocab": [
+              {"w": "put another way", "ipa": "", "pos": "phr.", "cn": "换句话说", "gk": false},
+              {"w": "surgery", "ipa": "/ˈsɜːrdʒəri/", "pos": "n.", "cn": "外科手术", "gk": true},
+              {"w": "ballet", "ipa": "/bæˈleɪ/", "pos": "n.", "cn": "芭蕾舞", "gk": false},
+              {"w": "computer programming", "ipa": "", "pos": "n.", "cn": "计算机编程", "gk": false}
+            ],
+            "syntax": [
+              "<strong>put another way</strong> 是过去分词短语作插入语，意为“换句话说”。",
+              "主干：<strong>expert performers are nearly always made, not born</strong>。",
+              "双破折号之间 <strong>whether in memory or surgery, ballet or computer programming</strong> 是插入语，补充说明 expert performers 的领域范围。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "account for", "ipa": "", "pos": "phr.", "cn": "解释；说明"},
+        {"w": "assertion", "ipa": "/əˈsɜːrʃn/", "pos": "n.", "cn": "论断；断言"},
+        {"w": "biographical", "ipa": "/ˌbaɪəˈɡræfɪkl/", "pos": "adj.", "cn": "传记的"},
+        {"w": "cognitive", "ipa": "/ˈkɑːɡnətɪv/", "pos": "adj.", "cn": "认知的"},
+        {"w": "colleague", "ipa": "/ˈkɑːliːɡ/", "pos": "n.", "cn": "同事"},
+        {"w": "conceive", "ipa": "/kənˈsiːv/", "pos": "v.", "cn": "怀孕；构想"},
+        {"w": "conclude", "ipa": "/kənˈkluːd/", "pos": "v.", "cn": "得出结论"},
+        {"w": "conduct", "ipa": "/kənˈdʌkt/", "pos": "v.", "cn": "进行；实施"},
+        {"w": "confer", "ipa": "/kənˈfɜːr/", "pos": "v.", "cn": "赋予；授予"},
+        {"w": "coupled with", "ipa": "", "pos": "phr.", "cn": "加上；连同"},
+        {"w": "deliberate", "ipa": "/dɪˈlɪbərət/", "pos": "adj.", "cn": "刻意的；故意的"},
+        {"w": "determine", "ipa": "/dɪˈtɜːrmɪn/", "pos": "v.", "cn": "决定；确定"},
+        {"w": "elite", "ipa": "/eɪˈliːt/", "pos": "adj.", "cn": "精英的；优秀的"},
+        {"w": "entail", "ipa": "/ɪnˈteɪl/", "pos": "v.", "cn": "需要；包含"},
+        {"w": "examine", "ipa": "/ɪɡˈzæmɪn/", "pos": "v.", "cn": "检查；审查"},
+        {"w": "exhibit", "ipa": "/ɪɡˈzɪbɪt/", "pos": "v.", "cn": "表现出；展示"},
+        {"w": "experiment", "ipa": "/ɪkˈsperɪmənt/", "pos": "n.", "cn": "实验"},
+        {"w": "feedback", "ipa": "/ˈfiːdbæk/", "pos": "n.", "cn": "反馈"},
+        {"w": "feed", "ipa": "/fiːd/", "pos": "v.", "cn": "输送；喂养"},
+        {"w": "gather", "ipa": "/ˈɡæðər/", "pos": "v.", "cn": "收集；聚集"},
+        {"w": "genetically", "ipa": "/dʒəˈnetɪkli/", "pos": "adv.", "cn": "基因上；遗传上"},
+        {"w": "grow up", "ipa": "", "pos": "phr.", "cn": "成长；长大"},
+        {"w": "immediate", "ipa": "/ɪˈmiːdiət/", "pos": "adj.", "cn": "即时的；立即的"},
+        {"w": "improve", "ipa": "/ɪmˈpruːv/", "pos": "v.", "cn": "改善；进步"},
+        {"w": "in other words", "ipa": "", "pos": "phr.", "cn": "换句话说"},
+        {"w": "involve", "ipa": "/ɪnˈvɑːlv/", "pos": "v.", "cn": "涉及；包含"},
+        {"w": "intuitive", "ipa": "/ɪnˈtuːɪtɪv/", "pos": "adj.", "cn": "直觉的"},
+        {"w": "laboratory", "ipa": "/ˈlæbrətɔːri/", "pos": "n.", "cn": "实验室"},
+        {"w": "meaningfully", "ipa": "/ˈmiːnɪŋfəli/", "pos": "adv.", "cn": "有意义地"},
+        {"w": "noteworthy", "ipa": "/ˈnoʊtwɜːrði/", "pos": "adj.", "cn": "值得注意的"},
+        {"w": "obtain", "ipa": "/əbˈteɪn/", "pos": "v.", "cn": "获得；获取"},
+        {"w": "opportunity", "ipa": "/ˌɑːpərˈtuːnəti/", "pos": "n.", "cn": "机会"},
+        {"w": "outcome", "ipa": "/ˈaʊtkʌm/", "pos": "n.", "cn": "结果"},
+        {"w": "performance", "ipa": "/pərˈfɔːrməns/", "pos": "n.", "cn": "表现；表演"},
+        {"w": "phenomenon", "ipa": "/fəˈnɑːmɪnən/", "pos": "n.", "cn": "现象"},
+        {"w": "professor", "ipa": "/prəˈfesər/", "pos": "n.", "cn": "教授"},
+        {"w": "professional", "ipa": "/prəˈfeʃənl/", "pos": "adj.", "cn": "职业的"},
+        {"w": "pronounced", "ipa": "/prəˈnaʊnst/", "pos": "adj.", "cn": "显著的；明显的"},
+        {"w": "psychology", "ipa": "/saɪˈkɑːlədʒi/", "pos": "n.", "cn": "心理学"},
+        {"w": "pursuit", "ipa": "/pərˈsuːt/", "pos": "n.", "cn": "追求；事业"},
+        {"w": "quirk", "ipa": "/kwɜːrk/", "pos": "n.", "cn": "怪事；巧合"},
+        {"w": "random", "ipa": "/ˈrændəm/", "pos": "adj.", "cn": "随机的"},
+        {"w": "range", "ipa": "/reɪndʒ/", "pos": "n.", "cn": "范围；领域"},
+        {"w": "rank", "ipa": "/ræŋk/", "pos": "n.", "cn": "等级；行列"},
+        {"w": "rather", "ipa": "/ˈræðər/", "pos": "adv.", "cn": "相反；而是"},
+        {"w": "recall", "ipa": "/rɪˈkɔːl/", "pos": "v.", "cn": "回忆；回想"},
+        {"w": "repeat", "ipa": "/rɪˈpiːt/", "pos": "v.", "cn": "重复"},
+        {"w": "series", "ipa": "/ˈsɪriːz/", "pos": "n.", "cn": "一系列"},
+        {"w": "specific", "ipa": "/spəˈsɪfɪk/", "pos": "adj.", "cn": "具体的；特定的"},
+        {"w": "stamina", "ipa": "/ˈstæmɪnə/", "pos": "n.", "cn": "耐力；持久力"},
+        {"w": "startling", "ipa": "/ˈstɑːrtlɪŋ/", "pos": "adj.", "cn": "令人吃惊的"},
+        {"w": "statistics", "ipa": "/stəˈtɪstɪks/", "pos": "n.", "cn": "统计数据"},
+        {"w": "strongly", "ipa": "/ˈstrɔːŋli/", "pos": "adv.", "cn": "坚定地；强烈地"},
+        {"w": "subject", "ipa": "/ˈsʌbdʒɪkt/", "pos": "n.", "cn": "被试者；实验对象"},
+        {"w": "superior", "ipa": "/suːˈpɪriər/", "pos": "adj.", "cn": "更优越的"},
+        {"w": "switch", "ipa": "/swɪtʃ/", "pos": "v.", "cn": "转换；转向"},
+        {"w": "technique", "ipa": "/tekˈniːk/", "pos": "n.", "cn": "技巧；技术"},
+        {"w": "thus", "ipa": "/ðʌs/", "pos": "adv.", "cn": "因此；由此"},
+        {"w": "tournament", "ipa": "/ˈtʊrnəmənt/", "pos": "n.", "cn": "锦标赛"},
+        {"w": "trait", "ipa": "/treɪt/", "pos": "n.", "cn": "特质；特征"}
+      ]
+    }
+  ]
+}

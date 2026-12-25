@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>概率论 · 知识点总表 · 数学框架</title>
+<script>
+window.MathJax = {
+  startup: { typeset: false },
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="../vendor/mathjax/tex-svg.js"></script>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --card:#fffdf8; --accent:#b45f06; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 22px 16px 90px; }
+  .bar { position: sticky; top:0; z-index:5; display:flex; align-items:center; gap:10px;
+    padding:10px 4px; margin:-22px -16px 14px; background:rgba(250,247,240,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar a { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:.2em 0 .6em; }
+  h2 { font-size:1.22rem; margin:1.6em 0 .5em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.06rem; margin:1.3em 0 .4em; }
+  h4 { font-size:1rem; margin:1.1em 0 .35em; color:var(--soft); }
+  p, li { color:var(--ink); }
+  a { color:var(--accent); }
+  code { background:rgba(180,95,6,.09); padding:.1em .35em; border-radius:4px; font-size:.92em; }
+  pre { background:#2b2419; color:#f4ecd8; padding:12px 14px; border-radius:10px; overflow:auto; }
+  pre code { background:none; color:inherit; padding:0; }
+  blockquote { margin:1em 0; padding:.4em 1em; border-left:3px solid var(--accent);
+    background:rgba(180,95,6,.05); color:var(--soft); }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { background:rgba(180,95,6,.08); }
+  hr { border:0; border-top:1px solid var(--line); margin:1.6em 0; }
+  mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; }
+</style>
+</head>
+<body data-ky-doc="doc-09">
+<div class="wrap">
+  <div class="bar"><a href="./index.html">← 框架·速记目录</a> <span style="color:var(--soft);font-size:13px">概率论 · 知识点总表</span></div>
+<h1 id="_1">概率论与数理统计知识点总表</h1>
+<blockquote>
+<p>目标：把“事件—随机变量—分布—期望方差—统计推断”串起来。</p>
+</blockquote>
+<h2 id="1">第1章 随机事件与概率</h2>
+<ul>
+<li>前置知识：集合运算、排列组合、事件关系、条件关系</li>
+<li>核心知识点：样本空间、随机事件、事件的运算、概率的定义与性质、条件概率、独立性、全概率公式、贝叶斯公式</li>
+<li>常见题型：古典概率、条件概率、独立性判断、逆向概率</li>
+<li>易错点：把互斥和独立混淆、条件事件没写对、公式代入方向反了</li>
+</ul>
+<h2 id="2">第2章 随机变量及其分布</h2>
+<ul>
+<li>前置知识：函数思想、图像、概率表、集合与区间</li>
+<li>核心知识点：随机变量、分布函数、离散型与连续型随机变量、概率质量函数与密度函数、常见分布：0-1、二项、泊松、几何、均匀、指数、正态、随机变量函数的分布</li>
+<li>常见题型：求分布律/密度、分布函数分段、常见分布识别、函数分布</li>
+<li>易错点：分布函数分段写错、密度函数积分为1没检验、离散连续判断混乱</li>
+</ul>
+<h2 id="3">第3章 多维随机变量</h2>
+<ul>
+<li>前置知识：二维平面区域、条件概率、函数变换、积分基础</li>
+<li>核心知识点：联合分布、边缘分布、条件分布、独立性、二维随机变量函数的分布、卷积</li>
+<li>常见题型：求联合/边缘分布、判断独立、求和差分布、二维积分求概率</li>
+<li>易错点：边缘化积分上下限错、独立性判断只看形式不看实质</li>
+</ul>
+<h2 id="4">第4章 随机变量的数字特征</h2>
+<ul>
+<li>前置知识：积分求期望、分布函数、加法运算、平方展开</li>
+<li>核心知识点：数学期望、方差、标准差、协方差、相关系数、矩、协方差矩阵、期望的线性性</li>
+<li>常见题型：求期望方差、求协方差与相关系数、由分布推数字特征</li>
+<li>易错点：方差公式算错、独立与不相关混淆、协方差线性性漏用</li>
+</ul>
+<h2 id="5">第5章 大数定律与中心极限定理</h2>
+<ul>
+<li>前置知识：标准化、正态分布、期望与方差、概率近似</li>
+<li>核心知识点：切比雪夫不等式、大数定律、中心极限定理、二项分布的正态近似</li>
+<li>常见题型：概率估计、样本均值近似、二项分布正态化</li>
+<li>易错点：标准化公式写错、连续性修正漏掉、适用条件没检查</li>
+</ul>
+<h2 id="6">第6章 数理统计的基本概念</h2>
+<ul>
+<li>前置知识：样本、随机变量、分布、独立同分布</li>
+<li>核心知识点：总体与样本、统计量、样本均值、样本方差、次序统计量、χ²分布、t分布、F分布</li>
+<li>常见题型：求统计量、识别抽样分布、写出自由度</li>
+<li>易错点：样本方差分母混淆、自由度看错、统计量不是随机变量这类表述错误</li>
+</ul>
+<h2 id="7">第7章 参数估计</h2>
+<ul>
+<li>前置知识：期望方差、统计量、样本分布、极大值思想</li>
+<li>核心知识点：点估计、矩估计、极大似然估计、无偏性、有效性、置信区间</li>
+<li>常见题型：构造估计量、求似然函数、求置信区间</li>
+<li>易错点：把估计量和估计值混淆、似然函数与概率函数混淆</li>
+</ul>
+<h2 id="8">第8章 假设检验</h2>
+<ul>
+<li>前置知识：抽样分布、统计量、显著性水平、双侧与单侧思想</li>
+<li>核心知识点：原假设与备择假设、检验统计量、拒绝域、p值、单参数检验、双参数检验、拟合优度检验</li>
+<li>常见题型：均值检验、方差检验、比例检验、检验结论表述</li>
+<li>易错点：双侧单侧搞反、拒绝域写错、结论表述不规范</li>
+</ul>
+</div>
+<script>
+/* 分块渐进排版（KY-Toolkit）*/
+(function(){
+  var CHUNK = 30;
+  function groups(){
+    var root=document.querySelector(".wrap")||document.body;
+    var kids=[],all=root.children,i,t;
+    for(i=0;i<all.length;i++){var tg=all[i].tagName;if(tg!=="SCRIPT"&&tg!=="STYLE")kids.push(all[i]);}
+    var out=[],cur=[],cnt=0,d2=0,br=0;
+    function flush(){if(cur.length){out.push(cur);cur=[];cnt=0;d2=0;br=0;}}
+    for(i=0;i<kids.length;i++){
+      t=kids[i].textContent||"";
+      cur.push(kids[i]);
+      cnt+=t.split("$").length-1;
+      d2+=(t.split("$$").length-1)%2;
+      br+=(t.split("\\[").length-1)-(t.split("\\]").length-1);
+      if(cnt>=CHUNK&&d2%2===0&&br===0)flush();
+    }
+    flush();return out;
+  }
+  function run(){
+    var gs=groups(),i=0;
+    function step(){
+      if(i>=gs.length)return;
+      var batch=gs[i++],p=null;
+      try{p=MathJax.typesetPromise(batch);}catch(e){p=null;}
+      if(p&&p.then)p.then(function(){setTimeout(step,0);},function(){setTimeout(step,30);});
+      else setTimeout(step,30);
+    }
+    step();
+  }
+  function boot(){
+    try{
+      if(window.MathJax&&window.MathJax.startup&&window.MathJax.startup.promise){window.MathJax.startup.promise.then(run,run);return;}
+    }catch(e){}
+    setTimeout(boot,150);
+  }
+  boot();
+})();
+</script>
+
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+<script src="ky-fbridge.js"></script>
+</body>
+</html>

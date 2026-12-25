@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>线性代数 · 章节考点速记 · 数学框架</title>
+<script>
+window.MathJax = {
+  startup: { typeset: false },
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="../vendor/mathjax/tex-svg.js"></script>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --card:#fffdf8; --accent:#b45f06; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 22px 16px 90px; }
+  .bar { position: sticky; top:0; z-index:5; display:flex; align-items:center; gap:10px;
+    padding:10px 4px; margin:-22px -16px 14px; background:rgba(250,247,240,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar a { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:.2em 0 .6em; }
+  h2 { font-size:1.22rem; margin:1.6em 0 .5em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.06rem; margin:1.3em 0 .4em; }
+  h4 { font-size:1rem; margin:1.1em 0 .35em; color:var(--soft); }
+  p, li { color:var(--ink); }
+  a { color:var(--accent); }
+  code { background:rgba(180,95,6,.09); padding:.1em .35em; border-radius:4px; font-size:.92em; }
+  pre { background:#2b2419; color:#f4ecd8; padding:12px 14px; border-radius:10px; overflow:auto; }
+  pre code { background:none; color:inherit; padding:0; }
+  blockquote { margin:1em 0; padding:.4em 1em; border-left:3px solid var(--accent);
+    background:rgba(180,95,6,.05); color:var(--soft); }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { background:rgba(180,95,6,.08); }
+  hr { border:0; border-top:1px solid var(--line); margin:1.6em 0; }
+  mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; }
+</style>
+</head>
+<body data-ky-doc="doc-08">
+<div class="wrap">
+  <div class="bar"><a href="./index.html">← 框架·速记目录</a> <span style="color:var(--soft);font-size:13px">线性代数 · 章节考点速记</span></div>
+<h1 id="_1">线性代数·章节考点速记</h1>
+<h2 id="1">第1章 行列式</h2>
+<ul>
+<li>考点：行列式性质、按行列展开、化三角、参数行列式、克拉默法则</li>
+<li>速记：先看能不能通过性质化零/化三角，展开只在结构明显时用</li>
+<li>练法：把“零行零列、成比例、提公因子、三角化”四招练成条件反射</li>
+</ul>
+<h2 id="2">第2章 矩阵及其运算</h2>
+<ul>
+<li>考点：矩阵乘法、转置、逆矩阵、初等矩阵、分块矩阵</li>
+<li>速记：先看维数，再谈运算；求逆优先想初等变换，不要硬算</li>
+<li>练法：每天练几道矩阵乘法和求逆，重点记住“乘法不交换”</li>
+</ul>
+<h2 id="3">第3章 矩阵的初等变换与线性方程组</h2>
+<ul>
+<li>考点：初等行变换、秩、阶梯形、解的个数、基础解系、通解结构</li>
+<li>速记：增广矩阵一行化简到底；秩一出来，解的情况基本就定了</li>
+<li>练法：把“秩—解结构—通解”连成一条线，做题时先写秩再判断</li>
+</ul>
+<h2 id="4">第4章 向量组的线性相关性</h2>
+<ul>
+<li>考点：线性相关/无关、极大无关组、秩、张成、基与维数</li>
+<li>速记：先化简看主元，主元个数就是秩；能否由别的向量表示是核心判断</li>
+<li>练法：相关性判断、极大无关组、基与维数三类题分开刷</li>
+</ul>
+<h2 id="5">第5章 相似矩阵及二次型</h2>
+<ul>
+<li>考点：特征值特征向量、相似对角化、正交对角化、二次型、正定性</li>
+<li>速记：先求特征值，再找特征向量；对称矩阵优先正交化，二次型优先配方</li>
+<li>练法：特征值题和二次型题分两轮做，最后统一练正定判别</li>
+</ul>
+<h2 id="6">第6章 线性空间与线性变换【拓展】</h2>
+<ul>
+<li>考点：子空间、基与维数、坐标变换、线性变换、核与像、矩阵表示</li>
+<li>速记：先验子空间条件，再谈基和维数；坐标变换最怕方向弄反</li>
+<li>练法：把定义、性质、例题各整理一页，做题时先判断对象属于哪一层</li>
+</ul>
+</div>
+<script>
+/* 分块渐进排版（KY-Toolkit）*/
+(function(){
+  var CHUNK = 30;
+  function groups(){
+    var root=document.querySelector(".wrap")||document.body;
+    var kids=[],all=root.children,i,t;
+    for(i=0;i<all.length;i++){var tg=all[i].tagName;if(tg!=="SCRIPT"&&tg!=="STYLE")kids.push(all[i]);}
+    var out=[],cur=[],cnt=0,d2=0,br=0;
+    function flush(){if(cur.length){out.push(cur);cur=[];cnt=0;d2=0;br=0;}}
+    for(i=0;i<kids.length;i++){
+      t=kids[i].textContent||"";
+      cur.push(kids[i]);
+      cnt+=t.split("$").length-1;
+      d2+=(t.split("$$").length-1)%2;
+      br+=(t.split("\\[").length-1)-(t.split("\\]").length-1);
+      if(cnt>=CHUNK&&d2%2===0&&br===0)flush();
+    }
+    flush();return out;
+  }
+  function run(){
+    var gs=groups(),i=0;
+    function step(){
+      if(i>=gs.length)return;
+      var batch=gs[i++],p=null;
+      try{p=MathJax.typesetPromise(batch);}catch(e){p=null;}
+      if(p&&p.then)p.then(function(){setTimeout(step,0);},function(){setTimeout(step,30);});
+      else setTimeout(step,30);
+    }
+    step();
+  }
+  function boot(){
+    try{
+      if(window.MathJax&&window.MathJax.startup&&window.MathJax.startup.promise){window.MathJax.startup.promise.then(run,run);return;}
+    }catch(e){}
+    setTimeout(boot,150);
+  }
+  boot();
+})();
+</script>
+
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+<script src="ky-fbridge.js"></script>
+</body>
+</html>

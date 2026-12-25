@@ -1,0 +1,561 @@
+{
+  "articles": [
+    {
+      "id": "2013-text3",
+      "category": "exam",
+      "year": "2013",
+      "paper": "英语一 Text 3",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2013年 Text 3",
+      "date": "2013年真题",
+      "readMin": "14",
+      "tagline": "Science · Future · Humanity · 2013",
+      "mastheadSub": ["The Future of Mankind", "人类长期未来：远非你想象的那么悲观"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 3",
+      "headline": "The Future of Mankind:",
+      "headlineEm": "The Case for Long-Term Optimism.",
+      "deck": "Up until a few decades ago, our visions of the future were largely — though by no means uniformly — glowingly positive. Science and technology would cure all the ills of humanity, leading to lives of fulfillment and opportunity for all. Now utopia has grown unfashionable, as we have gained a deeper appreciation of the range of threats facing us, from asteroid strike to epidemic flu and to climate change.",
+      "byline": "2013年全国硕士研究生入学统一考试英语试题 · Text 3",
+      "stamp": "真题精读",
+      "footer": "Science · Future · Humanity · Argumentation",
+      "pageNum": "— Text 3 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "As so often, the past holds the key to the future: we have now identified enough of the long-term patterns shaping the history of the planet, and our species, to make evidence-based forecasts about the situations in which our descendants will find themselves.",
+        "cite": "— On the predictive power of deep history"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 例证 / 段落推断 / 细节 / 主旨",
+        "intro": "2013年英语一 Text 3 原题。本篇难度标注为「易」，但选项干扰设计精巧。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "Our vision of the future used to be inspired by ______.",
+            "options": [
+              "our desire for lives of fulfillment",
+              "our faith in science and technology",
+              "our awareness of potential risks",
+              "our belief in equal opportunity"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 因果定位）：</strong>定位 Para.1 第二句：\"<strong>Science and technology</strong> would cure all the ills of humanity, leading to lives of fulfillment and opportunity for all.\" 题干问的是\"过去是什么激发了我们对未来的憧憬\"，第一句说 visions 是 glowingly positive 的，第二句紧接着解释原因——科学和技术将治愈人类所有疾病。正确项 B 的 <strong>faith in science and technology</strong> 是对这一因果关系的准确概括。<br><br><strong>干扰项 A（偷换概念·强干扰）：</strong>lives of fulfillment 在原文中确实出现了，但它是 <strong>leading to（导致）</strong>的结果，而非 <strong>inspired by（激发）</strong>的原因。命题人利用原词复现制造了强干扰，考生若不区分因果逻辑极易误选。<br><strong>干扰项 C（反向干扰）：</strong>awareness of potential risks 是 Para.1 第三句描述的<strong>现在</strong>的情况（we have gained a deeper appreciation of the range of threats），而非过去的憧憬来源。<br><strong>干扰项 D（偷换概念）：</strong>equal opportunity 在原文中是 opportunity for all，与\"平等机会的信念\"不等同，且它同样是结果而非原因。",
+            "gene": "细节定位·因果逻辑混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "例证题",
+            "stem": "The IUCN's \"Red List\" suggests that human beings are ______.",
+            "options": [
+              "a misplaced race",
+              "a sustained species",
+              "the world's dominant power",
+              "a threat to the environment"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 概括提炼）：</strong>定位 Para.3 末句：IUCN 将人类列为 \"<strong>Least Concern</strong>\"（无危），理由是 \"very widely distributed, adaptable, currently increasing, and there are no major threats resulting in an overall population decline\"。正确项 B 的 <strong>a sustained species</strong>（一个可持续存在的物种）是对 Least Concern 和一系列理由的准确概括——分布广泛、适应性强、数量增长、无重大威胁，这些特征共同指向\"能够持续存在\"。<br><br><strong>干扰项 A（反向干扰·强干扰）：</strong>misplaced 一词在 Para.2 首句 \"such gloominess is <strong>misplaced</strong>\" 中确实出现了，但那是作者对悲观论调的评判，而非 IUCN 对人类的分类。命题人利用同一段落中出现的词汇制造跨句干扰。<br><strong>干扰项 C（无中生有）：</strong>world's dominant power 在原文中未被提及。<br><strong>干扰项 D（反向干扰）：</strong>原文说 human beings 没有 major threats，而非人类本身是环境的威胁。",
+            "gene": "例证题·跨句词汇干扰",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "段落推断题",
+            "stem": "Which of the following is true according to Paragraph 5?",
+            "options": [
+              "Arc helps limit the scope of futurological studies.",
+              "Technology offers solutions to social problems.",
+              "The interest in science fiction is on the rise.",
+              "Our immediate future is hard to conceive."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换）：</strong>定位 Para.5 首句：\"Perhaps willfully, it may be <strong>easier to think about such lengthy timescales than about the more immediate future</strong>.\" 原文意为\"与思考即将到来的未来相比，思考如此长的时间跨度似乎更为容易\"。正确项 D 的 <strong>hard to conceive</strong> 是对 easier to think about...than about the more immediate future 的<strong>反向同义替换</strong>（容易思考长期→难以构思近期）。<br><br><strong>干扰项 A（偷换概念）：</strong>Arc 在原文中的功能是 \"dedicated to the <strong>near future</strong>\"（致力于近期未来），而非 limit the scope（限制范围）。<br><strong>干扰项 B（无中生有）：</strong>\"技术为社会问题提供解决方案\"在定位段中未被提及。Para.5 讨论的是技术演变的复杂性和未来的可预测性，而非技术解决社会问题。<br><strong>干扰项 C（无中生有）：</strong>science fiction 在原文中是\"科幻作家\"（science-fiction writers），而非\"科幻小说的兴趣\"。且原文说\"探索各种可能性\"最好留给科幻作家和未来学家，并非\"兴趣在上升\"。",
+            "gene": "段落推断·反向同义替换漏看",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "细节题",
+            "stem": "To ensure the future of mankind, it is crucial to ______.",
+            "options": [
+              "explore our planet's abundant resources",
+              "adopt an optimistic view of the world",
+              "draw on our experience from the past",
+              "curb our ambition to reshape history"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换）：</strong>定位 Para.6 末句：\"As so often, <strong>the past holds the key to the future</strong>: we have now identified enough of the long-term patterns shaping the history of the planet, and our species, to make evidence-based forecasts...\" 题干中的 crucial 是原文 key 的同义替换，the past holds the key to the future 直接对应正确项 C 的 <strong>draw on our experience from the past</strong>。<br><br><strong>干扰项 A（无中生有）：</strong>abundant resources 在定位段中未被提及。<br><strong>干扰项 B（偷换概念）：</strong>optimistic view 是文章<strong>结论</strong>（This long perspective makes the pessimistic view seem more likely to be a passing fad），而非题干所问的<strong>确保人类未来的关键</strong>。<br><strong>干扰项 D（无中生有）：</strong>curb our ambition 在定位段中完全未被提及。",
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following would be the best title for the text?",
+            "options": [
+              "Uncertainty about Our Future",
+              "Evolution of the Human Species",
+              "The Ever-bright Prospects of Mankind",
+              "Science, Technology and Humanity"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（概括提炼）：</strong>全文论证主线：① Para.1-2 先呈现悲观论调，随即以 \"such gloominess is misplaced\" 转折，定下乐观基调；② Para.3 以 IUCN 红色名录证明人类是\"无危物种\"；③ Para.4-5 讨论长期未来的研究价值；④ Para.6-7 以\"过去是未来的钥匙\"收束，结论是悲观论调不过是\"一时的风潮\"（a passing fad）。正确项 C 的 <strong>Ever-bright Prospects</strong> 精准概括了全文从悲观引入到乐观结论的论证走向。<br><br><strong>干扰项 A（反向干扰）：</strong>Uncertainty 与全文的乐观基调相反。文章的核心恰恰是论证\"不确定性可以被降低\"（we have now identified enough of the long-term patterns...to make evidence-based forecasts）。<br><strong>干扰项 B（以偏概全）：</strong>Evolution of the Human Species 只是文章的部分内容（Para.3 讨论物种存续），不能概括全文对未来前景的论证。<br><strong>干扰项 D（以偏概全）：</strong>Science, Technology and Humanity 过于宽泛，未能体现文章的核心论点——人类长期未来的乐观前景。",
+            "gene": "主旨归纳·核心论点遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "悲观引入—转折乐观—多层论证—结论升华式结构：①Para.1 呈现过去对科技的乐观憧憬（glowingly positive），随即转折——乌托邦已过时，人们对小行星撞击、流感、气候变化等威胁有了更深认识；②Para.2 以 \"But such gloominess is misplaced\" 实现核心转折，以化石记录为论据，指出人类有极大概率存活数万年；③Para.3 以 IUCN 红色名录为具体论据，将人类列为\"无危\"物种，理由是分布广泛、适应性强、数量增长、无重大威胁；④Para.4-5 讨论长期未来的研究价值——Long Now Foundation 的万年钟项目，以及近期未来因技术演变的复杂性反而更难预测；⑤Para.6-7 以\"过去是未来的钥匙\"收束，指出悲观论调不过是一时风潮，人类已有足够知识降低风险、改善后代命运。",
+        "mainline": "作者的核心立场是：大众对人类的未来过于悲观，这种悲观情绪是\"错位的\"（misplaced）。从化石记录到 IUCN 红色名录，从万年钟项目到对过去长期模式的分析，证据一致表明人类拥有\"极大概率\"存活数万年之久。文章通过\"悲观引入—转折乐观\"的结构，以多重论据构建了一个审慎乐观的未来图景——未来并非\"一切玫瑰色\"，但人类已有足够的知识来降低风险、改善后代命运。",
+        "recap": "本篇是考研英语一\"细节题 + 段落推断题 + 主旨题\"的经典范本，也是\"悲观引入→转折乐观\"结构的最典型代表。把握三点即可通吃：①抓住 Para.2 首句 \"But such gloominess is misplaced\"——这是全文的转折信号，转折后才是作者的真实态度；②识别 Para.6 末句的 \"the past holds the key to the future\"——这是第34题的核心定位，key 与题干 crucial 构成同义替换；③留意 Para.3 的 IUCN 红色名录论据——Least Concern + 四个理由共同支撑\"sustained species\"这一概括。全文态度的落点在末段：\"the future is not all rosy. But we are now knowledgeable enough to reduce many of the risks...\"。",
+        "questions": [
+          {
+            "qIdx": 31,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 0, "sent": 1 },
+            "quote": "Science and technology would cure all the ills of humanity, leading to lives of fulfillment and opportunity for all.",
+            "path": "定位第一段第二句；第一句说 visions 是 glowingly positive 的，第二句紧接着解释原因——科学和技术将治愈人类所有疾病。正确项 B 的 faith in science and technology 是对这一因果关系的概括。注意干扰项 A 的 lives of fulfillment 是 leading to（结果），而非 inspired by（原因）。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "lives of fulfillment 是结果（leading to），而非原因（inspired by）。" },
+              { "opt": "C", "trap": "反向干扰", "why": "awareness of risks 是现在的情况，而非过去的憧憬来源。" },
+              { "opt": "D", "trap": "偷换概念", "why": "opportunity for all 是结果，且与 belief in equal opportunity 不等同。" }
+            ],
+            "gene": "细节定位·因果逻辑混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 32,
+            "type": "例证题",
+            "answer": "B",
+            "locate": { "para": 2, "sent": 2 },
+            "quote": "Listed as Least Concern as the species is very widely distributed, adaptable, currently increasing, and there are no major threats resulting in an overall population decline.",
+            "path": "定位第三段末句；IUCN 将人类列为 Least Concern（无危），理由是分布广泛、适应性强、数量增长、无重大威胁。正确项 B 的 a sustained species 是对这些理由的概括。注意干扰项 A 的 misplaced 是 Para.2 中作者对悲观论调的评判，而非 IUCN 的分类。",
+            "distractors": [
+              { "opt": "A", "trap": "跨句干扰", "why": "misplaced 出现在 Para.2，是作者对悲观论的评判，而非 IUCN 的分类。" },
+              { "opt": "C", "trap": "无中生有", "why": "world's dominant power 未被提及。" },
+              { "opt": "D", "trap": "反向干扰", "why": "原文说人类没有 major threats，而非人类是威胁。" }
+            ],
+            "gene": "例证题·跨句词汇干扰",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 33,
+            "type": "段落推断题",
+            "answer": "D",
+            "locate": { "para": 4, "sent": 3 },
+            "quote": "Perhaps willfully, it may be easier to think about such lengthy timescales than about the more immediate future.",
+            "path": "定位第五段；原文说\"与思考即将到来的未来相比，思考长时间跨度更容易\"。正确项 D 的 hard to conceive 是对 easier to think about...than about the more immediate future 的反向同义替换。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "Arc 致力于近期未来，而非限制未来学研究范围。" },
+              { "opt": "B", "trap": "无中生有", "why": "技术提供社会问题解决方案未被提及。" },
+              { "opt": "C", "trap": "无中生有", "why": "原文说的是科幻作家，而非科幻小说的兴趣。" }
+            ],
+            "gene": "段落推断·反向同义替换漏看",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 34,
+            "type": "细节题",
+            "answer": "C",
+            "locate": { "para": 5, "sent": 4 },
+            "quote": "As so often, the past holds the key to the future: we have now identified enough of the long-term patterns shaping the history of the planet, and our species, to make evidence-based forecasts about the situations in which our descendants will find themselves.",
+            "path": "定位第六段末句；题干中的 crucial 是原文 key 的同义替换，the past holds the key to the future 直接对应 draw on our experience from the past。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "abundant resources 未被提及。" },
+              { "opt": "B", "trap": "偷换概念", "why": "optimistic view 是结论，而非确保未来的关键。" },
+              { "opt": "D", "trap": "无中生有", "why": "curb our ambition 完全未被提及。" }
+            ],
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 35,
+            "type": "主旨题",
+            "answer": "C",
+            "locate": { "para": 1, "sent": 0 },
+            "quote": "But such gloominess is misplaced. The fossil record shows that many species have endured for millions of years — so why shouldn't we?",
+            "path": "主旨题需综合全文：Para.1-2 悲观引入→转折乐观；Para.3 IUCN 红色名录证明人类无危；Para.4-5 长期未来的研究价值；Para.6-7 结论——悲观论调不过一时风潮。核心论点是人类长期前景乐观。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "Uncertainty 与全文乐观基调相反。" },
+              { "opt": "B", "trap": "以偏概全", "why": "Evolution of the Human Species 只是部分内容。" },
+              { "opt": "D", "trap": "以偏概全", "why": "Science, Technology and Humanity 过于宽泛。" }
+            ],
+            "gene": "主旨归纳·核心论点遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Up until a few decades ago, our visions of the future were largely — though by no means uniformly — glowingly positive.",
+            "cn": "直到几十年前，我们对未来的展望在很大程度上——尽管并非完全一致地——是相当乐观的。",
+            "vocab": [
+              {"w": "up until", "ipa": "", "pos": "phr.", "cn": "直到……为止", "gk": true},
+              {"w": "vision", "ipa": "/ˈvɪʒn/", "pos": "n.", "cn": "展望；想象", "gk": true},
+              {"w": "largely", "ipa": "/ˈlɑːrdʒli/", "pos": "adv.", "cn": "在很大程度上；主要地", "gk": true},
+              {"w": "by no means", "ipa": "", "pos": "phr.", "cn": "决不；一点也不", "gk": true},
+              {"w": "uniformly", "ipa": "/ˈjuːnɪfɔːrmli/", "pos": "adv.", "cn": "一致地；统一地", "gk": true},
+              {"w": "glowingly", "ipa": "/ˈɡloʊɪŋli/", "pos": "adv.", "cn": "热烈地；乐观地", "gk": false},
+              {"w": "positive", "ipa": "/ˈpɑːzətɪv/", "pos": "adj.", "cn": "乐观的；积极的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>our visions of the future were largely glowingly positive</strong>。",
+              "<strong>though by no means uniformly</strong> 是插入语，对 largely 进行让步性限定，意为\"尽管并非完全一致\"。",
+              "两个破折号之间的内容进一步说明 largely 的程度，by no means 是\"决不\"的强调否定。"
+            ]
+          },
+          {
+            "en": "Science and technology would cure all the ills of humanity, leading to lives of fulfillment and opportunity for all.",
+            "cn": "科学和技术将治愈人类所有的疾病，使全人类都能过上充实且充满机遇的生活。",
+            "vocab": [
+              {"w": "cure", "ipa": "/kjʊr/", "pos": "v.", "cn": "治愈；解决", "gk": true},
+              {"w": "ill", "ipa": "/ɪl/", "pos": "n.", "cn": "疾病；问题", "gk": true},
+              {"w": "humanity", "ipa": "/hjuːˈmænəti/", "pos": "n.", "cn": "人类", "gk": true},
+              {"w": "fulfillment", "ipa": "/fʊlˈfɪlmənt/", "pos": "n.", "cn": "满足；实现", "gk": true},
+              {"w": "opportunity", "ipa": "/ˌɑːpərˈtuːnəti/", "pos": "n.", "cn": "机会；机遇", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Science and technology would cure all the ills of humanity</strong>，would 表示过去将来时，说明这是过去的预期。",
+              "<strong>leading to lives of fulfillment and opportunity for all</strong> 是现在分词短语作结果状语。"
+            ]
+          },
+          {
+            "en": "Now utopia has grown unfashionable, as we have gained a deeper appreciation of the range of threats facing us, from asteroid strike to epidemic flu and to climate change.",
+            "cn": "如今，乌托邦理想已经不再流行，因为我们对所面临的各种威胁有了更深刻的认识——从小行星撞击到流行性感冒再到气候变化。",
+            "vocab": [
+              {"w": "utopia", "ipa": "/juːˈtoʊpiə/", "pos": "n.", "cn": "乌托邦；理想国", "gk": true},
+              {"w": "unfashionable", "ipa": "/ʌnˈfæʃnəbl/", "pos": "adj.", "cn": "过时的；不流行的", "gk": true},
+              {"w": "appreciation", "ipa": "/əˌpriːʃiˈeɪʃn/", "pos": "n.", "cn": "理解；认识", "gk": true},
+              {"w": "range", "ipa": "/reɪndʒ/", "pos": "n.", "cn": "范围；一系列", "gk": true},
+              {"w": "threat", "ipa": "/θret/", "pos": "n.", "cn": "威胁", "gk": true},
+              {"w": "asteroid", "ipa": "/ˈæstərɔɪd/", "pos": "n.", "cn": "小行星", "gk": false},
+              {"w": "epidemic", "ipa": "/ˌepɪˈdemɪk/", "pos": "adj.", "cn": "流行性的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>utopia has grown unfashionable</strong>，grow 在此作系动词，意为\"变得\"。",
+              "<strong>as we have gained a deeper appreciation of the range of threats facing us</strong> 是 as 引导的原因状语从句。",
+              "<strong>from asteroid strike to epidemic flu and to climate change</strong> 是 from...to...to... 结构，列举威胁的具体类型。"
+            ]
+          },
+          {
+            "en": "You might even be tempted to assume that humanity has little future to look forward to.",
+            "cn": "你甚至可能会忍不住认为人类没有什么未来可以期待了。",
+            "vocab": [
+              {"w": "be tempted to do", "ipa": "", "pos": "phr.", "cn": "忍不住做某事；想要做某事", "gk": true},
+              {"w": "assume", "ipa": "/əˈsuːm/", "pos": "v.", "cn": "认为；假设", "gk": true},
+              {"w": "look forward to", "ipa": "", "pos": "phr.", "cn": "期待；盼望", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>You might even be tempted to assume that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>humanity has little future to look forward to</strong>，little 表示否定含义\"几乎没有\"。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "But such gloominess is misplaced.",
+            "cn": "但这种悲观是错位的。",
+            "vocab": [
+              {"w": "gloominess", "ipa": "/ˈɡluːminəs/", "pos": "n.", "cn": "悲观；沮丧", "gk": false},
+              {"w": "misplaced", "ipa": "/ˌmɪsˈpleɪst/", "pos": "adj.", "cn": "错位的；不当的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>such gloominess is misplaced</strong>，主系表结构。",
+              "本句是全文的转折信号句，But 标志着从悲观引入转向乐观论证。"
+            ]
+          },
+          {
+            "en": "The fossil record shows that many species have endured for millions of years — so why shouldn't we?",
+            "cn": "化石记录表明，许多物种已经存活了数百万年——那么为什么我们不能呢？",
+            "vocab": [
+              {"w": "fossil", "ipa": "/ˈfɑːsl/", "pos": "n.", "cn": "化石", "gk": true},
+              {"w": "endure", "ipa": "/ɪnˈdʊr/", "pos": "v.", "cn": "持续；存活", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The fossil record shows that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>many species have endured for millions of years</strong>。",
+              "破折号后 <strong>so why shouldn't we?</strong> 是反问句，we 后省略了 endure for millions of years。"
+            ]
+          },
+          {
+            "en": "Take a broader look at our species' place in the universe, and it becomes clear that we have an excellent chance of surviving for tens, if not hundreds, of thousands of years.",
+            "cn": "更宏观地审视我们人类在宇宙中的位置，就会清楚地发现，我们极有可能存活数万年，甚至数十万年。",
+            "vocab": [
+              {"w": "take a broader look at", "ipa": "", "pos": "phr.", "cn": "更宏观地审视", "gk": false},
+              {"w": "species", "ipa": "/ˈspiːʃiːz/", "pos": "n.", "cn": "物种", "gk": true},
+              {"w": "universe", "ipa": "/ˈjuːnɪvɜːrs/", "pos": "n.", "cn": "宇宙", "gk": true},
+              {"w": "excellent", "ipa": "/ˈeksələnt/", "pos": "adj.", "cn": "极好的；很大的", "gk": true},
+              {"w": "survive", "ipa": "/sərˈvaɪv/", "pos": "v.", "cn": "存活；幸存", "gk": true}
+            ],
+            "syntax": [
+              "本句是 <strong>祈使句 + and + 陈述句</strong> 结构：<strong>Take a broader look at...and it becomes clear that...</strong>，相当于 If you take a broader look..., it becomes clear that...。",
+              "it becomes clear that... 中 it 是形式主语，that 引导主语从句。",
+              "<strong>tens, if not hundreds, of thousands of years</strong> 是插入语结构，if not hundreds 意为\"即使不是数十万，也是数万\"。"
+            ]
+          },
+          {
+            "en": "Look up Homo sapiens in the \"Red List\" of threatened species of the International Union for the Conservation of Nature (IUCN), and you will read: \"Listed as Least Concern as the species is very widely distributed, adaptable, currently increasing, and there are no major threats resulting in an overall population decline.\"",
+            "cn": "在世界自然保护联盟（IUCN）濒危物种的“红色名录”中查阅“智人”，你会看到这样一段话：“被列为‘无危’物种，因为该物种分布非常广泛、适应性强、数量目前在增长，且不存在导致整体种群数量下降的重大威胁。”",
+            "vocab": [
+              {"w": "look up", "ipa": "", "pos": "phr.", "cn": "查阅；查找", "gk": true},
+              {"w": "Homo sapiens", "ipa": "", "pos": "n.", "cn": "智人；现代人", "gk": false},
+              {"w": "threatened species", "ipa": "", "pos": "n.", "cn": "濒危物种", "gk": false},
+              {"w": "conservation", "ipa": "/ˌkɑːnsərˈveɪʃn/", "pos": "n.", "cn": "保护", "gk": true},
+              {"w": "distributed", "ipa": "/dɪˈstrɪbjətɪd/", "pos": "adj.", "cn": "分布的", "gk": true},
+              {"w": "adaptable", "ipa": "/əˈdæptəbl/", "pos": "adj.", "cn": "能适应的；适应性强的", "gk": true},
+              {"w": "result in", "ipa": "", "pos": "phr.", "cn": "导致；引起", "gk": true},
+              {"w": "overall", "ipa": "/ˌoʊvərˈɔːl/", "pos": "adj.", "cn": "整体的；全部的", "gk": true},
+              {"w": "population", "ipa": "/ˌpɑːpjuˈleɪʃn/", "pos": "n.", "cn": "种群；人口", "gk": true},
+              {"w": "decline", "ipa": "/dɪˈklaɪn/", "pos": "n.", "cn": "下降；衰落", "gk": true}
+            ],
+            "syntax": [
+              "本句是 <strong>祈使句 + and + 陈述句</strong> 结构：<strong>Look up...and you will read...</strong>。",
+              "引号内 <strong>Listed as Least Concern</strong> 是省略结构，完整形式为 (Homo sapiens is) Listed as Least Concern。",
+              "<strong>as the species is very widely distributed, adaptable, currently increasing, and there are no major threats</strong> 是 as 引导的原因状语从句，含四个并列理由。",
+              "<strong>resulting in an overall population decline</strong> 是现在分词短语作后置定语，修饰 threats。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "So what does our deep future hold?",
+            "cn": "那么，我们遥远的未来会是什么样子呢？",
+            "vocab": [
+              {"w": "deep future", "ipa": "", "pos": "n.", "cn": "遥远的未来", "gk": false},
+              {"w": "hold", "ipa": "/hoʊld/", "pos": "v.", "cn": "包含；持有", "gk": true}
+            ],
+            "syntax": [
+              "<strong>what does our deep future hold?</strong> 是特殊疑问句，What 作 hold 的宾语。"
+            ]
+          },
+          {
+            "en": "A growing number of researchers and organisations are now thinking seriously about that question.",
+            "cn": "越来越多的研究者和组织正在认真思考这个问题。",
+            "vocab": [
+              {"w": "a growing number of", "ipa": "", "pos": "phr.", "cn": "越来越多的", "gk": true},
+              {"w": "researcher", "ipa": "/rɪˈsɜːrtʃər/", "pos": "n.", "cn": "研究者", "gk": true},
+              {"w": "organisation", "ipa": "/ˌɔːrɡənəˈzeɪʃn/", "pos": "n.", "cn": "组织；机构", "gk": true},
+              {"w": "seriously", "ipa": "/ˈsɪriəsli/", "pos": "adv.", "cn": "认真地", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>A growing number of researchers and organisations are now thinking seriously about that question</strong>。",
+              "are thinking 用现在进行时表示\"正在思考\"。"
+            ]
+          },
+          {
+            "en": "For example, the Long Now Foundation has as its flagship project a mechanical clock that is designed to still be marking time thousands of years hence.",
+            "cn": "例如，恒今基金会将其旗舰项目定为一座机械钟，它被设计成在数千年之后仍能记录时间。",
+            "vocab": [
+              {"w": "foundation", "ipa": "/faʊnˈdeɪʃn/", "pos": "n.", "cn": "基金会", "gk": true},
+              {"w": "flagship", "ipa": "/ˈflæɡʃɪp/", "pos": "adj.", "cn": "旗舰的；最重要的", "gk": false},
+              {"w": "mechanical", "ipa": "/məˈkænɪkl/", "pos": "adj.", "cn": "机械的", "gk": true},
+              {"w": "be designed to", "ipa": "", "pos": "phr.", "cn": "被设计用来", "gk": true},
+              {"w": "mark time", "ipa": "", "pos": "phr.", "cn": "记录时间", "gk": false},
+              {"w": "hence", "ipa": "/hens/", "pos": "adv.", "cn": "之后；从此", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the Long Now Foundation has...a mechanical clock</strong>，has 后接宾语 a mechanical clock，as its flagship project 是介词短语作宾语补足语前置。",
+              "<strong>that is designed to still be marking time thousands of years hence</strong> 是 that 引导的定语从句，修饰 a mechanical clock。",
+              "<strong>thousands of years hence</strong> 意为\"数千年之后\"，hence 表示\"从此时起\"。"
+            ]
+          },
+          {
+            "en": "Perhaps willfully, it may be easier to think about such lengthy timescales than about the more immediate future.",
+            "cn": "也许有人会执拗地认为，与思考更近期的未来相比，思考如此漫长的时间跨度可能更容易。",
+            "vocab": [
+              {"w": "willfully", "ipa": "/ˈwɪlfəli/", "pos": "adv.", "cn": "执拗地；故意地", "gk": false},
+              {"w": "lengthy", "ipa": "/ˈleŋθi/", "pos": "adj.", "cn": "漫长的；冗长的", "gk": true},
+              {"w": "timescale", "ipa": "/ˈtaɪmskeɪl/", "pos": "n.", "cn": "时间跨度；时间尺度", "gk": false},
+              {"w": "immediate", "ipa": "/ɪˈmiːdiət/", "pos": "adj.", "cn": "近期的；立即的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Perhaps willfully</strong> 是句子副词，表示\"也许有人会执拗地认为\"。",
+              "主干：<strong>it may be easier to think about such lengthy timescales than about the more immediate future</strong>。",
+              "it 是形式主语，真正的主语是 to think about such lengthy timescales，than 后省略了 to think。"
+            ]
+          },
+          {
+            "en": "The potential evolution of today's technology, and its social consequences, is dazzlingly complicated, and it's perhaps best left to science fiction writers and futurologists to explore the many possibilities we can envisage.",
+            "cn": "当今技术的潜在演变及其社会后果极其复杂，也许最好留给科幻作家和未来学家去探索我们所能想象到的诸多可能性。",
+            "vocab": [
+              {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "adj.", "cn": "潜在的；可能的", "gk": true},
+              {"w": "evolution", "ipa": "/ˌevəˈluːʃn/", "pos": "n.", "cn": "演变；进化", "gk": true},
+              {"w": "consequence", "ipa": "/ˈkɑːnsɪkwens/", "pos": "n.", "cn": "后果；结果", "gk": true},
+              {"w": "dazzlingly", "ipa": "/ˈdæzlɪŋli/", "pos": "adv.", "cn": "极其；令人眼花缭乱地", "gk": false},
+              {"w": "futurologist", "ipa": "/ˌfjuːtʃəˈrɑːlədʒɪst/", "pos": "n.", "cn": "未来学家", "gk": false},
+              {"w": "envisage", "ipa": "/ɪnˈvɪzɪdʒ/", "pos": "v.", "cn": "想象；设想", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>The potential evolution of today's technology, and its social consequences, is dazzlingly complicated</strong>，主语是两个并列名词短语。",
+              "第二分句：<strong>it's perhaps best left to science fiction writers and futurologists to explore the many possibilities we can envisage</strong>，it 是形式主语，真正的主语是 to explore the many possibilities，we can envisage 是省略关系代词的定语从句，修饰 possibilities。"
+            ]
+          },
+          {
+            "en": "That's one reason why we have launched Arc, a new publication dedicated to the near future.",
+            "cn": "这就是我们创办《Arc》的原因之一——这是一本致力于探讨近期未来的新刊物。",
+            "vocab": [
+              {"w": "launch", "ipa": "/lɔːntʃ/", "pos": "v.", "cn": "创办；发起", "gk": true},
+              {"w": "publication", "ipa": "/ˌpʌblɪˈkeɪʃn/", "pos": "n.", "cn": "出版物；刊物", "gk": true},
+              {"w": "dedicated to", "ipa": "", "pos": "phr.", "cn": "致力于；专注于", "gk": true},
+              {"w": "near future", "ipa": "", "pos": "n.", "cn": "近期未来", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>That's one reason why...</strong>，why 引导定语从句，修饰 one reason。",
+              "<strong>a new publication dedicated to the near future</strong> 是 Arc 的同位语，dedicated to 是过去分词短语作后置定语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "But take a longer view and there is a surprising amount that we can say with considerable assurance.",
+            "cn": "但如果从更长远的角度来看，我们能够以相当大的把握说出数量惊人的内容。",
+            "vocab": [
+              {"w": "take a longer view", "ipa": "", "pos": "phr.", "cn": "从更长远的角度看", "gk": false},
+              {"w": "a surprising amount", "ipa": "", "pos": "phr.", "cn": "数量惊人的内容", "gk": false},
+              {"w": "considerable", "ipa": "/kənˈsɪdərəbl/", "pos": "adj.", "cn": "相当大的", "gk": true},
+              {"w": "assurance", "ipa": "/əˈʃʊrəns/", "pos": "n.", "cn": "把握；确信", "gk": true}
+            ],
+            "syntax": [
+              "本句是 <strong>祈使句 + and + 陈述句</strong> 结构：<strong>take a longer view and there is a surprising amount...</strong>。",
+              "<strong>that we can say with considerable assurance</strong> 是 that 引导的定语从句，修饰 a surprising amount。"
+            ]
+          },
+          {
+            "en": "As so often, the past holds the key to the future: we have now identified enough of the long-term patterns shaping the history of the planet, and our species, to make evidence-based forecasts about the situations in which our descendants will find themselves.",
+            "cn": "正如通常的情况一样，过去掌握着通往未来的钥匙：我们现在已经识别出足够多的塑造地球和人类历史的长期模式，从而能够基于证据预测我们的后代将面临怎样的处境。",
+            "vocab": [
+              {"w": "as so often", "ipa": "", "pos": "phr.", "cn": "正如通常的情况", "gk": false},
+              {"w": "hold the key to", "ipa": "", "pos": "phr.", "cn": "掌握……的关键", "gk": true},
+              {"w": "identify", "ipa": "/aɪˈdentɪfaɪ/", "pos": "v.", "cn": "识别；确认", "gk": true},
+              {"w": "pattern", "ipa": "/ˈpætərn/", "pos": "n.", "cn": "模式；规律", "gk": true},
+              {"w": "evidence-based", "ipa": "", "pos": "adj.", "cn": "基于证据的", "gk": false},
+              {"w": "forecast", "ipa": "/ˈfɔːrkæst/", "pos": "n.", "cn": "预测；预报", "gk": true},
+              {"w": "descendant", "ipa": "/dɪˈsendənt/", "pos": "n.", "cn": "后代；子孙", "gk": true}
+            ],
+            "syntax": [
+              "<strong>As so often</strong> 是插入语，意为\"正如通常的情况\"。",
+              "主干：<strong>the past holds the key to the future</strong>。",
+              "冒号后是同位语从句，解释说明主句：<strong>we have now identified enough of the long-term patterns...to make evidence-based forecasts</strong>，enough...to... 表示\"足够……以至于能够……\"。",
+              "<strong>shaping the history of the planet, and our species</strong> 是现在分词短语作后置定语，修饰 patterns。",
+              "<strong>in which our descendants will find themselves</strong> 是\"介词 + which\"引导的定语从句，修饰 the situations，find themselves in... 意为\"处于……的境地\"。"
+            ]
+          },
+          {
+            "en": "This long perspective makes the pessimistic view of our prospects seem more likely to be a passing fad.",
+            "cn": "这种长远的视角使得对我们前景的悲观看法更像是一时的风潮。",
+            "vocab": [
+              {"w": "perspective", "ipa": "/pərˈspektɪv/", "pos": "n.", "cn": "视角；观点", "gk": true},
+              {"w": "pessimistic", "ipa": "/ˌpesɪˈmɪstɪk/", "pos": "adj.", "cn": "悲观的", "gk": true},
+              {"w": "prospect", "ipa": "/ˈprɑːspekt/", "pos": "n.", "cn": "前景；可能性", "gk": true},
+              {"w": "passing", "ipa": "/ˈpæsɪŋ/", "pos": "adj.", "cn": "一时的；短暂的", "gk": true},
+              {"w": "fad", "ipa": "/fæd/", "pos": "n.", "cn": "一时的风潮；时尚", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>This long perspective makes the pessimistic view seem more likely to be a passing fad</strong>，make A seem B 结构。",
+              "of our prospects 是介词短语作后置定语，修饰 the pessimistic view。"
+            ]
+          },
+          {
+            "en": "To be sure, the future is not all rosy.",
+            "cn": "诚然，未来并非一切美好。",
+            "vocab": [
+              {"w": "to be sure", "ipa": "", "pos": "phr.", "cn": "诚然；固然", "gk": true},
+              {"w": "rosy", "ipa": "/ˈroʊzi/", "pos": "adj.", "cn": "美好的；乐观的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>To be sure</strong> 是让步副词，表示\"诚然\"。",
+              "主干：<strong>the future is not all rosy</strong>，not all 表示部分否定\"并非全部\"。"
+            ]
+          },
+          {
+            "en": "But we are now knowledgeable enough to reduce many of the risks that threatened the existence of earlier humans, and to improve the lot of those to come.",
+            "cn": "但我们现在拥有足够的知识来减少许多曾威胁早期人类生存的风险，并改善后来者的命运。",
+            "vocab": [
+              {"w": "knowledgeable", "ipa": "/ˈnɑːlɪdʒəbl/", "pos": "adj.", "cn": "知识渊博的；有见识的", "gk": true},
+              {"w": "reduce", "ipa": "/rɪˈduːs/", "pos": "v.", "cn": "减少；降低", "gk": true},
+              {"w": "threaten", "ipa": "/ˈθretn/", "pos": "v.", "cn": "威胁", "gk": true},
+              {"w": "existence", "ipa": "/ɪɡˈzɪstəns/", "pos": "n.", "cn": "生存；存在", "gk": true},
+              {"w": "improve the lot of", "ipa": "", "pos": "phr.", "cn": "改善……的命运", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>we are now knowledgeable enough to reduce...and to improve...</strong>，enough...to... 结构。",
+              "<strong>that threatened the existence of earlier humans</strong> 是 that 引导的定语从句，修饰 the risks。",
+              "<strong>those to come</strong> 是 those 后接不定式作后置定语，意为\"后来者\"。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "a growing number of", "ipa": "", "pos": "phr.", "cn": "越来越多的"},
+        {"w": "adaptable", "ipa": "/əˈdæptəbl/", "pos": "adj.", "cn": "能适应的；适应性强的"},
+        {"w": "appreciation", "ipa": "/əˌpriːʃiˈeɪʃn/", "pos": "n.", "cn": "理解；认识"},
+        {"w": "assume", "ipa": "/əˈsuːm/", "pos": "v.", "cn": "认为；假设"},
+        {"w": "assurance", "ipa": "/əˈʃʊrəns/", "pos": "n.", "cn": "把握；确信"},
+        {"w": "be designed to", "ipa": "", "pos": "phr.", "cn": "被设计用来"},
+        {"w": "be tempted to do", "ipa": "", "pos": "phr.", "cn": "忍不住做某事；想要做某事"},
+        {"w": "by no means", "ipa": "", "pos": "phr.", "cn": "决不；一点也不"},
+        {"w": "considerable", "ipa": "/kənˈsɪdərəbl/", "pos": "adj.", "cn": "相当大的"},
+        {"w": "conservation", "ipa": "/ˌkɑːnsərˈveɪʃn/", "pos": "n.", "cn": "保护"},
+        {"w": "consequence", "ipa": "/ˈkɑːnsɪkwens/", "pos": "n.", "cn": "后果；结果"},
+        {"w": "cure", "ipa": "/kjʊr/", "pos": "v.", "cn": "治愈；解决"},
+        {"w": "decline", "ipa": "/dɪˈklaɪn/", "pos": "n.", "cn": "下降；衰落"},
+        {"w": "dedicated to", "ipa": "", "pos": "phr.", "cn": "致力于；专注于"},
+        {"w": "descendant", "ipa": "/dɪˈsendənt/", "pos": "n.", "cn": "后代；子孙"},
+        {"w": "distributed", "ipa": "/dɪˈstrɪbjətəd/", "pos": "adj.", "cn": "分布的"},
+        {"w": "endure", "ipa": "/ɪnˈdʊr/", "pos": "v.", "cn": "持续；存活"},
+        {"w": "envisage", "ipa": "/ɪnˈvɪzɪdʒ/", "pos": "v.", "cn": "想象；设想"},
+        {"w": "epidemic", "ipa": "/ˌepɪˈdemɪk/", "pos": "adj.", "cn": "流行性的"},
+        {"w": "evolution", "ipa": "/ˌevəˈluːʃn/", "pos": "n.", "cn": "演变；进化"},
+        {"w": "excellent", "ipa": "/ˈeksələnt/", "pos": "adj.", "cn": "极好的；很大的"},
+        {"w": "existence", "ipa": "/ɪɡˈzɪstəns/", "pos": "n.", "cn": "生存；存在"},
+        {"w": "fad", "ipa": "/fæd/", "pos": "n.", "cn": "一时的风潮；时尚"},
+        {"w": "forecast", "ipa": "/ˈfɔːrkæst/", "pos": "n.", "cn": "预测；预报"},
+        {"w": "foundation", "ipa": "/faʊnˈdeɪʃn/", "pos": "n.", "cn": "基金会"},
+        {"w": "fulfillment", "ipa": "/fʊlˈfɪlmənt/", "pos": "n.", "cn": "满足；实现"},
+        {"w": "gloominess", "ipa": "/ˈɡluːminəs/", "pos": "n.", "cn": "悲观；沮丧"},
+        {"w": "hence", "ipa": "/hens/", "pos": "adv.", "cn": "之后；从此"},
+        {"w": "hold the key to", "ipa": "", "pos": "phr.", "cn": "掌握……的关键"},
+        {"w": "humanity", "ipa": "/hjuːˈmænəti/", "pos": "n.", "cn": "人类"},
+        {"w": "identify", "ipa": "/aɪˈdentɪfaɪ/", "pos": "v.", "cn": "识别；确认"},
+        {"w": "ill", "ipa": "/ɪl/", "pos": "n.", "cn": "疾病；问题"},
+        {"w": "immediate", "ipa": "/ɪˈmiːdiət/", "pos": "adj.", "cn": "近期的；立即的"},
+        {"w": "knowledgeable", "ipa": "/ˈnɑːlɪdʒəbl/", "pos": "adj.", "cn": "知识渊博的；有见识的"},
+        {"w": "largely", "ipa": "/ˈlɑːrdʒli/", "pos": "adv.", "cn": "在很大程度上；主要地"},
+        {"w": "launch", "ipa": "/lɔːntʃ/", "pos": "v.", "cn": "创办；发起"},
+        {"w": "lengthy", "ipa": "/ˈleŋθi/", "pos": "adj.", "cn": "漫长的；冗长的"},
+        {"w": "look forward to", "ipa": "", "pos": "phr.", "cn": "期待；盼望"},
+        {"w": "look up", "ipa": "", "pos": "phr.", "cn": "查阅；查找"},
+        {"w": "mechanical", "ipa": "/məˈkænɪkl/", "pos": "adj.", "cn": "机械的"},
+        {"w": "misplaced", "ipa": "/ˌmɪsˈpleɪst/", "pos": "adj.", "cn": "错位的；不当的"},
+        {"w": "opportunity", "ipa": "/ˌɑːpərˈtuːnəti/", "pos": "n.", "cn": "机会；机遇"},
+        {"w": "organisation", "ipa": "/ˌɔːrɡənəˈzeɪʃn/", "pos": "n.", "cn": "组织；机构"},
+        {"w": "overall", "ipa": "/ˌoʊvərˈɔːl/", "pos": "adj.", "cn": "整体的；全部的"},
+        {"w": "pattern", "ipa": "/ˈpætərn/", "pos": "n.", "cn": "模式；规律"},
+        {"w": "perspective", "ipa": "/pərˈspektɪv/", "pos": "n.", "cn": "视角；观点"},
+        {"w": "pessimistic", "ipa": "/ˌpesɪˈmɪstɪk/", "pos": "adj.", "cn": "悲观的"},
+        {"w": "population", "ipa": "/ˌpɑːpjuˈleɪʃn/", "pos": "n.", "cn": "种群；人口"},
+        {"w": "positive", "ipa": "/ˈpɑːzətɪv/", "pos": "adj.", "cn": "乐观的；积极的"},
+        {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "adj.", "cn": "潜在的；可能的"},
+        {"w": "prospect", "ipa": "/ˈprɑːspekt/", "pos": "n.", "cn": "前景；可能性"},
+        {"w": "publication", "ipa": "/ˌpʌblɪˈkeɪʃn/", "pos": "n.", "cn": "出版物；刊物"},
+        {"w": "range", "ipa": "/reɪndʒ/", "pos": "n.", "cn": "范围；一系列"},
+        {"w": "reduce", "ipa": "/rɪˈduːs/", "pos": "v.", "cn": "减少；降低"},
+        {"w": "researcher", "ipa": "/rɪˈsɜːrtʃər/", "pos": "n.", "cn": "研究者"},
+        {"w": "result in", "ipa": "", "pos": "phr.", "cn": "导致；引起"},
+        {"w": "rosy", "ipa": "/ˈroʊzi/", "pos": "adj.", "cn": "美好的；乐观的"},
+        {"w": "seriously", "ipa": "/ˈsɪriəsli/", "pos": "adv.", "cn": "认真地"},
+        {"w": "species", "ipa": "/ˈspiːʃiːz/", "pos": "n.", "cn": "物种"},
+        {"w": "survive", "ipa": "/sərˈvaɪv/", "pos": "v.", "cn": "存活；幸存"},
+        {"w": "threat", "ipa": "/θret/", "pos": "n.", "cn": "威胁"},
+        {"w": "threaten", "ipa": "/ˈθretn/", "pos": "v.", "cn": "威胁"},
+        {"w": "to be sure", "ipa": "", "pos": "phr.", "cn": "诚然；固然"},
+        {"w": "unfashionable", "ipa": "/ʌnˈfæʃnəbl/", "pos": "adj.", "cn": "过时的；不流行的"},
+        {"w": "uniformly", "ipa": "/ˈjuːnɪfɔːrmli/", "pos": "adv.", "cn": "一致地；统一地"},
+        {"w": "universe", "ipa": "/ˈjuːnɪvɜːrs/", "pos": "n.", "cn": "宇宙"},
+        {"w": "up until", "ipa": "", "pos": "phr.", "cn": "直到……为止"},
+        {"w": "utopia", "ipa": "/juːˈtoʊpiə/", "pos": "n.", "cn": "乌托邦；理想国"},
+        {"w": "vision", "ipa": "/ˈvɪʒn/", "pos": "n.", "cn": "展望；想象"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "文档结构化契约 docs-translate/2.0（版面引擎 → APP）",
+  "description": "APP 侧「文档精读」的第二个输入契约：不再靠坐标猜版式，而是消费版面引擎（tools/doc42/convert.py：PDF 文字层 + 本地 OCR）产出的结构化块。1.0 是纯文本+句框（docs-translate/1），2.0 增加 blocks[]（标题/段落/公式 LaTeX/图片/表格）。校验器：壳层源码_v8/tools/dev/validate_json.mjs",
+  "type": "object",
+  "required": ["version", "source", "articles"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": "docs-translate/2.0" },
+    "source": {
+      "type": "object",
+      "required": ["name", "pages"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "pages": { "type": "integer", "minimum": 1 },
+        "hash": { "type": "string" }
+      }
+    },
+    "producer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tool": { "type": "string" },
+        "model": { "type": "string" },
+        "device": { "type": "string" },
+        "at": { "type": "string" }
+      }
+    },
+    "title": { "type": "string" },
+    "articles": {
+      "type": "array",
+      "minItems": 0,
+      "description": "一篇文档里可能有多个文章块（期刊一期含多篇）；每篇内部按阅读顺序给出 blocks",
+      "items": {
+        "type": "object",
+        "required": ["i", "blocks"],
+        "additionalProperties": false,
+        "properties": {
+          "i": { "type": "integer", "minimum": 0 },
+          "title": { "type": "string" },
+          "pageFrom": { "type": "integer", "minimum": 1 },
+          "pageTo": { "type": "integer", "minimum": 1 },
+          "blocks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["type"],
+              "additionalProperties": false,
+              "properties": {
+                "type": { "enum": ["heading", "para", "formula", "figure", "table"] },
+                "text": { "type": "string", "description": "heading / para 的正文" },
+                "level": { "type": "integer", "minimum": 1, "maximum": 6, "description": "heading 的层级" },
+                "latex": { "type": "string", "description": "formula 的 LaTeX（不含 $$ 定界符）" },
+                "display": { "type": "boolean", "description": "formula 是否独立成行" },
+                "page": { "type": "integer", "minimum": 1 },
+                "bbox": {
+                  "type": "array",
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "items": { "type": "number" },
+                  "description": "[x0, y0, x1, y1]，PDF 原始坐标；用于在左栏页面上高亮/定位"
+                },
+                "caption": { "type": "string", "description": "figure / table 的题注" },
+                "image": { "type": "string", "description": "figure 的图片相对路径（同目录下的 images/）" },
+                "html": { "type": "string", "description": "table 的 HTML（APP 侧可直接渲染）" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

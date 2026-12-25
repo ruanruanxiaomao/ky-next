@@ -1,0 +1,642 @@
+.wb-page {
+  padding-bottom: 40px;
+}
+
+/* ── 头部 ───────────────────────────────────────── */
+
+.wb-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 18px 24px;
+  padding: 24px 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.wb-head-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.wb-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(26px, 3.4vw, 38px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.wb-sub {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.wb-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+}
+
+.wb-stats .stat strong {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.wb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+/* ── 筛选 ───────────────────────────────────────── */
+
+.wb-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.wb-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.wb-filter-label {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--sub);
+}
+
+.wb-chip.btn {
+  background: var(--card);
+  border-color: var(--line);
+  color: var(--sub);
+}
+
+@media (hover: hover) {
+  .wb-chip.btn:hover {
+    background: var(--paper);
+    color: var(--ink);
+  }
+}
+
+.wb-chip.btn:active {
+  transform: scale(0.97);
+}
+
+.wb-chip.btn.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--on-ink);
+}
+
+@media (hover: hover) {
+  .wb-chip.btn.on:hover {
+    background: var(--ink);
+    color: var(--on-ink);
+  }
+}
+
+.wb-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-left: auto;
+}
+
+.wb-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wb-select,
+.wb-search {
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+}
+
+.wb-select {
+  max-width: 240px;
+}
+
+.wb-search {
+  width: 220px;
+}
+
+.wb-search::placeholder {
+  color: var(--sub);
+}
+
+.wb-select:focus,
+.wb-search:focus {
+  outline: 2px solid var(--accent-soft);
+  border-color: var(--accent);
+}
+
+/* ── 两栏布局 ───────────────────────────────────── */
+
+.wb-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 28px;
+  align-items: start;
+  padding-top: 20px;
+}
+
+.wb-list-pane,
+.wb-detail-pane {
+  min-width: 0;
+}
+
+.wb-detail-pane {
+  position: sticky;
+  top: var(--sticky-top);
+  padding: 18px 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--card);
+}
+
+/* ── 错题列表 ───────────────────────────────────── */
+
+.wb-list-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.wb-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wb-more {
+  padding: 10px 0 2px;
+  text-align: center;
+}
+
+.wb-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+@media (hover: hover) {
+  .wb-card:hover {
+    background: var(--paper);
+  }
+}
+
+.wb-card:active {
+  transform: scale(0.985);
+  transition-duration: 80ms;
+}
+
+.wb-card.on {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.wb-card-top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.wb-badge {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+}
+
+.wb-source {
+  max-width: 62%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wb-due {
+  margin-left: auto;
+  padding: 1px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 10.5px;
+  color: var(--sub);
+}
+
+.wb-due.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.wb-stem {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink);
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.wb-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.wb-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  min-width: 0;
+}
+
+.wb-cause-tag {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10.5px;
+}
+
+.wb-stage {
+  flex: 0 0 auto;
+  color: var(--sub);
+}
+
+/* ── 错题详情 ───────────────────────────────────── */
+
+.wb-back.btn {
+  display: none;
+  margin-bottom: 12px;
+}
+
+.wb-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 12px;
+  font-size: 11.5px;
+  color: var(--sub);
+}
+
+.wb-meta-source {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.wb-section {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.wb-section h4 {
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--sub);
+}
+
+.wb-detail-stem {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.85;
+  color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.wb-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.wb-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.wb-option-letter {
+  flex: 0 0 auto;
+  color: var(--sub);
+  font-weight: 600;
+}
+
+.wb-option-text {
+  min-width: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.wb-option.mine {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.wb-option.mine .wb-option-letter,
+.wb-option.mine .wb-option-text {
+  color: var(--accent);
+}
+
+.wb-option.right {
+  border-color: var(--ink);
+}
+
+.wb-option.right .wb-option-letter {
+  color: var(--ink);
+}
+
+.wb-option.right .wb-option-text {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.wb-option.both {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.wb-answer {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.wb-answer-label {
+  flex: 0 0 auto;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--sub);
+}
+
+.wb-answer-text {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.wb-explain {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+}
+
+.wb-explain p {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  line-height: 1.85;
+  color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ── 错因 ───────────────────────────────────────── */
+
+.wb-causes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.wb-cause.btn {
+  min-height: 28px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--card);
+  border-color: var(--line);
+  color: var(--sub);
+  font-size: 12px;
+}
+
+.wb-cause.btn:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.wb-cause.btn.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.wb-cause.btn.on:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* ── 复习 ───────────────────────────────────────── */
+
+.wb-review {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.wb-review-line {
+  color: var(--sub);
+  font-size: 12px;
+}
+
+.wb-review-due {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.wb-review-due.on {
+  color: var(--accent);
+}
+
+.wb-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+/* ── 空状态 ─────────────────────────────────────── */
+
+.wb-empty {
+  padding: 30px 22px;
+  text-align: center;
+  color: var(--sub);
+}
+
+.wb-empty.compact {
+  padding: 24px 18px;
+}
+
+.wb-empty strong {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.wb-empty p {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.wb-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* ── 窄屏：单列，详情与列表二选一 ─────────────── */
+
+@media (max-width: 980px) {
+  .wb-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .wb-detail-pane {
+    position: static;
+    display: none;
+  }
+
+  .wb-page.detail-open .wb-list-pane {
+    display: none;
+  }
+
+  .wb-page.detail-open .wb-detail-pane {
+    display: block;
+  }
+
+  .wb-back.btn {
+    display: inline-flex;
+  }
+
+  .wb-head {
+    align-items: flex-start;
+  }
+
+  .wb-head-main {
+    flex-basis: 100%;
+  }
+
+  .wb-actions {
+    margin-left: 0;
+  }
+
+  .wb-tools {
+    flex: 1 1 100%;
+    margin-left: 0;
+  }
+
+  .wb-field {
+    flex: 1 1 180px;
+  }
+
+  .wb-select {
+    max-width: none;
+    flex: 1;
+  }
+
+  .wb-search {
+    width: 100%;
+  }
+
+  .wb-field-search {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .wb-head {
+    padding-top: 16px;
+  }
+
+  .wb-stats {
+    gap: 14px 20px;
+  }
+
+  .wb-title {
+    font-size: 26px;
+  }
+
+  .wb-detail-pane {
+    padding: 16px 15px 18px;
+    border-radius: var(--radius);
+  }
+
+  .wb-source {
+    max-width: 52%;
+  }
+}
+
+/* ── 批量管理 ───────────────────────────────────── */
+
+.wb-manage-toggle.on {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.wb-manage-bar {
+  margin: 8px 0;
+}

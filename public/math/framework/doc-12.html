@@ -1,0 +1,1402 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>冷门技巧公式库 · 数学框架</title>
+<script>
+window.MathJax = {
+  startup: { typeset: false },
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="../vendor/mathjax/tex-svg.js"></script>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --card:#fffdf8; --accent:#b45f06; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 22px 16px 90px; }
+  .bar { position: sticky; top:0; z-index:5; display:flex; align-items:center; gap:10px;
+    padding:10px 4px; margin:-22px -16px 14px; background:rgba(250,247,240,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar a { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:.2em 0 .6em; }
+  h2 { font-size:1.22rem; margin:1.6em 0 .5em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.06rem; margin:1.3em 0 .4em; }
+  h4 { font-size:1rem; margin:1.1em 0 .35em; color:var(--soft); }
+  p, li { color:var(--ink); }
+  a { color:var(--accent); }
+  code { background:rgba(180,95,6,.09); padding:.1em .35em; border-radius:4px; font-size:.92em; }
+  pre { background:#2b2419; color:#f4ecd8; padding:12px 14px; border-radius:10px; overflow:auto; }
+  pre code { background:none; color:inherit; padding:0; }
+  blockquote { margin:1em 0; padding:.4em 1em; border-left:3px solid var(--accent);
+    background:rgba(180,95,6,.05); color:var(--soft); }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { background:rgba(180,95,6,.08); }
+  hr { border:0; border-top:1px solid var(--line); margin:1.6em 0; }
+  mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; }
+</style>
+</head>
+<body data-ky-doc="doc-12">
+<div class="wrap">
+  <div class="bar"><a href="./index.html">← 框架·速记目录</a> <span style="color:var(--soft);font-size:13px">冷门技巧公式库</span></div>
+<h1 id="_1">考研数学一冷门技巧公式库</h1>
+<blockquote>
+<p>生成日期：2026-06-07。本库收录“不一定天天用，但一旦识别出来就很省时间”的公式技巧。冷门技巧要服务考场，不要反客为主。</p>
+</blockquote>
+<h2 id="_2">使用原则</h2>
+<ul>
+<li><strong>先稳后快</strong>：大题优先写教材通法，冷门公式可作为检查或简化。</li>
+<li><strong>先查条件</strong>：Frullani、Beta/Gamma、Raabe、Schur 补这类公式条件不满足时很容易翻车。</li>
+<li><strong>选择填空优先</strong>：多数冷门技巧最适合选择填空提速；证明题要能补出依据。</li>
+<li><strong>错题标记</strong>：遇到能用冷门技巧的错题，在题旁写「触发关键词」。</li>
+</ul>
+<h2 id="_3">技巧总览</h2>
+<table>
+<thead>
+<tr>
+<th>技巧</th>
+<th>等级</th>
+<th>适合题型</th>
+<th>更稳替代</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>万能公式</td>
+<td>建议背/会用</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>恒等变形、降幂、凑微分。</td>
+</tr>
+<tr>
+<td>Euler 代换</td>
+<td>拓展了解</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>配方、三角代换、双曲代换或分部积分。</td>
+</tr>
+<tr>
+<td>反常积分、Gamma 与 Beta</td>
+<td>建议背/会用</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>p 积分比较、换元、分部积分。</td>
+</tr>
+<tr>
+<td>Parseval 等式与平方和</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>Fourier 基础展开、常规级数比较或已知结论。</td>
+</tr>
+<tr>
+<td>矩阵行列式引理与 Sherman-Morrison</td>
+<td>拓展了解</td>
+<td>线代选择填空与矩阵高次幂/分块计算</td>
+<td>分块初等变换、行列式性质或伴随矩阵法。</td>
+</tr>
+<tr>
+<td>Stirling 公式</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>取对数、比值法、夹逼或 Stolz 思想。</td>
+</tr>
+<tr>
+<td>Abel 变换与 Abel 判别</td>
+<td>拓展了解</td>
+<td>选择填空判敛；证明题可作思路补充</td>
+<td>Dirichlet 判别、Leibniz 判别或分部求和的常规写法。</td>
+</tr>
+<tr>
+<td>Laplace 方法直觉版</td>
+<td>拓展了解</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>Taylor 主项法、夹逼估计或变量缩放。</td>
+</tr>
+<tr>
+<td>Pappus 质心定理</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>Jensen 不等式</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>Toeplitz 定理与加权平均</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>Euler-Maclaurin 直觉版</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>Beta/Gamma 快速识别</td>
+<td>拓展了解</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>三角换元、分部积分、华里士递推。</td>
+</tr>
+<tr>
+<td>Cauchy 凝聚判别与 Leibniz 判别</td>
+<td>建议背/会用</td>
+<td>选择填空判敛；证明题可作思路补充</td>
+<td>积分判别或比较判别。</td>
+</tr>
+<tr>
+<td>分块行列式与 Schur 补</td>
+<td>会认即可</td>
+<td>线代选择填空与矩阵高次幂/分块计算</td>
+<td>分块初等变换化上三角。</td>
+</tr>
+<tr>
+<td>华里士公式（Wallis）</td>
+<td>建议背/会用</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>降幂公式或分部积分递推。</td>
+</tr>
+<tr>
+<td>Frullani 型积分</td>
+<td>会认即可</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>含参数积分、换元后再求导/积分。</td>
+</tr>
+<tr>
+<td>Raabe 与 Dirichlet 判别</td>
+<td>拓展了解</td>
+<td>选择填空判敛；证明题可作思路补充</td>
+<td>比较判别、Leibniz 判别、Abel/Dirichlet 常规表述。</td>
+</tr>
+<tr>
+<td>Cayley-Hamilton 定理</td>
+<td>建议背/会用</td>
+<td>线代选择填空与矩阵高次幂/分块计算</td>
+<td>对角化、递推降阶、直接归纳。</td>
+</tr>
+<tr>
+<td>全期望与全方差</td>
+<td>建议背/会用</td>
+<td>概率大题建模与选择填空快速识别</td>
+<td>先写联合分布/条件分布，再逐层求和。</td>
+</tr>
+<tr>
+<td>Stolz-Cesaro 公式</td>
+<td>建议背/会用</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>Bertrand 判别与对数级数标尺</td>
+<td>拓展了解</td>
+<td>选择填空判敛；证明题可作思路补充</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>含参数积分求导技巧（Feynman 技巧）</td>
+<td>建议背/会用</td>
+<td>选择填空提速；大题中作为辅助推导更稳</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>正矢、余矢与历史三角函数</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>常见无穷小尺度链</td>
+<td>拓展了解</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+<tr>
+<td>18°、36°、72° 精确三角值</td>
+<td>会认即可</td>
+<td>选择填空提速，主观题谨慎使用</td>
+<td>回到教材常规方法，先保证条件和步骤可说明。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1">1. 万能公式</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：恒等变形、降幂、凑微分。</li>
+<li><strong>触发关键词</strong>：看到三角有理式不好直接凑微分时使用。</li>
+</ul>
+<p>$$
+\begin{gathered}
+t=\tan\frac{x}{2},\quad
+\sin x=\frac{2t}{1+t^2},\quad
+\cos x=\frac{1-t^2}{1+t^2},\quad
+dx=\frac{2}{1+t^2}dt
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：把三角函数全部变成有理函数，牺牲复杂度换来统一套路。</li>
+<li><strong>适用条件</strong>：三角有理式积分，如 \(R(\sin x,\cos x)\)。</li>
+<li><strong>简短证明/来源</strong>：由半角正切和 \(\sin x=2\sin(x/2)\cos(x/2)\) 推出。</li>
+<li><strong>一个小例子</strong>：\(\int \frac{dx}{1+\sin x}\) 可用万能代换化为有理式积分。</li>
+<li><strong>学习拆解类型</strong>：trig</li>
+<li><strong>证明路线：和差角公式统一生成</strong>：本卡“万能公式”的已有来源是：由半角正切和 \(\sin x=2\sin(x/2)\cos(x/2)\) 推出。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>把目标角拆成 A±B、2A、A/2 或 t=tan(x/2) 的形式。</li>
+<li>从 sin(A±B)、cos(A±B) 出发，通过相加、相减或配方得到目标式。</li>
+<li>若公式涉及平方或乘积，优先考虑降幂、积化和差、和差化积。</li>
+<li>最后检查角度单位、象限符号和系数 1/2，避免符号错误。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>三角乘积、三角和差、角度组合、振幅相位、降幂</li>
+<li>看到三角有理式不好直接凑微分时使用。</li>
+<li><strong>考场步骤</strong>：看角度关系 → 选和差/倍半/万能公式 → 统一频率或相位 → 化简系数 → 检查象限</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：看到三角乘积或和差，怎么决定变形方向？（本卡例子：\(\int \frac{dx}{1+\sin x}\) 可用万能代换化为有理式积分。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>乘积难积分时用积化和差，把乘法变成可积分的和。</li>
+<li>和差难比较时用和差化积，把零点和符号暴露出来。</li>
+<li>线性组合 a sin x+b cos x 优先化成 R sin(x+φ)。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：三角有理式积分，如 \(R(\sin x,\cos x)\)。</li>
+<li>易错：会让式子变长；能用简单恒等变形时不要先上万能代换。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：会让式子变长；能用简单恒等变形时不要先上万能代换。</li>
+</ul>
+<h2 id="2-euler">2. Euler 代换</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：配方、三角代换、双曲代换或分部积分。</li>
+<li><strong>触发关键词</strong>：考研中会认即可；优先尝试配方、三角代换、分部。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\sqrt{ax^2+bx+c}\text{ 型积分，可令 }
+\sqrt{ax^2+bx+c}=\sqrt a\,x+t
+\text{ 等方式有理化}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Euler 代换的目标是把根式变成有理式。</li>
+<li><strong>适用条件</strong>：含二次根式且普通三角/双曲代换不顺时。</li>
+<li><strong>简短证明/来源</strong>：把根式设成线性表达，平方后可解出 x 与 t 的有理关系。</li>
+<li><strong>一个小例子</strong>：\(\int R(x,\sqrt{x^2+1})dx\) 可令 \(\sqrt{x^2+1}=x+t\)。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“Euler 代换”的已有来源是：把根式设成线性表达，平方后可解出 x 与 t 的有理关系。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>考研中会认即可；优先尝试配方、三角代换、分部。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：\(\int R(x,\sqrt{x^2+1})dx\) 可令 \(\sqrt{x^2+1}=x+t\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：含二次根式且普通三角/双曲代换不顺时。</li>
+<li>易错：代换类型多，盲用会变复杂；只作为备选武器。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：代换类型多，盲用会变复杂；只作为备选武器。</li>
+</ul>
+<h2 id="3-gamma-beta">3. 反常积分、Gamma 与 Beta</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：p 积分比较、换元、分部积分。</li>
+<li><strong>触发关键词</strong>：考研中先掌握 p 积分判别；Beta/Gamma 用于高次幂积分和冷门技巧。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\int_1^\infty\frac{dx}{x^p}\text{收敛}\iff p&gt;1,\quad
+\int_0^1\frac{dx}{x^p}\text{收敛}\iff p&lt;1
+\\
+\Gamma(\alpha)=\int_0^\infty x^{\alpha-1}e^{-x}dx,\quad
+\Gamma(\alpha+1)=\alpha\Gamma(\alpha)
+\\
+B(p,q)=\frac{\Gamma(p)\Gamma(q)}{\Gamma(p+q)}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Gamma 是阶乘的连续化，Beta 是两段幂函数积分的统一写法。</li>
+<li><strong>适用条件</strong>：反常积分判敛、高次积分和概率分布。</li>
+<li><strong>简短证明/来源</strong>：Gamma 递推由分部积分得到。</li>
+<li><strong>一个小例子</strong>：\(\Gamma(4)=3!=6\)。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“反常积分、Gamma 与 Beta”的已有来源是：Gamma 递推由分部积分得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>考研中先掌握 p 积分判别；Beta/Gamma 用于高次幂积分和冷门技巧。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：\(\Gamma(4)=3!=6\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：反常积分判敛、高次积分和概率分布。</li>
+<li>易错：参数必须满足收敛条件，如 \(\alpha&gt;0\)。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：参数必须满足收敛条件，如 \(\alpha&gt;0\)。</li>
+</ul>
+<h2 id="4-parseval">4. Parseval 等式与平方和</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：Fourier 基础展开、常规级数比较或已知结论。</li>
+<li><strong>触发关键词</strong>：遇到平方倒数和，可联想到 Fourier/Parseval，但考研一般作为拓展。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\frac1{\pi}\int_{-\pi}^{\pi}f^2(x)\,dx
+=\frac{a_0^2}{2}+\sum_{n=1}^{\infty}(a_n^2+b_n^2)
+\\
+\sum_{n=1}^{\infty}\frac1{n^2}=\frac{\pi^2}{6},\quad
+\sum_{n=1}^{\infty}\frac1{(2n-1)^2}=\frac{\pi^2}{8}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Parseval 说函数能量等于各频率能量之和。</li>
+<li><strong>适用条件</strong>：特殊数项级数求和、Fourier 拓展。</li>
+<li><strong>简短证明/来源</strong>：由三角函数系正交性和均方收敛得到。</li>
+<li><strong>一个小例子</strong>：用 \(f(x)=x\) 的 Fourier 展开可推出 \(\sum1/n^2=\pi^2/6\)。</li>
+<li><strong>学习拆解类型</strong>：series</li>
+<li><strong>证明路线：尾项速度与端点检查</strong>：本卡“Parseval 等式与平方和”的已有来源是：由三角函数系正交性和均方收敛得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先判断是正项、交错、任意项、幂级数还是 Fourier 级数。</li>
+<li>正项优先比较、比值、根值；交错先看单调趋零；任意项考虑绝对收敛。</li>
+<li>幂级数先求收敛半径，端点必须代回原级数分别检查。</li>
+<li>函数项级数还要区分逐点、一致、绝对一致等层级。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>敛散性、收敛半径、端点、逐项求导积分、Fourier 系数</li>
+<li>遇到平方倒数和，可联想到 Fourier/Parseval，但考研一般作为拓展。</li>
+<li><strong>考场步骤</strong>：分类 → 选判别法 → 算半径/尾项 → 查端点 → 写结论区间</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：幂级数题为什么不能只写收敛半径？（本卡例子：用 \(f(x)=x\) 的 Fourier 展开可推出 \(\sum1/n^2=\pi^2/6\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>比值或根值只给出开区间。</li>
+<li>两个端点代回后可能一个收敛一个发散。</li>
+<li>最终答案必须写成完整收敛域。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：特殊数项级数求和、Fourier 拓展。</li>
+<li>易错：这不是常规考研主法；大题使用要确保题目允许 Fourier 背景。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：这不是常规考研主法；大题使用要确保题目允许 Fourier 背景。</li>
+</ul>
+<h2 id="5-sherman-morrison">5. 矩阵行列式引理与 Sherman-Morrison</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：线代选择填空与矩阵高次幂/分块计算</li>
+<li><strong>更稳替代</strong>：分块初等变换、行列式性质或伴随矩阵法。</li>
+<li><strong>触发关键词</strong>：看到 \(A+uv^T\) 或全 1 矩阵扰动，可考虑该公式。</li>
+</ul>
+<p>$$
+\begin{gathered}
+|A+uv^T|=|A|\left(1+v^TA^{-1}u\right)
+\\
+(A+uv^T)^{-1}=A^{-1}-\frac{A^{-1}uv^TA^{-1}}{1+v^TA^{-1}u}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：秩一修正就是只沿一个方向改动矩阵。</li>
+<li><strong>适用条件</strong>：秩一扰动、特殊矩阵行列式和逆。</li>
+<li><strong>简短证明/来源</strong>：由分块行列式或 Woodbury 公式的特例得到。</li>
+<li><strong>一个小例子</strong>：\(|I+uv^T|=1+v^Tu\)。</li>
+<li><strong>学习拆解类型</strong>：linear</li>
+<li><strong>证明路线：变换类型与不变量</strong>：本卡“矩阵行列式引理与 Sherman-Morrison”的已有来源是：由分块行列式或 Woodbury 公式的特例得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先判断题目允许的变换：初等变换、相似变换、合同变换或正交变换。</li>
+<li>对应抓住不变量：秩、行列式、特征值、迹、惯性指数或内积。</li>
+<li>把对象化到阶梯形、对角形、标准形或正交基下再计算。</li>
+<li>最后把标准形结论翻译回原矩阵、向量组或方程组。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>秩、解空间、特征值、相似对角化、二次型、正定</li>
+<li>看到 \(A+uv^T\) 或全 1 矩阵扰动，可考虑该公式。</li>
+<li><strong>考场步骤</strong>：判变换 → 抓不变量 → 化标准形 → 读结论 → 回代验证</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：线代题中为什么不能混用相似和合同，如何从题意判断该抓哪类不变量？（本卡例子：\(|I+uv^T|=1+v^Tu\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>相似保持特征值，常用于矩阵对角化。</li>
+<li>合同保持二次型惯性指数，常用于正定和标准形。</li>
+<li>题目问二次型时优先想合同，问线性变换时优先想相似。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：秩一扰动、特殊矩阵行列式和逆。</li>
+<li>易错：要求 A 可逆且分母不为 0；考研中多作选择填空技巧。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：要求 A 可逆且分母不为 0；考研中多作选择填空技巧。</li>
+</ul>
+<h2 id="6-stirling">6. Stirling 公式</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：取对数、比值法、夹逼或 Stolz 思想。</li>
+<li><strong>触发关键词</strong>：看到 \(n!\)、\(\binom{2n}{n}\) 的极限估计，可想到它。</li>
+</ul>
+<p>$$
+\begin{gathered}
+n!\sim \sqrt{2\pi n}\left(\frac ne\right)^n
+\\
+\ln n!=n\ln n-n+\frac12\ln(2\pi n)+o(1)
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Stirling 公式把阶乘这种离散爆炸量翻译成指数函数。</li>
+<li><strong>适用条件</strong>：含阶乘极限、组合数渐近估计。</li>
+<li><strong>简短证明/来源</strong>：可由 Euler-Maclaurin 求和或 Laplace 方法得到。</li>
+<li><strong>一个小例子</strong>：\(\binom{2n}{n}\sim 4^n/\sqrt{\pi n}\)。</li>
+<li><strong>学习拆解类型</strong>：limit</li>
+<li><strong>证明路线：局部主项与误差阶</strong>：本卡“Stirling 公式”的已有来源是：可由 Euler-Maclaurin 求和或 Laplace 方法得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先明确趋近点和变量替换条件，确认函数在该点附近有定义。</li>
+<li>把复杂表达式化成等价无穷小、Taylor 主项或标准极限。</li>
+<li>若出现加减，必须先检查主项是否抵消；抵消后继续展开下一阶。</li>
+<li>最后把余项写成更高阶小量或有界量，说明商的极限为什么成立。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>0/0、∞/∞、差值趋零、主项抵消、局部近似</li>
+<li>看到 \(n!\)、\(\binom{2n}{n}\) 的极限估计，可想到它。</li>
+<li><strong>考场步骤</strong>：定型 → 找主项 → 查抵消 → 算常数 → 补条件</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的局部极限，怎样判断能不能直接替换？（本卡例子：\(\binom{2n}{n}\sim 4^n/\sqrt{\pi n}\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先看是否是乘除结构；乘除通常可直接用等价替换。</li>
+<li>若是加减结构，先展开到同阶主项，不能把每一项机械替换。</li>
+<li>保留最低非零阶后再约去公共因子，常数即为极限。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：含阶乘极限、组合数渐近估计。</li>
+<li>易错：这是拓展技巧，常规考研优先用比值、夹逼和对数化。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：这是拓展技巧，常规考研优先用比值、夹逼和对数化。</li>
+</ul>
+<h2 id="7-abel-abel">7. Abel 变换与 Abel 判别</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空判敛；证明题可作思路补充</li>
+<li><strong>更稳替代</strong>：Dirichlet 判别、Leibniz 判别或分部求和的常规写法。</li>
+<li><strong>触发关键词</strong>：看到“部分和 × 单调项”的结构，想 Dirichlet/Abel。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\sum_{k=1}^{n}a_kb_k=A_nb_{n+1}+\sum_{k=1}^{n}A_k(b_k-b_{k+1}),\quad A_k=\sum_{i=1}^{k}a_i
+\\
+\sum a_n\text{收敛},\ b_n\text{单调有界}\Rightarrow \sum a_nb_n\text{收敛}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Abel 变换是离散版分部积分。</li>
+<li><strong>适用条件</strong>：乘积型级数、带振荡项级数判敛。</li>
+<li><strong>简短证明/来源</strong>：把 \(a_k=A_k-A_{k-1}\) 代入并错位整理。</li>
+<li><strong>一个小例子</strong>：\(\sum (-1)^n/n^p\) 可用 Abel/Dirichlet 思想理解。</li>
+<li><strong>学习拆解类型</strong>：series</li>
+<li><strong>证明路线：尾项速度与端点检查</strong>：本卡“Abel 变换与 Abel 判别”的已有来源是：把 \(a_k=A_k-A_{k-1}\) 代入并错位整理。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先判断是正项、交错、任意项、幂级数还是 Fourier 级数。</li>
+<li>正项优先比较、比值、根值；交错先看单调趋零；任意项考虑绝对收敛。</li>
+<li>幂级数先求收敛半径，端点必须代回原级数分别检查。</li>
+<li>函数项级数还要区分逐点、一致、绝对一致等层级。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>敛散性、收敛半径、端点、逐项求导积分、Fourier 系数</li>
+<li>看到“部分和 × 单调项”的结构，想 Dirichlet/Abel。</li>
+<li><strong>考场步骤</strong>：分类 → 选判别法 → 算半径/尾项 → 查端点 → 写结论区间</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：幂级数题为什么不能只写收敛半径？（本卡例子：\(\sum (-1)^n/n^p\) 可用 Abel/Dirichlet 思想理解。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>比值或根值只给出开区间。</li>
+<li>两个端点代回后可能一个收敛一个发散。</li>
+<li>最终答案必须写成完整收敛域。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：乘积型级数、带振荡项级数判敛。</li>
+<li>易错：条件比普通比较判别细，不能忽略单调有界或收敛条件。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：条件比普通比较判别细，不能忽略单调有界或收敛条件。</li>
+</ul>
+<h2 id="8-laplace">8. Laplace 方法直觉版</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：Taylor 主项法、夹逼估计或变量缩放。</li>
+<li><strong>触发关键词</strong>：看到 \(n\to\infty\) 的积分且含 \(e^{nf(x)}\)，可用它判断主项位置。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\int_a^b e^{n f(x)}g(x)\,dx
+\text{ 的主贡献来自 }f(x)\text{最大点附近}
+\\
+f'(x_0)=0,\ f''(x_0)&lt;0:\quad
+f(x)\approx f(x_0)+\frac12f''(x_0)(x-x_0)^2
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：大指数会把最大点附近放大成主要贡献。</li>
+<li><strong>适用条件</strong>：大参数积分、概率渐近理解。</li>
+<li><strong>简短证明/来源</strong>：由 Taylor 二次近似和 Gaussian 积分得到主项。</li>
+<li><strong>一个小例子</strong>：\(\int_0^1 x^n dx\) 的贡献集中在 x=1 附近。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“Laplace 方法直觉版”的已有来源是：由 Taylor 二次近似和 Gaussian 积分得到主项。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>看到 \(n\to\infty\) 的积分且含 \(e^{nf(x)}\)，可用它判断主项位置。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：\(\int_0^1 x^n dx\) 的贡献集中在 x=1 附近。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：大参数积分、概率渐近理解。</li>
+<li>易错：考研数学一通常不直接要求公式，更多用于直觉和拓展。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：考研数学一通常不直接要求公式，更多用于直觉和拓展。</li>
+</ul>
+<h2 id="9-pappus">9. Pappus 质心定理</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：选择填空遇到已知质心的旋转体可秒用：先求面积或弧长，再求质心到旋转轴距离，最后乘 \(2\pi d\)。</li>
+</ul>
+<p>$$
+\begin{gathered}
+V=A\cdot 2\pi d
+\\
+S=L\cdot 2\pi d
+\\
+d=\text{质心到旋转轴距离}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：图形绕外部轴旋转，体积等于面积乘质心走过的路程；曲线绕轴旋转，曲面面积等于弧长乘曲线质心走过的路程。</li>
+<li><strong>适用条件</strong>：旋转轴与平面图形不相交、且图形面积或曲线长度与质心位置已知时使用；更适合选择填空快速计算。</li>
+<li><strong>简短证明/来源</strong>：把面积微元 \(dA\) 看成绕轴转出一个薄环，体积微元约为 \(2\pi y,dA\)，积分得 \(2\pi\int y,dA=2\pi A\bar y\)。</li>
+<li><strong>一个小例子</strong>：半圆区域面积为 \(A\)，其质心到某外部平行轴距离为 \(d\) 时，旋转体体积直接为 \(2\pi dA\)，比重新写垫片积分更快。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“Pappus 质心定理”的已有来源是：把面积微元 \(dA\) 看成绕轴转出一个薄环，体积微元约为 \(2\pi y,dA\)，积分得 \(2\pi\int y,dA=2\pi A\bar y\)。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>选择填空遇到已知质心的旋转体可秒用：先求面积或弧长，再求质心到旋转轴距离，最后乘 \(2\pi d\)。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：半圆区域面积为 \(A\)，其质心到某外部平行轴距离为 \(d\) 时，旋转体体积直接为 \(2\pi dA\)，比重新写垫片积分更快。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：旋转轴与平面图形不相交、且图形面积或曲线长度与质心位置已知时使用；更适合选择填空快速计算。</li>
+<li>易错：旋转轴不能穿过图形内部；若题目要求严格推导或图形跨轴，优先回到普通定积分法。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：旋转轴不能穿过图形内部；若题目要求严格推导或图形跨轴，优先回到普通定积分法。</li>
+</ul>
+<h2 id="10-jensen">10. Jensen 不等式</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到凸函数、加权平均、期望中的函数，可想到 Jensen。</li>
+</ul>
+<p>$$
+\begin{gathered}
+f\text{凸}\Rightarrow
+f\left(\sum \lambda_i x_i\right)\le \sum \lambda_i f(x_i),
+\quad \lambda_i\ge0,\ \sum\lambda_i=1
+\\
+f(EX)\le E[f(X)]
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：凸函数的平均点函数值不超过函数值平均。</li>
+<li><strong>适用条件</strong>：不等式、期望估计、选择填空。</li>
+<li><strong>简短证明/来源</strong>：由凸函数图像在弦下方或切线性质推广得到。</li>
+<li><strong>一个小例子</strong>：\(E(X^2)\ge(EX)^2\) 是 Jensen 的特例。</li>
+<li><strong>学习拆解类型</strong>：general</li>
+<li><strong>证明路线：定义、条件、变形</strong>：本卡“Jensen 不等式”的已有来源是：由凸函数图像在弦下方或切线性质推广得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先写出公式成立的对象、定义域和必要条件。</li>
+<li>从定义或教材标准公式出发，用代数变形把题目化成已知形式。</li>
+<li>中途每一步只使用允许的恒等变形、极限、求导、积分或线性变换。</li>
+<li>最后补充边界、符号、常数、单位或特殊情形。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>题目结构与本卡标题、标签或条件明显对应</li>
+<li>看到凸函数、加权平均、期望中的函数，可想到 Jensen。</li>
+<li><strong>考场步骤</strong>：对照条件 → 写标准式 → 代入化简 → 检查边界 → 写结论</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：什么时候可以把本公式作为考场主方法？（本卡例子：\(E(X^2)\ge(EX)^2\) 是 Jensen 的特例。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>题目关键词匹配本卡触发条件。</li>
+<li>变量范围和适用条件全部满足。</li>
+<li>使用后能明显减少计算量，并且结论可回代检查。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：不等式、期望估计、选择填空。</li>
+<li>易错：必须判断凸凹方向；凹函数不等号反向。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：必须判断凸凹方向；凹函数不等号反向。</li>
+</ul>
+<h2 id="11-toeplitz">11. Toeplitz 定理与加权平均</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到平均值极限、加权和极限，可用它理解。</li>
+</ul>
+<p>$$
+\begin{gathered}
+a_n\to A,\quad p_{n,k}\ge0,\quad \sum_{k=1}^{n}p_{n,k}=1
+\\
+\max_{1\le k\le n}p_{n,k}\to0
+\Rightarrow \sum_{k=1}^{n}p_{n,k}a_k\to A
+\\
+\frac{a_1+\cdots+a_n}{n}\to A
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Toeplitz 定理说稳定序列的温和加权平均仍稳定到同一极限。</li>
+<li><strong>适用条件</strong>：数列平均、加权平均极限。</li>
+<li><strong>简短证明/来源</strong>：把前面有限项和后面尾项分开估计即可证明。</li>
+<li><strong>一个小例子</strong>：若 \(a_n\to A\)，则 Cesaro 平均也趋于 A。</li>
+<li><strong>学习拆解类型</strong>：limit</li>
+<li><strong>证明路线：局部主项与误差阶</strong>：本卡“Toeplitz 定理与加权平均”的已有来源是：把前面有限项和后面尾项分开估计即可证明。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先明确趋近点和变量替换条件，确认函数在该点附近有定义。</li>
+<li>把复杂表达式化成等价无穷小、Taylor 主项或标准极限。</li>
+<li>若出现加减，必须先检查主项是否抵消；抵消后继续展开下一阶。</li>
+<li>最后把余项写成更高阶小量或有界量，说明商的极限为什么成立。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>0/0、∞/∞、差值趋零、主项抵消、局部近似</li>
+<li>看到平均值极限、加权和极限，可用它理解。</li>
+<li><strong>考场步骤</strong>：定型 → 找主项 → 查抵消 → 算常数 → 补条件</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的局部极限，怎样判断能不能直接替换？（本卡例子：若 \(a_n\to A\)，则 Cesaro 平均也趋于 A。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先看是否是乘除结构；乘除通常可直接用等价替换。</li>
+<li>若是加减结构，先展开到同阶主项，不能把每一项机械替换。</li>
+<li>保留最低非零阶后再约去公共因子，常数即为极限。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：数列平均、加权平均极限。</li>
+<li>易错：权重条件必须满足，不能对任意权重乱用。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：权重条件必须满足，不能对任意权重乱用。</li>
+</ul>
+<h2 id="12-euler-maclaurin">12. Euler-Maclaurin 直觉版</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到大 n 求和但没有闭式时，可用积分比较或这个直觉。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\sum_{k=1}^{n}f(k)\approx \int_1^n f(x)dx+\frac{f(1)+f(n)}2
+\\
+1+\frac12+\cdots+\frac1n=\ln n+\gamma+o(1)
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：求和可以看成积分加端点修正。</li>
+<li><strong>适用条件</strong>：数列求和渐近、调和级数估计。</li>
+<li><strong>简短证明/来源</strong>：梯形近似加高阶修正项得到 Euler-Maclaurin。</li>
+<li><strong>一个小例子</strong>：\(\sum_{k=1}^{n}k^p\) 主项约为 \(n^{p+1}/(p+1)\)。</li>
+<li><strong>学习拆解类型</strong>：probability</li>
+<li><strong>证明路线：事件分解、密度区域与条件化</strong>：本卡“Euler-Maclaurin 直觉版”的已有来源是：梯形近似加高阶修正项得到 Euler-Maclaurin。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>离散题先写事件分解；连续题先画密度支持区域和积分边界。</li>
+<li>条件概率先锁定分母事件，Bayes/全概率要说明完备事件组。</li>
+<li>数字特征题从定义出发，再用线性性、独立性或协方差公式化简。</li>
+<li>统计推断题写清样本、统计量、分布、拒绝域或置信区间含义。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>条件概率、独立性、联合密度、卷积、期望方差、估计检验</li>
+<li>看到大 n 求和但没有闭式时，可用积分比较或这个直觉。</li>
+<li><strong>考场步骤</strong>：写事件/密度 → 画区域 → 条件化 → 积分或求和 → 解释结论</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：概率题最先写什么，才能避免套错公式？（本卡例子：\(\sum_{k=1}^{n}k^p\) 主项约为 \(n^{p+1}/(p+1)\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先写清随机变量和事件，不要直接套结果。</li>
+<li>连续型先画区域，二维分布题尤其要先定积分边界。</li>
+<li>若用了独立性，必须在解答中明确说明。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：数列求和渐近、调和级数估计。</li>
+<li>易错：考研大题优先写积分比较，不必硬背完整公式。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：考研大题优先写积分比较，不必硬背完整公式。</li>
+</ul>
+<h2 id="13-betagamma">13. Beta/Gamma 快速识别</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：三角换元、分部积分、华里士递推。</li>
+<li><strong>触发关键词</strong>：选择填空可快速识别；大题优先写常规换元/分部，更稳。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\Gamma\left(\frac12\right)=\sqrt{\pi},\quad \Gamma(n+1)=n!
+\\
+B(p,q)=2\int_0^{\pi/2}\sin^{2p-1}x\cos^{2q-1}x\,dx
+\\
+\int_0^\infty \frac{x^{p-1}}{1+x}\,dx=\frac{\pi}{\sin \pi p}\quad(0&lt;p&lt;1)
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Beta/Gamma 是把一大类高次幂积分压成参数函数。</li>
+<li><strong>适用条件</strong>：高次三角积分、反常积分、概率密度归一化。</li>
+<li><strong>简短证明/来源</strong>：Beta 与 Gamma 的关系可由二重积分换元得到。</li>
+<li><strong>一个小例子</strong>：\(\int_0^{\pi/2}\sin^3xcos^2xdx=\frac12B(2,3/2)\)。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“Beta/Gamma 快速识别”的已有来源是：Beta 与 Gamma 的关系可由二重积分换元得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>选择填空可快速识别；大题优先写常规换元/分部，更稳。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：\(\int_0^{\pi/2}\sin^3xcos^2xdx=\frac12B(2,3/2)\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：高次三角积分、反常积分、概率密度归一化。</li>
+<li>易错：参数收敛条件必须检查；不会推时不要硬写冷门结论。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：参数收敛条件必须检查；不会推时不要硬写冷门结论。</li>
+</ul>
+<h2 id="14-cauchy-leibniz">14. Cauchy 凝聚判别与 Leibniz 判别</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：选择填空判敛；证明题可作思路补充</li>
+<li><strong>更稳替代</strong>：积分判别或比较判别。</li>
+<li><strong>触发关键词</strong>：看到 \(n\ln n\)、\(n(\ln n)^p\) 想凝聚；看到 \((-1)^n\) 想 Leibniz。</li>
+</ul>
+<p>$$
+\begin{gathered}
+a_n\downarrow0,\ a_n\ge0:\quad
+\sum_{n=1}^{\infty}a_n\text{收敛}\iff \sum_{k=0}^{\infty}2^k a_{2^k}\text{收敛}
+\\
+a_n\downarrow0\Rightarrow \sum(-1)^{n-1}a_n\text{收敛},\quad |R_n|\le a_{n+1}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：凝聚判别把慢变正项级数抽样放大；Leibniz 处理单调趋零交错项。</li>
+<li><strong>适用条件</strong>：含 \(1/(nln n)\)、交错级数的判敛。</li>
+<li><strong>简短证明/来源</strong>：按二倍区间分组比较可得凝聚判别。</li>
+<li><strong>一个小例子</strong>：\(\sum\frac1{nln n}\) 凝聚为 \(\sum1/k\)，发散。</li>
+<li><strong>学习拆解类型</strong>：series</li>
+<li><strong>证明路线：尾项速度与端点检查</strong>：本卡“Cauchy 凝聚判别与 Leibniz 判别”的已有来源是：按二倍区间分组比较可得凝聚判别。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先判断是正项、交错、任意项、幂级数还是 Fourier 级数。</li>
+<li>正项优先比较、比值、根值；交错先看单调趋零；任意项考虑绝对收敛。</li>
+<li>幂级数先求收敛半径，端点必须代回原级数分别检查。</li>
+<li>函数项级数还要区分逐点、一致、绝对一致等层级。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>敛散性、收敛半径、端点、逐项求导积分、Fourier 系数</li>
+<li>看到 \(n\ln n\)、\(n(\ln n)^p\) 想凝聚；看到 \((-1)^n\) 想 Leibniz。</li>
+<li><strong>考场步骤</strong>：分类 → 选判别法 → 算半径/尾项 → 查端点 → 写结论区间</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：幂级数题为什么不能只写收敛半径？（本卡例子：\(\sum\frac1{nln n}\) 凝聚为 \(\sum1/k\)，发散。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>比值或根值只给出开区间。</li>
+<li>两个端点代回后可能一个收敛一个发散。</li>
+<li>最终答案必须写成完整收敛域。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：含 \(1/(nln n)\)、交错级数的判敛。</li>
+<li>易错：凝聚要求正项单调递减；交错级数要检查单调趋零。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：凝聚要求正项单调递减；交错级数要检查单调趋零。</li>
+</ul>
+<h2 id="15-schur">15. 分块行列式与 Schur 补</h2>
+<ul>
+<li><strong>建议级别</strong>：会认即可</li>
+<li><strong>适合题型</strong>：线代选择填空与矩阵高次幂/分块计算</li>
+<li><strong>更稳替代</strong>：分块初等变换化上三角。</li>
+<li><strong>触发关键词</strong>：看见块矩阵且某块可逆时，可尝试分块初等变换。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\begin{vmatrix}A&amp;B\\0&amp;D\end{vmatrix}=|A||D|
+\\
+\begin{vmatrix}A&amp;B\\C&amp;D\end{vmatrix}=|A|\cdot|D-CA^{-1}B|\quad(A\text{可逆})
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Schur 补就是用块消元把左下角消成 0。</li>
+<li><strong>适用条件</strong>：分块矩阵行列式、参数矩阵计算。</li>
+<li><strong>简短证明/来源</strong>：分块高斯消元不改变或可控改变行列式。</li>
+<li><strong>一个小例子</strong>：\(\begin{vmatrix}E&amp;B\\C&amp;D\end{vmatrix}=|D-CB|\)。</li>
+<li><strong>学习拆解类型</strong>：linear</li>
+<li><strong>证明路线：变换类型与不变量</strong>：本卡“分块行列式与 Schur 补”的已有来源是：分块高斯消元不改变或可控改变行列式。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先判断题目允许的变换：初等变换、相似变换、合同变换或正交变换。</li>
+<li>对应抓住不变量：秩、行列式、特征值、迹、惯性指数或内积。</li>
+<li>把对象化到阶梯形、对角形、标准形或正交基下再计算。</li>
+<li>最后把标准形结论翻译回原矩阵、向量组或方程组。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>秩、解空间、特征值、相似对角化、二次型、正定</li>
+<li>看见块矩阵且某块可逆时，可尝试分块初等变换。</li>
+<li><strong>考场步骤</strong>：判变换 → 抓不变量 → 化标准形 → 读结论 → 回代验证</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：线代题中为什么不能混用相似和合同，如何从题意判断该抓哪类不变量？（本卡例子：\(\begin{vmatrix}E&amp;B\\C&amp;D\end{vmatrix}=|D-CB|\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>相似保持特征值，常用于矩阵对角化。</li>
+<li>合同保持二次型惯性指数，常用于正定和标准形。</li>
+<li>题目问二次型时优先想合同，问线性变换时优先想相似。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：分块矩阵行列式、参数矩阵计算。</li>
+<li>易错：块矩阵乘法不能交换，公式条件和顺序不能乱。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：块矩阵乘法不能交换，公式条件和顺序不能乱。</li>
+</ul>
+<h2 id="16-wallis">16. 华里士公式（Wallis）</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：降幂公式或分部积分递推。</li>
+<li><strong>触发关键词</strong>：看到 \(\sin^n x\)、\(\cos^n x\) 在 \([0,\pi/2]\) 上积分，直接想它。</li>
+</ul>
+<p>$$
+\begin{gathered}
+I_n=\int_0^{\pi/2}\sin^n x\,dx=\int_0^{\pi/2}\cos^n x\,dx
+\\
+I_n=\frac{n-1}{n}I_{n-2}
+\\
+I_{2m}=\frac{(2m-1)!!}{(2m)!!}\frac{\pi}{2},\quad
+I_{2m+1}=\frac{(2m)!!}{(2m+1)!!}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：华里士公式就是高次三角积分的递推压缩器。</li>
+<li><strong>适用条件</strong>：高次三角积分，尤其 \(0\) 到 \(\pi/2\)。</li>
+<li><strong>简短证明/来源</strong>：对 \(I_n=\int\sin^{n-1}x\sin xdx\) 分部，可得到 \(I_n=(n-1)I_{n-2}/n\)。</li>
+<li><strong>一个小例子</strong>：\(\int_0^{\pi/2}\sin^5xdx=\frac{4!!}{5!!}=\frac{8}{15}\)。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“华里士公式（Wallis）”的已有来源是：对 \(I_n=\int\sin^{n-1}x\sin xdx\) 分部，可得到 \(I_n=(n-1)I_{n-2}/n\)。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>看到 \(\sin^n x\)、\(\cos^n x\) 在 \([0,\pi/2]\) 上积分，直接想它。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：\(\int_0^{\pi/2}\sin^5xdx=\frac{4!!}{5!!}=\frac{8}{15}\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：高次三角积分，尤其 \(0\) 到 \(\pi/2\)。</li>
+<li>易错：区间不是 \([0,\pi/2]\) 时不要硬套；先用对称性变换。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：区间不是 \([0,\pi/2]\) 时不要硬套；先用对称性变换。</li>
+</ul>
+<h2 id="17-frullani">17. Frullani 型积分</h2>
+<ul>
+<li><strong>建议级别</strong>：会认即可</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：含参数积分、换元后再求导/积分。</li>
+<li><strong>触发关键词</strong>：只在题型结构非常明显时使用；考研以识别为主。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\int_0^\infty \frac{f(ax)-f(bx)}{x}\,dx=[f(0)-f(\infty)]\ln\frac{b}{a}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：它把两个尺度下的函数差异压缩成一个对数。</li>
+<li><strong>适用条件</strong>：特殊反常积分，函数在 0 与无穷处有极限。</li>
+<li><strong>简短证明/来源</strong>：可通过换元和积分区间差分直观理解。</li>
+<li><strong>一个小例子</strong>：\(\int_0^\infty\frac{e^{-ax}-e^{-bx}}{x}dx=\ln\frac{b}{a}\)。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“Frullani 型积分”的已有来源是：可通过换元和积分区间差分直观理解。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>只在题型结构非常明显时使用；考研以识别为主。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：\(\int_0^\infty\frac{e^{-ax}-e^{-bx}}{x}dx=\ln\frac{b}{a}\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：特殊反常积分，函数在 0 与无穷处有极限。</li>
+<li>易错：适用条件较细，不能随便套。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：适用条件较细，不能随便套。</li>
+</ul>
+<h2 id="18-raabe-dirichlet">18. Raabe 与 Dirichlet 判别</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空判敛；证明题可作思路补充</li>
+<li><strong>更稳替代</strong>：比较判别、Leibniz 判别、Abel/Dirichlet 常规表述。</li>
+<li><strong>触发关键词</strong>：比值极限等于 1 时考虑 Raabe；含 \(\sin n\)、\((-1)^n\) 的结构考虑 Dirichlet。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\rho=\lim_{n\to\infty}n\left(\frac{u_n}{u_{n+1}}-1\right)
+\\
+\rho&gt;1\Rightarrow \sum u_n\text{收敛},\quad \rho&lt;1\Rightarrow \sum u_n\text{发散}
+\\
+\sum a_nb_n:\quad \sum a_n\text{部分和有界},\ b_n\downarrow0\Rightarrow \sum a_nb_n\text{收敛}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Raabe 是比值判别的二阶加强版；Dirichlet 处理“有界振荡×趋零”。</li>
+<li><strong>适用条件</strong>：比值判别失效或带振荡项的级数。</li>
+<li><strong>简短证明/来源</strong>：Raabe 与 p 级数比较；Dirichlet 用分部求和思想。</li>
+<li><strong>一个小例子</strong>：\(\sum \frac{\sin nx}{n}\) 常用 Dirichlet 思想。</li>
+<li><strong>学习拆解类型</strong>：series</li>
+<li><strong>证明路线：尾项速度与端点检查</strong>：本卡“Raabe 与 Dirichlet 判别”的已有来源是：Raabe 与 p 级数比较；Dirichlet 用分部求和思想。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先判断是正项、交错、任意项、幂级数还是 Fourier 级数。</li>
+<li>正项优先比较、比值、根值；交错先看单调趋零；任意项考虑绝对收敛。</li>
+<li>幂级数先求收敛半径，端点必须代回原级数分别检查。</li>
+<li>函数项级数还要区分逐点、一致、绝对一致等层级。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>敛散性、收敛半径、端点、逐项求导积分、Fourier 系数</li>
+<li>比值极限等于 1 时考虑 Raabe；含 \(\sin n\)、\((-1)^n\) 的结构考虑 Dirichlet。</li>
+<li><strong>考场步骤</strong>：分类 → 选判别法 → 算半径/尾项 → 查端点 → 写结论区间</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：幂级数题为什么不能只写收敛半径？（本卡例子：\(\sum \frac{\sin nx}{n}\) 常用 Dirichlet 思想。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>比值或根值只给出开区间。</li>
+<li>两个端点代回后可能一个收敛一个发散。</li>
+<li>最终答案必须写成完整收敛域。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：比值判别失效或带振荡项的级数。</li>
+<li>易错：考研一般不要求复杂证明，知道触发场景即可。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：考研一般不要求复杂证明，知道触发场景即可。</li>
+</ul>
+<h2 id="19-cayley-hamilton">19. Cayley-Hamilton 定理</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：线代选择填空与矩阵高次幂/分块计算</li>
+<li><strong>更稳替代</strong>：对角化、递推降阶、直接归纳。</li>
+<li><strong>触发关键词</strong>：看到 \(A^n\)、\(f(A)\)、\(A^{-1}\) 的多项式表示，先求 \(p(lambda)=|\lambda E-A|\)，再写 \(p(A)=0\) 做降阶递推。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\text{若 }p(\lambda)=|\lambda E-A|,\quad \text{则 }p(A)=0
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：矩阵会满足自己的特征多项式，因此所有高次幂都能被压回 \(E,A,dots,A^{n-1}\) 的线性组合。</li>
+<li><strong>适用条件</strong>：适合求矩阵高次幂、矩阵多项式、反矩阵表达式；方阵才可用，先统一特征多项式写法。</li>
+<li><strong>简短证明/来源</strong>：由恒等式 \((\lambda E-A)\operatorname{adj}(\lambda E-A)=p(lambda)E\) 比较多项式系数，并令 \(lambda) 形式上替换为 \(A\)，可得 \(p(A)=0\)。</li>
+<li><strong>一个小例子</strong>：若 \(p(lambda)=\lambda^2-3\lambda+2\)，则 \(A^2=3A-2E\)，进而 \(A^3=3A^2-2A=7A-6E\)。</li>
+<li><strong>学习拆解类型</strong>：linear</li>
+<li><strong>证明路线：变换类型与不变量</strong>：本卡“Cayley-Hamilton 定理”的已有来源是：由恒等式 \((\lambda E-A)\operatorname{adj}(\lambda E-A)=p(lambda)E\) 比较多项式系数，并令 \(lambda) 形式上替换为 \(A\)，可得 \(p(A)=…。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。
+- **证明路线**：
+  - 先判断题目允许的变换：初等变换、相似变换、合同变换或正交变换。
+  - 对应抓住不变量：秩、行列式、特征值、迹、惯性指数或内积。
+  - 把对象化到阶梯形、对角形、标准形或正交基下再计算。
+  - 最后把标准形结论翻译回原矩阵、向量组或方程组。
+- **使用场景：什么时候想到它**：
+  - 秩、解空间、特征值、相似对角化、二次型、正定
+  - 看到 \(A^n\)、\(f(A)\)、\(A^{-1}\) 的多项式表示，先求 \(p(lambda)=|\lambda E-A|\)，再写 \(p(A)=0\) 做降阶递推。</li>
+<li><strong>考场步骤</strong>：判变换 → 抓不变量 → 化标准形 → 读结论 → 回代验证</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：线代题中为什么不能混用相似和合同，如何从题意判断该抓哪类不变量？（本卡例子：若 \(p(lambda)=\lambda^2-3\lambda+2\)，则 \(A^2=3A-2E\)，进而 \(A^3=3A^2-2A=7A-6E\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>相似保持特征值，常用于矩阵对角化。</li>
+<li>合同保持二次型惯性指数，常用于正定和标准形。</li>
+<li>题目问二次型时优先想合同，问线性变换时优先想相似。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：适合求矩阵高次幂、矩阵多项式、反矩阵表达式；方阵才可用，先统一特征多项式写法。</li>
+<li>易错：不要把特征值代入和矩阵代入混为一谈；若用 \(|A-\lambda E|\) 定义，多项式可能差一个符号，但令其为 0 的关系不变。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：不要把特征值代入和矩阵代入混为一谈；若用 \(|A-\lambda E|\) 定义，多项式可能差一个符号，但令其为 0 的关系不变。</li>
+</ul>
+<h2 id="20">20. 全期望与全方差</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：概率大题建模与选择填空快速识别</li>
+<li><strong>更稳替代</strong>：先写联合分布/条件分布，再逐层求和。</li>
+<li><strong>触发关键词</strong>：看到“先随机选盒子/参数/人群，再抽样”，优先设条件变量 \(Y\)，分别求 \(E(X|Y)\) 和 \(D(X|Y)\)。</li>
+</ul>
+<p>$$
+\begin{gathered}
+E(X)=E[E(X|Y)]
+\\
+D(X)=E[D(X|Y)]+D(E[X|Y])
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：全期望就是先在每个条件世界里求平均，再按条件世界出现的概率加权；全方差把总波动拆成组内波动与组间波动。</li>
+<li><strong>适用条件</strong>：适合分层随机过程、混合分布、先抽环境再抽样本的题；条件期望必须对给定条件下的随机性取平均。</li>
+<li><strong>简短证明/来源</strong>：离散情形有 \(E(X)=\sum_y E(X|Y=y)P(Y=y)\)；方差分解来自 \(X-E X=[X-E(X|Y)]+[E(X|Y)-EX]\)，交叉项期望为 0。</li>
+<li><strong>一个小例子</strong>：先等概率选盒 A/B，红球概率分别为 0.2/0.8，则抽到红球指示变量 \(X\) 的期望为 \(0.5\times0.2+0.5\times0.8=0.5\)。</li>
+<li><strong>学习拆解类型</strong>：probability</li>
+<li><strong>证明路线：事件分解、密度区域与条件化</strong>：本卡“全期望与全方差”的已有来源是：离散情形有 \(E(X)=\sum_y E(X|Y=y)P(Y=y)\)；方差分解来自 \(X-E X=[X-E(X|Y)]+[E(X|Y)-EX]\)，交叉项期望为 0。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>离散题先写事件分解；连续题先画密度支持区域和积分边界。</li>
+<li>条件概率先锁定分母事件，Bayes/全概率要说明完备事件组。</li>
+<li>数字特征题从定义出发，再用线性性、独立性或协方差公式化简。</li>
+<li>统计推断题写清样本、统计量、分布、拒绝域或置信区间含义。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>条件概率、独立性、联合密度、卷积、期望方差、估计检验</li>
+<li>看到“先随机选盒子/参数/人群，再抽样”，优先设条件变量 \(Y\)，分别求 \(E(X|Y)\) 和 \(D(X|Y)\)。</li>
+<li><strong>考场步骤</strong>：写事件/密度 → 画区域 → 条件化 → 积分或求和 → 解释结论</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：概率题最先写什么，才能避免套错公式？（本卡例子：先等概率选盒 A/B，红球概率分别为 0.2/0.8，则抽到红球指示变量 \(X\) 的期望为 \(0.5\times0.2+0.5\times0.8=0.5\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先写清随机变量和事件，不要直接套结果。</li>
+<li>连续型先画区域，二维分布题尤其要先定积分边界。</li>
+<li>若用了独立性，必须在解答中明确说明。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：适合分层随机过程、混合分布、先抽环境再抽样本的题；条件期望必须对给定条件下的随机性取平均。</li>
+<li>易错：不要把 \(E(X|Y)\) 当常数；它是 \(Y\) 的函数。全方差第二项是 \(D(E[X|Y])\)，不是 \(E[D(Y|X)]\)。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：不要把 \(E(X|Y)\) 当常数；它是 \(Y\) 的函数。全方差第二项是 \(D(E[X|Y])\)，不是 \(E[D(Y|X)]\)。</li>
+</ul>
+<h2 id="21-stolz-cesaro">21. Stolz-Cesaro 公式</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到 \(\sum a_k/n^p\)、分子分母都趋无穷的数列，可考虑差分。</li>
+</ul>
+<p>$$
+\begin{gathered}
+b_n\uparrow\infty,\quad
+\lim_{n\to\infty}\frac{a_n-a_{n-1}}{b_n-b_{n-1}}=L
+\Rightarrow
+\lim_{n\to\infty}\frac{a_n}{b_n}=L
+\\
+\frac{a_1+\cdots+a_n}{n}\to A\quad(a_n\to A)
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：Stolz 是离散版洛必达，比较累积量的增量。</li>
+<li><strong>适用条件</strong>：求和比值型数列极限、平均值极限。</li>
+<li><strong>简短证明/来源</strong>：把 \(a_n,b_n\) 看成离散累积函数，差分相当于导数。</li>
+<li><strong>一个小例子</strong>：\(\lim n^{-2}\sum_{k=1}^{n}k=1/2\)。</li>
+<li><strong>学习拆解类型</strong>：limit</li>
+<li><strong>证明路线：局部主项与误差阶</strong>：本卡“Stolz-Cesaro 公式”的已有来源是：把 \(a_n,b_n\) 看成离散累积函数，差分相当于导数。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先明确趋近点和变量替换条件，确认函数在该点附近有定义。</li>
+<li>把复杂表达式化成等价无穷小、Taylor 主项或标准极限。</li>
+<li>若出现加减，必须先检查主项是否抵消；抵消后继续展开下一阶。</li>
+<li>最后把余项写成更高阶小量或有界量，说明商的极限为什么成立。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>0/0、∞/∞、差值趋零、主项抵消、局部近似</li>
+<li>看到 \(\sum a_k/n^p\)、分子分母都趋无穷的数列，可考虑差分。</li>
+<li><strong>考场步骤</strong>：定型 → 找主项 → 查抵消 → 算常数 → 补条件</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的局部极限，怎样判断能不能直接替换？（本卡例子：\(\lim n^{-2}\sum_{k=1}^{n}k=1/2\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先看是否是乘除结构；乘除通常可直接用等价替换。</li>
+<li>若是加减结构，先展开到同阶主项，不能把每一项机械替换。</li>
+<li>保留最低非零阶后再约去公共因子，常数即为极限。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：求和比值型数列极限、平均值极限。</li>
+<li>易错：要求分母单调趋无穷；不要把它当作任意数列版洛必达。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：要求分母单调趋无穷；不要把它当作任意数列版洛必达。</li>
+</ul>
+<h2 id="22-bertrand">22. Bertrand 判别与对数级数标尺</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空判敛；证明题可作思路补充</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到 \(n\ln n\)、\(n\ln n\ln\ln n\) 分母结构时联想它。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\sum_{n=2}^{\infty}\frac1{n(\ln n)^p}\text{收敛}\iff p&gt;1
+\\
+\sum_{n=3}^{\infty}\frac1{n\ln n(\ln\ln n)^p}\text{收敛}\iff p&gt;1
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：对数级数是 p 级数边界上的第二把尺。</li>
+<li><strong>适用条件</strong>：比 p 级数更慢的正项级数判敛。</li>
+<li><strong>简短证明/来源</strong>：用积分判别，令 \(u=\ln x\) 逐层换元。</li>
+<li><strong>一个小例子</strong>：\(\sum1/[n(\ln n)^2]\) 收敛，\(\sum1/(nln n)\) 发散。</li>
+<li><strong>学习拆解类型</strong>：series</li>
+<li><strong>证明路线：尾项速度与端点检查</strong>：本卡“Bertrand 判别与对数级数标尺”的已有来源是：用积分判别，令 \(u=\ln x\) 逐层换元。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先判断是正项、交错、任意项、幂级数还是 Fourier 级数。</li>
+<li>正项优先比较、比值、根值；交错先看单调趋零；任意项考虑绝对收敛。</li>
+<li>幂级数先求收敛半径，端点必须代回原级数分别检查。</li>
+<li>函数项级数还要区分逐点、一致、绝对一致等层级。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>敛散性、收敛半径、端点、逐项求导积分、Fourier 系数</li>
+<li>看到 \(n\ln n\)、\(n\ln n\ln\ln n\) 分母结构时联想它。</li>
+<li><strong>考场步骤</strong>：分类 → 选判别法 → 算半径/尾项 → 查端点 → 写结论区间</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：幂级数题为什么不能只写收敛半径？（本卡例子：\(\sum1/[n(\ln n)^2]\) 收敛，\(\sum1/(nln n)\) 发散。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>比值或根值只给出开区间。</li>
+<li>两个端点代回后可能一个收敛一个发散。</li>
+<li>最终答案必须写成完整收敛域。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：比 p 级数更慢的正项级数判敛。</li>
+<li>易错：下标要从使对数有意义处开始；这是拓展技巧，大题优先写积分判别。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：下标要从使对数有意义处开始；这是拓展技巧，大题优先写积分判别。</li>
+</ul>
+<h2 id="23-feynman">23. 含参数积分求导技巧（Feynman 技巧）</h2>
+<ul>
+<li><strong>建议级别</strong>：建议背/会用</li>
+<li><strong>适合题型</strong>：选择填空提速；大题中作为辅助推导更稳</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到 \(\ln x\)、\(x^a\)、\(1/(x+a)\) 等参数结构时考虑。</li>
+</ul>
+<p>$$
+\begin{gathered}
+F(a)=\int_{\alpha}^{\beta}f(x,a)dx
+\\
+F'(a)=\int_{\alpha}^{\beta}f_a(x,a)dx
+\\
+F(a)=\int_{\alpha(a)}^{\beta(a)}f(x,a)dx
+\Rightarrow
+F'=f(\beta,a)\beta'-f(\alpha,a)\alpha'+\int_{\alpha}^{\beta}f_a(x,a)dx
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：把难积分升级成一个函数，求导后它可能变简单。</li>
+<li><strong>适用条件</strong>：含 \(\ln\)、参数幂、分母参数的定积分。</li>
+<li><strong>简短证明/来源</strong>：由积分上限函数求导和偏导与积分交换得到。</li>
+<li><strong>一个小例子</strong>：设 \(F(a)=\int_0^1(x^a-1)/\ln xdx\)，则 \(F'(a)=1/(a+1)\)。</li>
+<li><strong>学习拆解类型</strong>：integral</li>
+<li><strong>证明路线：换元、分部、对称与递推</strong>：本卡“含参数积分求导技巧（Feynman 技巧）”的已有来源是：由积分上限函数求导和偏导与积分交换得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先识别被积函数结构：复合函数、乘积、根式、三角幂、奇偶性或奇点。</li>
+<li>复合结构优先换元；乘积结构考虑分部；对称区间考虑配对。</li>
+<li>高次幂或参数族积分常用递推，反常积分必须先判断收敛。</li>
+<li>计算结束后把上下限、常数因子和积分常数补回。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>换元、分部、对称区间、三角幂、反常积分、面积体积</li>
+<li>看到 \(\ln x\)、\(x^a\)、\(1/(x+a)\) 等参数结构时考虑。</li>
+<li><strong>考场步骤</strong>：判结构 → 选方法 → 处理边界 → 计算主积分 → 验收敛/常数</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的积分题，第一步该看什么？（本卡例子：设 \(F(a)=\int_0^1(x^a-1)/\ln xdx\)，则 \(F'(a)=1/(a+1)\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先判断是定积分还是不定积分；定积分优先看区间对称和换元。</li>
+<li>若是高次三角幂，优先想 Wallis、降幂或 Beta/Gamma。</li>
+<li>反常积分不要先算值，先写收敛判别。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：含 \(\ln\)、参数幂、分母参数的定积分。</li>
+<li>易错：交换求导和积分需要连续性或一致收敛等条件，考场要简单说明。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：交换求导和积分需要连续性或一致收敛等条件，考场要简单说明。</li>
+</ul>
+<h2 id="24">24. 正矢、余矢与历史三角函数</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到 versin、hav、exsec 不要慌，翻译回 \(1-\cos x\)、\(\sec x-1\)。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\operatorname{versin}x=1-\cos x=2\sin^2\frac{x}{2}
+\\
+\operatorname{coversin}x=1-\sin x
+\\
+\operatorname{exsec}x=\sec x-1\sim\frac{x^2}{2}
+\\
+\operatorname{hav}x=\frac{1-\cos x}{2}=\sin^2\frac{x}{2}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：这些冷门函数多数只是常见三角组合换了名字。</li>
+<li><strong>适用条件</strong>：偶尔在资料或几何推导里遇到的冷门记号。</li>
+<li><strong>简短证明/来源</strong>：由定义和半角公式得到。</li>
+<li><strong>一个小例子</strong>：小角下 \(\operatorname{versin}xsim x^2/2\)。</li>
+<li><strong>学习拆解类型</strong>：trig</li>
+<li><strong>证明路线：和差角公式统一生成</strong>：本卡“正矢、余矢与历史三角函数”的已有来源是：由定义和半角公式得到。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>把目标角拆成 A±B、2A、A/2 或 t=tan(x/2) 的形式。</li>
+<li>从 sin(A±B)、cos(A±B) 出发，通过相加、相减或配方得到目标式。</li>
+<li>若公式涉及平方或乘积，优先考虑降幂、积化和差、和差化积。</li>
+<li>最后检查角度单位、象限符号和系数 1/2，避免符号错误。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>三角乘积、三角和差、角度组合、振幅相位、降幂</li>
+<li>看到 versin、hav、exsec 不要慌，翻译回 \(1-\cos x\)、\(\sec x-1\)。</li>
+<li><strong>考场步骤</strong>：看角度关系 → 选和差/倍半/万能公式 → 统一频率或相位 → 化简系数 → 检查象限</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：看到三角乘积或和差，怎么决定变形方向？（本卡例子：小角下 \(\operatorname{versin}xsim x^2/2\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>乘积难积分时用积化和差，把乘法变成可积分的和。</li>
+<li>和差难比较时用和差化积，把零点和符号暴露出来。</li>
+<li>线性组合 a sin x+b cos x 优先化成 R sin(x+φ)。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：偶尔在资料或几何推导里遇到的冷门记号。</li>
+<li>易错：考研不会硬考这些名称，了解是为了读资料和识别结构。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：考研不会硬考这些名称，了解是为了读资料和识别结构。</li>
+</ul>
+<h2 id="25">25. 常见无穷小尺度链</h2>
+<ul>
+<li><strong>建议级别</strong>：拓展了解</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：看到 \(e^{-1/x}\)、\(|\ln x|\)、幂函数混合，先排尺度。</li>
+</ul>
+<p>$$
+\begin{gathered}
+x\to0^+:\quad
+e^{-1/x}\ll x^m\ll x^a|\ln x|^b\ll x^c\quad(0&lt;c&lt;a,\ m&gt;0)
+\\
+x^p=o(x^q)\quad(p&gt;q,\ x\to0)
+\\
+|\ln x|^b=o(x^{-a})\quad(a&gt;0)
+\\
+e^{-1/x}=o(x^m)\quad(m&gt;0)
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：指数型小量比任何幂次都小，对数比任何负幂都慢。</li>
+<li><strong>适用条件</strong>：比较极快小量、含 \(e^{-1/x}\) 的极限。</li>
+<li><strong>简短证明/来源</strong>：可令 \(t=1/x\toinfty\)，转成指数、幂、对数增长阶比较。</li>
+<li><strong>一个小例子</strong>：\(e^{-1/x}/x^{100}\to0\)。</li>
+<li><strong>学习拆解类型</strong>：limit</li>
+<li><strong>证明路线：局部主项与误差阶</strong>：本卡“常见无穷小尺度链”的已有来源是：可令 \(t=1/x\toinfty\)，转成指数、幂、对数增长阶比较。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>先明确趋近点和变量替换条件，确认函数在该点附近有定义。</li>
+<li>把复杂表达式化成等价无穷小、Taylor 主项或标准极限。</li>
+<li>若出现加减，必须先检查主项是否抵消；抵消后继续展开下一阶。</li>
+<li>最后把余项写成更高阶小量或有界量，说明商的极限为什么成立。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>0/0、∞/∞、差值趋零、主项抵消、局部近似</li>
+<li>看到 \(e^{-1/x}\)、\(|\ln x|\)、幂函数混合，先排尺度。</li>
+<li><strong>考场步骤</strong>：定型 → 找主项 → 查抵消 → 算常数 → 补条件</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：遇到含本公式的局部极限，怎样判断能不能直接替换？（本卡例子：\(e^{-1/x}/x^{100}\to0\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>先看是否是乘除结构；乘除通常可直接用等价替换。</li>
+<li>若是加减结构，先展开到同阶主项，不能把每一项机械替换。</li>
+<li>保留最低非零阶后再约去公共因子，常数即为极限。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：比较极快小量、含 \(e^{-1/x}\) 的极限。</li>
+<li>易错：这是拓展尺度链；常规题可用洛必达或换元证明。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：这是拓展尺度链；常规题可用洛必达或换元证明。</li>
+</ul>
+<h2 id="26-183672">26. 18°、36°、72° 精确三角值</h2>
+<ul>
+<li><strong>建议级别</strong>：会认即可</li>
+<li><strong>适合题型</strong>：选择填空提速，主观题谨慎使用</li>
+<li><strong>更稳替代</strong>：回到教材常规方法，先保证条件和步骤可说明。</li>
+<li><strong>触发关键词</strong>：选择填空出现 18、36、54、72 度时可查；大题一般不强制背。</li>
+</ul>
+<p>$$
+\begin{gathered}
+\sin18^\circ=\frac{\sqrt5-1}{4},\quad
+\cos36^\circ=\frac{\sqrt5+1}{4}
+\\
+\cos72^\circ=\frac{\sqrt5-1}{4},\quad
+\sin54^\circ=\frac{\sqrt5+1}{4}
+\\
+\sin36^\circ=\frac{\sqrt{10-2\sqrt5}}{4},\quad
+\cos18^\circ=\frac{\sqrt{10+2\sqrt5}}{4}
+\\
+\tan36^\circ=\sqrt{5-2\sqrt5},\quad
+\tan72^\circ=\sqrt{5+2\sqrt5}
+\end{gathered}
+$$</p>
+<ul>
+<li><strong>一句话理解</strong>：18°/36° 系列来自五边形和黄金比例，冷门但偶尔能秒杀特殊角。</li>
+<li><strong>适用条件</strong>：选择填空、几何三角、特殊值检验。</li>
+<li><strong>简短证明/来源</strong>：可由 \(\cos36^circ\) 满足黄金比例方程或五倍角公式推出。</li>
+<li><strong>一个小例子</strong>：\(\sin18^circ=(\sqrt5-1)/4\)。</li>
+<li><strong>学习拆解类型</strong>：trig</li>
+<li><strong>证明路线：和差角公式统一生成</strong>：本卡“18°、36°、72° 精确三角值”的已有来源是：可由 \(\cos36^circ\) 满足黄金比例方程或五倍角公式推出。。考场证明不需要写成教材长证明，但必须交代“从哪里来、用了什么条件、为什么能化简”。</li>
+<li><strong>证明路线</strong>：</li>
+<li>把目标角拆成 A±B、2A、A/2 或 t=tan(x/2) 的形式。</li>
+<li>从 sin(A±B)、cos(A±B) 出发，通过相加、相减或配方得到目标式。</li>
+<li>若公式涉及平方或乘积，优先考虑降幂、积化和差、和差化积。</li>
+<li>最后检查角度单位、象限符号和系数 1/2，避免符号错误。</li>
+<li><strong>使用场景：什么时候想到它</strong>：</li>
+<li>三角乘积、三角和差、角度组合、振幅相位、降幂</li>
+<li>选择填空出现 18、36、54、72 度时可查；大题一般不强制背。</li>
+<li><strong>考场步骤</strong>：看角度关系 → 选和差/倍半/万能公式 → 统一频率或相位 → 化简系数 → 检查象限</li>
+<li><strong>例题拆解：把小例子写成步骤</strong>：看到三角乘积或和差，怎么决定变形方向？（本卡例子：\(\sin18^circ=(\sqrt5-1)/4\)。）</li>
+<li><strong>例题步骤</strong>：</li>
+<li>乘积难积分时用积化和差，把乘法变成可积分的和。</li>
+<li>和差难比较时用和差化积，把零点和符号暴露出来。</li>
+<li>线性组合 a sin x+b cos x 优先化成 R sin(x+φ)。</li>
+<li><strong>检查清单：写完后必须确认</strong>：</li>
+<li>条件：选择填空、几何三角、特殊值检验。</li>
+<li>易错：优先背 15、30、45、60、75 度；这组属于加分速查，不要喧宾夺主。</li>
+<li>结论：把符号、区间、常数、维数或概率范围补完整。</li>
+<li><strong>别乱用提醒</strong>：优先背 15、30、45、60、75 度；这组属于加分速查，不要喧宾夺主。</li>
+</ul>
+<h2 id="_4">来源说明</h2>
+<ul>
+<li><a href="https://abook.hep.com.cn/39663/">高等数学（第七版）上下册·同济大学数学系·高等教育出版社</a>：用于对齐高等数学章节结构。</li>
+<li><a href="https://www.hep.com.cn/book/show/ea81ec46-0250-40bc-846c-9b9f5f3f62ae">工程数学 线性代数 第七版·同济大学数学系·高等教育出版社</a>：用于对齐线性代数章节结构。</li>
+<li><a href="https://abook.hep.com.cn/12349710">概率论与数理统计 第五版·高等教育出版社</a>：用于对齐概率统计常见章节与公式范围。</li>
+<li><a href="https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=5f0752d5b0b2bda7c523ccdf">全国硕士研究生招生考试数学考试大纲·高等教育出版社</a>：用于核对考研数学一范围；年份变化以当年正式大纲为准。</li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_trigonometric_identities">Wikipedia: List of trigonometric identities</a>：用于交叉核对三角恒等式、诱导公式、和差化积与积化和差。</li>
+<li><a href="https://en.wikipedia.org/wiki/Taylor_series">Wikipedia: Taylor series</a>：用于交叉核对常见函数 Maclaurin 展开与主项法。</li>
+<li><a href="https://en.wikipedia.org/wiki/Small-angle_approximation">Wikipedia: Small-angle approximation</a>：用于交叉核对小角近似、误差阶和弧度制限制。</li>
+<li><a href="https://en.wikipedia.org/wiki/Hyperbolic_functions">Wikipedia: Hyperbolic functions</a>：用于交叉核对双曲函数定义、恒等式与三角类比。</li>
+<li><a href="https://dlmf.nist.gov/4.21">DLMF §4.21 Trigonometric Identities</a>：用于交叉核对三角恒等式、平方乘积公式与倍角公式。</li>
+<li><a href="https://dlmf.nist.gov/5.12">DLMF §5.12 Beta Function</a>：用于交叉核对 Beta/Gamma 关系与相关积分形式。</li>
+<li><a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda366.htm">NIST/SEMATECH e-Handbook: Gallery of Distributions</a>：用于交叉核对常见概率分布名称与统计分布范围。</li>
+</ul>
+</div>
+<script>
+/* 分块渐进排版（KY-Toolkit）*/
+(function(){
+  var CHUNK = 30;
+  function groups(){
+    var root=document.querySelector(".wrap")||document.body;
+    var kids=[],all=root.children,i,t;
+    for(i=0;i<all.length;i++){var tg=all[i].tagName;if(tg!=="SCRIPT"&&tg!=="STYLE")kids.push(all[i]);}
+    var out=[],cur=[],cnt=0,d2=0,br=0;
+    function flush(){if(cur.length){out.push(cur);cur=[];cnt=0;d2=0;br=0;}}
+    for(i=0;i<kids.length;i++){
+      t=kids[i].textContent||"";
+      cur.push(kids[i]);
+      cnt+=t.split("$").length-1;
+      d2+=(t.split("$$").length-1)%2;
+      br+=(t.split("\\[").length-1)-(t.split("\\]").length-1);
+      if(cnt>=CHUNK&&d2%2===0&&br===0)flush();
+    }
+    flush();return out;
+  }
+  function run(){
+    var gs=groups(),i=0;
+    function step(){
+      if(i>=gs.length)return;
+      var batch=gs[i++],p=null;
+      try{p=MathJax.typesetPromise(batch);}catch(e){p=null;}
+      if(p&&p.then)p.then(function(){setTimeout(step,0);},function(){setTimeout(step,30);});
+      else setTimeout(step,30);
+    }
+    step();
+  }
+  function boot(){
+    try{
+      if(window.MathJax&&window.MathJax.startup&&window.MathJax.startup.promise){window.MathJax.startup.promise.then(run,run);return;}
+    }catch(e){}
+    setTimeout(boot,150);
+  }
+  boot();
+})();
+</script>
+
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+<script src="ky-fbridge.js"></script>
+</body>
+</html>

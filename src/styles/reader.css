@@ -1,0 +1,590 @@
+.reader-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.reader-meta {
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.reader-top-sp {
+  flex: 1;
+}
+
+.reader-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 420px;
+  gap: 38px;
+  align-items: start;
+  padding-top: 24px;
+}
+
+.reader-paper {
+  --reader-bottom-pad: 58px;
+  max-width: 820px;
+  padding: 44px 46px var(--reader-bottom-pad);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  background: var(--card-solid);
+  box-shadow: var(--shadow-card);
+}
+
+.paper-head {
+  margin-bottom: 26px;
+}
+
+.paper-eyebrow {
+  display: flex;
+  gap: 12px;
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sub);
+}
+
+.paper-title {
+  margin: 12px 0 10px;
+  font-family: var(--serif);
+  font-size: clamp(28px, 3.6vw, 40px);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.paper-title em {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-style: normal;
+  letter-spacing: 0;
+  color: var(--sub);
+}
+
+.paper-deck {
+  margin: 12px 0 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--line);
+  color: var(--sub);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.para {
+  margin: 0 0 24px;
+  font-size: 18px;
+  line-height: 2;
+  letter-spacing: 0.005em;
+  color: var(--ink);
+}
+
+.sentence {
+  display: inline;
+  margin: 0;
+  padding: 1px 2px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s, box-shadow 0.12s;
+}
+
+@media (hover: hover) {
+  .sentence:hover {
+    background: var(--accent-soft);
+  }
+}
+
+.sentence.on {
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 28%, transparent);
+  color: var(--accent-ink);
+}
+
+/* 朗读中的句子：只用外框叠加，不覆盖用户选中的 .on */
+.sentence.speaking {
+  outline: 2px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  outline-offset: 1px;
+}
+
+/* ── 右侧栏：句子精读 / 本篇练习 ───────────────────── */
+
+.reader-side {
+  position: sticky;
+  top: var(--sticky-top);
+  display: flex;
+  max-height: calc(100vh - var(--sticky-top) - 22px);
+  max-height: calc(100dvh - var(--sticky-top) - 22px);
+  min-height: 0;
+}
+
+.rail-panel {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+}
+
+.rail-head {
+  align-items: center;
+  padding: 10px 12px;
+}
+
+.rail-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.rail-tab.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--on-ink);
+}
+
+.rail-close {
+  display: none;
+}
+
+.rail-body {
+  padding: 16px 18px 20px;
+}
+
+.rail-pane[hidden] {
+  display: none;
+}
+
+.detail-index {
+  margin-bottom: 10px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+
+.detail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.detail-head .detail-index {
+  margin-bottom: 0;
+}
+
+.detail-speak {
+  flex: 0 0 auto;
+}
+
+.detail-en {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.78;
+}
+
+.detail-cn {
+  margin: 0;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  line-height: 1.85;
+}
+
+.detail-cn.muted {
+  color: color-mix(in srgb, var(--sub) 55%, transparent);
+}
+
+.detail-body h4 {
+  margin: 18px 0 8px;
+  font-size: 11.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sub);
+}
+
+.detail-empty strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--serif);
+  font-size: 16px;
+}
+
+.detail-empty p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--sub);
+}
+
+.reader-vocab-list,
+.syntax-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reader-vocab-item {
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.reader-vocab-item:last-child {
+  border-bottom: 0;
+}
+
+.reader-vocab-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.reader-vocab-main {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn.reader-vocab-add {
+  flex: 0 0 auto;
+  min-height: 26px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+}
+
+.reader-vocab-main b {
+  font-size: 15px;
+}
+
+.ipa {
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.pos {
+  padding: 0 5px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--ink) 8%, var(--card-solid));
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.gk {
+  padding: 0 5px;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  font-size: 10.5px;
+  color: var(--accent-ink);
+}
+
+.reader-vocab-cn {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.syntax-item {
+  margin-bottom: 9px;
+  padding-left: 10px;
+  border-left: 2px solid var(--line);
+  font-size: 12.8px;
+  line-height: 1.75;
+  color: var(--ink-soft);
+}
+
+.syntax-item strong {
+  color: var(--ink);
+}
+
+/* ── 朗读设置面板 ───────────────────────────────── */
+
+.tts-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.tts-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.tts-row-col {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.tts-label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--sub);
+}
+
+.tts-rates {
+  display: flex;
+  gap: 8px;
+}
+
+.tts-select {
+  width: 100%;
+  min-height: 38px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13.5px;
+}
+
+.tts-select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tts-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--sub);
+}
+
+/* ── 练习（在右栏内，不弹窗） ───────────────────────── */
+
+.quiz-score {
+  margin-bottom: 12px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--ink) 4%, var(--card-solid));
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--sub);
+}
+
+.quiz-q {
+  padding: 14px 0;
+  border-top: 1px dashed var(--line);
+}
+
+.quiz-q:first-of-type {
+  border-top: 0;
+  padding-top: 4px;
+}
+
+.quiz-stem {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.quiz-tag {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink) 8%, var(--card-solid));
+  font-size: 10.5px;
+  color: var(--sub);
+}
+
+.quiz-options {
+  margin-top: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--card-solid);
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.quiz-option b {
+  flex: 0 0 auto;
+  color: var(--sub);
+}
+
+@media (hover: hover) {
+  .quiz-option:hover {
+    background: color-mix(in srgb, var(--accent) 6%, var(--card-solid));
+  }
+}
+
+.quiz-option:active {
+  transform: scale(0.99);
+}
+
+.quiz-option.right {
+  border-color: color-mix(in srgb, var(--success) 50%, transparent);
+  background: var(--success-soft);
+}
+
+.quiz-option.wrong {
+  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  background: var(--accent-soft);
+}
+
+.quiz-explain {
+  margin: 9px 0 0;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--ink) 5%, var(--card-solid));
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+/* ── 文章间导航 ─────────────────────────────────── */
+
+.reader-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 44px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.reader-nav .btn {
+  max-width: 48%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav-sp {
+  flex: 1;
+}
+
+.reader-thumb {
+  position: fixed;
+  left: 50%;
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  background: var(--card-solid);
+  box-shadow: var(--glass-highlight), var(--shadow-panel);
+  transition: opacity 0.15s var(--ease-out);
+}
+
+.reader-thumb .btn {
+  min-height: 36px;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+body.quote-bar-open .reader-thumb {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .reader-thumb {
+    display: none;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .reader-layout .reader-paper {
+    padding-bottom: calc(var(--reader-bottom-pad) + 68px);
+  }
+}
+
+@media (max-width: 980px) {
+  .reader-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .reader-paper {
+    --reader-bottom-pad: 40px;
+    max-width: none;
+    padding: 28px 18px var(--reader-bottom-pad);
+  }
+
+  /* 不用 :has() 关系选择器：荣耀 WebView 不支持，规则整条失效；底部面板靠固定定位与阴影分层，不对纸面做 blur */
+  .reader-side {
+    position: fixed;
+    top: auto; /* 覆盖桌面端 sticky 的 top:70px，否则面板从顶部 70px 处挂下而非贴底 */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: var(--z-sheet);
+    max-height: 50vh; /* vh 回退：荣耀旧 WebView 不支持 dvh，缺回退时高度上限失效、面板变全屏 */
+    max-height: 50dvh;
+    padding: 0 10px calc(10px + env(safe-area-inset-bottom));
+    transform: translateY(108%);
+    transition: transform 0.22s ease;
+  }
+
+  .reader-side.side-open {
+    transform: translateY(0);
+  }
+
+  .rail-panel {
+    max-height: 50vh; /* vh 回退：荣耀旧 WebView 不支持 dvh，缺回退时高度上限失效、面板变全屏 */
+    max-height: 50dvh;
+    border-radius: 18px 18px 0 0;
+    background: var(--card-solid);
+    box-shadow: 0 -14px 44px color-mix(in srgb, var(--ink) 18%, transparent);
+    position: relative;
+  }
+
+  .rail-panel::before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 36px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--line);
+  }
+
+  .rail-close {
+    display: inline-flex;
+  }
+
+  .paper-title {
+    font-size: 28px;
+  }
+
+  .para {
+    font-size: 17px;
+    line-height: 1.95;
+  }
+}

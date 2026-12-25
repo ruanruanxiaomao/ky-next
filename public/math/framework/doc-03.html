@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>高数上册 · 知识点总表 · 数学框架</title>
+<script>
+window.MathJax = {
+  startup: { typeset: false },
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="../vendor/mathjax/tex-svg.js"></script>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --card:#fffdf8; --accent:#b45f06; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 22px 16px 90px; }
+  .bar { position: sticky; top:0; z-index:5; display:flex; align-items:center; gap:10px;
+    padding:10px 4px; margin:-22px -16px 14px; background:rgba(250,247,240,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar a { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:.2em 0 .6em; }
+  h2 { font-size:1.22rem; margin:1.6em 0 .5em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.06rem; margin:1.3em 0 .4em; }
+  h4 { font-size:1rem; margin:1.1em 0 .35em; color:var(--soft); }
+  p, li { color:var(--ink); }
+  a { color:var(--accent); }
+  code { background:rgba(180,95,6,.09); padding:.1em .35em; border-radius:4px; font-size:.92em; }
+  pre { background:#2b2419; color:#f4ecd8; padding:12px 14px; border-radius:10px; overflow:auto; }
+  pre code { background:none; color:inherit; padding:0; }
+  blockquote { margin:1em 0; padding:.4em 1em; border-left:3px solid var(--accent);
+    background:rgba(180,95,6,.05); color:var(--soft); }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { background:rgba(180,95,6,.08); }
+  hr { border:0; border-top:1px solid var(--line); margin:1.6em 0; }
+  mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; }
+</style>
+</head>
+<body data-ky-doc="doc-03">
+<div class="wrap">
+  <div class="bar"><a href="./index.html">← 框架·速记目录</a> <span style="color:var(--soft);font-size:13px">高数上册 · 知识点总表</span></div>
+<h1 id="_1">高数上册知识点总表</h1>
+<blockquote>
+<p>使用顺序：先看前置知识，再过核心知识点，最后拿题目做归类。</p>
+</blockquote>
+<h2 id="1">第1章 函数与极限</h2>
+<ul>
+<li>前置知识：初等函数、定义域、图像变换、绝对值与不等式</li>
+<li>核心知识点：函数概念、数列极限、函数极限、无穷小与无穷大、等价无穷小、两个重要极限、连续与间断点、连续函数性质</li>
+<li>常见题型：极限计算、连续性判断、分段函数求参数、极限存在性讨论</li>
+<li>易错点：左右极限不一致、定义域遗漏、等价无穷小使用条件不清</li>
+</ul>
+<h2 id="2">第2章 导数与微分</h2>
+<ul>
+<li>前置知识：极限、切线斜率、初等函数求值、复合函数</li>
+<li>核心知识点：导数定义、求导法则、高阶导数、隐函数求导、参数方程求导、相关变化率、微分与线性近似</li>
+<li>常见题型：求导计算、切线方程、法线方程、相关变化率、微分近似</li>
+<li>易错点：链式法则漏乘、dy 与 Δy 混淆、隐函数求导时把变量当常量</li>
+</ul>
+<h2 id="3">第3章 微分中值定理与导数应用</h2>
+<ul>
+<li>前置知识：导数、连续性、单调性、凹凸性、泰勒展开思想</li>
+<li>核心知识点：罗尔定理、拉格朗日中值定理、柯西中值定理、洛必达法则、泰勒公式、单调区间、极值最值、凹凸与拐点、曲率、近似计算</li>
+<li>常见题型：证明不等式、判单调凹凸、极值最值、极限与洛必达、函数图像分析</li>
+<li>易错点：定理条件漏检、泰勒项次写错、极值点与拐点混淆</li>
+</ul>
+<h2 id="4">第4章 不定积分</h2>
+<ul>
+<li>前置知识：求导公式、复合函数、换元思想、分式分解</li>
+<li>核心知识点：原函数与不定积分、换元积分法、分部积分法、有理函数积分、常用积分公式</li>
+<li>常见题型：凑微分、换元、分部、部分分式分解、三角代换</li>
+<li>易错点：忘记积分常数、换元后不回代、分部积分顺序选错</li>
+</ul>
+<h2 id="5">第5章 定积分</h2>
+<ul>
+<li>前置知识：面积与累积思想、极限、原函数、定积分定义</li>
+<li>核心知识点：定积分定义与性质、牛顿-莱布尼茨公式、换元与分部、反常积分、审敛法、Gamma函数</li>
+<li>常见题型：定积分计算、区间拆分、反常积分判敛、积分性质应用</li>
+<li>易错点：上下限变换漏改、反常积分分段不当、符号与奇偶性处理错误</li>
+</ul>
+<h2 id="6">第6章 定积分的应用</h2>
+<ul>
+<li>前置知识：平面图形、函数图像、定积分计算、元素法</li>
+<li>核心知识点：面积、体积、弧长、功、压力、引力、旋转体、微元法建模</li>
+<li>常见题型：求曲线围成面积、旋转体体积、弧长、物理应用题</li>
+<li>易错点：积分区域判断错、上下函数选反、建模时微元表达不规范</li>
+</ul>
+<h2 id="7">第7章 微分方程</h2>
+<ul>
+<li>前置知识：导数、积分、指数对数函数、方程求解</li>
+<li>核心知识点：微分方程基本概念、可分离变量方程、齐次方程、可化为齐次、一阶线性方程、伯努利方程、可降阶方程、高阶线性方程、常系数齐次与非齐次、欧拉方程</li>
+<li>常见题型：求通解、特解、初值问题、特征方程、待定系数法</li>
+<li>易错点：特征根分类出错、特解形式设错、初值代入漏常数</li>
+</ul>
+</div>
+<script>
+/* 分块渐进排版（KY-Toolkit）*/
+(function(){
+  var CHUNK = 30;
+  function groups(){
+    var root=document.querySelector(".wrap")||document.body;
+    var kids=[],all=root.children,i,t;
+    for(i=0;i<all.length;i++){var tg=all[i].tagName;if(tg!=="SCRIPT"&&tg!=="STYLE")kids.push(all[i]);}
+    var out=[],cur=[],cnt=0,d2=0,br=0;
+    function flush(){if(cur.length){out.push(cur);cur=[];cnt=0;d2=0;br=0;}}
+    for(i=0;i<kids.length;i++){
+      t=kids[i].textContent||"";
+      cur.push(kids[i]);
+      cnt+=t.split("$").length-1;
+      d2+=(t.split("$$").length-1)%2;
+      br+=(t.split("\\[").length-1)-(t.split("\\]").length-1);
+      if(cnt>=CHUNK&&d2%2===0&&br===0)flush();
+    }
+    flush();return out;
+  }
+  function run(){
+    var gs=groups(),i=0;
+    function step(){
+      if(i>=gs.length)return;
+      var batch=gs[i++],p=null;
+      try{p=MathJax.typesetPromise(batch);}catch(e){p=null;}
+      if(p&&p.then)p.then(function(){setTimeout(step,0);},function(){setTimeout(step,30);});
+      else setTimeout(step,30);
+    }
+    step();
+  }
+  function boot(){
+    try{
+      if(window.MathJax&&window.MathJax.startup&&window.MathJax.startup.promise){window.MathJax.startup.promise.then(run,run);return;}
+    }catch(e){}
+    setTimeout(boot,150);
+  }
+  boot();
+})();
+</script>
+
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+<script src="ky-fbridge.js"></script>
+</body>
+</html>

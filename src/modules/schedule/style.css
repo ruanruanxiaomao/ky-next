@@ -1,0 +1,578 @@
+/* 课表模块：宽屏七天网格，窄屏按天分组列表；颜色与圆角全部走 base.css token。 */
+
+.schedule-page {
+  padding-bottom: 40px;
+}
+
+/* ── 头部 ───────────────────────────────────────── */
+
+.sched-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 20px;
+  padding: 20px 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.sched-head-main {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.sched-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.sched-sub {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.sched-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+/* ── 今天 ───────────────────────────────────────── */
+
+.sched-today {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.sched-today-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sched-eyebrow {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+
+.sched-today-date {
+  margin: 4px 0 0;
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.sched-today-week {
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.sched-today-body {
+  margin-top: 10px;
+}
+
+.sched-today-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn.sched-today-course {
+  min-height: 34px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 12.5px;
+}
+
+@media (hover: hover) {
+  .btn.sched-today-course:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+}
+
+.sched-nocourse {
+  margin: 0;
+  padding: 10px 0 2px;
+  font-size: 13px;
+  color: var(--sub);
+}
+
+/* ── 周次切换 ───────────────────────────────────── */
+
+.sched-weekbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.sched-week-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 118px;
+  margin: 0 4px;
+}
+
+.sched-week-label strong {
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.sched-week-label span {
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.sched-this-week {
+  margin-left: auto;
+}
+
+/* ── 宽屏七天网格 ───────────────────────────────── */
+
+.sched-grid-wrap {
+  overflow-x: auto;
+  padding: 16px 0 4px;
+}
+
+.sched-grid {
+  display: grid;
+  grid-template-columns: 64px repeat(7, minmax(108px, 1fr));
+  grid-template-rows: 42px;
+  grid-auto-rows: 58px;
+  gap: 4px;
+  min-width: 880px;
+}
+
+.sched-corner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.sched-dayhead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+}
+
+.sched-dayhead b {
+  font-size: 12.5px;
+}
+
+.sched-dayhead span {
+  font-size: 10.5px;
+  color: var(--sub);
+}
+
+.sched-dayhead.today {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.sched-dayhead.today b {
+  color: var(--accent);
+}
+
+.sched-period-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.sched-period-label b {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.sched-period-label span {
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sched-cell {
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-control);
+  background: var(--paper);
+}
+
+.sched-cell.today {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.sched-course {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: hidden;
+  margin: 2px;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+@media (hover: hover) {
+  .sched-course:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+}
+
+.sched-course:active {
+  transform: scale(0.985);
+  transition-duration: 80ms;
+}
+
+.sched-course b {
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.sched-course span {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--sub);
+}
+
+/* ── 窄屏按天分组 ───────────────────────────────── */
+
+.sched-day-list {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.sched-day {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.sched-day.today {
+  border-color: var(--accent);
+}
+
+.sched-day-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 7px;
+  border-bottom: 1px dashed var(--line);
+}
+
+.sched-day-head b {
+  font-family: var(--serif);
+  font-size: 15px;
+}
+
+.sched-day-head span {
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.sched-day-empty {
+  margin: 9px 0 2px;
+  font-size: 12.5px;
+  color: var(--sub);
+}
+
+.btn.sched-day-course {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  min-height: 0;
+  padding: 9px 0;
+  border: 0;
+  border-bottom: 1px dashed var(--line);
+  border-radius: 0;
+  background: transparent;
+  text-align: left;
+}
+
+.btn.sched-day-course:last-child {
+  padding-bottom: 2px;
+  border-bottom: 0;
+}
+
+.btn.sched-day-course:hover {
+  background: transparent;
+  color: var(--ink);
+}
+
+.sched-day-time {
+  flex: 0 0 auto;
+  padding-top: 1px;
+  font-size: 11.5px;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.sched-day-main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sched-day-main b {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.sched-day-main span {
+  font-size: 11.5px;
+  color: var(--sub);
+}
+
+.sched-day-weeks {
+  flex: 0 0 auto;
+  font-size: 11px;
+  color: var(--sub);
+}
+
+/* ── 空状态 ─────────────────────────────────────── */
+
+.sched-empty {
+  padding: 34px 24px;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  text-align: center;
+  color: var(--sub);
+}
+
+.sched-empty strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.sched-empty p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+.sched-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+/* ── 表单 ───────────────────────────────────────── */
+
+.sched-import {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sched-import-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sched-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sched-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sched-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--sub);
+}
+
+.sched-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+}
+
+.sched-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.sched-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sched-periods {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 6px;
+}
+
+.sched-period-opt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.sched-period-opt:hover {
+  border-color: var(--accent);
+}
+
+.sched-check {
+  accent-color: var(--accent);
+}
+
+.sched-hint {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--sub);
+}
+
+/* ── 响应式 ─────────────────────────────────────── */
+
+@media (max-width: 980px) {
+  .sched-head {
+    align-items: flex-start;
+  }
+
+  .sched-actions {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .sched-grid-wrap {
+    display: none;
+  }
+
+  .sched-day-list {
+    display: flex;
+  }
+}
+
+@media (max-width: 700px) {
+  .sched-head-main {
+    flex-basis: 100%;
+  }
+
+  .sched-title {
+    font-size: 26px;
+  }
+
+  .sched-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .sched-this-week {
+    margin-left: 0;
+  }
+}
+
+/* ── 课程批量管理 ───────────────────────────────── */
+
+.sched-manage-bar {
+  margin-bottom: 10px;
+}
+
+.sched-manage-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sched-manage-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.sched-manage-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sched-manage-main b {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.sched-manage-meta {
+  font-size: 11.5px;
+  color: var(--sub);
+}

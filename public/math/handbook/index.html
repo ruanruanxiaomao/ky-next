@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <!-- offline: MathJax localized by build_math_assets.py -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>考研数学一学习工作台 · 494 张交互公式卡</title>
+  <meta name="description" content="考研数学一全科交互公式手册：高数、线代、概率统计 494 张公式卡，含适用条件、直觉解释、简短证明、例子、易错点与 15 种可视化交互演示。搜索、闪卡、今日复习、错题归因，纯静态零依赖。" />
+  <meta name="theme-color" content="#b45f06" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="考研数学一学习工作台 · 494 张交互公式卡" />
+  <meta property="og:description" content="高数、线代、概率统计 494 张公式卡，含适用条件、直觉、证明、易错点与 15 种交互演示。" />
+  <meta property="og:image" content="./preview.png?v=1.0.3" />
+  <meta name="app-version" content="1.0.3" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fff4dc'/%3E%3Ctext x='32' y='42' font-size='38' text-anchor='middle' fill='%23b45f06'%3E%E2%88%91%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css?v=1.0.3" />
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+    };
+  </script>
+  <script defer src="../vendor/mathjax/tex-svg.js"></script>
+  <script defer src="./study-layer.js?v=1.0.3"></script>
+  <script defer src="./formula-data.js?v=1.0.3"></script>
+  <script defer src="./app.js?v=1.0.3"></script>
+</head>
+<body>
+  <!-- 移动端侧边栏遮罩 -->
+  <div id="sidebarOverlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- ── 侧边栏 ── -->
+    <aside id="sidebar" class="sidebar" aria-label="导航">
+      <div class="brand">
+        <div class="brand-mark">∑</div>
+        <div>
+          <h1>数学一工作台</h1>
+          <p>公式 · 实验室 · 复习 · 归因</p>
+        </div>
+        <button id="sidebarClose" class="sidebar-close" aria-label="关闭侧边栏">✕</button>
+      </div>
+
+      <!-- 进度仪表盘 -->
+      <div class="dashboard-card">
+        <div id="dashStats" class="dash-stats"></div>
+        <div id="dashProgress" class="dash-progress-bar"><div id="dashFill" class="dash-fill"></div></div>
+        <p id="dashHint" class="dash-hint"></p>
+      </div>
+      <button id="clearLocalDataBtn" class="privacy-reset-btn" type="button" title="清除本地掌握度和收藏数据">
+        🧹 清除本地进度
+      </button>
+
+      <!-- 快速入口 -->
+      <div class="quick-nav">
+        <button class="qnav-btn active" data-view="cards" title="公式手册">📚 公式手册</button>
+        <button class="qnav-btn" data-view="labs" title="交互实验室">🔬 实验室</button>
+        <button class="qnav-btn" data-view="review" title="今日复习队列">📅 今日复习</button>
+        <button class="qnav-btn" data-view="errors" title="错题归因">🎯 错题归因</button>
+      </div>
+
+      <!-- 章节目录 -->
+      <nav id="chapterNav" class="chapter-nav" aria-label="章节目录"></nav>
+    </aside>
+
+    <!-- ── 主内容 ── -->
+    <main class="main">
+
+      <!-- 英雄区 -->
+      <section class="hero">
+        <div class="hero-text-block">
+          <p class="eyebrow">考研数学一 · 静态 JS 版</p>
+          <h2>把公式从"背不动"变成"看得懂、搜得到、会使用"。</h2>
+          <p class="hero-sub">覆盖高数、线代、概率统计；重点公式含适用条件、直觉解释、简短证明、例子、易错点与交互演示。</p>
+        </div>
+        <div class="hero-stats-row">
+          <div class="hero-stat"><strong id="cardCount">0</strong><span>公式卡</span></div>
+          <div class="hero-stat"><strong id="mustCount">0</strong><span>必背</span></div>
+          <div class="hero-stat"><strong id="knownCount">0</strong><span>已掌握</span></div>
+          <div class="hero-stat"><strong id="labCount">0</strong><span>交互演示</span></div>
+        </div>
+        <div id="heroRecommend" class="hero-recommend"></div>
+      </section>
+
+      <!-- 工具栏 -->
+      <section class="toolbar" aria-label="搜索和筛选">
+        <label class="search-box">
+          <span>🔍 搜索</span>
+          <input id="searchInput" type="search" placeholder="华里士、等价无穷小、Green、正定、卷积…" />
+        </label>
+        <label>
+          重要程度
+          <select id="importanceFilter">
+            <option value="all">全部</option>
+            <option value="必背">必背</option>
+            <option value="常用">常用</option>
+            <option value="技巧">技巧</option>
+            <option value="了解">了解</option>
+            <option value="拓展">拓展</option>
+          </select>
+        </label>
+        <label>
+          标签
+          <select id="tagFilter"><option value="all">全部</option></select>
+        </label>
+        <label>
+          掌握度
+          <select id="masteryFilter">
+            <option value="all">全部</option>
+            <option value="0">未学</option>
+            <option value="1">认识</option>
+            <option value="2">掌握</option>
+          </select>
+        </label>
+        <div class="toolbar-right">
+          <button id="resetFilters" class="btn-ghost" type="button">重置</button>
+          <button id="onlyInteractiveBtn" class="btn-ghost" type="button" title="只看有交互演示的卡">🔬 只看演示</button>
+          <button id="reviewModeBtn" class="btn-ghost" type="button">📖 复习模式</button>
+          <button id="flashModeBtn" class="btn-ghost" type="button">🃏 闪卡模式</button>
+        </div>
+      </section>
+
+      <!-- 键盘提示 -->
+      <section class="keyboard-hint">
+        <kbd>j</kbd><kbd>k</kbd> 翻卡 &nbsp;
+        <kbd>空格</kbd> 展开/翻转 &nbsp;
+        <kbd>m</kbd> 切换掌握 &nbsp;
+        <kbd>f</kbd> 收藏 &nbsp;
+        <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 设掌握度
+      </section>
+
+      <!-- 结果信息 -->
+      <section id="resultsInfo" class="results-info" aria-live="polite" aria-atomic="true"></section>
+
+      <!-- 视图容器：公式卡 / 实验室 / 今日复习 / 错题归因 -->
+      <section id="viewCards" class="view-section">
+        <section id="formulaList" class="formula-list"></section>
+      </section>
+
+      <section id="viewLabs" class="view-section hidden">
+        <div class="labs-header">
+          <h2>🔬 交互实验室总览</h2>
+          <p class="labs-sub">每个实验室都有明确的"观察目标"和"考研触发词"。打开公式卡片也可以直接进入对应实验室。</p>
+        </div>
+        <div id="labsGrid" class="labs-grid"></div>
+      </section>
+
+      <section id="viewReview" class="view-section hidden">
+        <div class="review-header">
+          <h2>📅 今日复习队列</h2>
+          <p class="review-sub">系统自动选取：必背未掌握 + 认识状态 + 收藏卡，按学科均衡分配。</p>
+          <div class="review-controls">
+            <button id="reviewStartBtn" class="btn-primary">开始复习</button>
+            <button id="reviewShuffleBtn" class="btn-ghost">🔀 打乱顺序</button>
+          </div>
+        </div>
+        <div id="reviewQueue" class="formula-list"></div>
+      </section>
+
+      <section id="viewErrors" class="view-section hidden">
+        <div class="errors-header">
+          <h2>🎯 错题归因</h2>
+          <p class="errors-sub">选择你常犯的错误类型，系统推荐相关公式卡。</p>
+        </div>
+        <div class="error-tags">
+          <button class="error-tag" data-error="equivalent-misuse">等价替换误用</button>
+          <button class="error-tag" data-error="taylor-order">Taylor 阶数不够</button>
+          <button class="error-tag" data-error="trig-transform">三角变形没想到</button>
+          <button class="error-tag" data-error="integral-method">积分方法选错</button>
+          <button class="error-tag" data-error="linear-algebra">线代秩/特征值混淆</button>
+          <button class="error-tag" data-error="probability-cond">概率条件没看清</button>
+          <button class="error-tag" data-error="series-convergence">级数敛散判断错</button>
+          <button class="error-tag" data-error="multivar-extreme">多元极值漏情况</button>
+        </div>
+        <div id="errorCards" class="formula-list" style="margin-top:16px"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- 移动端底部导航 -->
+  <nav class="bottom-nav" aria-label="底部导航">
+    <button class="bnav-btn active" data-view="cards">📚<span>手册</span></button>
+    <button class="bnav-btn" data-view="labs">🔬<span>实验室</span></button>
+    <button class="bnav-btn" data-view="review">📅<span>复习</span></button>
+    <button class="bnav-btn" data-view="errors">🎯<span>归因</span></button>
+    <button id="mobileMenuBtn" class="bnav-btn">☰<span>目录</span></button>
+  </nav>
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+<script>
+/* handbook deeplink: #keyword -> search box (exact first, then fuzzy) */
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function hi(s){ s=String(s||''); return s.replace(/[\uFF01-\uFF5E]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0);}); }
+  function norm(s){
+    s=hi(s);
+    s=s.replace(/\$+/g,' ');
+    s=s.replace(/\\[a-zA-Z]+/g,' ');
+    s=s.replace(/[{}<>\\]/g,' ');
+    s=s.replace(/[()\[\],.;:!?'"\u201c\u201d\u2018\u2019\u00b7\u2014_\-\u2013=+*^~`|\/\u3001\u3002\uff0c\uff1b\uff1a\uff01\uff1f\u300a\u300b\u3010\u3011]/g,' ');
+    return s.replace(/\s+/g,' ').trim().toLowerCase();
+  }
+  function text(c){
+    if(c&&c._searchText) return c._searchText;
+    try{ return [c.subject,c.chapter,c.section,c.title,c.latex,c.importance,(c.tags||[]).join(' '),c.conditions,c.intuition,c.howToUse,c.miniProof,c.example,c.mistakes].join(' ').toLowerCase(); }
+    catch(e){ return String((c&&c.title)||'').toLowerCase(); }
+  }
+  function toks(q){
+    var out=[],h=q.match(/[\u4e00-\u9fa5]+/g)||[],i,j;
+    for(i=0;i<h.length;i++){
+      var run=h[i];
+      if(run.length===1){ out.push(run); continue; }
+      for(j=0;j<run.length-1;j++) out.push(run.slice(j,j+2));
+      if(run.length>2) out.push(run);
+    }
+    var m=q.match(/[a-z0-9]{2,}/g)||[];
+    for(i=0;i<m.length;i++) out.push(m[i]);
+    var seen={},res=[];
+    for(i=0;i<out.length;i++){ if(!seen[out[i]]){ seen[out[i]]=1; res.push(out[i]); } }
+    return res;
+  }
+  function score(c,q,tk){
+    var tx=text(c), ttl=norm(c.title||''), s=0, i, t;
+    if(!tx) return 0;
+    if(tx.indexOf(q)>=0) s+=40;
+    if(ttl.indexOf(q)>=0) s+=30;
+    for(i=0;i<tk.length;i++){
+      t=tk[i];
+      if(tx.indexOf(t)>=0) s+=(t.length>=2?2:1);
+      if(ttl.indexOf(t)>=0) s+=3;
+    }
+    var L=(c.title||'').length; if(L>10) s-=Math.min(5,(L-10)*0.08);
+    return s;
+  }
+  function setQuery(v){
+    var s=$('searchInput'); if(!s) return false;
+    s.value=v;
+    try{ s.dispatchEvent(new Event('input',{bubbles:true})); }catch(e){}
+    return true;
+  }
+  function hintNode(){
+    var n=$('kyHandHint'); if(n) return n;
+    var ri=$('resultsInfo'); if(!ri||!ri.parentNode) return null;
+    n=document.createElement('div');
+    n.id='kyHandHint';
+    n.style.cssText='margin:8px 0 2px;padding:8px 10px;border-radius:10px;background:rgba(180,95,6,.08);color:#6b4a17;font:12.5px/1.6 -apple-system,PingFang SC,sans-serif;';
+    ri.parentNode.insertBefore(n,ri.nextSibling);
+    return n;
+  }
+  function clearHint(){ var n=$('kyHandHint'); if(n) n.style.display='none'; }
+  function showHint(raw,best,others){
+    var n=hintNode(); if(!n) return;
+    n.style.display=''; n.innerHTML='';
+    var t=document.createElement('div');
+    t.textContent=best?('未精确命中「'+raw+'」，已按相似度定位到：'+best.title):('手册里没找到与「'+raw+'」相近的公式卡，换个说法试试。');
+    n.appendChild(t);
+    if(best&&others&&others.length){
+      var box=document.createElement('div');
+      box.style.cssText='margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;';
+      var added=0;
+      for(var k=0;k<others.length&&added<7;k++){
+        var c=others[k];
+        if(c===best) continue;
+        added++;
+        (function(cc){
+          var b=document.createElement('button');
+          b.type='button'; b.textContent=cc.title;
+          b.style.cssText='max-width:100%;padding:3px 9px;border:1px solid rgba(180,95,6,.35);border-radius:999px;background:transparent;color:inherit;font-size:12px;cursor:pointer;';
+          b.onclick=function(){ setQuery(cc.title); scrollToCard(cc.id); };
+          box.appendChild(b);
+        })(c);
+      }
+      if(box.children.length) n.appendChild(box);
+    }
+  }
+  function scrollToCard(id){
+    if(!id) return;
+    setTimeout(function(){
+      var el=document.getElementById(id);
+      if(el&&el.scrollIntoView) el.scrollIntoView({behavior:'smooth',block:'center'});
+    },260);
+  }
+  function go(){
+    var raw='';
+    try{ raw=decodeURIComponent((location.hash||'').replace(/^#/,'')); }catch(e){ raw=String(location.hash||'').replace(/^#/,''); }
+    if(!raw) return;
+    /* v3.9.0：'ky-ch=<章名>' 由 ky-bridge.js 负责跳转，这里直接放过，
+       否则会被当搜索词做模糊匹配、把列表过滤掉 */
+    if(raw.indexOf('ky-ch=')===0) return;
+    var cards=window.FORMULA_CARDS||[];
+    if(!cards.length) return;
+    var q0=raw.trim().toLowerCase(), i;
+    for(i=0;i<cards.length;i++){ if(text(cards[i]).indexOf(q0)>=0){ clearHint(); setQuery(q0); return; } }
+    var q1=norm(raw)||q0;
+    if(q1!==q0){
+      for(i=0;i<cards.length;i++){ if(text(cards[i]).indexOf(q1)>=0){ clearHint(); setQuery(q1); return; } }
+    }
+    var tk=toks(q1), arr=[];
+    for(i=0;i<cards.length;i++){ var sc=score(cards[i],q1,tk); if(sc>0) arr.push([sc,i,cards[i]]); }
+    arr.sort(function(a,b){ return b[0]-a[0]||a[1]-b[1]; });
+    if(arr.length){
+      var best=arr[0][2];
+      setQuery(best.title);
+      showHint(raw,best,arr.map(function(x){return x[2];}));
+      scrollToCard(best.id);
+      return;
+    }
+    var head=q1.slice(0,2);
+    if(head.length>=1){
+      for(i=0;i<cards.length;i++){ if(text(cards[i]).indexOf(head)>=0){ setQuery(cards[i].title); showHint(raw,cards[i],[cards[i]]); scrollToCard(cards[i].id); return; } }
+    }
+    showHint(raw,null,[]);
+    setQuery(q0);
+  }
+  window.addEventListener('hashchange',go);
+  window.addEventListener('load',function(){ setTimeout(go,500); });
+})();
+</script>
+<style>
+.formula-card{content-visibility:auto;contain-intrinsic-size:auto 320px;}
+</style>
+<script>
+/* handbook perf: chunked MathJax typeset for long card lists (v2.24) */
+(function(){
+  var BATCH=20;
+  function idle(fn){ if(window.requestIdleCallback) requestIdleCallback(fn,{timeout:200}); else setTimeout(fn,16); }
+  function chunk(items,orig){
+    return new Promise(function(res){
+      var i=0;
+      function step(){
+        if(i>=items.length){ res(); return; }
+        var end=Math.min(i+BATCH,items.length),batch=[];
+        for(;i<end;i++) batch.push(items[i]);
+        var p=null; try{ p=orig([batch]); }catch(e){ p=null; }
+        if(p&&p.then) p.then(function(){ idle(step); },function(){ idle(step); });
+        else idle(step);
+      }
+      step();
+    });
+  }
+  function wrap(){
+    try{
+      var MJ=window.MathJax;
+      if(!MJ||typeof MJ.typesetPromise!=="function") return false;
+      if(MJ.__kyChunked) return true;
+      var orig=MJ.typesetPromise.bind(MJ);
+      MJ.__kyChunked=true;
+      MJ.typesetPromise=function(nodes){
+        try{
+          var node=nodes&&nodes[0];
+          if(node&&node.querySelectorAll){
+            var cards=node.querySelectorAll(".formula-card");
+            if(cards.length>BATCH) return chunk(cards,orig);
+          }
+        }catch(e){}
+        return orig(nodes);
+      };
+      return true;
+    }catch(e){ return false; }
+  }
+  function boot(){ if(!wrap()) setTimeout(boot,150); }
+  boot();
+})();
+</script>
+<script src="ky-bridge.js"></script>
+</body>
+</html>

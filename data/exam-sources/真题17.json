@@ -1,0 +1,513 @@
+{
+  "articles": [
+    {
+      "id": "2019-text1",
+      "category": "exam",
+      "year": "2019",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2019年 Text 1",
+      "date": "2019年真题",
+      "readMin": "16",
+      "tagline": "Finance · Ethics · Regulation · 2019",
+      "mastheadSub": ["Bankers and the Long Game", "银行与道德：当金融失去了\"耐心\""],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "Patience as a Corporate Virtue:",
+      "headlineEm": "Britain's \"Clawback\" Rule and the Battle Against Short-Termism.",
+      "deck": "Financial regulations in Britain have imposed a rather unusual rule on the bosses of big banks. Starting next year, any guaranteed bonus of top executives could be delayed 10 years if their banks are under investigation for wrongdoing. The main purpose of this \"clawback\" rule is to hold bankers accountable for harmful risk-taking and to restore public trust in financial institutions.",
+      "byline": "2019年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Finance · Ethics · Regulation · Argumentation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "\"Short-termism\" or the desire for quick profits, has worsened in publicly traded companies, says the Bank of England's top economist.",
+        "cite": "— Andrew Haldane, on the rise of financial impatience"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 例证 / 细节 / 例证 / 主旨",
+        "intro": "2019年英语一 Text 1 原题。难度标注为「中上」，金融伦理类议论文。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "According to Paragraph 1, one motive in imposing the new rule is to ______.",
+            "options": [
+              "enhance banker's sense of responsibility",
+              "help corporations achieve larger profits",
+              "build a new system of financial regulation",
+              "guarantee the bonuses of top executives"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.1 第三句：\"The main purpose of this 'clawback' rule is to <strong>hold bankers accountable for harmful risk-taking</strong> and to restore public trust in financial institution.\" 原文说该规则的主要目的是\"让银行家对有害的风险承担负责\"，正确项 A 的 <strong>enhance banker's sense of responsibility</strong>（增强银行家的责任感）正是对 hold bankers accountable 的准确同义替换——accountable 对应 responsibility，hold...accountable 对应 enhance sense of。<br><br><strong>干扰项 B（无中生有）：</strong>\"帮助公司获得更大利润\"在原文中完全未被提及，该规则的目的恰恰是约束银行家追逐短期利润的行为。<br><strong>干扰项 C（偷换概念）：</strong>\"建立新的金融监管体系\"将一条具体规则偷换为整个监管体系。原文说的是一项 unusual rule，而非\"新体系\"。<br><strong>干扰项 D（反向干扰）：</strong>\"保证高管的奖金\"与原文\"奖金可能被推迟十年\"直接矛盾——该规则恰恰是<strong>限制</strong>而非保证奖金。",
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "例证题",
+            "stem": "Alfred Marshall is quoted to indicate ______.",
+            "options": [
+              "the conditions for generating quick profits",
+              "governments' impatience in decision-making",
+              "the solid structure of publicly traded companies",
+              "the \"short-termism\" in economic activities"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（论据→论点）：</strong>定位 Para.2 第二句：\"He quotes a giant of classical economics, Alfred Marshall, in describing this <strong>financial impatience</strong> as acting like 'Children who pick the plums out of their pudding to eat them at once'...\" 关键线索：this financial impatience 回指 Para.2 首句的 Short-termism——原文说 Andrew Haldane 引用马歇尔的话是为了描述这种 financial impatience（短期主义）。正确项 D 把 financial impatience 概括为 <strong>the \"short-termism\" in economic activities</strong>。<br><br><strong>干扰项 A（偷换概念）：</strong>quick profits 虽然在原文中出现（the desire for quick profits），但马歇尔的引语是为了<strong>批判</strong>这种行为，而非说明\"快速获利的条件\"。<br><strong>干扰项 B（张冠李戴）：</strong>\"政府的急躁\"将 financial impatience（金融急躁）中的主体偷换为 government。原文讨论的是银行和投资者的短期行为，与政府决策无关。<br><strong>干扰项 C（无中生有）：</strong>\"上市公司的稳固结构\"在原文中完全未被提及。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "细节题",
+            "stem": "It is argued that the influence of transient investment on public companies can be ______.",
+            "options": [
+              "indirect",
+              "adverse",
+              "minimal",
+              "temporary"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换）：</strong>定位 Para.3 第二句：\"Transient investors, who demand high quarterly profits from companies, can <strong>hinder</strong> a firm's efforts to invest in long-term research or to build up customer loyalty.\" hinder 意为\"阻碍、妨碍\"，是一个明确的<strong>负面</strong>动词。正确项 B 的 <strong>adverse</strong>（不利的、有害的）是对 hinder 的准确同义替换。<br><br><strong>干扰项 A（偷换概念）：</strong>indirect（间接的）在原文中无依据——原文说 transient investors <strong>直接</strong> hinder 公司的长期投资努力。<br><strong>干扰项 C（反向干扰）：</strong>minimal（极小的）与原文 hinder 的严重性矛盾，原文用 hinder 而非 barely affect。<br><strong>干扰项 D（偷换概念）：</strong>temporary（暂时的）描述的是 transient investors 本身的特征（transient = 短暂的），而非其<strong>影响</strong>的特征。命题人利用 transient 的语义制造词义混淆。",
+            "gene": "细节定位·词义混淆与词性错位",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "例证题",
+            "stem": "The US and France examples are used to illustrate ______.",
+            "options": [
+              "the obstacles to preventing \"short-termism\"",
+              "the significance of long-term thinking",
+              "the approaches to promoting \"long-termism\"",
+              "the prevalence of short-term thinking"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（论据→论点）：</strong>定位 Para.5-6：美国例子（Sarbanes-Oxley Act 推迟绩效奖金发放）和法国例子（持股两年以上可获得更大投票权）都是<strong>促进长期主义的具体措施</strong>。原文 Para.5 首句明确指出：\"Much more could be done to <strong>encourage 'long-termism'</strong>, such as changes in the tax code and quicker disclosure of stock acquisitions.\" 正确项 C 的 <strong>the approaches to promoting \"long-termism\"</strong> 是对 encourage \"long-termism\" 的准确概括。<br><br><strong>干扰项 A（偷换概念）：</strong>\"防止短期主义的障碍\"——美国和法国的例子是在<strong>积极推广</strong>长期主义，而非说明\"障碍\"。<br><strong>干扰项 B（程度偏差）：</strong>\"长期思维的重要性\"——例子说明的是\"<strong>如何</strong>促进长期主义\"（方法），而非\"长期主义有多重要\"（意义）。<br><strong>干扰项 D（反向干扰）：</strong>\"短期思维的盛行\"——Para.4 讨论的是短期思维的盛行，Para.5-6 转向的是<strong>如何应对</strong>这一问题，方向相反。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following would be the best title for the text?",
+            "options": [
+              "Failure of Quarterly Capitalism",
+              "Patience as a Corporate Virtue",
+              "Decisiveness Required of Top Executives",
+              "Frustration of Risk-taking Bankers"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>全文论证主线：① Para.1 英国推出\"clawback\"规则，推迟银行家奖金；② Para.2-3 短期主义在上市公司恶化，引用马歇尔的比喻；③ Para.4 新技术加剧短期思维；④ Para.5-6 美国和法国采取措施鼓励长期主义。全文的核心主题是<strong>从短期主义转向长期主义</strong>，即鼓励\"耐心\"成为企业美德。正确项 B 的 <strong>Patience as a Corporate Virtue</strong> 精准概括了这一主旨——patience 对应长期主义，corporate virtue 对应企业层面的道德要求。<br><br><strong>干扰项 A（以偏概全）：</strong>\"季度资本主义的失败\"——原文讨论的是如何<strong>应对</strong>季度资本主义，而非宣告其\"失败\"。<br><strong>干扰项 C（偷换概念）：</strong>\"高管所需的果断\"——decisiveness（果断）与原文讨论的 patience（耐心/长期主义）方向相反。<br><strong>干扰项 D（反向干扰）：</strong>\"冒险银行家的挫败\"——原文对银行家的态度是<strong>约束</strong>而非\"使其挫败\"，且未讨论银行家的\"挫败感\"。",
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "规则引入—问题分析—现象深化—解决方案—总结收束式结构：①Para.1 英国推出\"clawback\"规则——推迟银行家奖金，目的有二：让银行家对有害风险负责、恢复公众信任；②Para.2 英格兰银行首席经济学家 Haldane 指出短期主义在上市公司恶化，引用马歇尔的\"布丁里的梅子\"比喻；③Para.3 持股时间从七年骤降至七个月，短期投资者阻碍公司长期投资，被称为\"季度资本主义\"；④Para.4 新技术加剧短期思维，美国证监会委员指出短期思维已成为主流；⑤Para.5-6 美国和法国的具体措施——美国推迟绩效奖金、法国给予长期股东更大投票权，以及公司内部正确的薪酬设计；⑥末段收束——英国新规提醒银行家，社会关注的是其长期表现，而非短期利益。",
+        "mainline": "作者的核心立场是：金融领域盛行的短期主义正在损害企业的长期健康发展，英国的\"clawback\"规则以及美国和法国的相关措施，都是推动\"长期主义\"、鼓励\"耐心\"成为企业美德的积极尝试。文章通过\"问题揭示（短期主义恶化）→ 危害分析（阻碍长期投资）→ 解决方案（各国措施）\"的论证结构，倡导从短期逐利转向长期价值创造。",
+        "recap": "本篇是考研英语一\"细节题 + 例证题 + 主旨题\"的金融伦理类经典范本。把握三点即可通吃：①抓住 Para.1 第三句的 The main purpose...is to hold bankers accountable——这是第21题的核心定位，accountable 对应 responsibility；②识别 Para.2 的 this financial impatience 回指首句的 Short-termism——这是第22题例证题的关键线索；③留意 Para.5 首句的 Much more could be done to encourage \"long-termism\"——这是第24题的核心论点，美国和法国的例子都服务于\"促进长期主义\"这一主题。全文主旨的落点在末段：社会关注银行家的长期表现，Patience as a Corporate Virtue 正是全文主旨的精炼表达。",
+        "questions": [
+          {
+            "qIdx": 21,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 0, "sent": 2 },
+            "quote": "The main purpose of this \"clawback\" rule is to hold bankers accountable for harmful risk-taking and to restore public trust in financial institution.",
+            "path": "定位第一段第三句；原文说该规则的主要目的是\"让银行家对有害的风险承担负责\"，enhance banker's sense of responsibility 是对 hold bankers accountable 的同义替换。注意干扰项 D 与原文\"奖金可能被推迟\"直接矛盾。",
+            "distractors": [
+              { "opt": "B", "trap": "无中生有", "why": "\"帮助公司获得更大利润\"未被提及。" },
+              { "opt": "C", "trap": "偷换概念", "why": "将一条具体规则偷换为整个监管体系。" },
+              { "opt": "D", "trap": "反向干扰", "why": "\"保证奖金\"与原文\"奖金可能被推迟\"直接矛盾。" }
+            ],
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 22,
+            "type": "例证题",
+            "answer": "D",
+            "locate": { "para": 1, "sent": 1 },
+            "quote": "He quotes a giant of classical economics, Alfred Marshall, in describing this financial impatience as acting like \"Children who pick the plums out of their pudding to eat them at once\" rather than putting them aside to be eaten last.",
+            "path": "定位第二段；this financial impatience 回指首句的 Short-termism。马歇尔的引语是为了描述这种\"短期主义\"。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "马歇尔的引语是为了批判短期行为，而非说明快速获利的条件。" },
+              { "opt": "B", "trap": "张冠李戴", "why": "将 financial impatience 中的主体偷换为 government。" },
+              { "opt": "C", "trap": "无中生有", "why": "\"上市公司的稳固结构\"未被提及。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 23,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 2, "sent": 1 },
+            "quote": "Transient investors, who demand high quarterly profits from companies, can hinder a firm's efforts to invest in long-term research or to build up customer loyalty.",
+            "path": "定位第三段；hinder 意为\"阻碍、妨碍\"，是明确的负面动词。adverse 是对 hinder 的准确同义替换。注意 transient 描述的是投资者本身，而非其影响的特征。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "原文说 transient investors 直接 hinder，而非\"间接\"影响。" },
+              { "opt": "C", "trap": "反向干扰", "why": "minimal 与 hinder 的严重性矛盾。" },
+              { "opt": "D", "trap": "词义混淆", "why": "temporary 描述的是投资者本身的特征，而非影响的特征。" }
+            ],
+            "gene": "细节定位·词义混淆与词性错位",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 24,
+            "type": "例证题",
+            "answer": "C",
+            "locate": { "para": 4, "sent": 2 },
+            "quote": "Much more could be done to encourage \"long-termism,\" such as changes in the tax code and quicker disclosure of stock acquisitions.",
+            "path": "定位第五段至第六段；美国和法国的例子都是促进长期主义的具体措施。encourage \"long-termism\" 概括为 the approaches to promoting \"long-termism\"。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "美国和法国的例子是积极推广长期主义，而非说明障碍。" },
+              { "opt": "B", "trap": "程度偏差", "why": "例子说明的是\"如何促进\"，而非\"有多重要\"。" },
+              { "opt": "D", "trap": "反向干扰", "why": "Para.4 讨论短期思维盛行，Para.5-6 转向如何应对。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 25,
+            "type": "主旨题",
+            "answer": "B",
+            "locate": { "para": 4, "sent": 3 },
+            "quote": "Britain's new rule is a reminder to bankers that society has an interest in their performance, not just for the short term but for the long term.",
+            "path": "主旨题需综合全文：Para.1 规则引入；Para.2-4 短期主义恶化与危害；Para.5-6 各国促进长期主义的措施。核心主题是从短期主义转向长期主义，即鼓励\"耐心\"成为企业美德。",
+            "distractors": [
+              { "opt": "A", "trap": "以偏概全", "why": "原文讨论的是如何应对季度资本主义，而非宣告其失败。" },
+              { "opt": "C", "trap": "偷换概念", "why": "decisiveness 与原文的 patience 方向相反。" },
+              { "opt": "D", "trap": "反向干扰", "why": "原文对银行家的态度是约束而非使其挫败。" }
+            ],
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Financial regulators in Britain have imposed a rather unusual rule on the bosses of big banks.",
+            "cn": "英国的金融监管机构对大银行的老板们强制实施了一条相当不寻常的规则。",
+            "vocab": [
+              {"w": "financial regulator", "ipa": "", "pos": "n.", "cn": "金融监管机构", "gk": true},
+              {"w": "impose...on...", "ipa": "", "pos": "phr.", "cn": "对……强制实施", "gk": true},
+              {"w": "unusual", "ipa": "/ʌnˈjuːʒuəl/", "pos": "adj.", "cn": "不寻常的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Financial regulators in Britain have imposed a rather unusual rule on the bosses of big banks</strong>。",
+              "<strong>impose sth on sb</strong> 意为\"把某物强加于某人\"，此处意为\"对大银行老板强制实施一条规则\"。"
+            ]
+          },
+          {
+            "en": "Starting next year, any guaranteed bonus of top executives could be delayed 10 years if their banks are under investigation for wrongdoing.",
+            "cn": "从明年开始，如果银行因不法行为正在接受调查，那么任何高管的保证奖金都可能被推迟十年发放。",
+            "vocab": [
+              {"w": "guaranteed", "ipa": "/ˌɡærənˈtiːd/", "pos": "adj.", "cn": "保证的；有保障的", "gk": true},
+              {"w": "bonus", "ipa": "/ˈboʊnəs/", "pos": "n.", "cn": "奖金", "gk": true},
+              {"w": "executive", "ipa": "/ɪɡˈzekjətɪv/", "pos": "n.", "cn": "高管；主管", "gk": true},
+              {"w": "delay", "ipa": "/dɪˈleɪ/", "pos": "v.", "cn": "推迟；延迟", "gk": true},
+              {"w": "wrongdoing", "ipa": "/ˈrɔːŋduːɪŋ/", "pos": "n.", "cn": "不法行为；坏事", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Starting next year</strong> 是现在分词短语作时间状语。",
+              "主干：<strong>any guaranteed bonus of top executives could be delayed 10 years</strong>。",
+              "<strong>if their banks are under investigation for wrongdoing</strong> 是 if 引导的条件状语从句。",
+              "<strong>under investigation</strong> 意为\"正在接受调查\"。"
+            ]
+          },
+          {
+            "en": "The main purpose of this \"clawback\" rule is to hold bankers accountable for harmful risk-taking and to restore public trust in financial institution.",
+            "cn": "这项“追回利益”规则的主要目的是让银行家对有害的风险承担行为负责，并恢复公众对金融机构的信任。",
+            "vocab": [
+              {"w": "clawback", "ipa": "/ˈklɔːbæk/", "pos": "n.", "cn": "追回利益；收回", "gk": false},
+              {"w": "hold sb accountable for", "ipa": "", "pos": "phr.", "cn": "让某人对其负责", "gk": true},
+              {"w": "risk-taking", "ipa": "", "pos": "n.", "cn": "风险承担", "gk": false},
+              {"w": "restore", "ipa": "/rɪˈstɔːr/", "pos": "v.", "cn": "恢复", "gk": true},
+              {"w": "public trust", "ipa": "", "pos": "n.", "cn": "公众信任", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The main purpose of this \"clawback\" rule is to hold bankers accountable and to restore public trust</strong>，表语由两个并列的不定式构成。",
+              "<strong>hold sb accountable for sth</strong> 是固定搭配，意为\"让某人对某事负责\"。"
+            ]
+          },
+          {
+            "en": "Yet officials also hope for a much larger benefit: more long-term decision-making not only by banks but by all corporations, to build a stronger economy for future generations.",
+            "cn": "然而，官员们还希望获得一个更大的好处：不仅是银行，而是所有公司都能做出更多的长期决策，为子孙后代建设一个更强大的经济。",
+            "vocab": [
+              {"w": "long-term", "ipa": "/ˌlɔːŋˈtɜːrm/", "pos": "adj.", "cn": "长期的", "gk": true},
+              {"w": "decision-making", "ipa": "/dɪˈsɪʒn meɪkɪŋ/", "pos": "n.", "cn": "决策", "gk": true},
+              {"w": "corporation", "ipa": "/ˌkɔːrpəˈreɪʃn/", "pos": "n.", "cn": "公司；企业", "gk": true},
+              {"w": "generation", "ipa": "/ˌdʒenəˈreɪʃn/", "pos": "n.", "cn": "一代人", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>officials also hope for a much larger benefit</strong>。",
+              "冒号后 <strong>more long-term decision-making not only by banks but by all corporations, to build a stronger economy for future generations</strong> 是同位语，解释 benefit。",
+              "<strong>not only by banks but by all corporations</strong> 是 decision-making 的后置定语。",
+              "<strong>to build a stronger economy for future generations</strong> 是目的状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "\"Short-termism\" or the desire for quick profits, has worsened in publicly traded companies, says the Bank of England's top economist, Andrew Haldane.",
+            "cn": "英国央行首席经济学家安德鲁·霍尔丹表示，在上市公司中，“短期主义”——或者说对快速获利的渴望——已经变得更加严重。",
+            "vocab": [
+              {"w": "short-termism", "ipa": "/ˌʃɔːrtˈtɜːrmɪzəm/", "pos": "n.", "cn": "短期主义", "gk": false},
+              {"w": "worsen", "ipa": "/ˈwɜːrsn/", "pos": "v.", "cn": "恶化；变得更糟", "gk": true},
+              {"w": "publicly traded company", "ipa": "", "pos": "n.", "cn": "上市公司", "gk": false},
+              {"w": "economist", "ipa": "/ɪˈkɑːnəmɪst/", "pos": "n.", "cn": "经济学家", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>\"Short-termism\" or the desire for quick profits has worsened in publicly traded companies</strong>。",
+              "<strong>says the Bank of England's top economist, Andrew Haldane</strong> 是倒装结构，主语后置。"
+            ]
+          },
+          {
+            "en": "He quotes a giant of classical economics, Alfred Marshall, in describing this financial impatience as acting like \"Children who pick the plums out of their pudding to eat them at once\" rather than putting them aside to be eaten last.",
+            "cn": "他引用古典经济学大师阿尔弗雷德·马歇尔的话，将这种金融急躁比作“从布丁里把梅子挑出来马上吃掉的孩子”，而不是把梅子放在一边最后吃。",
+            "vocab": [
+              {"w": "quote", "ipa": "/kwoʊt/", "pos": "v.", "cn": "引用；引述", "gk": true},
+              {"w": "giant", "ipa": "/ˈdʒaɪənt/", "pos": "n.", "cn": "巨人；大师", "gk": true},
+              {"w": "classical economics", "ipa": "", "pos": "n.", "cn": "古典经济学", "gk": false},
+              {"w": "impatience", "ipa": "/ɪmˈpeɪʃns/", "pos": "n.", "cn": "急躁；不耐烦", "gk": true},
+              {"w": "plum", "ipa": "/plʌm/", "pos": "n.", "cn": "梅子；李子", "gk": false},
+              {"w": "pudding", "ipa": "/ˈpʊdɪŋ/", "pos": "n.", "cn": "布丁", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>He quotes a giant of classical economics in describing this financial impatience as acting like...</strong>。",
+              "<strong>describe A as B</strong> 意为\"把A描述成B\"，B由 rather than 连接的两个动名词短语构成：<strong>acting like \"Children...\"</strong> 和 <strong>putting them aside to be eaten last</strong>。",
+              "<strong>who pick the plums out of their pudding to eat them at once</strong> 是 who 引导的定语从句，修饰 Children。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The average time for holding a stock in both the United States and Britain, he notes, has dropped from seven years to seven months in recent decades.",
+            "cn": "他指出，近几十年来，美国和英国的平均持股时间已从七年骤降至七个月。",
+            "vocab": [
+              {"w": "average", "ipa": "/ˈævərɪdʒ/", "pos": "adj.", "cn": "平均的", "gk": true},
+              {"w": "stock", "ipa": "/stɑːk/", "pos": "n.", "cn": "股票", "gk": true},
+              {"w": "drop from...to...", "ipa": "", "pos": "phr.", "cn": "从……下降到……", "gk": true},
+              {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The average time for holding a stock has dropped from seven years to seven months</strong>。",
+              "<strong>he notes</strong> 是插入语，将主句的主谓分割，避免头重脚轻。",
+              "<strong>in both the United States and Britain</strong> 是后置定语，修饰 The average time。",
+              "<strong>in recent decades</strong> 是时间状语。"
+            ]
+          },
+          {
+            "en": "Transient investors, who demand high quarterly profits from companies, can hinder a firm's efforts to invest in long-term research or to build up customer loyalty.",
+            "cn": "追求公司高额季度利润的短期投资者，可能会阻碍公司投资长期研究或建立客户忠诚度的努力。",
+            "vocab": [
+              {"w": "transient", "ipa": "/ˈtrænʃnt/", "pos": "adj.", "cn": "短期的；短暂的", "gk": true},
+              {"w": "quarterly", "ipa": "/ˈkwɔːrtərli/", "pos": "adj.", "cn": "每季度的", "gk": true},
+              {"w": "hinder", "ipa": "/ˈhɪndər/", "pos": "v.", "cn": "阻碍；妨碍", "gk": true},
+              {"w": "invest in", "ipa": "", "pos": "phr.", "cn": "投资于", "gk": true},
+              {"w": "customer loyalty", "ipa": "", "pos": "n.", "cn": "客户忠诚度", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Transient investors can hinder a firm's efforts</strong>。",
+              "<strong>who demand high quarterly profits from companies</strong> 是 who 引导的非限制性定语从句，修饰 Transient investors。",
+              "<strong>to invest in long-term research or to build up customer loyalty</strong> 是两个并列的不定式短语作后置定语，修饰 efforts。"
+            ]
+          },
+          {
+            "en": "This has been dubbed \"quarterly capitalism.\"",
+            "cn": "这被称为“季度资本主义”。",
+            "vocab": [
+              {"w": "dub", "ipa": "/dʌb/", "pos": "v.", "cn": "把……称为；给……起绰号", "gk": true},
+              {"w": "capitalism", "ipa": "/ˈkæpɪtəlɪzəm/", "pos": "n.", "cn": "资本主义", "gk": true}
+            ],
+            "syntax": [
+              "<strong>This has been dubbed \"quarterly capitalism\"</strong> 是被动语态，This 指代上文的短期高利投资行为。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "In addition, new digital technologies have allowed more rapid trading of equities, quicker use of information, and thus shorter attention spans in financial markets.",
+            "cn": "此外，新的数字技术使得股票交易更加迅速、信息使用更加快捷，从而导致金融市场中的注意力持续时间更短。",
+            "vocab": [
+              {"w": "in addition", "ipa": "", "pos": "phr.", "cn": "此外；另外", "gk": true},
+              {"w": "digital technology", "ipa": "", "pos": "n.", "cn": "数字技术", "gk": true},
+              {"w": "equity", "ipa": "/ˈekwəti/", "pos": "n.", "cn": "股票；资产净值", "gk": true},
+              {"w": "attention span", "ipa": "", "pos": "n.", "cn": "注意力持续时间", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>new digital technologies have allowed more rapid trading of equities, quicker use of information, and thus shorter attention spans</strong>，allow 后接三个并列宾语。",
+              "<strong>In addition</strong> 是递进连接词。<strong>thus</strong> 引出结果。"
+            ]
+          },
+          {
+            "en": "\"There seems to be a predominance of short-term thinking at the expense of long-term investing,\" said Commissioner Daniel Gallagher of the US Securities and Exchange Commission in a speech this week.",
+            "cn": "美国证券交易委员会专员丹尼尔·加拉赫在本周的一次演讲中表示：“短期思维似乎占据主导地位，以牺牲长期投资为代价。”",
+            "vocab": [
+              {"w": "predominance", "ipa": "/prɪˈdɑːmɪnəns/", "pos": "n.", "cn": "主导地位；优势", "gk": true},
+              {"w": "at the expense of", "ipa": "", "pos": "phr.", "cn": "以……为代价", "gk": true},
+              {"w": "commissioner", "ipa": "/kəˈmɪʃənər/", "pos": "n.", "cn": "委员；专员", "gk": true},
+              {"w": "Securities and Exchange Commission", "ipa": "", "pos": "n.", "cn": "证券交易委员会", "gk": false}
+            ],
+            "syntax": [
+              "直接引语 <strong>\"There seems to be a predominance of short-term thinking at the expense of long-term investing\"</strong> 置于句首。",
+              "<strong>said Commissioner Daniel Gallagher...in a speech this week</strong> 是主谓全倒装结构。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "In the US, the Sarbanes-Oxley Act of 2002 has pushed most public companies to defer performance bonuses for senior executives by about a year, slightly helping reduce \"short-termism.\"",
+            "cn": "在美国，2002年的《萨班斯-奥克斯利法案》促使大多数上市公司将高管的绩效奖金推迟约一年发放，这在一定程度上帮助减少了“短期主义”。",
+            "vocab": [
+              {"w": "Sarbanes-Oxley Act", "ipa": "", "pos": "n.", "cn": "萨班斯-奥克斯利法案", "gk": false},
+              {"w": "defer", "ipa": "/dɪˈfɜːr/", "pos": "v.", "cn": "推迟；延缓", "gk": true},
+              {"w": "performance bonus", "ipa": "", "pos": "n.", "cn": "绩效奖金", "gk": false},
+              {"w": "slightly", "ipa": "/ˈslaɪtli/", "pos": "adv.", "cn": "稍微；略微", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the Sarbanes-Oxley Act of 2002 has pushed most public companies to defer performance bonuses</strong>，push sb to do sth 结构。",
+              "<strong>slightly helping reduce \"short-termism\"</strong> 是现在分词短语作结果状语。"
+            ]
+          },
+          {
+            "en": "In its latest survey of CEO pay, The Wall Street Journal finds that \"a substantial part\" of executive pay is now tied to performance.",
+            "cn": "《华尔街日报》在其最新的CEO薪酬调查中发现，高管薪酬中“相当大的一部分”现在与业绩挂钩。",
+            "vocab": [
+              {"w": "survey", "ipa": "/ˈsɜːrveɪ/", "pos": "n.", "cn": "调查", "gk": true},
+              {"w": "substantial", "ipa": "/səbˈstænʃl/", "pos": "adj.", "cn": "大量的；可观的", "gk": true},
+              {"w": "be tied to", "ipa": "", "pos": "phr.", "cn": "与……挂钩；与……紧密相关", "gk": true},
+              {"w": "performance", "ipa": "/pərˈfɔːrməns/", "pos": "n.", "cn": "业绩；表现", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The Wall Street Journal finds that...</strong>，that 引导宾语从句。",
+              "<strong>In its latest survey of CEO pay</strong> 是介词短语作状语。"
+            ]
+          },
+          {
+            "en": "Much more could be done to encourage \"long-termism,\" such as changes in the tax code and quicker disclosure of stock acquisitions.",
+            "cn": "还可以做更多的事情来鼓励“长期主义”，比如修改税法和加快股票收购的披露速度。",
+            "vocab": [
+              {"w": "encourage", "ipa": "/ɪnˈkɜːrɪdʒ/", "pos": "v.", "cn": "鼓励；促进", "gk": true},
+              {"w": "tax code", "ipa": "", "pos": "n.", "cn": "税法", "gk": false},
+              {"w": "disclosure", "ipa": "/dɪsˈkloʊʒər/", "pos": "n.", "cn": "披露；公开", "gk": true},
+              {"w": "stock acquisition", "ipa": "", "pos": "n.", "cn": "股票收购", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Much more could be done to encourage \"long-termism\"</strong>，被动语态，to encourage 是目的状语。",
+              "<strong>such as changes in the tax code and quicker disclosure of stock acquisitions</strong> 是 such as 引导的同位语，举例说明。"
+            ]
+          },
+          {
+            "en": "In France, shareholders who hold onto a company investment for at least two years can sometimes earn more voting rights in a company.",
+            "cn": "在法国，持有公司投资至少两年的股东有时可以获得公司更多的投票权。",
+            "vocab": [
+              {"w": "shareholder", "ipa": "/ˈʃerhoʊldər/", "pos": "n.", "cn": "股东", "gk": true},
+              {"w": "hold onto", "ipa": "", "pos": "phr.", "cn": "持有；紧握", "gk": true},
+              {"w": "voting right", "ipa": "", "pos": "n.", "cn": "投票权", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>shareholders can sometimes earn more voting rights</strong>。",
+              "<strong>who hold onto a company investment for at least two years</strong> 是 who 引导的定语从句，修饰 shareholders。"
+            ]
+          },
+          {
+            "en": "Within companies, the right compensation design can provide incentives for executives to think beyond their own time at the company and on behalf of all stakeholders.",
+            "cn": "在公司内部，正确的薪酬设计可以激励高管超越自己在公司的任职期限，代表所有利益相关者进行长远思考。",
+            "vocab": [
+              {"w": "compensation", "ipa": "/ˌkɑːmpenˈseɪʃn/", "pos": "n.", "cn": "薪酬；补偿", "gk": true},
+              {"w": "incentive", "ipa": "/ɪnˈsentɪv/", "pos": "n.", "cn": "激励；刺激", "gk": true},
+              {"w": "on behalf of", "ipa": "", "pos": "phr.", "cn": "代表", "gk": true},
+              {"w": "stakeholder", "ipa": "/ˈsteɪkhoʊldər/", "pos": "n.", "cn": "利益相关者", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>the right compensation design can provide incentives for executives</strong>。",
+              "<strong>to think beyond their own time at the company and on behalf of all stakeholders</strong> 是动词不定式作后置定语，修饰 incentives。"
+            ]
+          },
+          {
+            "en": "Britain's new rule is a reminder to bankers that society has an interest in their performance, not just for the short term but for the long term.",
+            "cn": "英国的新规提醒银行家，社会关注他们的表现，不仅是为了短期，更是为了长期。",
+            "vocab": [
+              {"w": "reminder", "ipa": "/rɪˈmaɪndər/", "pos": "n.", "cn": "提醒物；提醒", "gk": true},
+              {"w": "have an interest in", "ipa": "", "pos": "phr.", "cn": "对……关注/感兴趣", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Britain's new rule is a reminder to bankers</strong>。",
+              "<strong>that society has an interest in their performance, not just for the short term but for the long term</strong> 是 that 引导的同位语从句，解释 reminder 的内容，含 not just...but... 并列结构。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "at the expense of", "ipa": "", "pos": "phr.", "cn": "以……为代价"},
+        {"w": "attention span", "ipa": "", "pos": "n.", "cn": "注意力持续时间"},
+        {"w": "average", "ipa": "/ˈævərɪdʒ/", "pos": "adj.", "cn": "平均的"},
+        {"w": "be tied to", "ipa": "", "pos": "phr.", "cn": "与……挂钩；与……紧密相关"},
+        {"w": "bonus", "ipa": "/ˈboʊnəs/", "pos": "n.", "cn": "奖金"},
+        {"w": "capitalism", "ipa": "/ˈkæpɪtəlɪzəm/", "pos": "n.", "cn": "资本主义"},
+        {"w": "classical economics", "ipa": "", "pos": "n.", "cn": "古典经济学"},
+        {"w": "clawback", "ipa": "/ˈklɔːbæk/", "pos": "n.", "cn": "追回利益；收回"},
+        {"w": "compensation", "ipa": "/ˌkɑːmpenˈseɪʃn/", "pos": "n.", "cn": "薪酬；补偿"},
+        {"w": "commissioner", "ipa": "/kəˈmɪʃənər/", "pos": "n.", "cn": "委员；专员"},
+        {"w": "corporation", "ipa": "/ˌkɔːrpəˈreɪʃn/", "pos": "n.", "cn": "公司；企业"},
+        {"w": "customer loyalty", "ipa": "", "pos": "n.", "cn": "客户忠诚度"},
+        {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年"},
+        {"w": "decision-making", "ipa": "/dɪˈsɪʒn meɪkɪŋ/", "pos": "n.", "cn": "决策"},
+        {"w": "defer", "ipa": "/dɪˈfɜːr/", "pos": "v.", "cn": "推迟；延缓"},
+        {"w": "delay", "ipa": "/dɪˈleɪ/", "pos": "v.", "cn": "推迟；延迟"},
+        {"w": "digital technology", "ipa": "", "pos": "n.", "cn": "数字技术"},
+        {"w": "disclosure", "ipa": "/dɪsˈkloʊʒər/", "pos": "n.", "cn": "披露；公开"},
+        {"w": "drop from...to...", "ipa": "", "pos": "phr.", "cn": "从……下降到……"},
+        {"w": "dub", "ipa": "/dʌb/", "pos": "v.", "cn": "把……称为；给……起绰号"},
+        {"w": "economist", "ipa": "/ɪˈkɑːnəmɪst/", "pos": "n.", "cn": "经济学家"},
+        {"w": "encourage", "ipa": "/ɪnˈkɜːrɪdʒ/", "pos": "v.", "cn": "鼓励；促进"},
+        {"w": "equity", "ipa": "/ˈekwəti/", "pos": "n.", "cn": "股票；资产净值"},
+        {"w": "executive", "ipa": "/ɪɡˈzekjətɪv/", "pos": "n.", "cn": "高管；主管"},
+        {"w": "financial regulator", "ipa": "", "pos": "n.", "cn": "金融监管机构"},
+        {"w": "generation", "ipa": "/ˌdʒenəˈreɪʃn/", "pos": "n.", "cn": "一代人"},
+        {"w": "giant", "ipa": "/ˈdʒaɪənt/", "pos": "n.", "cn": "巨人；大师"},
+        {"w": "guaranteed", "ipa": "/ˌɡærənˈtiːd/", "pos": "adj.", "cn": "保证的；有保障的"},
+        {"w": "have an interest in", "ipa": "", "pos": "phr.", "cn": "对……关注/感兴趣"},
+        {"w": "hinder", "ipa": "/ˈhɪndər/", "pos": "v.", "cn": "阻碍；妨碍"},
+        {"w": "hold sb accountable for", "ipa": "", "pos": "phr.", "cn": "让某人对其负责"},
+        {"w": "hold onto", "ipa": "", "pos": "phr.", "cn": "持有；紧握"},
+        {"w": "impatience", "ipa": "/ɪmˈpeɪʃns/", "pos": "n.", "cn": "急躁；不耐烦"},
+        {"w": "impose...on...", "ipa": "", "pos": "phr.", "cn": "对……强制实施"},
+        {"w": "in addition", "ipa": "", "pos": "phr.", "cn": "此外；另外"},
+        {"w": "incentive", "ipa": "/ɪnˈsentɪv/", "pos": "n.", "cn": "激励；刺激"},
+        {"w": "invest in", "ipa": "", "pos": "phr.", "cn": "投资于"},
+        {"w": "long-term", "ipa": "/ˌlɔːŋˈtɜːrm/", "pos": "adj.", "cn": "长期的"},
+        {"w": "on behalf of", "ipa": "", "pos": "phr.", "cn": "代表"},
+        {"w": "performance", "ipa": "/pərˈfɔːrməns/", "pos": "n.", "cn": "业绩；表现"},
+        {"w": "performance bonus", "ipa": "", "pos": "n.", "cn": "绩效奖金"},
+        {"w": "plum", "ipa": "/plʌm/", "pos": "n.", "cn": "梅子；李子"},
+        {"w": "predominance", "ipa": "/prɪˈdɑːmɪnəns/", "pos": "n.", "cn": "主导地位；优势"},
+        {"w": "public trust", "ipa": "", "pos": "n.", "cn": "公众信任"},
+        {"w": "publicly traded company", "ipa": "", "pos": "n.", "cn": "上市公司"},
+        {"w": "pudding", "ipa": "/ˈpʊdɪŋ/", "pos": "n.", "cn": "布丁"},
+        {"w": "quarterly", "ipa": "/ˈkwɔːrtərli/", "pos": "adj.", "cn": "每季度的"},
+        {"w": "quote", "ipa": "/kwoʊt/", "pos": "v.", "cn": "引用；引述"},
+        {"w": "reminder", "ipa": "/rɪˈmaɪndər/", "pos": "n.", "cn": "提醒物；提醒"},
+        {"w": "restore", "ipa": "/rɪˈstɔːr/", "pos": "v.", "cn": "恢复"},
+        {"w": "risk-taking", "ipa": "", "pos": "n.", "cn": "风险承担"},
+        {"w": "Sarbanes-Oxley Act", "ipa": "", "pos": "n.", "cn": "萨班斯-奥克斯利法案"},
+        {"w": "Securities and Exchange Commission", "ipa": "", "pos": "n.", "cn": "证券交易委员会"},
+        {"w": "shareholder", "ipa": "/ˈʃerhoʊldər/", "pos": "n.", "cn": "股东"},
+        {"w": "short-termism", "ipa": "/ˌʃɔːrtˈtɜːrmɪzəm/", "pos": "n.", "cn": "短期主义"},
+        {"w": "slightly", "ipa": "/ˈslaɪtli/", "pos": "adv.", "cn": "稍微；略微"},
+        {"w": "stakeholder", "ipa": "/ˈsteɪkhoʊldər/", "pos": "n.", "cn": "利益相关者"},
+        {"w": "stock", "ipa": "/stɑːk/", "pos": "n.", "cn": "股票"},
+        {"w": "stock acquisition", "ipa": "", "pos": "n.", "cn": "股票收购"},
+        {"w": "substantial", "ipa": "/səbˈstænʃl/", "pos": "adj.", "cn": "大量的；可观的"},
+        {"w": "survey", "ipa": "/ˈsɜːrveɪ/", "pos": "n.", "cn": "调查"},
+        {"w": "tax code", "ipa": "", "pos": "n.", "cn": "税法"},
+        {"w": "transient", "ipa": "/ˈtrænʃnt/", "pos": "adj.", "cn": "短期的；短暂的"},
+        {"w": "unusual", "ipa": "/ʌnˈjuːʒuəl/", "pos": "adj.", "cn": "不寻常的"},
+        {"w": "voting right", "ipa": "", "pos": "n.", "cn": "投票权"},
+        {"w": "worsen", "ipa": "/ˈwɜːrsn/", "pos": "v.", "cn": "恶化；变得更糟"},
+        {"w": "wrongdoing", "ipa": "/ˈrɔːŋduːɪŋ/", "pos": "n.", "cn": "不法行为；坏事"}
+      ]
+    }
+  ]
+}

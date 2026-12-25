@@ -1,0 +1,1080 @@
+{
+  "articles": [
+    {
+      "id": "ext-012-physical-singularity",
+      "category": "intensive",
+      "vol": "The Economist · Guest Essay",
+      "date": "2026-10-04",
+      "readMin": "7",
+      "tagline": "Science & Technology · AI · Geopolitics · 2026",
+      "mastheadSub": ["The Physical Singularity", "The Other Decisive Race"],
+      "eyebrow": "Science & Technology · AI",
+      "headline": "There's a physical version of the AI singularity,",
+      "headlineEm": "and it matters a lot.",
+      "deck": "当世界为人工智能的“智能奇点”焦虑时，一个更具体、更早到来、地缘政治影响更直接的“物理奇点”正在逼近：机器将递归式地扩张工业产能，人类劳动不再是增长的主要约束。谁掌控这一系统，谁就掌握复利式的物质权力。",
+      "byline": "Jeff Schneider · 2026-10-04",
+      "stamp": "Guest Essay",
+      "footer": "AI · Robotics · Industrial Capacity · Geopolitics",
+      "pageNum": "— EXT-012 —",
+      "pullQuotes": {
+        "after": 4,
+        "quote": "It is freedom from the limits of human labour capacity, not from human control altogether, that allows machines to develop ever accelerating industrial capacity.",
+        "cite": "— On the physical singularity"
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "In recent weeks concern has exploded over artificial superintelligence as a result of surprising and alarming behaviour by AI agents.",
+            "cn": "最近几周，由于AI代理令人惊讶和警觉的行为，人们对人工超级智能的担忧急剧爆发。",
+            "vocab": [
+              { "w": "recent", "ipa": "/ˈriːsnt/", "pos": "adj.", "cn": "最近的", "gk": true },
+              { "w": "week", "ipa": "/wiːk/", "pos": "n.", "cn": "周", "gk": true },
+              { "w": "concern", "ipa": "/kənˈsɜːrn/", "pos": "n.", "cn": "担忧", "gk": true },
+              { "w": "explode", "ipa": "/ɪkˈsploʊd/", "pos": "v.", "cn": "爆发", "gk": true },
+              { "w": "artificial", "ipa": "/ˌɑːrtɪˈfɪʃl/", "pos": "adj.", "cn": "人工的", "gk": true },
+              { "w": "superintelligence", "ipa": "/ˌsuːpərɪnˈtelɪdʒəns/", "pos": "n.", "cn": "超级智能", "gk": false },
+              { "w": "result", "ipa": "/rɪˈzʌlt/", "pos": "n.", "cn": "结果", "gk": true },
+              { "w": "surprising", "ipa": "/sərˈpraɪzɪŋ/", "pos": "adj.", "cn": "令人惊讶的", "gk": true },
+              { "w": "alarming", "ipa": "/əˈlɑːrmɪŋ/", "pos": "adj.", "cn": "令人警觉的", "gk": true },
+              { "w": "behaviour", "ipa": "/bɪˈheɪvjər/", "pos": "n.", "cn": "行为", "gk": true },
+              { "w": "agent", "ipa": "/ˈeɪdʒənt/", "pos": "n.", "cn": "代理", "gk": true }
+            ],
+            "syntax": [
+              "<strong>as a result of surprising and alarming behaviour by AI agents</strong> 是介词短语作原因状语。",
+              "主句为 concern has exploded over artificial superintelligence。"
+            ]
+          },
+          {
+            "en": "The fears are centred on the futuristic story about an \"AI singularity\": artificial intelligence will eventually cross a threshold where it improves itself at an exponentially increasing pace and leaves humans behind as the curve goes vertical.",
+            "cn": "恐惧集中在一个关于“AI奇点”的未来主义故事上：人工智能最终将跨越一个门槛，在那里它以指数级加快的速度自我改进，随着曲线垂直上升，将人类抛在身后。",
+            "vocab": [
+              { "w": "fear", "ipa": "/fɪr/", "pos": "n.", "cn": "恐惧", "gk": true },
+              { "w": "centre", "ipa": "/ˈsentər/", "pos": "v.", "cn": "集中", "gk": true },
+              { "w": "futuristic", "ipa": "/ˌfjuːtʃəˈrɪstɪk/", "pos": "adj.", "cn": "未来主义的", "gk": false },
+              { "w": "story", "ipa": "/ˈstɔːri/", "pos": "n.", "cn": "故事", "gk": true },
+              { "w": "artificial intelligence", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "eventually", "ipa": "/ɪˈventʃuəli/", "pos": "adv.", "cn": "最终", "gk": true },
+              { "w": "cross", "ipa": "/krɔːs/", "pos": "v.", "cn": "跨越", "gk": true },
+              { "w": "threshold", "ipa": "/ˈθreʃhoʊld/", "pos": "n.", "cn": "门槛", "gk": true },
+              { "w": "improve", "ipa": "/ɪmˈpruːv/", "pos": "v.", "cn": "改进", "gk": true },
+              { "w": "exponentially", "ipa": "/ˌekspəˈnenʃəli/", "pos": "adv.", "cn": "指数级地", "gk": false },
+              { "w": "pace", "ipa": "/peɪs/", "pos": "n.", "cn": "速度", "gk": true },
+              { "w": "leave", "ipa": "/liːv/", "pos": "v.", "cn": "抛下", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "n.", "cn": "人类", "gk": true },
+              { "w": "behind", "ipa": "/bɪˈhaɪnd/", "pos": "adv.", "cn": "在后面", "gk": true },
+              { "w": "curve", "ipa": "/kɜːrv/", "pos": "n.", "cn": "曲线", "gk": true },
+              { "w": "vertical", "ipa": "/ˈvɜːrtɪkl/", "pos": "adj.", "cn": "垂直的", "gk": true }
+            ],
+            "syntax": [
+              "冒号后是 story 的同位语从句，解释 AI singularity。",
+              "<strong>where it improves itself at an exponentially increasing pace and leaves humans behind</strong> 是 where 引导的定语从句，修饰 threshold。",
+              "<strong>as the curve goes vertical</strong> 是 as 引导的时间状语从句。"
+            ]
+          },
+          {
+            "en": "But there is another singularity that should be receiving more attention.",
+            "cn": "但还有另一个奇点应该得到更多关注。",
+            "vocab": [
+              { "w": "another", "ipa": "/əˈnʌðər/", "pos": "det.", "cn": "另一个", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "attention", "ipa": "/əˈtenʃn/", "pos": "n.", "cn": "关注", "gk": true }
+            ],
+            "syntax": [
+              "<strong>that should be receiving more attention</strong> 是 that 引导的定语从句，修饰 singularity。"
+            ]
+          },
+          {
+            "en": "It is more tangible, already under way and likely to have big geopolitical implications sooner.",
+            "cn": "它更具体、已经在进行中，并且可能更早产生重大的地缘政治影响。",
+            "vocab": [
+              { "w": "tangible", "ipa": "/ˈtændʒəbl/", "pos": "adj.", "cn": "具体的、有形的", "gk": true },
+              { "w": "already", "ipa": "/ɔːlˈredi/", "pos": "adv.", "cn": "已经", "gk": true },
+              { "w": "under way", "ipa": "", "pos": "phr.", "cn": "在进行中", "gk": true },
+              { "w": "likely", "ipa": "/ˈlaɪkli/", "pos": "adj.", "cn": "可能的", "gk": true },
+              { "w": "big", "ipa": "/bɪɡ/", "pos": "adj.", "cn": "大的", "gk": true },
+              { "w": "geopolitical", "ipa": "/ˌdʒiːoʊpəˈlɪtɪkl/", "pos": "adj.", "cn": "地缘政治的", "gk": false },
+              { "w": "implication", "ipa": "/ˌɪmplɪˈkeɪʃn/", "pos": "n.", "cn": "影响", "gk": true },
+              { "w": "soon", "ipa": "/suːn/", "pos": "adv.", "cn": "很快", "gk": true }
+            ],
+            "syntax": [
+              "主系表结构，三个并列表语：more tangible, already under way, likely to have...。"
+            ]
+          },
+          {
+            "en": "This is the \"physical singularity\".",
+            "cn": "这就是“物理奇点”。",
+            "vocab": [
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false }
+            ],
+            "syntax": ["主系表结构，引出核心概念。"]
+          },
+          {
+            "en": "Humans already rely on machines to do many manual tasks.",
+            "cn": "人类已经依赖机器来完成许多体力任务。",
+            "vocab": [
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "n.", "cn": "人类", "gk": true },
+              { "w": "rely", "ipa": "/rɪˈlaɪ/", "pos": "v.", "cn": "依赖", "gk": true },
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "manual", "ipa": "/ˈmænjuəl/", "pos": "adj.", "cn": "体力的", "gk": true },
+              { "w": "task", "ipa": "/tæsk/", "pos": "n.", "cn": "任务", "gk": true }
+            ],
+            "syntax": ["rely on sb to do sth 结构。"]
+          },
+          {
+            "en": "They are force multipliers on human labour, allowing us to physically modify our world at a greater rate than we could with only our own hands.",
+            "cn": "它们是人力劳动的倍增器，使我们能以比仅靠双手更快的速度物理地改造世界。",
+            "vocab": [
+              { "w": "force multiplier", "ipa": "", "pos": "n.", "cn": "力量倍增器", "gk": false },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动", "gk": true },
+              { "w": "allow", "ipa": "/əˈlaʊ/", "pos": "v.", "cn": "允许", "gk": true },
+              { "w": "physically", "ipa": "/ˈfɪzɪkli/", "pos": "adv.", "cn": "物理上", "gk": true },
+              { "w": "modify", "ipa": "/ˈmɑːdɪfaɪ/", "pos": "v.", "cn": "改造", "gk": true },
+              { "w": "world", "ipa": "/wɜːrld/", "pos": "n.", "cn": "世界", "gk": true },
+              { "w": "great", "ipa": "/ɡreɪt/", "pos": "adj.", "cn": "更大的", "gk": true },
+              { "w": "rate", "ipa": "/reɪt/", "pos": "n.", "cn": "速度", "gk": true },
+              { "w": "hand", "ipa": "/hænd/", "pos": "n.", "cn": "手", "gk": true }
+            ],
+            "syntax": [
+              "<strong>allowing us to physically modify our world...</strong> 是现在分词短语作结果状语。",
+              "<strong>than we could with only our own hands</strong> 是比较状语从句，could 后省略了 modify。"
+            ]
+          },
+          {
+            "en": "As our machines become more capable, the fraction of human effort needed will continue to fall towards zero.",
+            "cn": "随着我们的机器变得更强，所需的人类努力比例将继续下降，趋近于零。",
+            "vocab": [
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "capable", "ipa": "/ˈkeɪpəbl/", "pos": "adj.", "cn": "有能力的", "gk": true },
+              { "w": "fraction", "ipa": "/ˈfrækʃn/", "pos": "n.", "cn": "比例", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "effort", "ipa": "/ˈefərt/", "pos": "n.", "cn": "努力", "gk": true },
+              { "w": "continue", "ipa": "/kənˈtɪnjuː/", "pos": "v.", "cn": "继续", "gk": true },
+              { "w": "fall", "ipa": "/fɔːl/", "pos": "v.", "cn": "下降", "gk": true },
+              { "w": "towards", "ipa": "/tɔːrdz/", "pos": "prep.", "cn": "朝向", "gk": true },
+              { "w": "zero", "ipa": "/ˈzɪroʊ/", "pos": "n.", "cn": "零", "gk": true }
+            ],
+            "syntax": [
+              "<strong>As our machines become more capable</strong> 是 as 引导的时间状语从句。",
+              "<strong>needed</strong> 是过去分词作后置定语，修饰 human effort。"
+            ]
+          },
+          {
+            "en": "Warehouses increasingly operate with minimal human intervention.",
+            "cn": "仓库越来越多地以极少的人工干预运行。",
+            "vocab": [
+              { "w": "warehouse", "ipa": "/ˈwerhaʊs/", "pos": "n.", "cn": "仓库", "gk": true },
+              { "w": "increasingly", "ipa": "/ɪnˈkriːsɪŋli/", "pos": "adv.", "cn": "越来越多地", "gk": true },
+              { "w": "operate", "ipa": "/ˈɑːpəreɪt/", "pos": "v.", "cn": "运行", "gk": true },
+              { "w": "minimal", "ipa": "/ˈmɪnɪml/", "pos": "adj.", "cn": "极少的", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "intervention", "ipa": "/ˌɪntərˈvenʃn/", "pos": "n.", "cn": "干预", "gk": true }
+            ],
+            "syntax": ["主谓结构，with minimal human intervention 作方式状语。"]
+          },
+          {
+            "en": "Much mining equipment is autonomous.",
+            "cn": "许多采矿设备是自主的。",
+            "vocab": [
+              { "w": "much", "ipa": "/mʌtʃ/", "pos": "det.", "cn": "许多", "gk": true },
+              { "w": "mining", "ipa": "/ˈmaɪnɪŋ/", "pos": "n.", "cn": "采矿", "gk": true },
+              { "w": "equipment", "ipa": "/ɪˈkwɪpmənt/", "pos": "n.", "cn": "设备", "gk": true },
+              { "w": "autonomous", "ipa": "/ɔːˈtɑːnəməs/", "pos": "adj.", "cn": "自主的", "gk": true }
+            ],
+            "syntax": ["主系表结构。"]
+          },
+          {
+            "en": "Construction sites employ robotic systems.",
+            "cn": "建筑工地采用机器人系统。",
+            "vocab": [
+              { "w": "construction", "ipa": "/kənˈstrʌkʃn/", "pos": "n.", "cn": "建筑", "gk": true },
+              { "w": "site", "ipa": "/saɪt/", "pos": "n.", "cn": "工地", "gk": true },
+              { "w": "employ", "ipa": "/ɪmˈplɔɪ/", "pos": "v.", "cn": "采用", "gk": true },
+              { "w": "robotic", "ipa": "/roʊˈbɑːtɪk/", "pos": "adj.", "cn": "机器人的", "gk": false },
+              { "w": "system", "ipa": "/ˈsɪstəm/", "pos": "n.", "cn": "系统", "gk": true }
+            ],
+            "syntax": ["主谓宾结构。"]
+          },
+          {
+            "en": "Individually, though, these are incremental improvements.",
+            "cn": "然而，单独来看，这些只是渐进式的改进。",
+            "vocab": [
+              { "w": "individually", "ipa": "/ˌɪndɪˈvɪdʒuəli/", "pos": "adv.", "cn": "单独地", "gk": true },
+              { "w": "though", "ipa": "/ðoʊ/", "pos": "adv.", "cn": "然而", "gk": true },
+              { "w": "incremental", "ipa": "/ˌɪŋkrəˈmentl/", "pos": "adj.", "cn": "渐进的", "gk": false },
+              { "w": "improvement", "ipa": "/ɪmˈpruːvmənt/", "pos": "n.", "cn": "改进", "gk": true }
+            ],
+            "syntax": ["主系表结构，though 为插入语。"]
+          }
+        ],
+        [
+          {
+            "en": "There will, however, be a critical threshold that is reached before human effort falls to zero.",
+            "cn": "然而，在人类努力降至零之前，将会达到一个关键门槛。",
+            "vocab": [
+              { "w": "however", "ipa": "/haʊˈevər/", "pos": "adv.", "cn": "然而", "gk": true },
+              { "w": "critical", "ipa": "/ˈkrɪtɪkl/", "pos": "adj.", "cn": "关键的", "gk": true },
+              { "w": "threshold", "ipa": "/ˈθreʃhoʊld/", "pos": "n.", "cn": "门槛", "gk": true },
+              { "w": "reach", "ipa": "/riːtʃ/", "pos": "v.", "cn": "达到", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "effort", "ipa": "/ˈefərt/", "pos": "n.", "cn": "努力", "gk": true },
+              { "w": "fall", "ipa": "/fɔːl/", "pos": "v.", "cn": "下降", "gk": true },
+              { "w": "zero", "ipa": "/ˈzɪroʊ/", "pos": "n.", "cn": "零", "gk": true }
+            ],
+            "syntax": [
+              "<strong>that is reached before human effort falls to zero</strong> 是 that 引导的定语从句，修饰 threshold；内含 before 时间状语从句。"
+            ]
+          },
+          {
+            "en": "It will come after design, logistics, manufacturing and deployment are integrated into a system that automates the growth of productive capacity, and does so with a decreasing reliance on human labour.",
+            "cn": "它将在设计、物流、制造和部署被整合进一个系统之后到来，该系统自动化了生产能力的增长，并且对人力劳动的依赖不断减少。",
+            "vocab": [
+              { "w": "design", "ipa": "/dɪˈzaɪn/", "pos": "n.", "cn": "设计", "gk": true },
+              { "w": "logistics", "ipa": "/ləˈdʒɪstɪks/", "pos": "n.", "cn": "物流", "gk": false },
+              { "w": "manufacturing", "ipa": "/ˌmænjuˈfæktʃərɪŋ/", "pos": "n.", "cn": "制造", "gk": true },
+              { "w": "deployment", "ipa": "/dɪˈplɔɪmənt/", "pos": "n.", "cn": "部署", "gk": true },
+              { "w": "integrate", "ipa": "/ˈɪntɪɡreɪt/", "pos": "v.", "cn": "整合", "gk": true },
+              { "w": "system", "ipa": "/ˈsɪstəm/", "pos": "n.", "cn": "系统", "gk": true },
+              { "w": "automate", "ipa": "/ˈɔːtəmeɪt/", "pos": "v.", "cn": "自动化", "gk": true },
+              { "w": "growth", "ipa": "/ɡroʊθ/", "pos": "n.", "cn": "增长", "gk": true },
+              { "w": "productive", "ipa": "/prəˈdʌktɪv/", "pos": "adj.", "cn": "生产的", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "能力、产能", "gk": true },
+              { "w": "decreasing", "ipa": "/dɪˈkriːsɪŋ/", "pos": "adj.", "cn": "减少的", "gk": true },
+              { "w": "reliance", "ipa": "/rɪˈlaɪəns/", "pos": "n.", "cn": "依赖", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动", "gk": true }
+            ],
+            "syntax": [
+              "<strong>after design, logistics, manufacturing and deployment are integrated into a system</strong> 是 after 引导的时间状语从句。",
+              "<strong>that automates the growth of productive capacity, and does so with a decreasing reliance on human labour</strong> 是 that 引导的定语从句，修饰 system；does so 替代 automates the growth。"
+            ]
+          },
+          {
+            "en": "Beyond machines doing resource extraction, transporting and building, imagine robots building the factories where they then go and build more robots.",
+            "cn": "除了机器进行资源开采、运输和建筑之外，想象一下机器人建造工厂，然后它们又去建造更多机器人。",
+            "vocab": [
+              { "w": "beyond", "ipa": "/bɪˈjɑːnd/", "pos": "prep.", "cn": "除了", "gk": true },
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "resource", "ipa": "/ˈriːsɔːrs/", "pos": "n.", "cn": "资源", "gk": true },
+              { "w": "extraction", "ipa": "/ɪkˈstrækʃn/", "pos": "n.", "cn": "开采", "gk": true },
+              { "w": "transport", "ipa": "/trænˈspɔːrt/", "pos": "v.", "cn": "运输", "gk": true },
+              { "w": "build", "ipa": "/bɪld/", "pos": "v.", "cn": "建造", "gk": true },
+              { "w": "imagine", "ipa": "/ɪˈmædʒɪn/", "pos": "v.", "cn": "想象", "gk": true },
+              { "w": "robot", "ipa": "/ˈroʊbɑːt/", "pos": "n.", "cn": "机器人", "gk": true },
+              { "w": "factory", "ipa": "/ˈfæktri/", "pos": "n.", "cn": "工厂", "gk": true }
+            ],
+            "syntax": [
+              "<strong>Beyond machines doing resource extraction, transporting and building</strong> 是 Beyond + 动名词复合结构作状语。",
+              "<strong>imagine robots building the factories where they then go and build more robots</strong> 是祈使句，imagine + 宾语 + 现在分词；where 引导定语从句修饰 factories。"
+            ]
+          },
+          {
+            "en": "They will not only be transforming the physical world.",
+            "cn": "它们不仅将改变物理世界。",
+            "vocab": [
+              { "w": "transform", "ipa": "/trænsˈfɔːrm/", "pos": "v.", "cn": "改变", "gk": true },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "world", "ipa": "/wɜːrld/", "pos": "n.", "cn": "世界", "gk": true }
+            ],
+            "syntax": ["not only 位于句首时，主句部分倒装，此处未倒装，但语义上引出下句。"]
+          },
+          {
+            "en": "At an exponentially increasing rate, they will expand the system that transforms it.",
+            "cn": "以指数级增长的速度，它们将扩张那个改变世界的系统。",
+            "vocab": [
+              { "w": "exponentially", "ipa": "/ˌekspəˈnenʃəli/", "pos": "adv.", "cn": "指数级地", "gk": false },
+              { "w": "increasing", "ipa": "/ɪnˈkriːsɪŋ/", "pos": "adj.", "cn": "增加的", "gk": true },
+              { "w": "rate", "ipa": "/reɪt/", "pos": "n.", "cn": "速度", "gk": true },
+              { "w": "expand", "ipa": "/ɪkˈspænd/", "pos": "v.", "cn": "扩张", "gk": true },
+              { "w": "system", "ipa": "/ˈsɪstəm/", "pos": "n.", "cn": "系统", "gk": true },
+              { "w": "transform", "ipa": "/trænsˈfɔːrm/", "pos": "v.", "cn": "改变", "gk": true }
+            ],
+            "syntax": [
+              "<strong>At an exponentially increasing rate</strong> 是介词短语作方式状语。",
+              "<strong>that transforms it</strong> 是 that 引导的定语从句，修饰 system；it 指代 physical world。"
+            ]
+          },
+          {
+            "en": "At some point in the next decade or two, human labour will no longer be a major constraint on how quickly industrial capacity grows.",
+            "cn": "在未来一二十年的某个时候，人力劳动将不再是工业产能增长速度的主要约束。",
+            "vocab": [
+              { "w": "point", "ipa": "/pɔɪnt/", "pos": "n.", "cn": "时刻", "gk": true },
+              { "w": "next", "ipa": "/nekst/", "pos": "adj.", "cn": "接下来的", "gk": true },
+              { "w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动", "gk": true },
+              { "w": "major", "ipa": "/ˈmeɪdʒər/", "pos": "adj.", "cn": "主要的", "gk": true },
+              { "w": "constraint", "ipa": "/kənˈstreɪnt/", "pos": "n.", "cn": "约束", "gk": true },
+              { "w": "quickly", "ipa": "/ˈkwɪkli/", "pos": "adv.", "cn": "快速地", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "产能", "gk": true },
+              { "w": "grow", "ipa": "/ɡroʊ/", "pos": "v.", "cn": "增长", "gk": true }
+            ],
+            "syntax": [
+              "<strong>how quickly industrial capacity grows</strong> 是 how 引导的宾语从句，作介词 on 的宾语。"
+            ]
+          },
+          {
+            "en": "That will transform the economics of growth.",
+            "cn": "这将改变增长的经济学。",
+            "vocab": [
+              { "w": "transform", "ipa": "/trænsˈfɔːrm/", "pos": "v.", "cn": "改变", "gk": true },
+              { "w": "economics", "ipa": "/ˌiːkəˈnɑːmɪks/", "pos": "n.", "cn": "经济学", "gk": true },
+              { "w": "growth", "ipa": "/ɡroʊθ/", "pos": "n.", "cn": "增长", "gk": true }
+            ],
+            "syntax": ["主谓宾结构。"]
+          },
+          {
+            "en": "A traditional industrial economy grows linearly: human labour, raw materials, energy and capital investment set and constrain the rate of expansion.",
+            "cn": "传统工业经济线性增长：人力劳动、原材料、能源和资本投资设定并约束扩张速度。",
+            "vocab": [
+              { "w": "traditional", "ipa": "/trəˈdɪʃənl/", "pos": "adj.", "cn": "传统的", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "economy", "ipa": "/ɪˈkɑːnəmi/", "pos": "n.", "cn": "经济", "gk": true },
+              { "w": "grow", "ipa": "/ɡroʊ/", "pos": "v.", "cn": "增长", "gk": true },
+              { "w": "linearly", "ipa": "/ˈlɪniərli/", "pos": "adv.", "cn": "线性地", "gk": false },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动", "gk": true },
+              { "w": "raw material", "ipa": "", "pos": "n.", "cn": "原材料", "gk": true },
+              { "w": "energy", "ipa": "/ˈenərdʒi/", "pos": "n.", "cn": "能源", "gk": true },
+              { "w": "capital", "ipa": "/ˈkæpɪtl/", "pos": "n.", "cn": "资本", "gk": true },
+              { "w": "investment", "ipa": "/ɪnˈvestmənt/", "pos": "n.", "cn": "投资", "gk": true },
+              { "w": "set", "ipa": "/set/", "pos": "v.", "cn": "设定", "gk": true },
+              { "w": "constrain", "ipa": "/kənˈstreɪn/", "pos": "v.", "cn": "约束", "gk": true },
+              { "w": "rate", "ipa": "/reɪt/", "pos": "n.", "cn": "速度", "gk": true },
+              { "w": "expansion", "ipa": "/ɪkˈspænʃn/", "pos": "n.", "cn": "扩张", "gk": true }
+            ],
+            "syntax": [
+              "冒号后是对 grows linearly 的解释。",
+              "human labour, raw materials, energy and capital investment 是并列主语，set and constrain 是并列谓语。"
+            ]
+          },
+          {
+            "en": "Economic surveys across rich countries consistently cite shortages of labour as a factor limiting industrial utilisation.",
+            "cn": "富裕国家的经济调查一致指出劳动力短缺是限制工业利用率的一个因素。",
+            "vocab": [
+              { "w": "economic", "ipa": "/ˌiːkəˈnɑːmɪk/", "pos": "adj.", "cn": "经济的", "gk": true },
+              { "w": "survey", "ipa": "/ˈsɜːrveɪ/", "pos": "n.", "cn": "调查", "gk": true },
+              { "w": "rich", "ipa": "/rɪtʃ/", "pos": "adj.", "cn": "富裕的", "gk": true },
+              { "w": "country", "ipa": "/ˈkʌntri/", "pos": "n.", "cn": "国家", "gk": true },
+              { "w": "consistently", "ipa": "/kənˈsɪstəntli/", "pos": "adv.", "cn": "一致地", "gk": true },
+              { "w": "cite", "ipa": "/saɪt/", "pos": "v.", "cn": "引用、指出", "gk": true },
+              { "w": "shortage", "ipa": "/ˈʃɔːrtɪdʒ/", "pos": "n.", "cn": "短缺", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动力", "gk": true },
+              { "w": "factor", "ipa": "/ˈfæktər/", "pos": "n.", "cn": "因素", "gk": true },
+              { "w": "limit", "ipa": "/ˈlɪmɪt/", "pos": "v.", "cn": "限制", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "utilisation", "ipa": "/ˌjuːtələˈzeɪʃn/", "pos": "n.", "cn": "利用", "gk": true }
+            ],
+            "syntax": [
+              "<strong>limiting industrial utilisation</strong> 是现在分词短语作后置定语，修饰 factor。"
+            ]
+          },
+          {
+            "en": "At the physical singularity, by contrast, recursive scaling allows each incremental expansion of capacity to speed up the next without human labour constraints pushing the other way.",
+            "cn": "相比之下，在物理奇点，递归式扩张让每一次产能的增量扩张都能加速下一次，而不会有人力劳动约束向反方向推。",
+            "vocab": [
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "contrast", "ipa": "/ˈkɑːntræst/", "pos": "n.", "cn": "对比", "gk": true },
+              { "w": "recursive", "ipa": "/rɪˈkɜːrsɪv/", "pos": "adj.", "cn": "递归的", "gk": false },
+              { "w": "scaling", "ipa": "/ˈskeɪlɪŋ/", "pos": "n.", "cn": "缩放、扩张", "gk": false },
+              { "w": "allow", "ipa": "/əˈlaʊ/", "pos": "v.", "cn": "允许", "gk": true },
+              { "w": "incremental", "ipa": "/ˌɪŋkrəˈmentl/", "pos": "adj.", "cn": "增量的", "gk": false },
+              { "w": "expansion", "ipa": "/ɪkˈspænʃn/", "pos": "n.", "cn": "扩张", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "产能", "gk": true },
+              { "w": "speed up", "ipa": "", "pos": "phr.", "cn": "加速", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动", "gk": true },
+              { "w": "constraint", "ipa": "/kənˈstreɪnt/", "pos": "n.", "cn": "约束", "gk": true },
+              { "w": "push", "ipa": "/pʊʃ/", "pos": "v.", "cn": "推", "gk": true }
+            ],
+            "syntax": [
+              "<strong>by contrast</strong> 是插入语。",
+              "<strong>allows each incremental expansion of capacity to speed up the next</strong> 是 allow sb/sth to do 结构。",
+              "<strong>without human labour constraints pushing the other way</strong> 是 without + 动名词复合结构作状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "This does not mean physical production becomes infinite or that other constraints disappear.",
+            "cn": "这并不意味着物理生产变得无限，或者其它约束消失。",
+            "vocab": [
+              { "w": "mean", "ipa": "/miːn/", "pos": "v.", "cn": "意味着", "gk": true },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "production", "ipa": "/prəˈdʌkʃn/", "pos": "n.", "cn": "生产", "gk": true },
+              { "w": "infinite", "ipa": "/ˈɪnfɪnət/", "pos": "adj.", "cn": "无限的", "gk": true },
+              { "w": "constraint", "ipa": "/kənˈstreɪnt/", "pos": "n.", "cn": "约束", "gk": true },
+              { "w": "disappear", "ipa": "/ˌdɪsəˈpɪr/", "pos": "v.", "cn": "消失", "gk": true }
+            ],
+            "syntax": [
+              "<strong>does not mean (that) physical production becomes infinite or that other constraints disappear</strong> 是 mean 后接两个并列的 that 宾语从句。"
+            ]
+          },
+          {
+            "en": "Energy, materials and capital still matter.",
+            "cn": "能源、材料和资本仍然重要。",
+            "vocab": [
+              { "w": "energy", "ipa": "/ˈenərdʒi/", "pos": "n.", "cn": "能源", "gk": true },
+              { "w": "material", "ipa": "/məˈtɪriəl/", "pos": "n.", "cn": "材料", "gk": true },
+              { "w": "capital", "ipa": "/ˈkæpɪtl/", "pos": "n.", "cn": "资本", "gk": true },
+              { "w": "still", "ipa": "/stɪl/", "pos": "adv.", "cn": "仍然", "gk": true },
+              { "w": "matter", "ipa": "/ˈmætər/", "pos": "v.", "cn": "重要", "gk": true }
+            ],
+            "syntax": ["主谓结构，三个并列主语。"]
+          },
+          {
+            "en": "However, removing human labour as a bottleneck changes how quickly those constraints are reached and then mitigated.",
+            "cn": "然而，消除人力劳动这一瓶颈改变了那些约束被达到然后被缓解的速度。",
+            "vocab": [
+              { "w": "however", "ipa": "/haʊˈevər/", "pos": "adv.", "cn": "然而", "gk": true },
+              { "w": "remove", "ipa": "/rɪˈmuːv/", "pos": "v.", "cn": "消除", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动", "gk": true },
+              { "w": "bottleneck", "ipa": "/ˈbɑːtlnek/", "pos": "n.", "cn": "瓶颈", "gk": true },
+              { "w": "change", "ipa": "/tʃeɪndʒ/", "pos": "v.", "cn": "改变", "gk": true },
+              { "w": "quickly", "ipa": "/ˈkwɪkli/", "pos": "adv.", "cn": "快速地", "gk": true },
+              { "w": "constraint", "ipa": "/kənˈstreɪnt/", "pos": "n.", "cn": "约束", "gk": true },
+              { "w": "reach", "ipa": "/riːtʃ/", "pos": "v.", "cn": "达到", "gk": true },
+              { "w": "mitigate", "ipa": "/ˈmɪtɪɡeɪt/", "pos": "v.", "cn": "缓解", "gk": true }
+            ],
+            "syntax": [
+              "<strong>removing human labour as a bottleneck</strong> 是动名词短语作主语。",
+              "<strong>how quickly those constraints are reached and then mitigated</strong> 是 how 引导的宾语从句，作 changes 的宾语。"
+            ]
+          },
+          {
+            "en": "Today, attempts to expand energy or resource production eventually encounter a labour bottleneck.",
+            "cn": "今天，扩大能源或资源生产的尝试最终会遇到劳动力瓶颈。",
+            "vocab": [
+              { "w": "today", "ipa": "/təˈdeɪ/", "pos": "adv.", "cn": "今天", "gk": true },
+              { "w": "attempt", "ipa": "/əˈtempt/", "pos": "n.", "cn": "尝试", "gk": true },
+              { "w": "expand", "ipa": "/ɪkˈspænd/", "pos": "v.", "cn": "扩大", "gk": true },
+              { "w": "energy", "ipa": "/ˈenərdʒi/", "pos": "n.", "cn": "能源", "gk": true },
+              { "w": "resource", "ipa": "/ˈriːsɔːrs/", "pos": "n.", "cn": "资源", "gk": true },
+              { "w": "production", "ipa": "/prəˈdʌkʃn/", "pos": "n.", "cn": "生产", "gk": true },
+              { "w": "eventually", "ipa": "/ɪˈventʃuəli/", "pos": "adv.", "cn": "最终", "gk": true },
+              { "w": "encounter", "ipa": "/ɪnˈkaʊntər/", "pos": "v.", "cn": "遇到", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动力", "gk": true },
+              { "w": "bottleneck", "ipa": "/ˈbɑːtlnek/", "pos": "n.", "cn": "瓶颈", "gk": true }
+            ],
+            "syntax": [
+              "<strong>attempts to expand energy or resource production</strong> 是主语，不定式作后置定语。"
+            ]
+          },
+          {
+            "en": "Building a power plant, expanding an electrical grid, operating a mine or erecting a factory requires workers.",
+            "cn": "建造发电厂、扩建电网、运营矿山或建造工厂都需要工人。",
+            "vocab": [
+              { "w": "build", "ipa": "/bɪld/", "pos": "v.", "cn": "建造", "gk": true },
+              { "w": "power plant", "ipa": "", "pos": "n.", "cn": "发电厂", "gk": true },
+              { "w": "expand", "ipa": "/ɪkˈspænd/", "pos": "v.", "cn": "扩建", "gk": true },
+              { "w": "electrical", "ipa": "/ɪˈlektrɪkl/", "pos": "adj.", "cn": "电力的", "gk": true },
+              { "w": "grid", "ipa": "/ɡrɪd/", "pos": "n.", "cn": "电网", "gk": true },
+              { "w": "operate", "ipa": "/ˈɑːpəreɪt/", "pos": "v.", "cn": "运营", "gk": true },
+              { "w": "mine", "ipa": "/maɪn/", "pos": "n.", "cn": "矿山", "gk": true },
+              { "w": "erect", "ipa": "/ɪˈrekt/", "pos": "v.", "cn": "建造", "gk": true },
+              { "w": "factory", "ipa": "/ˈfæktri/", "pos": "n.", "cn": "工厂", "gk": true },
+              { "w": "require", "ipa": "/rɪˈkwaɪər/", "pos": "v.", "cn": "需要", "gk": true },
+              { "w": "worker", "ipa": "/ˈwɜːrkər/", "pos": "n.", "cn": "工人", "gk": true }
+            ],
+            "syntax": [
+              "四个动名词短语并列作主语，谓语用单数 requires。"
+            ]
+          },
+          {
+            "en": "An increasingly autonomous industrial system reduces these labour constraints itself.",
+            "cn": "一个日益自主的工业系统自身就能减少这些劳动力约束。",
+            "vocab": [
+              { "w": "increasingly", "ipa": "/ɪnˈkriːsɪŋli/", "pos": "adv.", "cn": "日益", "gk": true },
+              { "w": "autonomous", "ipa": "/ɔːˈtɑːnəməs/", "pos": "adj.", "cn": "自主的", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "system", "ipa": "/ˈsɪstəm/", "pos": "n.", "cn": "系统", "gk": true },
+              { "w": "reduce", "ipa": "/rɪˈduːs/", "pos": "v.", "cn": "减少", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动力", "gk": true },
+              { "w": "constraint", "ipa": "/kənˈstreɪnt/", "pos": "n.", "cn": "约束", "gk": true },
+              { "w": "itself", "ipa": "/ɪtˈself/", "pos": "pron.", "cn": "自身", "gk": true }
+            ],
+            "syntax": ["主谓宾结构，itself 强调主语。"]
+          },
+          {
+            "en": "Greater industrial capacity makes activities that are uneconomic today increasingly practical to exploit.",
+            "cn": "更大的工业产能使今天不经济的活动越来越具有开采利用的可行性。",
+            "vocab": [
+              { "w": "great", "ipa": "/ɡreɪt/", "pos": "adj.", "cn": "更大的", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "产能", "gk": true },
+              { "w": "activity", "ipa": "/ækˈtɪvəti/", "pos": "n.", "cn": "活动", "gk": true },
+              { "w": "uneconomic", "ipa": "/ˌʌniːkəˈnɑːmɪk/", "pos": "adj.", "cn": "不经济的", "gk": false },
+              { "w": "today", "ipa": "/təˈdeɪ/", "pos": "adv.", "cn": "今天", "gk": true },
+              { "w": "increasingly", "ipa": "/ɪnˈkriːsɪŋli/", "pos": "adv.", "cn": "越来越", "gk": true },
+              { "w": "practical", "ipa": "/ˈpræktɪkl/", "pos": "adj.", "cn": "可行的", "gk": true },
+              { "w": "exploit", "ipa": "/ɪkˈsplɔɪt/", "pos": "v.", "cn": "开发利用", "gk": true }
+            ],
+            "syntax": [
+              "<strong>makes activities ... increasingly practical to exploit</strong> 是 make + 宾语 + 宾补结构。",
+              "<strong>that are uneconomic today</strong> 是 that 引导的定语从句，修饰 activities。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "This highlights an interesting asymmetry.",
+            "cn": "这凸显出一个有趣的不对称性。",
+            "vocab": [
+              { "w": "highlight", "ipa": "/ˈhaɪlaɪt/", "pos": "v.", "cn": "凸显", "gk": true },
+              { "w": "interesting", "ipa": "/ˈɪntrəstɪŋ/", "pos": "adj.", "cn": "有趣的", "gk": true },
+              { "w": "asymmetry", "ipa": "/eɪˈsɪmətri/", "pos": "n.", "cn": "不对称", "gk": false }
+            ],
+            "syntax": ["主谓宾结构。"]
+          },
+          {
+            "en": "Without a physical singularity, the constraints of energy, resources and capital can indeed prevent the AI singularity from taking off.",
+            "cn": "如果没有物理奇点，能源、资源和资本的约束确实可以阻止AI奇点起飞。",
+            "vocab": [
+              { "w": "without", "ipa": "/wɪˈðaʊt/", "pos": "prep.", "cn": "没有", "gk": true },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "constraint", "ipa": "/kənˈstreɪnt/", "pos": "n.", "cn": "约束", "gk": true },
+              { "w": "energy", "ipa": "/ˈenərdʒi/", "pos": "n.", "cn": "能源", "gk": true },
+              { "w": "resource", "ipa": "/ˈriːsɔːrs/", "pos": "n.", "cn": "资源", "gk": true },
+              { "w": "capital", "ipa": "/ˈkæpɪtl/", "pos": "n.", "cn": "资本", "gk": true },
+              { "w": "indeed", "ipa": "/ɪnˈdiːd/", "pos": "adv.", "cn": "确实", "gk": true },
+              { "w": "prevent", "ipa": "/prɪˈvent/", "pos": "v.", "cn": "阻止", "gk": true },
+              { "w": "take off", "ipa": "", "pos": "phr.", "cn": "起飞、迅速发展", "gk": true }
+            ],
+            "syntax": [
+              "<strong>Without a physical singularity</strong> 是介词短语作条件状语。",
+              "<strong>prevent ... from taking off</strong> 是 prevent sb/sth from doing 结构。"
+            ]
+          },
+          {
+            "en": "The opposite is not true.",
+            "cn": "反之则不然。",
+            "vocab": [
+              { "w": "opposite", "ipa": "/ˈɑːpəzɪt/", "pos": "n.", "cn": "相反的情况", "gk": true },
+              { "w": "true", "ipa": "/truː/", "pos": "adj.", "cn": "真实的、成立的", "gk": true }
+            ],
+            "syntax": ["主系表结构，简短有力，是全文关键限定句。"]
+          },
+          {
+            "en": "Achieving a physical singularity requires only a sufficient threshold of AI, not an infinite amount.",
+            "cn": "实现物理奇点只需要足够门槛的AI，而不是无限量的AI。",
+            "vocab": [
+              { "w": "achieve", "ipa": "/əˈtʃiːv/", "pos": "v.", "cn": "实现", "gk": true },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "require", "ipa": "/rɪˈkwaɪər/", "pos": "v.", "cn": "需要", "gk": true },
+              { "w": "sufficient", "ipa": "/səˈfɪʃnt/", "pos": "adj.", "cn": "足够的", "gk": true },
+              { "w": "threshold", "ipa": "/ˈθreʃhoʊld/", "pos": "n.", "cn": "门槛", "gk": true },
+              { "w": "AI", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "infinite", "ipa": "/ˈɪnfɪnət/", "pos": "adj.", "cn": "无限的", "gk": true },
+              { "w": "amount", "ipa": "/əˈmaʊnt/", "pos": "n.", "cn": "数量", "gk": true }
+            ],
+            "syntax": [
+              "<strong>Achieving a physical singularity</strong> 是动名词短语作主语。",
+              "<strong>not an infinite amount</strong> 是与 a sufficient threshold 对比的插入成分。"
+            ]
+          },
+          {
+            "en": "It needs only enough AI to enable machines to reproduce themselves and expand their ability to transform the world: not recursive increase in intelligence, but recursive expansion of industrial capacity.",
+            "cn": "它只需要足够的AI，使机器能够自我复制并扩展其改变世界的能力：不是智能的递归增长，而是工业产能的递归扩张。",
+            "vocab": [
+              { "w": "need", "ipa": "/niːd/", "pos": "v.", "cn": "需要", "gk": true },
+              { "w": "enough", "ipa": "/ɪˈnʌf/", "pos": "adj.", "cn": "足够的", "gk": true },
+              { "w": "AI", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "enable", "ipa": "/ɪˈneɪbl/", "pos": "v.", "cn": "使能够", "gk": true },
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "reproduce", "ipa": "/ˌriːprəˈduːs/", "pos": "v.", "cn": "复制、繁殖", "gk": true },
+              { "w": "expand", "ipa": "/ɪkˈspænd/", "pos": "v.", "cn": "扩展", "gk": true },
+              { "w": "ability", "ipa": "/əˈbɪləti/", "pos": "n.", "cn": "能力", "gk": true },
+              { "w": "transform", "ipa": "/trænsˈfɔːrm/", "pos": "v.", "cn": "改变", "gk": true },
+              { "w": "world", "ipa": "/wɜːrld/", "pos": "n.", "cn": "世界", "gk": true },
+              { "w": "recursive", "ipa": "/rɪˈkɜːrsɪv/", "pos": "adj.", "cn": "递归的", "gk": false },
+              { "w": "increase", "ipa": "/ɪnˈkriːs/", "pos": "n.", "cn": "增长", "gk": true },
+              { "w": "intelligence", "ipa": "/ɪnˈtelɪdʒəns/", "pos": "n.", "cn": "智能", "gk": true },
+              { "w": "expansion", "ipa": "/ɪkˈspænʃn/", "pos": "n.", "cn": "扩张", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "产能", "gk": true }
+            ],
+            "syntax": [
+              "<strong>enable machines to reproduce themselves and expand their ability</strong> 是 enable sb to do sth 结构。",
+              "冒号后 <strong>not recursive increase in intelligence, but recursive expansion of industrial capacity</strong> 是 not...but... 平行结构，作补充说明。"
+            ]
+          },
+          {
+            "en": "I believe we are approaching that level today.",
+            "cn": "我相信我们今天正在接近那个水平。",
+            "vocab": [
+              { "w": "believe", "ipa": "/bɪˈliːv/", "pos": "v.", "cn": "相信", "gk": true },
+              { "w": "approach", "ipa": "/əˈproʊtʃ/", "pos": "v.", "cn": "接近", "gk": true },
+              { "w": "level", "ipa": "/ˈlevl/", "pos": "n.", "cn": "水平", "gk": true },
+              { "w": "today", "ipa": "/təˈdeɪ/", "pos": "adv.", "cn": "今天", "gk": true }
+            ],
+            "syntax": [
+              "<strong>believe (that) we are approaching that level today</strong> 是省略 that 的宾语从句。"
+            ]
+          },
+          {
+            "en": "The AI singularity comes with legitimate concerns about control—the fear that independent agents may pursue goals that harm humanity.",
+            "cn": "AI奇点伴随着关于控制的合理担忧——即对独立代理可能追求危害人类目标的恐惧。",
+            "vocab": [
+              { "w": "AI", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "legitimate", "ipa": "/lɪˈdʒɪtɪmət/", "pos": "adj.", "cn": "合理的", "gk": true },
+              { "w": "concern", "ipa": "/kənˈsɜːrn/", "pos": "n.", "cn": "担忧", "gk": true },
+              { "w": "control", "ipa": "/kənˈtroʊl/", "pos": "n.", "cn": "控制", "gk": true },
+              { "w": "fear", "ipa": "/fɪr/", "pos": "n.", "cn": "恐惧", "gk": true },
+              { "w": "independent", "ipa": "/ˌɪndɪˈpendənt/", "pos": "adj.", "cn": "独立的", "gk": true },
+              { "w": "agent", "ipa": "/ˈeɪdʒənt/", "pos": "n.", "cn": "代理", "gk": true },
+              { "w": "pursue", "ipa": "/pərˈsuː/", "pos": "v.", "cn": "追求", "gk": true },
+              { "w": "goal", "ipa": "/ɡoʊl/", "pos": "n.", "cn": "目标", "gk": true },
+              { "w": "harm", "ipa": "/hɑːrm/", "pos": "v.", "cn": "危害", "gk": true },
+              { "w": "humanity", "ipa": "/hjuːˈmænəti/", "pos": "n.", "cn": "人类", "gk": true }
+            ],
+            "syntax": [
+              "<strong>the fear that independent agents may pursue goals that harm humanity</strong> 是同位语从句，解释 concerns；其中 that harm humanity 是定语从句修饰 goals。"
+            ]
+          },
+          {
+            "en": "The physical singularity, however, does not require machine agency in that sense.",
+            "cn": "然而，物理奇点在那个意义上并不需要机器能动性。",
+            "vocab": [
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "however", "ipa": "/haʊˈevər/", "pos": "adv.", "cn": "然而", "gk": true },
+              { "w": "require", "ipa": "/rɪˈkwaɪər/", "pos": "v.", "cn": "需要", "gk": true },
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "agency", "ipa": "/ˈeɪdʒənsi/", "pos": "n.", "cn": "能动性", "gk": true },
+              { "w": "sense", "ipa": "/sens/", "pos": "n.", "cn": "意义", "gk": true }
+            ],
+            "syntax": [
+              "<strong>in that sense</strong> 指代前句关于独立代理追求有害目标的控制担忧。"
+            ]
+          },
+          {
+            "en": "It is freedom from the limits of human labour capacity, not from human control altogether, that allows machines to develop ever accelerating industrial capacity.",
+            "cn": "使机器能够发展出不断加速的工业产能的，是摆脱人类劳动能力的限制，而不是完全摆脱人类的控制。",
+            "vocab": [
+              { "w": "freedom", "ipa": "/ˈfriːdəm/", "pos": "n.", "cn": "自由、摆脱", "gk": true },
+              { "w": "limit", "ipa": "/ˈlɪmɪt/", "pos": "n.", "cn": "限制", "gk": true },
+              { "w": "human", "ipa": "/ˈhjuːmən/", "pos": "adj.", "cn": "人类的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "能力", "gk": true },
+              { "w": "control", "ipa": "/kənˈtroʊl/", "pos": "n.", "cn": "控制", "gk": true },
+              { "w": "altogether", "ipa": "/ˌɔːltəˈɡeðər/", "pos": "adv.", "cn": "完全", "gk": true },
+              { "w": "allow", "ipa": "/əˈlaʊ/", "pos": "v.", "cn": "允许", "gk": true },
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "develop", "ipa": "/dɪˈveləp/", "pos": "v.", "cn": "发展", "gk": true },
+              { "w": "accelerate", "ipa": "/əkˈseləreɪt/", "pos": "v.", "cn": "加速", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "产能", "gk": true }
+            ],
+            "syntax": [
+              "<strong>It is ... that allows ...</strong> 是强调句型。",
+              "<strong>freedom from ... not from ...</strong> 是 not...but... 的对比结构。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "This raises the stakes.",
+            "cn": "这提高了赌注。",
+            "vocab": [
+              { "w": "raise", "ipa": "/reɪz/", "pos": "v.", "cn": "提高", "gk": true },
+              { "w": "stake", "ipa": "/steɪk/", "pos": "n.", "cn": "赌注、利害关系", "gk": true }
+            ],
+            "syntax": ["主谓宾结构。"]
+          },
+          {
+            "en": "A system that rapidly increases its own productive capacity is an asset of unprecedented magnitude.",
+            "cn": "一个能迅速增加自身生产能力的系统，是一种前所未有的资产。",
+            "vocab": [
+              { "w": "system", "ipa": "/ˈsɪstəm/", "pos": "n.", "cn": "系统", "gk": true },
+              { "w": "rapidly", "ipa": "/ˈræpɪdli/", "pos": "adv.", "cn": "迅速地", "gk": true },
+              { "w": "increase", "ipa": "/ɪnˈkriːs/", "pos": "v.", "cn": "增加", "gk": true },
+              { "w": "productive", "ipa": "/prəˈdʌktɪv/", "pos": "adj.", "cn": "生产的", "gk": true },
+              { "w": "capacity", "ipa": "/kəˈpæsəti/", "pos": "n.", "cn": "能力", "gk": true },
+              { "w": "asset", "ipa": "/ˈæset/", "pos": "n.", "cn": "资产", "gk": true },
+              { "w": "unprecedented", "ipa": "/ʌnˈpresɪdentɪd/", "pos": "adj.", "cn": "前所未有的", "gk": true },
+              { "w": "magnitude", "ipa": "/ˈmæɡnɪtuːd/", "pos": "n.", "cn": "量级、重要性", "gk": true }
+            ],
+            "syntax": [
+              "<strong>that rapidly increases its own productive capacity</strong> 是 that 引导的定语从句，修饰 system。"
+            ]
+          },
+          {
+            "en": "Whoever controls its design and deployment gains both an economic advantage and compounding material power.",
+            "cn": "谁控制它的设计和部署，谁就获得经济优势和复利式的物质权力。",
+            "vocab": [
+              { "w": "whoever", "ipa": "/huːˈevər/", "pos": "pron.", "cn": "无论谁", "gk": true },
+              { "w": "control", "ipa": "/kənˈtroʊl/", "pos": "v.", "cn": "控制", "gk": true },
+              { "w": "design", "ipa": "/dɪˈzaɪn/", "pos": "n.", "cn": "设计", "gk": true },
+              { "w": "deployment", "ipa": "/dɪˈplɔɪmənt/", "pos": "n.", "cn": "部署", "gk": true },
+              { "w": "gain", "ipa": "/ɡeɪn/", "pos": "v.", "cn": "获得", "gk": true },
+              { "w": "economic", "ipa": "/ˌiːkəˈnɑːmɪk/", "pos": "adj.", "cn": "经济的", "gk": true },
+              { "w": "advantage", "ipa": "/ədˈvæntɪdʒ/", "pos": "n.", "cn": "优势", "gk": true },
+              { "w": "compounding", "ipa": "/kəmˈpaʊndɪŋ/", "pos": "adj.", "cn": "复利的、复合的", "gk": false },
+              { "w": "material", "ipa": "/məˈtɪriəl/", "pos": "adj.", "cn": "物质的", "gk": true },
+              { "w": "power", "ipa": "/ˈpaʊər/", "pos": "n.", "cn": "权力", "gk": true }
+            ],
+            "syntax": [
+              "<strong>Whoever controls its design and deployment</strong> 是 whoever 引导的主语从句。",
+              "gains both...and... 是并列宾语。"
+            ]
+          },
+          {
+            "en": "We are not there yet, and the investments we make now affect how quickly we approach the physical singularity.",
+            "cn": "我们还没有到那一步，而我们现在所做的投资影响着我们多快接近物理奇点。",
+            "vocab": [
+              { "w": "yet", "ipa": "/jet/", "pos": "adv.", "cn": "还", "gk": true },
+              { "w": "investment", "ipa": "/ɪnˈvestmənt/", "pos": "n.", "cn": "投资", "gk": true },
+              { "w": "make", "ipa": "/meɪk/", "pos": "v.", "cn": "做", "gk": true },
+              { "w": "now", "ipa": "/naʊ/", "pos": "adv.", "cn": "现在", "gk": true },
+              { "w": "affect", "ipa": "/əˈfekt/", "pos": "v.", "cn": "影响", "gk": true },
+              { "w": "quickly", "ipa": "/ˈkwɪkli/", "pos": "adv.", "cn": "快速地", "gk": true },
+              { "w": "approach", "ipa": "/əˈproʊtʃ/", "pos": "v.", "cn": "接近", "gk": true },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false }
+            ],
+            "syntax": [
+              "<strong>we make now</strong> 是省略关系代词的定语从句，修饰 investments。",
+              "<strong>how quickly we approach the physical singularity</strong> 是 how 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "Physical AI presents many new challenges.",
+            "cn": "物理AI带来许多新挑战。",
+            "vocab": [
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "AI", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "present", "ipa": "/prɪˈzent/", "pos": "v.", "cn": "带来、呈现", "gk": true },
+              { "w": "many", "ipa": "/ˈmeni/", "pos": "det.", "cn": "许多", "gk": true },
+              { "w": "new", "ipa": "/nuː/", "pos": "adj.", "cn": "新的", "gk": true },
+              { "w": "challenge", "ipa": "/ˈtʃælɪndʒ/", "pos": "n.", "cn": "挑战", "gk": true }
+            ],
+            "syntax": ["主谓宾结构。"]
+          },
+          {
+            "en": "Physical systems are uniquely intolerant of errors.",
+            "cn": "物理系统对错误有着独特的零容忍。",
+            "vocab": [
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "system", "ipa": "/ˈsɪstəm/", "pos": "n.", "cn": "系统", "gk": true },
+              { "w": "uniquely", "ipa": "/juˈniːkli/", "pos": "adv.", "cn": "独特地", "gk": true },
+              { "w": "intolerant", "ipa": "/ɪnˈtɑːlərənt/", "pos": "adj.", "cn": "不能容忍的", "gk": true },
+              { "w": "error", "ipa": "/ˈerər/", "pos": "n.", "cn": "错误", "gk": true }
+            ],
+            "syntax": ["主系表结构。"]
+          },
+          {
+            "en": "Chatbots that produce good outputs 90% of the time are still useful, but a self-driving car that safely navigates 90% of intersections is dangerous.",
+            "cn": "90%的时候能产生良好输出的聊天机器人仍然有用，但一辆只能安全通过90%路口的自动驾驶汽车是危险的。",
+            "vocab": [
+              { "w": "chatbot", "ipa": "/ˈtʃætbɑːt/", "pos": "n.", "cn": "聊天机器人", "gk": false },
+              { "w": "produce", "ipa": "/prəˈduːs/", "pos": "v.", "cn": "产生", "gk": true },
+              { "w": "good", "ipa": "/ɡʊd/", "pos": "adj.", "cn": "好的", "gk": true },
+              { "w": "output", "ipa": "/ˈaʊtpʊt/", "pos": "n.", "cn": "输出", "gk": true },
+              { "w": "time", "ipa": "/taɪm/", "pos": "n.", "cn": "时候", "gk": true },
+              { "w": "useful", "ipa": "/ˈjuːsfl/", "pos": "adj.", "cn": "有用的", "gk": true },
+              { "w": "self-driving", "ipa": "", "pos": "adj.", "cn": "自动驾驶的", "gk": false },
+              { "w": "car", "ipa": "/kɑːr/", "pos": "n.", "cn": "汽车", "gk": true },
+              { "w": "safely", "ipa": "/ˈseɪfli/", "pos": "adv.", "cn": "安全地", "gk": true },
+              { "w": "navigate", "ipa": "/ˈnævɪɡeɪt/", "pos": "v.", "cn": "导航、通过", "gk": true },
+              { "w": "intersection", "ipa": "/ˌɪntərˈsekʃn/", "pos": "n.", "cn": "路口", "gk": true },
+              { "w": "dangerous", "ipa": "/ˈdeɪndʒərəs/", "pos": "adj.", "cn": "危险的", "gk": true }
+            ],
+            "syntax": [
+              "<strong>that produce good outputs 90% of the time</strong> 是 that 引导的定语从句，修饰 Chatbots。",
+              "<strong>that safely navigates 90% of intersections</strong> 是 that 引导的定语从句，修饰 car。",
+              "but 连接两个并列分句，形成对比。"
+            ]
+          },
+          {
+            "en": "That is why governments thinking about AI should look beyond models, chips and data centres.",
+            "cn": "这就是为什么思考AI的政府应该超越模型、芯片和数据中心。",
+            "vocab": [
+              { "w": "why", "ipa": "/waɪ/", "pos": "adv.", "cn": "为什么", "gk": true },
+              { "w": "government", "ipa": "/ˈɡʌvərnmənt/", "pos": "n.", "cn": "政府", "gk": true },
+              { "w": "think", "ipa": "/θɪŋk/", "pos": "v.", "cn": "思考", "gk": true },
+              { "w": "AI", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "look", "ipa": "/lʊk/", "pos": "v.", "cn": "看", "gk": true },
+              { "w": "beyond", "ipa": "/bɪˈjɑːnd/", "pos": "prep.", "cn": "超越", "gk": true },
+              { "w": "model", "ipa": "/ˈmɑːdl/", "pos": "n.", "cn": "模型", "gk": true },
+              { "w": "chip", "ipa": "/tʃɪp/", "pos": "n.", "cn": "芯片", "gk": true },
+              { "w": "data centre", "ipa": "", "pos": "n.", "cn": "数据中心", "gk": false }
+            ],
+            "syntax": [
+              "<strong>That is why ...</strong> 是表语从句。",
+              "<strong>thinking about AI</strong> 是现在分词短语作后置定语，修饰 governments。"
+            ]
+          },
+          {
+            "en": "Robotics, autonomous vehicles, mining, energy, manufacturing and construction are just as important.",
+            "cn": "机器人技术、自动驾驶汽车、采矿、能源、制造和建筑同样重要。",
+            "vocab": [
+              { "w": "robotics", "ipa": "/roʊˈbɑːtɪks/", "pos": "n.", "cn": "机器人技术", "gk": false },
+              { "w": "autonomous", "ipa": "/ɔːˈtɑːnəməs/", "pos": "adj.", "cn": "自主的", "gk": true },
+              { "w": "vehicle", "ipa": "/ˈviːəkl/", "pos": "n.", "cn": "车辆", "gk": true },
+              { "w": "mining", "ipa": "/ˈmaɪnɪŋ/", "pos": "n.", "cn": "采矿", "gk": true },
+              { "w": "energy", "ipa": "/ˈenərdʒi/", "pos": "n.", "cn": "能源", "gk": true },
+              { "w": "manufacturing", "ipa": "/ˌmænjuˈfæktʃərɪŋ/", "pos": "n.", "cn": "制造", "gk": true },
+              { "w": "construction", "ipa": "/kənˈstrʌkʃn/", "pos": "n.", "cn": "建筑", "gk": true },
+              { "w": "important", "ipa": "/ɪmˈpɔːrtnt/", "pos": "adj.", "cn": "重要的", "gk": true }
+            ],
+            "syntax": ["主系表结构，六个并列主语。"]
+          },
+          {
+            "en": "These are the technologies that connect AI to physical power.",
+            "cn": "这些就是将AI与物理力量连接起来的技术。",
+            "vocab": [
+              { "w": "technology", "ipa": "/tekˈnɑːlədʒi/", "pos": "n.", "cn": "技术", "gk": true },
+              { "w": "connect", "ipa": "/kəˈnekt/", "pos": "v.", "cn": "连接", "gk": true },
+              { "w": "AI", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "power", "ipa": "/ˈpaʊər/", "pos": "n.", "cn": "力量", "gk": true }
+            ],
+            "syntax": [
+              "<strong>that connect AI to physical power</strong> 是 that 引导的定语从句，修饰 technologies。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Once industrial expansion becomes self-sustaining, early advantages keep compounding.",
+            "cn": "一旦工业扩张变得自我维持，早期优势就会不断复利式积累。",
+            "vocab": [
+              { "w": "once", "ipa": "/wʌns/", "pos": "conj.", "cn": "一旦", "gk": true },
+              { "w": "industrial", "ipa": "/ɪnˈdʌstriəl/", "pos": "adj.", "cn": "工业的", "gk": true },
+              { "w": "expansion", "ipa": "/ɪkˈspænʃn/", "pos": "n.", "cn": "扩张", "gk": true },
+              { "w": "self-sustaining", "ipa": "", "pos": "adj.", "cn": "自我维持的", "gk": false },
+              { "w": "early", "ipa": "/ˈɜːrli/", "pos": "adj.", "cn": "早期的", "gk": true },
+              { "w": "advantage", "ipa": "/ədˈvæntɪdʒ/", "pos": "n.", "cn": "优势", "gk": true },
+              { "w": "keep", "ipa": "/kiːp/", "pos": "v.", "cn": "保持", "gk": true },
+              { "w": "compound", "ipa": "/kəmˈpaʊnd/", "pos": "v.", "cn": "复利式积累", "gk": true }
+            ],
+            "syntax": [
+              "<strong>Once industrial expansion becomes self-sustaining</strong> 是 once 引导的时间状语从句。"
+            ]
+          },
+          {
+            "en": "Specific countries or companies could develop irreversible advantages.",
+            "cn": "特定的国家或公司可能发展出不可逆转的优势。",
+            "vocab": [
+              { "w": "specific", "ipa": "/spəˈsɪfɪk/", "pos": "adj.", "cn": "特定的", "gk": true },
+              { "w": "country", "ipa": "/ˈkʌntri/", "pos": "n.", "cn": "国家", "gk": true },
+              { "w": "company", "ipa": "/ˈkʌmpəni/", "pos": "n.", "cn": "公司", "gk": true },
+              { "w": "develop", "ipa": "/dɪˈveləp/", "pos": "v.", "cn": "发展", "gk": true },
+              { "w": "irreversible", "ipa": "/ˌɪrɪˈvɜːrsəbl/", "pos": "adj.", "cn": "不可逆转的", "gk": true },
+              { "w": "advantage", "ipa": "/ədˈvæntɪdʒ/", "pos": "n.", "cn": "优势", "gk": true }
+            ],
+            "syntax": ["主谓宾结构。"]
+          },
+          {
+            "en": "The past few decades saw manufacturing power shift to places that could mobilise cheaper labour, causing both great new wealth and economic depredation.",
+            "cn": "过去几十年见证了制造业权力向能够调动更廉价劳动力的地方转移，既带来了巨大的新财富，也带来了经济掠夺。",
+            "vocab": [
+              { "w": "past", "ipa": "/pæst/", "pos": "adj.", "cn": "过去的", "gk": true },
+              { "w": "few", "ipa": "/fjuː/", "pos": "det.", "cn": "几个", "gk": true },
+              { "w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年", "gk": true },
+              { "w": "see", "ipa": "/siː/", "pos": "v.", "cn": "见证", "gk": true },
+              { "w": "manufacturing", "ipa": "/ˌmænjuˈfæktʃərɪŋ/", "pos": "n.", "cn": "制造业", "gk": true },
+              { "w": "power", "ipa": "/ˈpaʊər/", "pos": "n.", "cn": "权力", "gk": true },
+              { "w": "shift", "ipa": "/ʃɪft/", "pos": "v.", "cn": "转移", "gk": true },
+              { "w": "place", "ipa": "/pleɪs/", "pos": "n.", "cn": "地方", "gk": true },
+              { "w": "mobilise", "ipa": "/ˈmoʊbəlaɪz/", "pos": "v.", "cn": "调动", "gk": true },
+              { "w": "cheap", "ipa": "/tʃiːp/", "pos": "adj.", "cn": "廉价的", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动力", "gk": true },
+              { "w": "cause", "ipa": "/kɔːz/", "pos": "v.", "cn": "导致", "gk": true },
+              { "w": "great", "ipa": "/ɡreɪt/", "pos": "adj.", "cn": "巨大的", "gk": true },
+              { "w": "new", "ipa": "/nuː/", "pos": "adj.", "cn": "新的", "gk": true },
+              { "w": "wealth", "ipa": "/welθ/", "pos": "n.", "cn": "财富", "gk": true },
+              { "w": "economic", "ipa": "/ˌiːkəˈnɑːmɪk/", "pos": "adj.", "cn": "经济的", "gk": true },
+              { "w": "depredation", "ipa": "/ˌdeprəˈdeɪʃn/", "pos": "n.", "cn": "掠夺、破坏", "gk": false }
+            ],
+            "syntax": [
+              "<strong>saw manufacturing power shift to places</strong> 是 see + 宾语 + 动词原形（shift）的复合结构。",
+              "<strong>that could mobilise cheaper labour</strong> 是 that 引导的定语从句，修饰 places。",
+              "<strong>causing both great new wealth and economic depredation</strong> 是现在分词短语作结果状语。"
+            ]
+          },
+          {
+            "en": "By making labour less of a factor, the physical singularity will cause another such shift.",
+            "cn": "通过使劳动力不再那么重要，物理奇点将引发另一次这样的转移。",
+            "vocab": [
+              { "w": "make", "ipa": "/meɪk/", "pos": "v.", "cn": "使", "gk": true },
+              { "w": "labour", "ipa": "/ˈleɪbər/", "pos": "n.", "cn": "劳动力", "gk": true },
+              { "w": "less", "ipa": "/les/", "pos": "adv.", "cn": "更少", "gk": true },
+              { "w": "factor", "ipa": "/ˈfæktər/", "pos": "n.", "cn": "因素", "gk": true },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "cause", "ipa": "/kɔːz/", "pos": "v.", "cn": "引起", "gk": true },
+              { "w": "another", "ipa": "/əˈnʌðər/", "pos": "det.", "cn": "另一个", "gk": true },
+              { "w": "such", "ipa": "/sʌtʃ/", "pos": "det.", "cn": "这样的", "gk": true },
+              { "w": "shift", "ipa": "/ʃɪft/", "pos": "n.", "cn": "转移", "gk": true }
+            ],
+            "syntax": [
+              "<strong>By making labour less of a factor</strong> 是 By + 动名词短语作方式状语。"
+            ]
+          },
+          {
+            "en": "The impact will not be purely economic.",
+            "cn": "其影响不会纯粹是经济性的。",
+            "vocab": [
+              { "w": "impact", "ipa": "/ˈɪmpækt/", "pos": "n.", "cn": "影响", "gk": true },
+              { "w": "purely", "ipa": "/ˈpjʊrli/", "pos": "adv.", "cn": "纯粹地", "gk": true },
+              { "w": "economic", "ipa": "/ˌiːkəˈnɑːmɪk/", "pos": "adj.", "cn": "经济的", "gk": true }
+            ],
+            "syntax": ["主系表结构。"]
+          },
+          {
+            "en": "In the war in Ukraine, people are already being replaced by machines on the front line, raising the prospect that future defence will be dominated by whoever can manufacture the most machines.",
+            "cn": "在乌克兰战争中，前线的人员已经在被机器取代，这提高了未来国防将由能够制造最多机器的一方主导的前景。",
+            "vocab": [
+              { "w": "war", "ipa": "/wɔːr/", "pos": "n.", "cn": "战争", "gk": true },
+              { "w": "Ukraine", "ipa": "/juːˈkreɪn/", "pos": "n.", "cn": "乌克兰", "gk": false },
+              { "w": "people", "ipa": "/ˈpiːpl/", "pos": "n.", "cn": "人", "gk": true },
+              { "w": "already", "ipa": "/ɔːlˈredi/", "pos": "adv.", "cn": "已经", "gk": true },
+              { "w": "replace", "ipa": "/rɪˈpleɪs/", "pos": "v.", "cn": "取代", "gk": true },
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "front line", "ipa": "", "pos": "n.", "cn": "前线", "gk": true },
+              { "w": "raise", "ipa": "/reɪz/", "pos": "v.", "cn": "提高、提出", "gk": true },
+              { "w": "prospect", "ipa": "/ˈprɑːspekt/", "pos": "n.", "cn": "前景", "gk": true },
+              { "w": "future", "ipa": "/ˈfjuːtʃər/", "pos": "adj.", "cn": "未来的", "gk": true },
+              { "w": "defence", "ipa": "/dɪˈfens/", "pos": "n.", "cn": "国防", "gk": true },
+              { "w": "dominate", "ipa": "/ˈdɑːmɪneɪt/", "pos": "v.", "cn": "主导", "gk": true },
+              { "w": "whoever", "ipa": "/huːˈevər/", "pos": "pron.", "cn": "无论谁", "gk": true },
+              { "w": "manufacture", "ipa": "/ˌmænjuˈfæktʃər/", "pos": "v.", "cn": "制造", "gk": true },
+              { "w": "most", "ipa": "/moʊst/", "pos": "det.", "cn": "最多的", "gk": true }
+            ],
+            "syntax": [
+              "<strong>raising the prospect that future defence will be dominated...</strong> 是现在分词短语作结果状语。",
+              "<strong>that future defence will be dominated by whoever can manufacture the most machines</strong> 是 that 引导的同位语从句，解释 prospect；whoever 引导宾语从句作 by 的宾语。"
+            ]
+          },
+          {
+            "en": "As the debate on the AI singularity intensifies, it is time to give more thought to the other decisive race of the AI era: not over intelligence, but over which society builds the machines that recursively build the physical world.",
+            "cn": "随着关于AI奇点的辩论加剧，是时候更多思考AI时代的另一场决定性竞赛了：不是关于智能，而是关于哪个社会建造了递归式建造物理世界的机器。",
+            "vocab": [
+              { "w": "debate", "ipa": "/dɪˈbeɪt/", "pos": "n.", "cn": "辩论", "gk": true },
+              { "w": "AI", "ipa": "", "pos": "n.", "cn": "人工智能", "gk": true },
+              { "w": "singularity", "ipa": "/ˌsɪŋɡjuˈlærəti/", "pos": "n.", "cn": "奇点", "gk": false },
+              { "w": "intensify", "ipa": "/ɪnˈtensɪfaɪ/", "pos": "v.", "cn": "加剧", "gk": true },
+              { "w": "time", "ipa": "/taɪm/", "pos": "n.", "cn": "时候", "gk": true },
+              { "w": "give", "ipa": "/ɡɪv/", "pos": "v.", "cn": "给", "gk": true },
+              { "w": "thought", "ipa": "/θɔːt/", "pos": "n.", "cn": "思考", "gk": true },
+              { "w": "decisive", "ipa": "/dɪˈsaɪsɪv/", "pos": "adj.", "cn": "决定性的", "gk": true },
+              { "w": "race", "ipa": "/reɪs/", "pos": "n.", "cn": "竞赛", "gk": true },
+              { "w": "era", "ipa": "/ˈɪrə/", "pos": "n.", "cn": "时代", "gk": true },
+              { "w": "intelligence", "ipa": "/ɪnˈtelɪdʒəns/", "pos": "n.", "cn": "智能", "gk": true },
+              { "w": "society", "ipa": "/səˈsaɪəti/", "pos": "n.", "cn": "社会", "gk": true },
+              { "w": "build", "ipa": "/bɪld/", "pos": "v.", "cn": "建造", "gk": true },
+              { "w": "machine", "ipa": "/məˈʃiːn/", "pos": "n.", "cn": "机器", "gk": true },
+              { "w": "recursive", "ipa": "/rɪˈkɜːrsɪv/", "pos": "adj.", "cn": "递归的", "gk": false },
+              { "w": "physical", "ipa": "/ˈfɪzɪkl/", "pos": "adj.", "cn": "物理的", "gk": true },
+              { "w": "world", "ipa": "/wɜːrld/", "pos": "n.", "cn": "世界", "gk": true }
+            ],
+            "syntax": [
+              "<strong>As the debate on the AI singularity intensifies</strong> 是 as 引导的时间状语从句。",
+              "<strong>it is time to give more thought to...</strong> 是 it is time to do sth 句型。",
+              "冒号后 <strong>not over intelligence, but over which society builds the machines...</strong> 是 not...but... 平行结构；<strong>which society builds the machines</strong> 是 which 引导的宾语从句；<strong>that recursively build the physical world</strong> 是 that 引导的定语从句，修饰 machines。"
+            ]
+          },
+          {
+            "en": "The consequences could hardly be more concrete.",
+            "cn": "其后果再具体不过了。",
+            "vocab": [
+              { "w": "consequence", "ipa": "/ˈkɑːnsɪkwens/", "pos": "n.", "cn": "后果", "gk": true },
+              { "w": "hardly", "ipa": "/ˈhɑːrdli/", "pos": "adv.", "cn": "几乎不", "gk": true },
+              { "w": "concrete", "ipa": "/ˈkɑːŋkriːt/", "pos": "adj.", "cn": "具体的", "gk": true }
+            ],
+            "syntax": [
+              "<strong>could hardly be more concrete</strong> 是“再……不过”的否定比较结构。"
+            ]
+          }
+        ]
+      ],
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "6 道题 · 细节 / 词汇 / 推理 / 主旨",
+        "intro": "<strong>通读型训练 · 6 题</strong><br>作答范围：整段整合 5 题、全文级 1 题——<strong>零单句定位题</strong>。干扰项含“局部真实、整体错误”与“双概念属性互换”双重设计，单读一句极易误选，请务必通读相关段落并区分两个奇点的不同属性。",
+        "questions": [
+          {
+            "tag": "细节题 · 段落级整合",
+            "stem": "According to the passage, what marks the arrival of the \"physical singularity\"?",
+            "options": [
+              "Machines take over manual tasks such as warehousing, mining and construction one after another.",
+              "Physical production becomes unlimited and the constraints of energy, materials and capital disappear altogether.",
+              "Human labour in rich countries falls by half within the next decade or two.",
+              "Design, logistics, manufacturing and deployment are integrated into a self-expanding system with decreasing reliance on human labour, so that human effort is no longer a major constraint on industrial growth."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换 + 两要素合成）：</strong>原文 P2 跨句整合：\"It will come after design, logistics, manufacturing and deployment are integrated into a system that automates the growth of productive capacity, and does so with a decreasing reliance on human labour.\" + \"At some point in the next decade or two, human labour will no longer be a major constraint on how quickly industrial capacity grows.\" 正确项把 automates the growth of productive capacity 改写为 <strong>self-expanding system</strong>，把 no longer a major constraint 保留。<br><br><strong>干扰项 A（以偏概全·强混淆）：</strong>仓储/采矿/建筑是作者明确定性为 \"individually...incremental improvements\" 的渐进改善，把量变当质变恰是考点。<br><strong>干扰项 B（与 P3 限定句矛盾）：</strong>原文明确 \"This does not mean physical production becomes infinite or that other constraints disappear\"。<br><strong>干扰项 C（数字扭曲）：</strong>\"next decade or two\" 是临界点的时间预估，非劳动量减半指标。"
+          },
+          {
+            "tag": "词汇题 · 整段语境推断",
+            "stem": "The word \"recursive\" (Para. 2) most probably describes a process that ______.",
+            "options": [
+              "feeds its own output back as input, so that each round of expansion speeds up the next",
+              "repeats the same steps at a steady, unchanging pace",
+              "relies on artificial intelligence to increase its own intelligence",
+              "substitutes automated machines for human workers in existing factories"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>原文 P2 整段语境：\"imagine robots building the factories where they then go and build more robots...At an exponentially increasing rate, they will expand the system that transforms it.\" + \"recursive scaling allows each incremental expansion of capacity to speed up the next\"。正确项把 robots building factories 改写为 <strong>feeds its own output back as input</strong>，把 each incremental expansion...speed up the next 改写为 <strong>each round of expansion speeds up the next</strong>。<br><br><strong>干扰项 B（字面弱化）：</strong>保留“循环”义却漏掉 \"exponentially increasing rate\" 的加速放大。<br><strong>干扰项 C（双概念属性互换·最高甄别点）：</strong>智能的自我递归增长是 AI 奇点的属性，原文明确 \"not recursive increase in intelligence, but recursive expansion of industrial capacity\"。<br><strong>干扰项 D（偷换概念）：</strong>机器替代人力是 P1 的渐进改善，非递归的定义特征。"
+          },
+          {
+            "tag": "推理题 · 段落级整合",
+            "stem": "What does the author suggest about the relationship between the two singularities?",
+            "options": [
+              "The AI singularity cannot take off until the physical singularity has been achieved.",
+              "The two singularities are entirely independent, since the physical singularity requires no AI at all.",
+              "Whichever singularity arrives first will automatically bring about the other.",
+              "The dependence runs one way: energy, resource and capital constraints can block the AI singularity, but igniting the physical singularity demands only a sufficient threshold of AI rather than an infinite amount."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（概括提炼）：</strong>原文 P4 整段跨 4 句：\"Without a physical singularity, the constraints of energy, resources and capital can indeed prevent the AI singularity from taking off. The opposite is not true. Achieving a physical singularity requires only a sufficient threshold of AI, not an infinite amount.\" + \"not recursive increase in intelligence, but recursive expansion of industrial capacity.\" 正确项把枢纽句 \"The opposite is not true\" 改写为 <strong>dependence runs one way</strong>，把 \"requires only a sufficient threshold of AI, not an infinite amount\" 保留。<br><br><strong>干扰项 A（无据绝对化）：</strong>原文说的是约束条件可阻止 AI 奇点，从未称物理奇点是其先决条件。<br><strong>干扰项 B（与原文矛盾）：</strong>与 \"requires only a sufficient threshold of AI\" 直接矛盾。<br><strong>干扰项 C（无中生有）：</strong>原文仅作时序比较（sooner），无先后自动引发的因果推断。"
+          },
+          {
+            "tag": "推理题 · 精细区分",
+            "stem": "According to the author, how does the physical singularity differ from the fears surrounding the AI singularity?",
+            "options": [
+              "It liberates machines from human control altogether, which is precisely why it is more dangerous.",
+              "It stems from machines' independent agency in pursuing goals harmful to humanity.",
+              "It requires no escape from human control: what falls away is the constraint of human labour capacity, not control of the machines themselves.",
+              "It has rendered fears about machine autonomy obsolete and unfounded."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（强调句 not 结构重组）：</strong>原文 P4 后半整段跨 3 句：\"The AI singularity comes with legitimate concerns about control—the fear that independent agents may pursue goals that harm humanity. The physical singularity, however, does not require machine agency in that sense. It is freedom from the limits of human labour capacity, not from human control altogether, that allows machines to develop ever accelerating industrial capacity.\" 正确项把强调句的 not 对比结构重组为 <strong>no escape from human control...not control of the machines themselves</strong>。<br><br><strong>干扰项 A（概念偷换·最高价值陷阱）：</strong>与 \"not from human control altogether\" 精确相反，未读破强调句的 not 对比者必中。<br><strong>干扰项 B（张冠李戴）：</strong>\"independent agents pursue harmful goals\" 是 AI 奇点的担忧，原文明说物理奇点 \"does not require machine agency in that sense\"。<br><strong>干扰项 D（过度推断）：</strong>\"legitimate concerns\" 表明作者认可 AI 失控担忧的真实性。"
+          },
+          {
+            "tag": "推理题 · 例证作用",
+            "stem": "The comparison between chatbots and self-driving cars in Paragraph 5 is used to show that ______.",
+            "options": [
+              "self-driving technology, despite heavy investment, remains immature and unreliable",
+              "reliability standards differ so radically between informational and physical systems that AI policy must reach beyond models, chips and data centres to the technologies connecting AI with physical power",
+              "governments should stop funding large language models and redirect all spending to robotics",
+              "chatbots have already met the reliability bar that physical systems demand"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（例证 + 因果句概括）：</strong>原文 P5 整段跨 4 句：\"Physical systems are uniquely intolerant of errors. Chatbots that produce good outputs 90% of the time are still useful, but a self-driving car that safely navigates 90% of intersections is dangerous. That is why governments thinking about AI should look beyond models, chips and data centres. Robotics, autonomous vehicles...are just as important. These are the technologies that connect AI to physical power.\" 正确项把错误容忍度差异（uniquely intolerant + 90% 悖论）+ That is why 因果句 + 行业列举句概括为 <strong>standards differ radically...policy must reach beyond...technologies connecting AI with physical power</strong>。<br><br><strong>干扰项 A（例证误读）：</strong>例证功能是容忍度阈值差异，非技术现状评价。<br><strong>干扰项 C（偷换概念）：</strong>look beyond ≠ stop funding and redirect all spending。<br><strong>干扰项 D（反向干扰）：</strong>90% 对物理系统恰是 dangerous。"
+          },
+          {
+            "tag": "主旨题 · 全文级整合",
+            "stem": "Which of the following best summarizes the main idea of the passage?",
+            "options": [
+              "While the world frets over an intelligence explosion, a more concrete threshold—machines recursively expanding industrial capacity with ever less human input—is already approaching, and it will reshape economics and geopolitics, demanding immediate strategic attention.",
+              "The AI singularity is an alarmist fiction that no serious researcher should take seriously.",
+              "Robotic warehouses, autonomous mining equipment and construction systems are already transforming industry faster than any previous technology.",
+              "Governments should slow the development of physical AI to prevent irreversible advantages from accruing to rivals."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（标题 + 定位 + 收束升维）：</strong>全文四区——标题（\"There's a physical version of the AI singularity, and it matters a lot\"）+ P1 定位句（\"more tangible, already under way and likely to have big geopolitical implications sooner\"）+ P4 理论核心 + P6 收束（\"the other decisive race of the AI era...The consequences could hardly be more concrete\"）。正确项把标题双面判断（物理奇点存在且要紧）+ 三重定位（具体/已发生/更早）+ 递归机制 + 收束紧迫性合成单句。<br><br><strong>干扰项 B（态度极端化）：</strong>原文承认 AI 奇点恐惧基于真实的 alarming behaviour 且有 legitimate concerns。<br><strong>干扰项 C（以偏概全）：</strong>现状列举恰是作者与临界点对照的“渐进改善”，非全文主线。<br><strong>干扰项 D（无中生有 + 反向）：</strong>原文主张 look beyond 与 give more thought（重视并纳入视野），从未主张减速。"
+          }
+        ]
+      }
+    }
+  ]
+}

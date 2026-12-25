@@ -1,0 +1,528 @@
+{
+  "articles": [
+    {
+      "id": "2008-text4",
+      "category": "exam",
+      "year": "2008",
+      "paper": "英语一 Text 4",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2008年 Text 4",
+      "date": "2008年真题",
+      "readMin": "16",
+      "tagline": "History · Politics · Slavery · 2008",
+      "mastheadSub": ["The Sorry Legacy of the Founders", "开国元勋与奴隶制：自由理念与蓄奴现实的纠葛"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 4",
+      "headline": "The Sorry Legacy of the Founders:",
+      "headlineEm": "The Founding Fathers' Complex Entanglement with Slavery.",
+      "deck": "In 1784, five years before he became president of the United States, George Washington, 52, was nearly toothless. So he hired a dentist to transplant nine teeth into his jaw -- having extracted them from the mouths of his slaves. That's a far different image from the cherry-tree-chopping George most people remember from their history books.",
+      "byline": "2008年全国硕士研究生入学统一考试英语试题 · Text 4",
+      "stamp": "真题精读",
+      "footer": "History · Politics · Slavery · Historical Analysis",
+      "pageNum": "— Text 4 —",
+      "pullQuotes": {
+        "after": 1,
+        "quote": "Works of several historians reveal the moral compromises made by the nation's early leaders and the fragile nature of the country's infancy.",
+        "cite": "— On the founders' moral compromises"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 推理 / 词义 / 态度 / 主旨",
+        "intro": "2008年英语一 Text 4 原题。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "George Washington's dental surgery is mentioned to ______.",
+            "options": [
+              "show the primitive medical practice in the past",
+              "demonstrate the cruelty of slavery in his days",
+              "stress the role of slaves in the U.S. history",
+              "reveal some unknown aspect of his life"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（论据→论点）：</strong>定位 Para.1 首句及第二句。作者以华盛顿从奴隶口中拔牙为自己移植这一令人震惊的细节开篇，紧接着说 \"That's a far different image from the cherry-tree-chopping George most people remember from their history books\"——这一形象与人们从历史书上读到的砍樱桃树的华盛顿大相径庭。作者引用这一细节的目的是<strong>揭示华盛顿生活中鲜为人知的一面</strong>，为下文讨论开国元勋与奴隶制的复杂关系埋下伏笔。<br><br><strong>干扰项 A（偷换概念）：</strong>原文的焦点不在医疗实践本身，而在这一行为<strong>由谁执行、对谁施行</strong>——即奴隶制语境。<br><strong>干扰项 B（过度推断）：</strong>“展示奴隶制的残酷”是文章的隐含背景，但第一段的功能是<strong>引出话题</strong>，而非直接论证奴隶制的残酷。<br><strong>干扰项 C（过度推断）：</strong>“强调奴隶在美国历史中的作用”是文章第二段之后才逐步展开的宏观论题，不是引用华盛顿牙齿细节的直接目的。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "推理题",
+            "stem": "We may infer from the second paragraph that ______.",
+            "options": [
+              "DNA technology has been widely applied to history research",
+              "in its early days the U.S. was confronted with delicate situations",
+              "historians deliberately made up some stories of Jefferson's life",
+              "political compromises are easily found throughout the U.S. history"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>定位 Para.2。本段关键信息：① DNA evidence almost certainly proved Jefferson had fathered at least one child with his slave Sally Hemings；② Works reveal <strong>the moral compromises</strong> made by the nation's early leaders and <strong>the fragile nature</strong> of the country's infancy；③ many of the Founding Fathers knew slavery was wrong -- and yet most did little to fight it。综合可知，美国建国初期面临着<strong>道德上的两难处境</strong>——自由理念与蓄奴现实之间的尖锐矛盾。正确项 B 的 delicate situations 精准概括了 fragile nature 和 moral compromises 所描述的早期美国的微妙处境。<br><br><strong>干扰项 A（过度推断）：</strong>DNA 技术只是历史学家获取证据的<strong>手段之一</strong>（spurred in part by），不能推出其“广泛运用”。<br><strong>干扰项 C（反向干扰）：</strong>原文说 DNA evidence almost certainly proved，说明这些发现是<strong>有证据支撑的</strong>，并非历史学家编造。<br><strong>干扰项 D（以偏概全）：</strong>“政治妥协在美国历史中比比皆是”泛化了原文的特定历史语境——原文讨论的是<strong>建国初期</strong>的道德妥协，而非整个美国历史。",
+            "gene": "推理判断·概括范围失当",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "词义题",
+            "stem": "What do we learn from the text about Thomas Jefferson?",
+            "options": [
+              "His political view changed his attitude towards slavery.",
+              "His status as a father made him free the child slaves.",
+              "His attitude towards slavery was complex.",
+              "His affair with a slave stained his prestige."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（概括提炼）：</strong>全文关于杰斐逊的信息构成一条矛盾链：① Para.2 他私下表达对奴隶制的不满（privately expressed distaste for slavery），曾称之为 \"execrable commerce\"；② Para.4 但五分之三条款帮助他赢得 1800 年大选；③ Para.4 上任后通过路易斯安那购地<strong>扩展了奴隶制</strong>（extended slavery）；④ Para.5 他释放了赫明斯的孩子——但没有释放赫明斯本人及其他约 150 名奴隶。正确项 C 的 complex 精准概括了这种“厌恶奴隶制却在行动上维护并扩展奴隶制”的矛盾态度。<br><br><strong>干扰项 A（无中生有）：</strong>原文未提及杰斐逊的政治观点<strong>改变</strong>了他对奴隶制的态度；相反，他私下的厌恶与公开的行动始终并存，而非“改变”。<br><strong>干扰项 B（偷换概念）：</strong>原文说 Jefferson freed Hemings's children，原因是他与 Hemings 的私人关系，而非“父亲身份”这一法律或社会身份。<br><strong>干扰项 D（无中生有）：</strong>原文未讨论杰斐逊的声望是否因此受损。",
+            "gene": "态度判断·矛盾信息整合失误",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "细节题",
+            "stem": "Which of the following is true according to the text?",
+            "options": [
+              "Some Founding Fathers benefit politically from slavery.",
+              "Slaves in the old days did not have the right to vote.",
+              "Slave owners usually had large savings accounts.",
+              "Slavery was regarded as a peculiar institution."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.4。原文说 The three-fifths formula <strong>handed Jefferson his narrow victory</strong> in the presidential election of 1800 by <strong>inflating the votes</strong> of the southern states。这直接证明<strong>部分开国元勋从奴隶制中获得了政治利益</strong>。正确项 A 的 benefit politically from slavery 是对 handed Jefferson his narrow victory 和 statesmen's political lives depended on slavery 的准确概括。<br><br><strong>干扰项 B（无中生有）：</strong>原文提到 three fifths of a man for purposes of congressional representation，讨论的是<strong>国会代表名额的计算</strong>，而非奴隶的投票权。五分之三条款恰恰说明奴隶<strong>不被视为完整的人</strong>，但这不等于讨论“投票权”。<br><strong>干扰项 C（偷换概念）：</strong>原文说 Owning slaves was \"like having a large bank account\"，这是 Wiencek 使用的<strong>比喻</strong>（明喻），用以说明奴隶作为“资产”的经济价值，而非字面意义上拥有大额储蓄账户。<br><strong>干扰项 D（过度推断）：</strong>原文说 protections for the \"peculiar institution\"，其中 peculiar institution 是<strong>他人对奴隶制的委婉称呼</strong>（带引号），并非作者本人的判断或定义。",
+            "gene": "细节定位·比喻与事实混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following best summarizes the main idea of the passage?",
+            "options": [
+              "The Founding Fathers were hypocritical in their stance on slavery.",
+              "The Founding Fathers' relationship with slavery was a complex entanglement, not simple hypocrisy.",
+              "Slavery was the economic bedrock of the early United States.",
+              "The Founding Fathers did everything they could to abolish slavery."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>全文论证主线：① Para.1-2 以华盛顿牙齿移植和 DNA 证据引入话题，指出开国元勋与奴隶制的关系是 moral compromises；② Para.3 历史学家认为元勋们被当时文化所束缚；③ Para.4 宪法五分之三条款和路易斯安那购地证明奴隶制是政治经济基础；④ Para.5 杰斐逊和华盛顿的个案展示了矛盾的复杂性——厌恶奴隶制却在行动上维护它。正确项 B 的 <strong>complex entanglement, not simple hypocrisy</strong> 精准概括了全文的核心论点：开国元勋与奴隶制的关系不是简单的虚伪，而是一种自由理念与政治经济现实深度交织的复杂纠葛。<br><br><strong>干扰项 A（以偏概全）：</strong>“虚伪”是文章明确<strong>排除</strong>的判断——原文说 not one of simple hypocrisy，作者恰恰反对将元勋们简单定性为虚伪。<br><strong>干扰项 C（以偏概全）：</strong>“奴隶制是经济基础”只是文章的一个论据（Para.4），不能概括全文。<br><strong>干扰项 D（反向干扰）：</strong>原文说 most did little to fight it，与“竭尽全力废除奴隶制”完全相反。",
+            "gene": "主旨归纳·核心论点遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "现象引入—历史分析—具体论证—矛盾升华式结构：①Para.1 以华盛顿移植奴隶牙齿的震撼细节开篇，形成与“砍樱桃树的华盛顿”的鲜明对比，引出话题；②Para.2 交代学术背景——DNA 证据和“自下而上”的研究方法使历史学家开始关注奴隶制在开国一代生活中的角色，指出元勋们的 moral compromises 和 infant nation 的 fragile nature；③Para.3 分析根本原因——元勋们被当时文化所束缚，华盛顿和杰斐逊私下厌恶奴隶制，但深知奴隶制是国家的政治经济基础；④Para.4 以宪法五分之三条款、路易斯安那购地为具体论据，证明奴隶制不仅是经济基础，更是政治资本（political capital）——政治家们的政治生涯依赖于奴隶制；⑤Para.5 以杰斐逊和华盛顿的个案收束，通过对比两人释放奴隶的不同方式，揭示矛盾的深度和复杂性。",
+        "mainline": "作者的核心立场是：开国元勋与奴隶制的关系不能简单地用“虚伪”来概括，而是一种远为复杂的纠葛——在这些历史人物身上，深刻持有的自由理念与一个新生国家的经济政治现实共存，并经常被后者所妥协。文章通过历史证据（DNA）、制度分析（五分之三条款）和个案对比（杰斐逊 vs. 华盛顿），层层揭示这种矛盾的多个维度，最终引导读者以历史化的、细致的视角理解这一历史遗产。",
+        "recap": "本篇是考研英语一“推理题 + 词义题 + 态度题 + 主旨题”的高阶综合范本。把握三点即可通吃：①抓住 Para.1 的“对比开篇”手法——华盛顿的牙齿细节与砍樱桃树的传统形象形成反差，引出“被遮蔽的历史真相”这一主线；②识别 Para.4 的“政治资本”论证模式——五分之三条款和路易斯安那购地不是孤立的史实，而是服务于“奴隶制是政治基础”这一论点；③留意 Para.5 末句的个案对比——杰斐逊只释放了 Hemings 的孩子，华盛顿在遗嘱中释放了全部奴隶，两位元勋的不同选择恰恰构成了“矛盾复杂性”的最终注脚。全文态度的落点在“not simple hypocrisy but a far more complex entanglement”——反对简单道德审判，主张历史化理解。文章出处为 *U.S. News & World Report* 2005 年文章 *The Sorry Legacy of the Founders*[reference:1]。",
+        "questions": [
+          {
+            "qIdx": 36,
+            "type": "细节题",
+            "answer": "D",
+            "locate": { "para": 0, "sent": 0 },
+            "quote": "In 1784, five years before he became president of the United States, George Washington, 52, was nearly toothless. So he hired a dentist to transplant nine teeth into his jaw -- having extracted them from the mouths of his slaves.",
+            "path": "定位第一段；作者以华盛顿从奴隶口中拔牙为自己移植的细节开篇，紧接着说 That's a far different image from the cherry-tree-chopping George most people remember from their history books——这一形象与人们从历史书上读到的砍樱桃树的华盛顿大相径庭。作者引用这一细节的目的是揭示华盛顿生活中鲜为人知的一面，为下文讨论元勋与奴隶制的复杂关系埋下伏笔。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "焦点不在医疗实践本身，而在这一行为由谁执行、对谁施行。" },
+              { "opt": "B", "trap": "过度推断", "why": "第一段的功能是引出话题，而非直接论证奴隶制的残酷。" },
+              { "opt": "C", "trap": "过度推断", "why": "强调奴隶的作用是后文才展开的宏观论题，不是引用牙齿细节的直接目的。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 37,
+            "type": "推理题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 5 },
+            "quote": "Works of several historians reveal the moral compromises made by the nation's early leaders and the fragile nature of the country's infancy.",
+            "path": "定位第二段；关键信息包括 DNA 证据、moral compromises、fragile nature、most did little to fight it。综合可知，美国建国初期面临道德上的两难处境——自由理念与蓄奴现实的尖锐矛盾。delicate situations 精准概括了 fragile nature 和 moral compromises 所描述的早期美国的微妙处境。",
+            "distractors": [
+              { "opt": "A", "trap": "过度推断", "why": "DNA 技术只是获取证据的手段之一，不能推出广泛运用。" },
+              { "opt": "C", "trap": "反向干扰", "why": "原文说 DNA evidence almost certainly proved，说明有证据支撑。" },
+              { "opt": "D", "trap": "以偏概全", "why": "泛化了特定历史语境——原文讨论的是建国初期的道德妥协。" }
+            ],
+            "gene": "推理判断·概括范围失当",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 38,
+            "type": "词义题",
+            "answer": "C",
+            "locate": { "para": 3, "sent": 1 },
+            "quote": "Once in office, Jefferson extended slavery with the Louisiana Purchase in 1803; the new land was carved into 13 states, including three slave states.",
+            "path": "定位第四段至第五段；全文关于杰斐逊的信息构成一条矛盾链：私下厌恶奴隶制（Para.2）→ 五分之三条款助其赢得大选（Para.4）→ 上任后扩展奴隶制（Para.4）→ 只释放赫明斯的孩子（Para.5）。complex 精准概括了这种矛盾态度。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "原文未提及政治观点改变了他对奴隶制的态度。" },
+              { "opt": "B", "trap": "偷换概念", "why": "释放孩子的原因是与 Hemings 的私人关系，而非“父亲身份”。" },
+              { "opt": "D", "trap": "无中生有", "why": "原文未讨论其声望是否因此受损。" }
+            ],
+            "gene": "态度判断·矛盾信息整合失误",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 39,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 3, "sent": 6 },
+            "quote": "The three-fifths formula handed Jefferson his narrow victory in the presidential election of 1800 by inflating the votes of the southern states in the Electoral College.",
+            "path": "定位第四段；原文说五分之三条款帮助杰斐逊在 1800 年大选中险胜，直接证明部分开国元勋从奴隶制中获得了政治利益。",
+            "distractors": [
+              { "opt": "B", "trap": "无中生有", "why": "五分之三条款讨论的是国会代表名额计算，而非奴隶的投票权。" },
+              { "opt": "C", "trap": "偷换概念", "why": "like having a large bank account 是比喻，而非字面意义上的储蓄账户。" },
+              { "opt": "D", "trap": "过度推断", "why": "peculiar institution 带引号，是他人对奴隶制的委婉称呼。" }
+            ],
+            "gene": "细节定位·比喻与事实混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 40,
+            "type": "主旨题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 4 },
+            "quote": "More significant, they argue that many of the Founding Fathers knew slavery was wrong -- and yet most did little to fight it.",
+            "path": "主旨题需综合全文：Para.1-2 引出话题并指出 moral compromises；Para.3 分析文化束缚；Para.4 证明奴隶制是政治经济基础；Para.5 个案对比展示矛盾复杂性。核心论点是 complex entanglement, not simple hypocrisy。",
+            "distractors": [
+              { "opt": "A", "trap": "以偏概全", "why": "原文说 not simple hypocrisy，作者反对将元勋简单定性为虚伪。" },
+              { "opt": "C", "trap": "以偏概全", "why": "奴隶制是经济基础只是文章的一个论据，不能概括全文。" },
+              { "opt": "D", "trap": "反向干扰", "why": "原文说 most did little to fight it，与竭尽全力废除奴隶制相反。" }
+            ],
+            "gene": "主旨归纳·核心论点遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "In 1784, five years before he became president of the United States, George Washington, 52, was nearly toothless.",
+            "cn": "1784年，在成为美国总统的五年前，52岁的乔治·华盛顿牙齿几乎掉光了。",
+            "vocab": [
+              {"w": "toothless", "ipa": "/ˈtuːθləs/", "pos": "adj.", "cn": "牙齿掉光的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In 1784, five years before he became president of the United States</strong> 是两个时间状语，five years before... 是对 In 1784 的进一步说明。",
+              "主干：<strong>George Washington, 52, was nearly toothless</strong>，52 是年龄的同位语。"
+            ]
+          },
+          {
+            "en": "So he hired a dentist to transplant nine teeth into his jaw -- having extracted them from the mouths of his slaves.",
+            "cn": "于是他请了一位牙医给他移植了九颗牙齿——这些牙齿是从他的奴隶口中拔出来的。",
+            "vocab": [
+              {"w": "hire", "ipa": "/ˈhaɪər/", "pos": "v.", "cn": "雇佣；聘请", "gk": true},
+              {"w": "dentist", "ipa": "/ˈdentɪst/", "pos": "n.", "cn": "牙医", "gk": true},
+              {"w": "transplant", "ipa": "/trænsˈplænt/", "pos": "v.", "cn": "移植", "gk": true},
+              {"w": "jaw", "ipa": "/dʒɔː/", "pos": "n.", "cn": "下巴；颌", "gk": true},
+              {"w": "extract", "ipa": "/ɪkˈstrækt/", "pos": "v.", "cn": "拔出；提取", "gk": true},
+              {"w": "slave", "ipa": "/sleɪv/", "pos": "n.", "cn": "奴隶", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>he hired a dentist to transplant nine teeth into his jaw</strong>，hire sb to do sth 结构。",
+              "<strong>having extracted them from the mouths of his slaves</strong> 是现在分词的完成式作状语，表示这一动作发生在 transplant 之前，逻辑主语是 he（华盛顿）。"
+            ]
+          },
+          {
+            "en": "That's a far different image from the cherry-tree-chopping George most people remember from their history books.",
+            "cn": "这跟大多数人在历史书里记住的那个砍樱桃树的乔治形象大相径庭。",
+            "vocab": [
+              {"w": "cherry-tree-chopping", "ipa": "", "pos": "adj.", "cn": "砍樱桃树的（指华盛顿的民间传说）", "gk": false},
+              {"w": "image", "ipa": "/ˈɪmɪdʒ/", "pos": "n.", "cn": "形象；印象", "gk": true},
+              {"w": "history book", "ipa": "", "pos": "n.", "cn": "历史书", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>That's a far different image from the cherry-tree-chopping George</strong>，That 指代上文的“拔奴隶牙齿移植”这一事件。",
+              "<strong>most people remember from their history books</strong> 是省略关系代词的定语从句，修饰 the cherry-tree-chopping George。"
+            ]
+          },
+          {
+            "en": "But recently, many historians have begun to focus on the role slavery played in the lives of the founding generation.",
+            "cn": "但最近，许多历史学家开始关注奴隶制在开国一代人生活中所扮演的角色。",
+            "vocab": [
+              {"w": "historian", "ipa": "/hɪˈstɔːriən/", "pos": "n.", "cn": "历史学家", "gk": true},
+              {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "关注；聚焦于", "gk": true},
+              {"w": "founding generation", "ipa": "", "pos": "n.", "cn": "开国一代", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>many historians have begun to focus on the role</strong>。",
+              "<strong>slavery played in the lives of the founding generation</strong> 是省略关系代词的定语从句，修饰 the role，play a role in 意为“在……中扮演角色”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "They have been spurred in part by DNA evidence made available in 1998, which almost certainly proved Thomas Jefferson had fathered at least one child with his slave Sally Hemings.",
+            "cn": "他们部分受到1998年公布的DNA证据的推动，该证据几乎可以确定地证明托马斯·杰斐逊与他的奴隶萨莉·赫明斯至少生了一个孩子。",
+            "vocab": [
+              {"w": "spur", "ipa": "/spɜːr/", "pos": "v.", "cn": "刺激；激励", "gk": true},
+              {"w": "in part", "ipa": "", "pos": "phr.", "cn": "部分地", "gk": true},
+              {"w": "DNA evidence", "ipa": "", "pos": "n.", "cn": "DNA证据", "gk": false},
+              {"w": "make available", "ipa": "", "pos": "phr.", "cn": "公布；使可获得", "gk": true},
+              {"w": "father", "ipa": "/ˈfɑːðər/", "pos": "v.", "cn": "成为……的父亲", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>They have been spurred in part by DNA evidence</strong>，被动语态。",
+              "<strong>made available in 1998</strong> 是过去分词短语作后置定语，修饰 DNA evidence。",
+              "<strong>which almost certainly proved Thomas Jefferson had fathered at least one child with his slave Sally Hemings</strong> 是 which 引导的非限制性定语从句，修饰 DNA evidence，从句中含省略 that 的宾语从句。"
+            ]
+          },
+          {
+            "en": "And only over the past 30 years have scholars examined history from the bottom up.",
+            "cn": "而学者们从头至尾地研究历史还是近三十年的事情。",
+            "vocab": [
+              {"w": "scholar", "ipa": "/ˈskɑːlər/", "pos": "n.", "cn": "学者", "gk": true},
+              {"w": "examine", "ipa": "/ɪɡˈzæmɪn/", "pos": "v.", "cn": "审视；研究", "gk": true},
+              {"w": "from the bottom up", "ipa": "", "pos": "phr.", "cn": "自下而上地；从头至尾地", "gk": false}
+            ],
+            "syntax": [
+              "<strong>only over the past 30 years</strong> 是时间状语，only 位于句首时主句需部分倒装。",
+              "本句为完全倒装结构：<strong>have scholars examined history</strong>，正常语序为 scholars have examined history。"
+            ]
+          },
+          {
+            "en": "Works of several historians reveal the moral compromises made by the nation's early leaders and the fragile nature of the country's infancy.",
+            "cn": "几位历史学家的著作揭示了美国早期领袖在道德方面所做的妥协，以及美国在建国初期的脆弱性。",
+            "vocab": [
+              {"w": "work", "ipa": "/wɜːrk/", "pos": "n.", "cn": "著作；作品", "gk": true},
+              {"w": "reveal", "ipa": "/rɪˈviːl/", "pos": "v.", "cn": "揭示；显示", "gk": true},
+              {"w": "moral", "ipa": "/ˈmɔːrəl/", "pos": "adj.", "cn": "道德的", "gk": true},
+              {"w": "compromise", "ipa": "/ˈkɑːmprəmaɪz/", "pos": "n.", "cn": "妥协；折中", "gk": true},
+              {"w": "fragile", "ipa": "/ˈfrædʒl/", "pos": "adj.", "cn": "脆弱的", "gk": true},
+              {"w": "infancy", "ipa": "/ˈɪnfənsi/", "pos": "n.", "cn": "初期；婴儿期", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Works of several historians reveal the moral compromises and the fragile nature</strong>。",
+              "<strong>of several historians</strong> 是 of 短语作后置定语，修饰 Works。",
+              "<strong>made by the nation's early leaders</strong> 是过去分词短语作后置定语，修饰 moral compromises。",
+              "<strong>of the country's infancy</strong> 是 of 短语作后置定语，修饰 fragile nature。"
+            ]
+          },
+          {
+            "en": "More significant, they argue that many of the Founding Fathers knew slavery was wrong -- and yet most did little to fight it.",
+            "cn": "更重要的是，他们认为许多开国元勋知道奴隶制是错误的——然而大多数人几乎没有采取行动去反对它。",
+            "vocab": [
+              {"w": "significant", "ipa": "/sɪɡˈnɪfɪkənt/", "pos": "adj.", "cn": "重要的", "gk": true},
+              {"w": "Founding Fathers", "ipa": "", "pos": "n.", "cn": "开国元勋", "gk": false},
+              {"w": "fight", "ipa": "/faɪt/", "pos": "v.", "cn": "反对；斗争", "gk": true}
+            ],
+            "syntax": [
+              "<strong>More significant</strong> 是省略结构，完整形式为 What is more significant。",
+              "主干：<strong>they argue that many of the Founding Fathers knew slavery was wrong</strong>，that 引导宾语从句，宾语从句中含省略 that 的第二个宾语从句 slavery was wrong。",
+              "<strong>and yet most did little to fight it</strong> 是并列分句，did little 是含蓄否定，意为“几乎没做什么”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "More than anything, the historians say, the founders were hampered by the culture of their time.",
+            "cn": "历史学家说，最重要的是，建国者们受到了当时文化的束缚。",
+            "vocab": [
+              {"w": "more than anything", "ipa": "", "pos": "phr.", "cn": "最重要的是", "gk": false},
+              {"w": "founder", "ipa": "/ˈfaʊndər/", "pos": "n.", "cn": "创建者；奠基人", "gk": true},
+              {"w": "hamper", "ipa": "/ˈhæmpər/", "pos": "v.", "cn": "妨碍；束缚", "gk": true},
+              {"w": "culture", "ipa": "/ˈkʌltʃər/", "pos": "n.", "cn": "文化", "gk": true}
+            ],
+            "syntax": [
+              "<strong>More than anything</strong> 是插入语，作状语。",
+              "主干：<strong>the founders were hampered by the culture of their time</strong>，被动语态。",
+              "<strong>the historians say</strong> 是插入语，表示信息来源。"
+            ]
+          },
+          {
+            "en": "While Washington and Jefferson privately expressed distaste for slavery, they also understood that it was part of the political and economic bedrock of the country they helped to create.",
+            "cn": "尽管华盛顿和杰斐逊私下都表达了对奴隶制的厌恶，但他们也明白，奴隶制是他们帮助创建的这个国家的政治和经济基础的一部分。",
+            "vocab": [
+              {"w": "privately", "ipa": "/ˈpraɪvətli/", "pos": "adv.", "cn": "私下地", "gk": true},
+              {"w": "distaste", "ipa": "/dɪsˈteɪst/", "pos": "n.", "cn": "厌恶；不满", "gk": true},
+              {"w": "bedrock", "ipa": "/ˈbedrɑːk/", "pos": "n.", "cn": "基础；基石", "gk": false},
+              {"w": "create", "ipa": "/kriˈeɪt/", "pos": "v.", "cn": "创建；创造", "gk": true}
+            ],
+            "syntax": [
+              "<strong>While Washington and Jefferson privately expressed distaste for slavery</strong> 是 While 引导的让步状语从句，意为“尽管”。",
+              "主句：<strong>they also understood that it was part of the political and economic bedrock of the country</strong>，that 引导宾语从句。",
+              "<strong>they helped to create</strong> 是省略关系代词的定语从句，修饰 the country。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "For one thing, the South could not afford to part with its slaves.",
+            "cn": "一方面，南方各州无法承受放弃奴隶制的代价。",
+            "vocab": [
+              {"w": "for one thing", "ipa": "", "pos": "phr.", "cn": "一方面；一则", "gk": true},
+              {"w": "afford", "ipa": "/əˈfɔːrd/", "pos": "v.", "cn": "承担得起", "gk": true},
+              {"w": "part with", "ipa": "", "pos": "phr.", "cn": "放弃；舍弃", "gk": true}
+            ],
+            "syntax": [
+              "<strong>For one thing</strong> 是段落主题句的标志，引出第一个论据。",
+              "主干：<strong>the South could not afford to part with its slaves</strong>。"
+            ]
+          },
+          {
+            "en": "Owning slaves was \"like having a large bank account,\" says Wiencek, author of An Imperfect God: George Washington, His Slaves, and the Creation of America.",
+            "cn": "拥有奴隶“就像拥有一大笔银行存款”，《不完美的上帝：乔治·华盛顿、他的奴隶和美国的建立》一书的作者温塞克说。",
+            "vocab": [
+              {"w": "own", "ipa": "/oʊn/", "pos": "v.", "cn": "拥有", "gk": true},
+              {"w": "bank account", "ipa": "", "pos": "n.", "cn": "银行账户", "gk": true},
+              {"w": "author", "ipa": "/ˈɔːθər/", "pos": "n.", "cn": "作者", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Owning slaves was \"like having a large bank account\"</strong> 是直接引语，动名词短语作主语。",
+              "<strong>says Wiencek, author of...</strong> 是倒装结构，主语 Wiencek 后置，author of... 是同位语。"
+            ]
+          },
+          {
+            "en": "The southern states would not have signed the Constitution without protections for the \"peculiar institution,\" including a clause that counted a slave as three fifths of a man for purposes of congressional representation.",
+            "cn": "如果没有对这种“特殊制度”的保护——包括一条在国会代表名额中将奴隶算作五分之三个人的条款——南方各州是不会签署宪法的。",
+            "vocab": [
+              {"w": "constitution", "ipa": "/ˌkɑːnstɪˈtuːʃn/", "pos": "n.", "cn": "宪法", "gk": true},
+              {"w": "protection", "ipa": "/prəˈtekʃn/", "pos": "n.", "cn": "保护", "gk": true},
+              {"w": "peculiar institution", "ipa": "", "pos": "n.", "cn": "特殊制度（奴隶制的委婉语）", "gk": false},
+              {"w": "clause", "ipa": "/klɔːz/", "pos": "n.", "cn": "条款", "gk": true},
+              {"w": "congressional representation", "ipa": "", "pos": "n.", "cn": "国会代表名额", "gk": false}
+            ],
+            "syntax": [
+              "本句使用虚拟语气：<strong>would not have signed...without...</strong>，表示“如果没有……就不会……”，是对过去事实的虚拟。",
+              "<strong>including a clause that counted a slave as three fifths of a man for purposes of congressional representation</strong> 是现在分词短语作后置定语，补充说明 protections 的具体内容，其中含 that 引导的定语从句修饰 a clause。"
+            ]
+          },
+          {
+            "en": "And the statesmen's political lives depended on slavery.",
+            "cn": "而且政治家们的政治生命也取决于奴隶制。",
+            "vocab": [
+              {"w": "statesman", "ipa": "/ˈsteɪtsmən/", "pos": "n.", "cn": "政治家", "gk": true},
+              {"w": "depend on", "ipa": "", "pos": "phr.", "cn": "取决于；依赖", "gk": true}
+            ],
+            "syntax": [
+              "<strong>And the statesmen's political lives depended on slavery</strong> 是段落主题句，引出下文的具体论据。"
+            ]
+          },
+          {
+            "en": "The three-fifths formula handed Jefferson his narrow victory in the presidential election of 1800 by inflating the votes of the southern states in the Electoral College.",
+            "cn": "五分之三的算法使杰斐逊在1800年的总统选举中险胜，因为它增加了南方各州在选举团中的选票。",
+            "vocab": [
+              {"w": "formula", "ipa": "/ˈfɔːrmjələ/", "pos": "n.", "cn": "公式；方案", "gk": true},
+              {"w": "narrow victory", "ipa": "", "pos": "n.", "cn": "险胜", "gk": false},
+              {"w": "presidential election", "ipa": "", "pos": "n.", "cn": "总统选举", "gk": true},
+              {"w": "inflate", "ipa": "/ɪnˈfleɪt/", "pos": "v.", "cn": "使膨胀；增加", "gk": true},
+              {"w": "Electoral College", "ipa": "", "pos": "n.", "cn": "选举团", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>The three-fifths formula handed Jefferson his narrow victory</strong>，hand sb sth 是双宾语结构。",
+              "<strong>by inflating the votes of the southern states in the Electoral College</strong> 是 by 引导的方式状语。"
+            ]
+          },
+          {
+            "en": "Once in office, Jefferson extended slavery with the Louisiana Purchase in 1803; the new land was carved into 13 states, including three slave states.",
+            "cn": "一上任，杰斐逊就通过1803年的路易斯安那购地扩展了奴隶制；这片新土地被划分为13个州，其中包括三个蓄奴州。",
+            "vocab": [
+              {"w": "once in office", "ipa": "", "pos": "phr.", "cn": "一上任", "gk": false},
+              {"w": "extend", "ipa": "/ɪkˈstend/", "pos": "v.", "cn": "扩展；延伸", "gk": true},
+              {"w": "Louisiana Purchase", "ipa": "", "pos": "n.", "cn": "路易斯安那购地（1803年）", "gk": false},
+              {"w": "carve", "ipa": "/kɑːrv/", "pos": "v.", "cn": "划分；雕刻", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Once in office</strong> 是省略结构，完整形式为 Once (he was) in office。",
+              "本句由分号连接两个分句：① <strong>Jefferson extended slavery with the Louisiana Purchase in 1803</strong>；② <strong>the new land was carved into 13 states, including three slave states</strong>。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Still, Jefferson freed Hemings's children -- though not Hemings herself or his approximately 150 other slaves.",
+            "cn": "尽管如此，杰斐逊还是给了赫明斯的孩子们自由——尽管没有给赫明斯本人或其他约150名奴隶自由。",
+            "vocab": [
+              {"w": "free", "ipa": "/friː/", "pos": "v.", "cn": "释放；使自由", "gk": true},
+              {"w": "approximately", "ipa": "/əˈprɑːksɪmətli/", "pos": "adv.", "cn": "大约；近似地", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Jefferson freed Hemings's children</strong>。",
+              "<strong>though not Hemings herself or his approximately 150 other slaves</strong> 是让步状语，省略了 he freed，形成强烈的对比——释放了孩子，却没有释放孩子的母亲和其他奴隶。"
+            ]
+          },
+          {
+            "en": "Washington, who had begun to believe that all men were created equal after observing the valor of black soldiers during the Revolutionary War, overcame the strong opposition of his relatives to grant his slaves their freedom in his will.",
+            "cn": "华盛顿在独立战争期间目睹了黑人士兵的英勇表现后，开始相信人人生而平等，于是不顾亲属的强烈反对，在遗嘱中赋予了他的奴隶自由。",
+            "vocab": [
+              {"w": "valor", "ipa": "/ˈvælər/", "pos": "n.", "cn": "英勇；勇气", "gk": false},
+              {"w": "Revolutionary War", "ipa": "", "pos": "n.", "cn": "独立战争", "gk": false},
+              {"w": "overcome", "ipa": "/ˌoʊvərˈkʌm/", "pos": "v.", "cn": "克服；战胜", "gk": true},
+              {"w": "opposition", "ipa": "/ˌɑːpəˈzɪʃn/", "pos": "n.", "cn": "反对", "gk": true},
+              {"w": "grant", "ipa": "/ɡrænt/", "pos": "v.", "cn": "给予；授予", "gk": true},
+              {"w": "will", "ipa": "/wɪl/", "pos": "n.", "cn": "遗嘱", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Washington overcame the strong opposition of his relatives to grant his slaves their freedom in his will</strong>。",
+              "<strong>who had begun to believe that all men were created equal after observing the valor of black soldiers during the Revolutionary War</strong> 是 who 引导的非限制性定语从句，修饰 Washington；从句中含 that 引导的宾语从句，after observing... 是时间状语。",
+              "<strong>to grant his slaves their freedom in his will</strong> 是动词不定式作目的状语，grant 后接双宾语。"
+            ]
+          },
+          {
+            "en": "Only a decade earlier, such an act would have required legislative approval in Virginia.",
+            "cn": "而仅仅在十年前，这样的行为在弗吉尼亚州还需要立法批准。",
+            "vocab": [
+              {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年", "gk": true},
+              {"w": "legislative", "ipa": "/ˈledʒɪsleɪtɪv/", "pos": "adj.", "cn": "立法的", "gk": true},
+              {"w": "approval", "ipa": "/əˈpruːvl/", "pos": "n.", "cn": "批准；同意", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Only a decade earlier</strong> 是时间状语，与上文华盛顿在遗嘱中释放奴隶的行为形成时间上的对比。",
+              "<strong>such an act would have required legislative approval</strong> 是虚拟语气，would have required 表示对过去情况的假设——十年前这样的行为需要立法批准，暗示华盛顿的行为在十年后已不再需要。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "afford", "ipa": "/əˈfɔːrd/", "pos": "v.", "cn": "承担得起"},
+        {"w": "approximately", "ipa": "/əˈprɑːksɪmətli/", "pos": "adv.", "cn": "大约；近似地"},
+        {"w": "approval", "ipa": "/əˈpruːvl/", "pos": "n.", "cn": "批准；同意"},
+        {"w": "author", "ipa": "/ˈɔːθər/", "pos": "n.", "cn": "作者"},
+        {"w": "bank account", "ipa": "", "pos": "n.", "cn": "银行账户"},
+        {"w": "bedrock", "ipa": "/ˈbedrɑːk/", "pos": "n.", "cn": "基础；基石"},
+        {"w": "carve", "ipa": "/kɑːrv/", "pos": "v.", "cn": "划分；雕刻"},
+        {"w": "clause", "ipa": "/klɔːz/", "pos": "n.", "cn": "条款"},
+        {"w": "compromise", "ipa": "/ˈkɑːmprəmaɪz/", "pos": "n.", "cn": "妥协；折中"},
+        {"w": "constitution", "ipa": "/ˌkɑːnstɪˈtuːʃn/", "pos": "n.", "cn": "宪法"},
+        {"w": "create", "ipa": "/kriˈeɪt/", "pos": "v.", "cn": "创建；创造"},
+        {"w": "culture", "ipa": "/ˈkʌltʃər/", "pos": "n.", "cn": "文化"},
+        {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年"},
+        {"w": "depend on", "ipa": "", "pos": "phr.", "cn": "取决于；依赖"},
+        {"w": "dentist", "ipa": "/ˈdentɪst/", "pos": "n.", "cn": "牙医"},
+        {"w": "distaste", "ipa": "/dɪsˈteɪst/", "pos": "n.", "cn": "厌恶；不满"},
+        {"w": "examine", "ipa": "/ɪɡˈzæmɪn/", "pos": "v.", "cn": "审视；研究"},
+        {"w": "extend", "ipa": "/ɪkˈstend/", "pos": "v.", "cn": "扩展；延伸"},
+        {"w": "extract", "ipa": "/ɪkˈstrækt/", "pos": "v.", "cn": "拔出；提取"},
+        {"w": "father", "ipa": "/ˈfɑːðər/", "pos": "v.", "cn": "成为……的父亲"},
+        {"w": "fight", "ipa": "/faɪt/", "pos": "v.", "cn": "反对；斗争"},
+        {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "关注；聚焦于"},
+        {"w": "for one thing", "ipa": "", "pos": "phr.", "cn": "一方面；一则"},
+        {"w": "formula", "ipa": "/ˈfɔːrmjələ/", "pos": "n.", "cn": "公式；方案"},
+        {"w": "founder", "ipa": "/ˈfaʊndər/", "pos": "n.", "cn": "创建者；奠基人"},
+        {"w": "fragile", "ipa": "/ˈfrædʒl/", "pos": "adj.", "cn": "脆弱的"},
+        {"w": "free", "ipa": "/friː/", "pos": "v.", "cn": "释放；使自由"},
+        {"w": "grant", "ipa": "/ɡrænt/", "pos": "v.", "cn": "给予；授予"},
+        {"w": "hamper", "ipa": "/ˈhæmpər/", "pos": "v.", "cn": "妨碍；束缚"},
+        {"w": "hire", "ipa": "/ˈhaɪər/", "pos": "v.", "cn": "雇佣；聘请"},
+        {"w": "historian", "ipa": "/hɪˈstɔːriən/", "pos": "n.", "cn": "历史学家"},
+        {"w": "history book", "ipa": "", "pos": "n.", "cn": "历史书"},
+        {"w": "image", "ipa": "/ˈɪmɪdʒ/", "pos": "n.", "cn": "形象；印象"},
+        {"w": "in part", "ipa": "", "pos": "phr.", "cn": "部分地"},
+        {"w": "infancy", "ipa": "/ˈɪnfənsi/", "pos": "n.", "cn": "初期；婴儿期"},
+        {"w": "inflate", "ipa": "/ɪnˈfleɪt/", "pos": "v.", "cn": "使膨胀；增加"},
+        {"w": "jaw", "ipa": "/dʒɔː/", "pos": "n.", "cn": "下巴；颌"},
+        {"w": "legislative", "ipa": "/ˈledʒɪsleɪtɪv/", "pos": "adj.", "cn": "立法的"},
+        {"w": "make available", "ipa": "", "pos": "phr.", "cn": "公布；使可获得"},
+        {"w": "moral", "ipa": "/ˈmɔːrəl/", "pos": "adj.", "cn": "道德的"},
+        {"w": "opposition", "ipa": "/ˌɑːpəˈzɪʃn/", "pos": "n.", "cn": "反对"},
+        {"w": "overcome", "ipa": "/ˌoʊvərˈkʌm/", "pos": "v.", "cn": "克服；战胜"},
+        {"w": "own", "ipa": "/oʊn/", "pos": "v.", "cn": "拥有"},
+        {"w": "part with", "ipa": "", "pos": "phr.", "cn": "放弃；舍弃"},
+        {"w": "peculiar institution", "ipa": "", "pos": "n.", "cn": "特殊制度（奴隶制的委婉语）"},
+        {"w": "presidential election", "ipa": "", "pos": "n.", "cn": "总统选举"},
+        {"w": "privately", "ipa": "/ˈpraɪvətli/", "pos": "adv.", "cn": "私下地"},
+        {"w": "protection", "ipa": "/prəˈtekʃn/", "pos": "n.", "cn": "保护"},
+        {"w": "reveal", "ipa": "/rɪˈviːl/", "pos": "v.", "cn": "揭示；显示"},
+        {"w": "scholar", "ipa": "/ˈskɑːlər/", "pos": "n.", "cn": "学者"},
+        {"w": "significant", "ipa": "/sɪɡˈnɪfɪkənt/", "pos": "adj.", "cn": "重要的"},
+        {"w": "slave", "ipa": "/sleɪv/", "pos": "n.", "cn": "奴隶"},
+        {"w": "spur", "ipa": "/spɜːr/", "pos": "v.", "cn": "刺激；激励"},
+        {"w": "statesman", "ipa": "/ˈsteɪtsmən/", "pos": "n.", "cn": "政治家"},
+        {"w": "toothless", "ipa": "/ˈtuːθləs/", "pos": "adj.", "cn": "牙齿掉光的"},
+        {"w": "transplant", "ipa": "/trænsˈplænt/", "pos": "v.", "cn": "移植"},
+        {"w": "valor", "ipa": "/ˈvælər/", "pos": "n.", "cn": "英勇；勇气"},
+        {"w": "will", "ipa": "/wɪl/", "pos": "n.", "cn": "遗嘱"},
+        {"w": "work", "ipa": "/wɜːrk/", "pos": "n.", "cn": "著作；作品"}
+      ]
+    }
+  ]
+}

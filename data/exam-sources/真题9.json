@@ -1,0 +1,520 @@
+{
+  "articles": [
+    {
+      "id": "2011-text1",
+      "category": "exam",
+      "year": "2011",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2011年 Text 1",
+      "date": "2011年真题",
+      "readMin": "16",
+      "tagline": "Culture · Classical Music · Media · 2011",
+      "mastheadSub": ["Selling Classical Music", "古典音乐现场演出的身份焦虑"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "Selling Classical Music:",
+      "headlineEm": "The Crisis of the Traditional Classical Concert.",
+      "deck": "The decision of the New York Philharmonic to hire Alan Gilbert as its next music director has been the talk of the classical-music world ever since the sudden announcement of his appointment in 2009. For the most part, the response has been favorable, to say the least.",
+      "byline": "2011年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Culture · Classical Music · Media · Argumentation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 3,
+        "quote": "The widespread availability of such recordings has thus brought about a crisis in the institution of the traditional classical concert.",
+        "cite": "— On the crisis of live classical performance"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 词义 / 推理 / 态度 / 主旨",
+        "intro": "2011年英语一 Text 1 原题。难度标注为「中上」，选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "We learn from Para.1 that Gilbert's appointment has ______.",
+            "options": [
+              "incurred criticism",
+              "raised suspicion",
+              "received acclaim",
+              "aroused curiosity"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换 + 段落概括）：</strong>定位 Para.1 第二句：\"<strong>For the most part, the response has been favorable</strong>, to say the least\"——\"总体而言，反应是正面的，至少可以这样说\"。紧接着引用 Anthony Tommasini 的欢呼：\"<strong>Hooray! At last!</strong>\"（万岁！终于！）。favorable 和 Hooray 共同指向 <strong>received acclaim</strong>（获得了赞誉）。<br><br><strong>干扰项 A（反向干扰）：</strong>incurred criticism 意为\"招致批评\"，与 favorable 正好相反。<br><strong>干扰项 B（张冠李戴·强干扰）：</strong>原文 Para.2 第一句确实出现了 \"One of the reasons why the appointment came as such a surprise\"，suspicion 与 surprise 形近，但题干限定的是 <strong>Para.1</strong>，Para.1 的基调是 favorable，而非怀疑。命题人利用跨段信息制造强干扰。<br><strong>干扰项 D（偷换概念·强干扰）：</strong>aroused curiosity 同样利用 Para.2 的 surprise 制造干扰，但 curiosity（好奇）与 surprise（惊讶）语义不同，且题干限定 Para.1，该段未表达好奇。",
+            "gene": "细节定位·跨段信息混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "词义题",
+            "stem": "Tommasini regards Gilbert as an artist who is ______.",
+            "options": [
+              "influential",
+              "modest",
+              "respectable",
+              "talented"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换）：</strong>定位 Para.1 末句：Tommasini 称 Gilbert 为 \"an <strong>unpretentious</strong> musician with <strong>no air of the formidable conductor</strong> about him\"。unpretentious 意为\"不张扬的、不摆架子的\"，no air of the formidable conductor 意为\"没有那种令人敬畏的指挥家的架子\"。正确项 B 的 <strong>modest</strong>（谦逊的、低调的）是对 unpretentious 和 no air of... 的准确同义概括。<br><br><strong>干扰项 A（无中生有）：</strong>influential（有影响力的）未被提及。<br><strong>干扰项 C（偷换概念）：</strong>respectable（值得尊敬的）描述的是社会评价，而原文强调的是 Gilbert \"没有架子\"的个人风格，不是别人对他的尊敬程度。<br><strong>干扰项 D（无中生有）：</strong>talented（有天赋的）未被提及。原文说作者 \"have no idea whether Gilbert is a great conductor or even a good one\"，连作者都不确定他的才能。",
+            "gene": "词义推测·近义形容词辨析失误",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "推理题",
+            "stem": "The author believes that the devoted concertgoers ______.",
+            "options": [
+              "ignore the expenses of live performances",
+              "reject most kinds of recorded performances",
+              "exaggerate the variety of live performances",
+              "overestimate the value of live performances"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换）：</strong>定位 Para.3 首句：\"Devoted concertgoers who reply that recordings are no substitute for live performance are <strong>missing the point</strong>.\"——\"那些回应说唱片无法替代现场演出的忠实音乐会观众，<strong>没有抓住重点</strong>。\"随后作者论证：唱片\"cheap, available everywhere, and very often much higher in artistic quality than today's live performances\"。作者的核心立场是：现场演出的价值被这些忠实观众<strong>高估了</strong>。正确项 D 的 overestimate the value 是对 missing the point 和作者论证逻辑的准确概括。<br><br><strong>干扰项 A（偷换概念）：</strong>expenses（费用）在原文中确实出现在 \"the time, attention, and money\" 中，但作者批评的是忠实观众\"忽视唱片可以替代现场演出\"这一事实，而非\"忽视费用\"。<br><strong>干扰项 B（反向干扰）：</strong>忠实观众说 recordings are no substitute（唱片不能替代），但这不是\"拒绝大多数唱片\"，而是\"拒绝用唱片替代现场\"。<br><strong>干扰项 C（偷换概念）：</strong>exaggerate the variety（夸大种类）与原文无关，原文批评的是对<strong>价值</strong>的高估，而非对<strong>种类</strong>的夸大。",
+            "gene": "推理判断·批评焦点定位偏差",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "细节题",
+            "stem": "According to the text, which of the following is true of recordings?",
+            "options": [
+              "They are often inferior to live concerts in quality.",
+              "They are easily accessible to the general public.",
+              "They help improve the quality of music.",
+              "They have only covered masterpieces."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换）：</strong>定位 Para.3：\"There recordings are <strong>cheap, available everywhere</strong>...\"。正确项 B 把 available everywhere 同义替换为 <strong>easily accessible to the general public</strong>。accessible 与 available 是同义词，general public 与 everywhere 的受众范围相呼应。<br><br><strong>干扰项 A（反向干扰·强干扰）：</strong>原文明确说 recordings \"very often <strong>much higher in artistic quality</strong> than today's live performances\"——唱片质量<strong>高于</strong>现场演出，而非 inferior（劣于）。命题人将 higher 偷换为 inferior，构成强干扰。<br><strong>干扰项 C（无中生有）：</strong>\"帮助提高音乐质量\"未被提及。<br><strong>干扰项 D（偷换概念）：</strong>\"只覆盖了大师作品\"是对 masterpieces 的过度解读，原文未做此限定。",
+            "gene": "细节定位·正反方向混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "态度题",
+            "stem": "Regarding Gilbert's role in revitalizing the Philharmonic, the author feels ______.",
+            "options": [
+              "doubtful",
+              "enthusiastic",
+              "confident",
+              "puzzled"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（态度判断 + 全文综合）：</strong>定位 Para.4-5：作者先引用 Alex Ross 对 Gilbert 的正面评价（capable of turning the Philharmonic into \"a markedly different, more vibrant organization\"），但随即以 <strong>But</strong> 转折：\"<strong>But what will be the nature of that difference?</strong>\"以及\"<strong>Merely expanding the orchestra's repertoire will not be enough</strong>\"。最后指出：\"<strong>If</strong> Gilbert and the Philharmonic are to succeed, they must first change the relationship...\"——用 <strong>if</strong> 引导的条件句暗示成功<strong>并非确定</strong>。全文态度是 <strong>doubtful</strong>（怀疑的）。<br><br><strong>干扰项 B（过度正面）：</strong>enthusiastic（热情的）与作者反复质疑的语气不符。<br><strong>干扰项 C（反向干扰）：</strong>confident（有信心的）与 But 转折和 if 条件句的怀疑语气相反。<br><strong>干扰项 D（偷换概念）：</strong>puzzled（困惑的）描述的是\"不知道答案\"，而作者的态度是\"有理由怀疑\"，两者不同。作者明确表达了自己的质疑逻辑。",
+            "gene": "态度倾向·转折信号遗漏",
+            "skill": "作者态度"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "事件引入—对比论证—核心转折—深化分析—结论式结构：①Para.1 以 Gilbert 就任纽约爱乐音乐总监这一事件切入，交代公众反应（favorable）和任命意外性（comparatively little known），并以 faint praise 暗示作者保留态度；②Para.2 转入作者个人立场——他对 Gilbert 是否为优秀指挥家并不确定，并指出听众不必去音乐厅即可欣赏管弦乐；③Para.3 核心转折——忠实观众认为唱片无法替代现场，作者认为他们没抓住重点，古典音乐家必须与歌剧院、舞团、博物馆以及20世纪大师的录音竞争；④Para.4 深化论证——录音技术的普及给传统古典音乐会机构带来了危机；⑤Para.5 提出可能回应（演奏新音乐）并质疑其充分性，最终指向 Gilbert 面临的核心挑战——改变美国最古老乐团与其希望吸引的新观众之间的关系。",
+        "mainline": "作者的核心立场是：在录音技术高度发达的当代，传统古典音乐会面临着生存危机。这一危机的根源不是指挥家的水平高低，而是现场音乐会相对于廉价、随处可得且品质更高的录音而言，其必要性正在受到根本性的挑战。作者对 Gilbert 能否成功振兴纽约爱乐持怀疑态度，因为问题的本质不在曲目选择，而在于如何重新定义古典音乐会在数字时代的存在价值。",
+        "recap": "本篇是考研英语一\"细节题 + 词义题 + 推理题 + 态度题\"的综合范本。把握三点即可通吃：①抓住 Para.1 的 favorable + Hooray 的正面基调，这是第21题的核心定位，同时警惕 Para.2 的 surprise 制造的跨段干扰；②识别 Para.3 的 \"missing the point\"——这是第23题的关键批评句，作者认为忠实观众高估了现场演出的价值；③留意 Para.4-5 的 But 转折和 if 条件句——doubtful 的态度正是通过这些信号传递的。全文态度的落点在最后一段：If Gilbert and the Philharmonic are to succeed, they must first change the relationship...。",
+        "questions": [
+          {
+            "qIdx": 21,
+            "type": "细节题",
+            "answer": "C",
+            "locate": { "para": 0, "sent": 1 },
+            "quote": "For the most part, the response has been favorable, to say the least.",
+            "path": "定位第一段；favorable 和 Hooray 共同指向 received acclaim（获得赞誉）。题干限定 Para.1，该段基调明确为正面。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "incurred criticism 与 favorable 正好相反。" },
+              { "opt": "B", "trap": "跨段干扰", "why": "suspicion 利用 Para.2 的 surprise 制造干扰，但题干限定 Para.1。" },
+              { "opt": "D", "trap": "跨段干扰", "why": "aroused curiosity 同样利用 Para.2 的 surprise 制造干扰。" }
+            ],
+            "gene": "细节定位·跨段信息混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 22,
+            "type": "词义题",
+            "answer": "B",
+            "locate": { "para": 0, "sent": 5 },
+            "quote": "Even Tommasini, who had advocated Gilbert's appointment in the Times, calls him \"an unpretentious musician with no air of the formidable conductor about him.\"",
+            "path": "定位第一段末句；unpretentious 意为\"不张扬的、不摆架子的\"，no air of the formidable conductor 意为\"没有令人敬畏的指挥家的架子\"。modest 是对两者的准确概括。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "influential 未被提及。" },
+              { "opt": "C", "trap": "偷换概念", "why": "respectable 描述的是社会评价，原文强调的是个人风格。" },
+              { "opt": "D", "trap": "无中生有", "why": "talented 未被提及，作者甚至不确定 Gilbert 是否为优秀指挥家。" }
+            ],
+            "gene": "词义推测·近义形容词辨析失误",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 23,
+            "type": "推理题",
+            "answer": "D",
+            "locate": { "para": 2, "sent": 0 },
+            "quote": "Devoted concertgoers who reply that recordings are no substitute for live performance are missing the point.",
+            "path": "定位第三段首句；忠实观众说唱片无法替代现场，作者认为他们没抓住重点。正确项 D 的 overestimate the value 是对 missing the point 的准确概括。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "作者批评的是忽视唱片可替代现场演出，而非忽视费用。" },
+              { "opt": "B", "trap": "反向干扰", "why": "忠实观众说的是 recordings are no substitute，而非拒绝大多数唱片。" },
+              { "opt": "C", "trap": "偷换概念", "why": "原文批评的是对价值的高估，而非对种类的夸大。" }
+            ],
+            "gene": "推理判断·批评焦点定位偏差",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 24,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 2, "sent": 4 },
+            "quote": "There recordings are cheap, available everywhere, and very often much higher in artistic quality than today's live performances.",
+            "path": "定位第三段；available everywhere 同义替换为 easily accessible to the general public。accessible 与 available 是同义词。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说唱片质量 higher 于现场演出，而非 inferior。" },
+              { "opt": "C", "trap": "无中生有", "why": "帮助提高音乐质量未被提及。" },
+              { "opt": "D", "trap": "偷换概念", "why": "原文未限定唱片只覆盖大师作品。" }
+            ],
+            "gene": "细节定位·正反方向混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 25,
+            "type": "态度题",
+            "answer": "A",
+            "locate": { "para": 4, "sent": 2 },
+            "quote": "But what will be the nature of that difference? Merely expanding the orchestra's repertoire will not be enough. If Gilbert and the Philharmonic are to succeed, they must first change the relationship between America's oldest orchestra and the new audience it hopes to attract.",
+            "path": "定位第四段至第五段；作者先引正面评价，随即以 But 转折质疑，最后用 if 条件句暗示成功并非确定。全文态度是 doubtful。",
+            "distractors": [
+              { "opt": "B", "trap": "过度正面", "why": "enthusiastic 与反复质疑的语气不符。" },
+              { "opt": "C", "trap": "反向干扰", "why": "confident 与 But 转折和 if 条件句的怀疑语气相反。" },
+              { "opt": "D", "trap": "偷换概念", "why": "puzzled 描述的是\"不知道答案\"，作者的态度是\"有理由怀疑\"。" }
+            ],
+            "gene": "态度倾向·转折信号遗漏",
+            "skill": "作者态度"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "The decision of the New York Philharmonic to hire Alan Gilbert as its next music director has been the talk of the classical-music world ever since the sudden announcement of his appointment in 2009.",
+            "cn": "纽约爱乐乐团决定聘请艾伦·吉尔伯特作为下一任的音乐总监，这一决定自2009年突然宣布任命以来，就一直是古典音乐界谈论的话题。",
+            "vocab": [
+              {"w": "Philharmonic", "ipa": "/ˌfɪlhɑːrˈmɑːnɪk/", "pos": "n.", "cn": "爱乐乐团", "gk": false},
+              {"w": "hire", "ipa": "/ˈhaɪər/", "pos": "v.", "cn": "聘请；雇用", "gk": true},
+              {"w": "music director", "ipa": "", "pos": "n.", "cn": "音乐总监", "gk": false},
+              {"w": "the talk of", "ipa": "", "pos": "phr.", "cn": "……的话题", "gk": true},
+              {"w": "appointment", "ipa": "/əˈpɔɪntmənt/", "pos": "n.", "cn": "任命；委任", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The decision...has been the talk of the classical-music world</strong>。",
+              "<strong>of the New York Philharmonic</strong> 和 <strong>to hire Alan Gilbert as its next music director</strong> 分别是介词短语和不定式短语作后置定语，修饰 The decision。",
+              "<strong>ever since the sudden announcement of his appointment in 2009</strong> 是时间状语。"
+            ]
+          },
+          {
+            "en": "For the most part, the response has been favorable, to say the least.",
+            "cn": "大体而言，人们的反应至少可以说是赞同的。",
+            "vocab": [
+              {"w": "for the most part", "ipa": "", "pos": "phr.", "cn": "大体上；大部分", "gk": true},
+              {"w": "response", "ipa": "/rɪˈspɑːns/", "pos": "n.", "cn": "反应；回应", "gk": true},
+              {"w": "favorable", "ipa": "/ˈfeɪvərəbl/", "pos": "adj.", "cn": "赞同的；有利的", "gk": true},
+              {"w": "to say the least", "ipa": "", "pos": "phr.", "cn": "至少可以说", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the response has been favorable</strong>。",
+              "<strong>For the most part</strong> 是范围状语。<strong>to say the least</strong> 是插入语，加强语气。"
+            ]
+          },
+          {
+            "en": "\"Hooray! At last!\" wrote Anthony Tommasini, a sober-sided classical-music critic.",
+            "cn": "“万岁！终于！”安东尼·托马西尼写道，他是一位严肃的古典音乐评论家。",
+            "vocab": [
+              {"w": "hooray", "ipa": "/huˈreɪ/", "pos": "int.", "cn": "万岁；好哇", "gk": false},
+              {"w": "sober-sided", "ipa": "", "pos": "adj.", "cn": "严肃的；端庄的", "gk": false},
+              {"w": "critic", "ipa": "/ˈkrɪtɪk/", "pos": "n.", "cn": "评论家", "gk": true}
+            ],
+            "syntax": [
+              "<strong>\"Hooray! At last!\" wrote Anthony Tommasini</strong> 是倒装结构，直接引语置于句首。",
+              "<strong>a sober-sided classical-music critic</strong> 是 Anthony Tommasini 的同位语。"
+            ]
+          },
+          {
+            "en": "One of the reasons why the appointment came as such a surprise, however, is that Gilbert is comparatively little known.",
+            "cn": "然而，这一任命之所以让人如此惊讶，原因之一是吉尔伯特相对而言不太出名。",
+            "vocab": [
+              {"w": "surprise", "ipa": "/sərˈpraɪz/", "pos": "n.", "cn": "惊讶；意外", "gk": true},
+              {"w": "comparatively", "ipa": "/kəmˈpærətɪvli/", "pos": "adv.", "cn": "相对地；比较地", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>One of the reasons...is that Gilbert is comparatively little known</strong>，that 引导表语从句。",
+              "<strong>why the appointment came as such a surprise</strong> 是 why 引导的定语从句，修饰 One of the reasons。",
+              "<strong>however</strong> 是插入语，表示转折。"
+            ]
+          },
+          {
+            "en": "Even Tommasini, who had advocated Gilbert's appointment in the Times, calls him \"an unpretentious musician with no air of the formidable conductor about him.\"",
+            "cn": "甚至曾在《纽约时报》上发文支持任命吉尔伯特的托马西尼，都称其为“一位低调的音乐家，他身上没有任何令人敬畏的大指挥家的架子”。",
+            "vocab": [
+              {"w": "advocate", "ipa": "/ˈædvəkeɪt/", "pos": "v.", "cn": "支持；提倡", "gk": true},
+              {"w": "unpretentious", "ipa": "/ˌʌnprɪˈtenʃəs/", "pos": "adj.", "cn": "不张扬的；谦逊的", "gk": false},
+              {"w": "formidable", "ipa": "/ˈfɔːrmɪdəbl/", "pos": "adj.", "cn": "令人敬畏的；可怕的", "gk": true},
+              {"w": "conductor", "ipa": "/kənˈdʌktər/", "pos": "n.", "cn": "指挥", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Even Tommasini calls him an unpretentious musician</strong>，主谓宾宾补结构。",
+              "<strong>who had advocated Gilbert's appointment in the Times</strong> 是 who 引导的非限制性定语从句，修饰 Tommasini。",
+              "<strong>with no air of the formidable conductor about him</strong> 是介词短语作后置定语，修饰 musician。"
+            ]
+          },
+          {
+            "en": "As a description of the next music director of an orchestra that has hitherto been led by musicians like Gustav Mahler and Pierre Boulez, that seems likely to have struck at least some Times readers as faint praise.",
+            "cn": "对于这样一支迄今为止由古斯塔夫·马勒和皮埃尔·布列兹等音乐家领导的乐团的下一任音乐总监来说，这样的描述似乎至少会让一些《纽约时报》的读者觉得是一种敷衍的赞扬。",
+            "vocab": [
+              {"w": "orchestra", "ipa": "/ˈɔːrkɪstrə/", "pos": "n.", "cn": "管弦乐团", "gk": true},
+              {"w": "hitherto", "ipa": "/ˌhɪðərˈtuː/", "pos": "adv.", "cn": "迄今为止", "gk": true},
+              {"w": "strike as", "ipa": "", "pos": "phr.", "cn": "给……留下……的印象", "gk": true},
+              {"w": "faint", "ipa": "/feɪnt/", "pos": "adj.", "cn": "微弱的；敷衍的", "gk": true},
+              {"w": "praise", "ipa": "/preɪz/", "pos": "n.", "cn": "赞扬；称赞", "gk": true}
+            ],
+            "syntax": [
+              "<strong>As a description of the next music director of an orchestra that has hitherto been led by musicians like Gustav Mahler and Pierre Boulez</strong> 是 as 引导的状语，含 that 引导的定语从句修饰 an orchestra。",
+              "主干：<strong>that seems likely to have struck at least some Times readers as faint praise</strong>。",
+              "<strong>strike sb as sth</strong> 意为\"给某人留下……的印象\"。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "For my part, I have no idea whether Gilbert is a great conductor or even a good one.",
+            "cn": "就我而言，我不知道吉尔伯特是不是一位伟大的指挥家，甚至不知道他是不是一位优秀的指挥家。",
+            "vocab": [
+              {"w": "for my part", "ipa": "", "pos": "phr.", "cn": "就我而言", "gk": true},
+              {"w": "have no idea", "ipa": "", "pos": "phr.", "cn": "不知道；不了解", "gk": true},
+              {"w": "whether...or...", "ipa": "", "pos": "phr.", "cn": "是……还是……", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>I have no idea</strong>。",
+              "<strong>whether Gilbert is a great conductor or even a good one</strong> 是 whether 引导的同位语从句，解释 idea 的内容。"
+            ]
+          },
+          {
+            "en": "To be sure, he performs an impressive variety of interesting compositions, but it is not necessary for me to visit Avery Fisher Hall, or anywhere else, to hear interesting orchestral music.",
+            "cn": "诚然，他演奏了种类丰富且令人印象深刻的音乐作品，但我没有必要去艾弗里·费雪音乐厅或任何其他地方，去听有趣的管弦乐。",
+            "vocab": [
+              {"w": "to be sure", "ipa": "", "pos": "phr.", "cn": "诚然；固然", "gk": true},
+              {"w": "impressive", "ipa": "/ɪmˈpresɪv/", "pos": "adj.", "cn": "令人印象深刻的", "gk": true},
+              {"w": "composition", "ipa": "/ˌkɑːmpəˈzɪʃn/", "pos": "n.", "cn": "作品；乐曲", "gk": true},
+              {"w": "orchestral", "ipa": "/ɔːrˈkestrəl/", "pos": "adj.", "cn": "管弦乐的", "gk": true}
+            ],
+            "syntax": [
+              "本句由 but 连接两个转折分句。",
+              "第一分句：<strong>he performs an impressive variety of interesting compositions</strong>，To be sure 是让步副词。",
+              "第二分句：<strong>it is not necessary for me to visit Avery Fisher Hall, or anywhere else, to hear interesting orchestral music</strong>，it 是形式主语，真正的主语是 to visit...to hear...。"
+            ]
+          },
+          {
+            "en": "All I have to do is to go to my CD shelf, or boot up my computer and download still more recorded music from iTunes.",
+            "cn": "我所要做的就是走到我的CD架前，或者打开电脑，从iTunes上下载更多录制好的音乐。",
+            "vocab": [
+              {"w": "boot up", "ipa": "", "pos": "phr.", "cn": "启动（电脑）", "gk": false},
+              {"w": "download", "ipa": "/ˌdaʊnˈloʊd/", "pos": "v.", "cn": "下载", "gk": true},
+              {"w": "recorded music", "ipa": "", "pos": "n.", "cn": "录制音乐", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>All I have to do is to go to my CD shelf, or boot up my computer and download still more recorded music from iTunes</strong>。",
+              "<strong>I have to do</strong> 是省略关系代词的定语从句，修饰 All。",
+              "表语由 or 连接的三个并列不定式构成：<strong>to go...</strong>、<strong>boot up...</strong>、<strong>download...</strong>。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Devoted concertgoers who reply that recordings are no substitute for live performance are missing the point.",
+            "cn": "那些回应说唱片无法替代现场演出的忠实音乐会观众，没有抓住重点。",
+            "vocab": [
+              {"w": "devoted", "ipa": "/dɪˈvoʊtɪd/", "pos": "adj.", "cn": "忠实的；专注的", "gk": true},
+              {"w": "concertgoer", "ipa": "/ˈkɑːnsərtɡoʊər/", "pos": "n.", "cn": "音乐会观众", "gk": false},
+              {"w": "substitute", "ipa": "/ˈsʌbstɪtuːt/", "pos": "n.", "cn": "替代品", "gk": true},
+              {"w": "live performance", "ipa": "", "pos": "n.", "cn": "现场演出", "gk": true},
+              {"w": "miss the point", "ipa": "", "pos": "phr.", "cn": "没有抓住重点", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Devoted concertgoers are missing the point</strong>。",
+              "<strong>who reply that recordings are no substitute for live performance</strong> 是 who 引导的定语从句，修饰 concertgoers，其中含 that 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "For the time, attention, and money of the art-loving public, classical instrumentalists must compete not only with opera houses, dance troupes, theater companies, and museums, but also with the recorded performances of the great classical musicians of the 20th century.",
+            "cn": "为了赢得艺术爱好者的时间、注意力和金钱，古典器乐演奏家不仅要与歌剧院、舞蹈团、剧团和博物馆竞争，还要与20世纪伟大古典音乐家的录音演出竞争。",
+            "vocab": [
+              {"w": "art-loving", "ipa": "", "pos": "adj.", "cn": "热爱艺术的", "gk": false},
+              {"w": "classical instrumentalist", "ipa": "", "pos": "n.", "cn": "古典器乐演奏家", "gk": false},
+              {"w": "compete", "ipa": "/kəmˈpiːt/", "pos": "v.", "cn": "竞争", "gk": true},
+              {"w": "opera house", "ipa": "", "pos": "n.", "cn": "歌剧院", "gk": true},
+              {"w": "dance troupe", "ipa": "", "pos": "n.", "cn": "舞蹈团", "gk": false},
+              {"w": "theater company", "ipa": "", "pos": "n.", "cn": "剧团", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>classical instrumentalists must compete</strong>。",
+              "<strong>For the time, attention, and money of the art-loving public</strong> 是目的状语。",
+              "<strong>not only with...but also with...</strong> 是\"不仅与……竞争，而且与……竞争\"的并列结构。"
+            ]
+          },
+          {
+            "en": "There recordings are cheap, available everywhere, and very often much higher in artistic quality than today's live performances; moreover, they can be \"consumed\" at a time and place of the listener's choosing.",
+            "cn": "那里的录音很便宜，随处可得，而且艺术质量往往比今天的现场演出高得多；此外，它们可以在听者选择的任何时间和地点被“消费”。",
+            "vocab": [
+              {"w": "available", "ipa": "/əˈveɪləbl/", "pos": "adj.", "cn": "可获得的；可用的", "gk": true},
+              {"w": "artistic", "ipa": "/ɑːrˈtɪstɪk/", "pos": "adj.", "cn": "艺术的", "gk": true},
+              {"w": "quality", "ipa": "/ˈkwɑːləti/", "pos": "n.", "cn": "质量", "gk": true},
+              {"w": "moreover", "ipa": "/mɔːrˈoʊvər/", "pos": "adv.", "cn": "此外；而且", "gk": true},
+              {"w": "consume", "ipa": "/kənˈsuːm/", "pos": "v.", "cn": "消费；消耗", "gk": true}
+            ],
+            "syntax": [
+              "本句由分号连接两个分句。",
+              "第一分句：<strong>There recordings are cheap, available everywhere, and very often much higher in artistic quality than today's live performances</strong>，含三个并列表语。",
+              "第二分句：<strong>they can be \"consumed\" at a time and place of the listener's choosing</strong>，被动语态。"
+            ]
+          },
+          {
+            "en": "The widespread availability of such recordings has thus brought about a crisis in the institution of the traditional classical concert.",
+            "cn": "这些录音的广泛普及，因此给传统古典音乐会机构带来了危机。",
+            "vocab": [
+              {"w": "widespread", "ipa": "/ˈwaɪdspred/", "pos": "adj.", "cn": "广泛的；普遍的", "gk": true},
+              {"w": "availability", "ipa": "/əˌveɪləˈbɪləti/", "pos": "n.", "cn": "可获得性；普及", "gk": true},
+              {"w": "bring about", "ipa": "", "pos": "phr.", "cn": "带来；引起", "gk": true},
+              {"w": "crisis", "ipa": "/ˈkraɪsɪs/", "pos": "n.", "cn": "危机", "gk": true},
+              {"w": "institution", "ipa": "/ˌɪnstɪˈtuːʃn/", "pos": "n.", "cn": "机构；制度", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The widespread availability of such recordings has brought about a crisis</strong>。",
+              "<strong>thus</strong> 是副词，表示因果。<strong>in the institution of the traditional classical concert</strong> 是介词短语作后置定语，修饰 a crisis。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "One possible response is for classical performers to program attractive new music that is not yet available on record.",
+            "cn": "一种可能的应对方式是古典音乐表演者编排一些尚未录制发行的、有吸引力的新音乐。",
+            "vocab": [
+              {"w": "response", "ipa": "/rɪˈspɑːns/", "pos": "n.", "cn": "回应；应对", "gk": true},
+              {"w": "performer", "ipa": "/pərˈfɔːrmər/", "pos": "n.", "cn": "表演者；演奏者", "gk": true},
+              {"w": "program", "ipa": "/ˈproʊɡræm/", "pos": "v.", "cn": "编排；安排", "gk": true},
+              {"w": "attractive", "ipa": "/əˈtræktɪv/", "pos": "adj.", "cn": "有吸引力的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>One possible response is for classical performers to program attractive new music</strong>，for sb to do sth 结构。",
+              "<strong>that is not yet available on record</strong> 是 that 引导的定语从句，修饰 new music。"
+            ]
+          },
+          {
+            "en": "Gilbert's own interest in new music has been widely noted: Alex Ross, a classical-music critic, has described him as a man who is capable of turning the Philharmonic into \"a markedly different, more vibrant organization.\"",
+            "cn": "吉尔伯特本人对新音乐的兴趣已被广泛关注：古典音乐评论家亚历克斯·罗斯将他描述为一个有能力将爱乐乐团变成一个“明显不同、更有活力的组织”的人。",
+            "vocab": [
+              {"w": "widely", "ipa": "/ˈwaɪdli/", "pos": "adv.", "cn": "广泛地", "gk": true},
+              {"w": "capable of", "ipa": "", "pos": "phr.", "cn": "有能力做……", "gk": true},
+              {"w": "markedly", "ipa": "/ˈmɑːrkɪdli/", "pos": "adv.", "cn": "明显地；显著地", "gk": true},
+              {"w": "vibrant", "ipa": "/ˈvaɪbrənt/", "pos": "adj.", "cn": "充满活力的", "gk": true}
+            ],
+            "syntax": [
+              "本句由冒号连接两个分句。",
+              "第一分句：<strong>Gilbert's own interest in new music has been widely noted</strong>，被动语态。",
+              "第二分句：<strong>Alex Ross...has described him as a man</strong>，describe A as B 结构。",
+              "<strong>who is capable of turning the Philharmonic into \"a markedly different, more vibrant organization\"</strong> 是 who 引导的定语从句，修饰 a man。"
+            ]
+          },
+          {
+            "en": "But what will be the nature of that difference?",
+            "cn": "但那种差异的本质将是什么呢？",
+            "vocab": [
+              {"w": "nature", "ipa": "/ˈneɪtʃər/", "pos": "n.", "cn": "本质；性质", "gk": true},
+              {"w": "difference", "ipa": "/ˈdɪfrəns/", "pos": "n.", "cn": "差异；不同", "gk": true}
+            ],
+            "syntax": [
+              "<strong>what will be the nature of that difference?</strong> 是特殊疑问句，What 作主语。"
+            ]
+          },
+          {
+            "en": "Merely expanding the orchestra's repertoire will not be enough.",
+            "cn": "仅仅扩大乐团的演奏曲目是不够的。",
+            "vocab": [
+              {"w": "merely", "ipa": "/ˈmɪrli/", "pos": "adv.", "cn": "仅仅；只不过", "gk": true},
+              {"w": "expand", "ipa": "/ɪkˈspænd/", "pos": "v.", "cn": "扩大；扩展", "gk": true},
+              {"w": "repertoire", "ipa": "/ˈrepərtwɑːr/", "pos": "n.", "cn": "演奏曲目；全部剧目", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Merely expanding the orchestra's repertoire will not be enough</strong>。",
+              "<strong>Merely expanding the orchestra's repertoire</strong> 是动名词短语作主语。"
+            ]
+          },
+          {
+            "en": "If Gilbert and the Philharmonic are to succeed, they must first change the relationship between America's oldest orchestra and the new audience it hopes to attract.",
+            "cn": "如果吉尔伯特和爱乐乐团想要成功，他们必须首先改变美国最古老的乐团与其希望吸引的新观众之间的关系。",
+            "vocab": [
+              {"w": "succeed", "ipa": "/səkˈsiːd/", "pos": "v.", "cn": "成功", "gk": true},
+              {"w": "relationship", "ipa": "/rɪˈleɪʃnʃɪp/", "pos": "n.", "cn": "关系", "gk": true},
+              {"w": "audience", "ipa": "/ˈɔːdiəns/", "pos": "n.", "cn": "观众；听众", "gk": true},
+              {"w": "attract", "ipa": "/əˈtrækt/", "pos": "v.", "cn": "吸引", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If Gilbert and the Philharmonic are to succeed</strong> 是 if 引导的条件状语从句，be to do 表示\"想要做某事\"。",
+              "主句：<strong>they must first change the relationship between America's oldest orchestra and the new audience</strong>。",
+              "<strong>it hopes to attract</strong> 是省略关系代词的定语从句，修饰 the new audience。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "advocate", "ipa": "/ˈædvəkeɪt/", "pos": "v.", "cn": "支持；提倡"},
+        {"w": "appointment", "ipa": "/əˈpɔɪntmənt/", "pos": "n.", "cn": "任命；委任"},
+        {"w": "artistic", "ipa": "/ɑːrˈtɪstɪk/", "pos": "adj.", "cn": "艺术的"},
+        {"w": "attract", "ipa": "/əˈtrækt/", "pos": "v.", "cn": "吸引"},
+        {"w": "attractive", "ipa": "/əˈtræktɪv/", "pos": "adj.", "cn": "有吸引力的"},
+        {"w": "audience", "ipa": "/ˈɔːdiəns/", "pos": "n.", "cn": "观众；听众"},
+        {"w": "available", "ipa": "/əˈveɪləbl/", "pos": "adj.", "cn": "可获得的；可用的"},
+        {"w": "availability", "ipa": "/əˌveɪləˈbɪləti/", "pos": "n.", "cn": "可获得性；普及"},
+        {"w": "bring about", "ipa": "", "pos": "phr.", "cn": "带来；引起"},
+        {"w": "capable of", "ipa": "", "pos": "phr.", "cn": "有能力做……"},
+        {"w": "comparatively", "ipa": "/kəmˈpærətɪvli/", "pos": "adv.", "cn": "相对地；比较地"},
+        {"w": "compete", "ipa": "/kəmˈpiːt/", "pos": "v.", "cn": "竞争"},
+        {"w": "composition", "ipa": "/ˌkɑːmpəˈzɪʃn/", "pos": "n.", "cn": "作品；乐曲"},
+        {"w": "conductor", "ipa": "/kənˈdʌktər/", "pos": "n.", "cn": "指挥"},
+        {"w": "consume", "ipa": "/kənˈsuːm/", "pos": "v.", "cn": "消费；消耗"},
+        {"w": "crisis", "ipa": "/ˈkraɪsɪs/", "pos": "n.", "cn": "危机"},
+        {"w": "critic", "ipa": "/ˈkrɪtɪk/", "pos": "n.", "cn": "评论家"},
+        {"w": "devoted", "ipa": "/dɪˈvoʊtɪd/", "pos": "adj.", "cn": "忠实的；专注的"},
+        {"w": "difference", "ipa": "/ˈdɪfrəns/", "pos": "n.", "cn": "差异；不同"},
+        {"w": "download", "ipa": "/ˌdaʊnˈloʊd/", "pos": "v.", "cn": "下载"},
+        {"w": "expand", "ipa": "/ɪkˈspænd/", "pos": "v.", "cn": "扩大；扩展"},
+        {"w": "faint", "ipa": "/feɪnt/", "pos": "adj.", "cn": "微弱的；敷衍的"},
+        {"w": "favorable", "ipa": "/ˈfeɪvərəbl/", "pos": "adj.", "cn": "赞同的；有利的"},
+        {"w": "for my part", "ipa": "", "pos": "phr.", "cn": "就我而言"},
+        {"w": "for the most part", "ipa": "", "pos": "phr.", "cn": "大体上；大部分"},
+        {"w": "formidable", "ipa": "/ˈfɔːrmɪdəbl/", "pos": "adj.", "cn": "令人敬畏的；可怕的"},
+        {"w": "have no idea", "ipa": "", "pos": "phr.", "cn": "不知道；不了解"},
+        {"w": "hire", "ipa": "/ˈhaɪər/", "pos": "v.", "cn": "聘请；雇用"},
+        {"w": "hitherto", "ipa": "/ˌhɪðərˈtuː/", "pos": "adv.", "cn": "迄今为止"},
+        {"w": "impressive", "ipa": "/ɪmˈpresɪv/", "pos": "adj.", "cn": "令人印象深刻的"},
+        {"w": "institution", "ipa": "/ˌɪnstɪˈtuːʃn/", "pos": "n.", "cn": "机构；制度"},
+        {"w": "live performance", "ipa": "", "pos": "n.", "cn": "现场演出"},
+        {"w": "markedly", "ipa": "/ˈmɑːrkɪdli/", "pos": "adv.", "cn": "明显地；显著地"},
+        {"w": "merely", "ipa": "/ˈmɪrli/", "pos": "adv.", "cn": "仅仅；只不过"},
+        {"w": "miss the point", "ipa": "", "pos": "phr.", "cn": "没有抓住重点"},
+        {"w": "moreover", "ipa": "/mɔːrˈoʊvər/", "pos": "adv.", "cn": "此外；而且"},
+        {"w": "nature", "ipa": "/ˈneɪtʃər/", "pos": "n.", "cn": "本质；性质"},
+        {"w": "opera house", "ipa": "", "pos": "n.", "cn": "歌剧院"},
+        {"w": "orchestra", "ipa": "/ˈɔːrkɪstrə/", "pos": "n.", "cn": "管弦乐团"},
+        {"w": "orchestral", "ipa": "/ɔːrˈkestrəl/", "pos": "adj.", "cn": "管弦乐的"},
+        {"w": "performer", "ipa": "/pərˈfɔːrmər/", "pos": "n.", "cn": "表演者；演奏者"},
+        {"w": "praise", "ipa": "/preɪz/", "pos": "n.", "cn": "赞扬；称赞"},
+        {"w": "program", "ipa": "/ˈproʊɡræm/", "pos": "v.", "cn": "编排；安排"},
+        {"w": "quality", "ipa": "/ˈkwɑːləti/", "pos": "n.", "cn": "质量"},
+        {"w": "recorded music", "ipa": "", "pos": "n.", "cn": "录制音乐"},
+        {"w": "relationship", "ipa": "/rɪˈleɪʃnʃɪp/", "pos": "n.", "cn": "关系"},
+        {"w": "repertoire", "ipa": "/ˈrepərtwɑːr/", "pos": "n.", "cn": "演奏曲目；全部剧目"},
+        {"w": "response", "ipa": "/rɪˈspɑːns/", "pos": "n.", "cn": "反应；回应"},
+        {"w": "strike as", "ipa": "", "pos": "phr.", "cn": "给……留下……的印象"},
+        {"w": "substitute", "ipa": "/ˈsʌbstɪtuːt/", "pos": "n.", "cn": "替代品"},
+        {"w": "succeed", "ipa": "/səkˈsiːd/", "pos": "v.", "cn": "成功"},
+        {"w": "surprise", "ipa": "/sərˈpraɪz/", "pos": "n.", "cn": "惊讶；意外"},
+        {"w": "the talk of", "ipa": "", "pos": "phr.", "cn": "……的话题"},
+        {"w": "theater company", "ipa": "", "pos": "n.", "cn": "剧团"},
+        {"w": "to be sure", "ipa": "", "pos": "phr.", "cn": "诚然；固然"},
+        {"w": "to say the least", "ipa": "", "pos": "phr.", "cn": "至少可以说"},
+        {"w": "vibrant", "ipa": "/ˈvaɪbrənt/", "pos": "adj.", "cn": "充满活力的"},
+        {"w": "widespread", "ipa": "/ˈwaɪdspred/", "pos": "adj.", "cn": "广泛的；普遍的"},
+        {"w": "widely", "ipa": "/ˈwaɪdli/", "pos": "adv.", "cn": "广泛地"}
+      ]
+    }
+  ]
+}

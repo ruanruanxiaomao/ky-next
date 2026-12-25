@@ -1,0 +1,567 @@
+{
+  "articles": [
+    {
+      "id": "2005-text2",
+      "category": "exam",
+      "year": "2005",
+      "paper": "英语一 Text 2",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2005年 Text 2",
+      "date": "2005年真题",
+      "readMin": "12",
+      "tagline": "Environment · Science · Policy · 2005",
+      "mastheadSub": ["Warming to the Task", "全球变暖与吸烟的教训"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 2",
+      "headline": "Warming to the Task:",
+      "headlineEm": "The Lesson of Smoking for Global Warming.",
+      "deck": "Do you remember all those years when scientists argued that smoking would kill us but the doubters insisted that we didn't know for sure? There are upsetting parallels today, as scientists in one wave after another try to awaken us to the growing threat of global warming.",
+      "byline": "2005年全国硕士研究生入学统一考试英语试题 · Text 2",
+      "stamp": "真题精读",
+      "footer": "Environment · Science · Policy · Argumentation",
+      "pageNum": "— Text 2 —",
+      "pullQuotes": {
+        "after": 3,
+        "quote": "With the risks obvious and growing, a prudent people would take out an insurance policy now.",
+        "cite": "— On the need for precautionary action"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 推理 / 词义 / 态度 / 主旨",
+        "intro": "2005年英语一 Text 2 原题。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "An argument made by supporters of smoking was that ______.",
+            "options": [
+              "there was no scientific evidence of the correlation between smoking and death",
+              "the number of early deaths of smokers in the past decades was insignificant",
+              "people had the freedom to choose their own way of life",
+              "antismoking people were usually talking nonsense"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换）：</strong>原文 Para.1: \"That the antismoking lobby was out to destroy our way of life and the government should stay out of the way?\" 支持吸烟者认为反吸烟游说团体企图破坏他们的生活方式，政府不应干涉——实质上是在主张<strong>人们有选择自己生活方式的自由</strong>。正确项把 destroy our way of life 和 government should stay out of the way 概括为 people had the freedom to choose their own way of life。<br><br><strong>干扰项 A（偷换概念）：</strong>原文说的是 the evidence was inconclusive（证据不确凿），而非 no scientific evidence（没有科学证据）。inconclusive 与 no evidence 程度差异巨大。<br><strong>干扰项 B（无中生有）：</strong>原文说 10 million smokers went to early graves，并未讨论这一数字是否 insignificant。<br><strong>干扰项 D（偷换概念）：</strong>nonsense 是作者对怀疑者言论的评价，而非怀疑者自己的主张。",
+            "gene": "细节定位·同义改写漏看",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "细节题",
+            "stem": "According to Bruce Alberts, science can serve as ______.",
+            "options": [
+              "a protector",
+              "a judge",
+              "a critic",
+              "a guide"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换）：</strong>原文 Para.3: \"But science does provide us with the best available <strong>guide</strong> to the future\" 直接对应 guide。<br><br><strong>干扰项 A（无中生有）：</strong>protector 未被提及，虽然文章提到 protect ourselves，但那是我们利用科学来保护自己，而非科学本身充当保护者。<br><strong>干扰项 B（偷换概念）：</strong>judge 与原文 best judgments 形近，但 judgments 是“判断”，judge 是“法官/裁判”，概念不同。<br><strong>干扰项 C（无中生有）：</strong>critic 未被提及。",
+            "gene": "同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "词义题",
+            "stem": "What does the author mean by \"paralysis by analysis\" (Last line, Para. 4)?",
+            "options": [
+              "Endless studies kill action.",
+              "Careful investigation reveals truth.",
+              "Prudent planning hinders progress.",
+              "Extensive research helps decision-making."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>原文 Para.4: \"Instead of a plan of action, they continue to press for more research — a classic case of 'paralysis by analysis.'\" 关键信息是 Instead of a plan of action（没有行动计划）和 continue to press for more research（继续要求更多研究）。正确项概括为 Endless studies kill action。<br><br><strong>干扰项 B（反向干扰）：</strong>与作者批判“只研究不行动”的立场相反。<br><strong>干扰项 C（偷换概念）：</strong>原文批判的是“只做研究不行动”，而非“谨慎规划阻碍进步”。prudent planning 在原文中是正面表述。<br><strong>干扰项 D（反向干扰）：</strong>原文明确说 research alone is inadequate，强调研究不能替代行动，而非研究有助于决策。",
+            "gene": "修辞表达·习语推断失误",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "态度题",
+            "stem": "According to the author, what should the Administration do about global warming?",
+            "options": [
+              "Offer aid to build cleaner power plants.",
+              "Raise public awareness of conservation.",
+              "Press for further scientific research.",
+              "Take some legislative measures."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换）：</strong>原文 Para.5: \"If the Administration won't take the <strong>legislative initiative</strong>, Congress should help to begin fashioning conservation measures.\" 正确项把 take the legislative initiative 概括为 <strong>take some legislative measures</strong>。<br><br><strong>干扰项 A（张冠李戴）：</strong>这是国会参议员 Byrd 提案中的内容（financial incentives for private industry），并非作者对 Administration 的要求。<br><strong>干扰项 B（无中生有）：</strong>原文未提及提高公众保护意识。<br><strong>干扰项 C（反向干扰）：</strong>press for further scientific research 正是作者所批判的做法（paralysis by analysis）。",
+            "gene": "张冠李戴·主体混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "The author associates the issue of global warming with that of smoking because ______.",
+            "options": [
+              "they both suffered from the government's negligence",
+              "a lesson from the latter is applicable to the former",
+              "the outcome of the latter aggravates the former",
+              "both of them have turned from bad to worse"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>作者在 Para.1-2 用吸烟问题做类比（There are upsetting parallels today），Para.3-4 揭示两者共同的模式：面对科学证据，利益集团制造怀疑 → 公众被误导 → 政府以需要更多研究为由拖延行动 → 最终造成严重后果。正确项概括为 <strong>a lesson from the latter is applicable to the former</strong>。<br><br><strong>干扰项 A（偷换概念）：</strong>政府并非“忽视”，而是在故意拖延（行政当局有明确的反科学倾向），且吸烟问题在文中作为类比对象，不是讨论重点。<br><strong>干扰项 C（无中生有）：</strong>文章未讨论吸烟问题的后果是否加剧了全球变暖。<br><strong>干扰项 D（以偏概全）：</strong>“两者都恶化”只涉及表面现象，未点明类比的核心逻辑——历史教训的适用性。",
+            "gene": "主旨归纳·类比逻辑遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "递进式论证结构：①Para.1-2 以吸烟的历史教训引入，揭示两者共同模式——科学警告 + 利益集团制造怀疑 + 公众被误导 → 拖延造成灾难；②Para.3 借布鲁斯·阿尔伯茨之言确立科学作为“指南”的地位；③Para.4 揭示当前困局——科学共识 vs. 政治拖延（paralysis by analysis）；④Para.5 提出行动路径——政府不作为则国会应立法；⑤Para.6 呼吁更深研究 + 环境友好型发电厂。",
+        "mainline": "作者的核心立场是：面对科学共识，拖延是危险的；政府和国会应当立即行动，而不是以“需要更多研究”为借口推脱责任。全文通过'吸烟的历史教训'这一类比，把'证据不确凿'的借口逐层瓦解，最终呼吁以审慎的保险心态采取行动。",
+        "recap": "本篇是考研英语一'类比论证 + 呼吁行动'的经典范本。把握三点即可通吃：①抓住首段4个连续的反问句，它们共同构建'吸烟的历史教训'，为下文类比埋伏笔；②识别Para.4的'paralysis by analysis'，这是词义题的核心考点——'因分析过度而行动瘫痪'；③留意Para.5'If the Administration won't take the legislative initiative, Congress should...'的条件句，这是态度题的关键定位。全文态度的落点在末段'environmentally sound'——即行动必须立即展开。",
+        "questions": [
+          {
+            "qIdx": 1,
+            "type": "细节题",
+            "answer": "C",
+            "locate": { "para": 0, "sent": 2 },
+            "quote": "That the antismoking lobby was out to destroy our way of life and the government should stay out of the way?",
+            "path": "题干关键词 supporters of smoking 定位到第一段第3句；怀疑者坚持认为'反吸烟游说团体企图毁掉我们的生活方式、政府应该置身事外'，实质上主张'人们有选择自己生活方式的自由'。正确项 C 是对 destroy our way of life 与 stay out of the way 的概括。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "原文说 inconclusive（不确凿），而非 no scientific evidence（没有证据），程度差异巨大。" },
+              { "opt": "B", "trap": "无中生有", "why": "原文说 10 million smokers went to early graves，未讨论数字是否 insignificant。" },
+              { "opt": "D", "trap": "偷换概念", "why": "nonsense 是作者对怀疑者言论的评价，而非怀疑者自己的主张。" }
+            ],
+            "gene": "细节定位·同义改写漏看",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 2,
+            "type": "细节题",
+            "answer": "D",
+            "locate": { "para": 2, "sent": 1 },
+            "quote": "But science does provide us with the best available guide to the future, and it is critical that our nation and the world base important policies on the best judgments that science can provide concerning the future consequences of present actions.",
+            "path": "题干 Bruce Alberts 定位到第三段；引文中直接出现 the best available guide to the future，正确项 D 与之直接对应。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "protector 未被提及；文章说我们利用科学保护自己，非科学本身充当保护者。" },
+              { "opt": "B", "trap": "偷换概念", "why": "judge 与原文 best judgments 形近但概念不同（判断 vs. 法官）。" },
+              { "opt": "C", "trap": "无中生有", "why": "critic 未被提及。" }
+            ],
+            "gene": "同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 3,
+            "type": "词义题",
+            "answer": "A",
+            "locate": { "para": 4, "sent": 2 },
+            "quote": "Instead of a plan of action, they continue to press for more research — a classic case of \"paralysis by analysis.\"",
+            "path": "定位第四段末句；关键信息是 Instead of a plan of action 和 continue to press for more research，即'没有行动计划，只继续要求更多研究'。正确项 A 'Endless studies kill action' 精准概括这一含义。",
+            "distractors": [
+              { "opt": "B", "trap": "反向干扰", "why": "与作者批判'只研究不行动'的立场相反。" },
+              { "opt": "C", "trap": "偷换概念", "why": "原文批判的是'只研究不行动'，而非'谨慎规划阻碍进步'。" },
+              { "opt": "D", "trap": "反向干扰", "why": "原文说 research alone is inadequate，强调研究不能替代行动。" }
+            ],
+            "gene": "修辞表达·习语推断失误",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 4,
+            "type": "态度题",
+            "answer": "D",
+            "locate": { "para": 5, "sent": 2 },
+            "quote": "If the Administration won't take the legislative initiative, Congress should help to begin fashioning conservation measures.",
+            "path": "题干 what should the Administration do 定位到第五段第3句；原文说'如果行政当局不主动采取立法行动，国会就应该帮助开始制定保护措施'。正确项 D 'take some legislative measures' 是对 take the legislative initiative 的同义改写。",
+            "distractors": [
+              { "opt": "A", "trap": "张冠李戴", "why": "这是参议员 Byrd 提案中的内容（financial incentives for private industry）。" },
+              { "opt": "B", "trap": "无中生有", "why": "原文未提及提高公众保护意识。" },
+              { "opt": "C", "trap": "反向干扰", "why": "press for further scientific research 正是作者批判的做法（paralysis by analysis）。" }
+            ],
+            "gene": "张冠李戴·主体混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 5,
+            "type": "主旨题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 0 },
+            "quote": "There are upsetting parallels today, as scientists in one wave after another try to awaken us to the growing threat of global warming.",
+            "path": "主旨题需综合全文：Para.1-2 用吸烟历史教训做类比（upsetting parallels）；Para.3-4 揭示共同模式——科学警告 vs. 利益集团制造怀疑 → 拖延造成灾难；Para.5-6 呼吁立即采取行动。正确项 B 'a lesson from the latter is applicable to the former' 概括了类比的本质。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "政府并非'忽视'，而是故意拖延；且吸烟问题作为类比对象，非讨论重点。" },
+              { "opt": "C", "trap": "无中生有", "why": "文章未讨论吸烟问题后果是否加剧全球变暖。" },
+              { "opt": "D", "trap": "以偏概全", "why": "'两者都恶化'只涉及表面现象，未点明类比核心逻辑。" }
+            ],
+            "gene": "主旨归纳·类比逻辑遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Do you remember all those years when scientists argued that smoking would kill us but the doubters insisted that we didn't know for sure?",
+            "cn": "还记得那些年吗？当时科学家们认为吸烟会使我们丧命，但怀疑者们却坚持认为我们对此无法得出定论。",
+            "vocab": [
+              {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "认为；争论", "gk": true},
+              {"w": "doubter", "ipa": "/ˈdaʊtər/", "pos": "n.", "cn": "怀疑者", "gk": false},
+              {"w": "insist", "ipa": "/ɪnˈsɪst/", "pos": "v.", "cn": "坚持认为", "gk": true},
+              {"w": "for sure", "ipa": "", "pos": "phr.", "cn": "确定地", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Do you remember all those years</strong> 是主句，一般疑问句。",
+              "<strong>when scientists argued that smoking would kill us but the doubters insisted that we didn't know for sure</strong> 是 when 引导的定语从句，修饰 all those years。其中 when 从句内部由 but 连接两个并列分句：① scientists argued that... ② the doubters insisted that...，两个 that 均引导宾语从句。"
+            ]
+          },
+          {
+            "en": "That the evidence was inconclusive, the science uncertain?",
+            "cn": "还记得怀疑者们坚持认为相关证据不确凿、科学也不确定的时候吗？",
+            "vocab": [
+              {"w": "evidence", "ipa": "/ˈevɪdəns/", "pos": "n.", "cn": "证据", "gk": true},
+              {"w": "inconclusive", "ipa": "/ˌɪnkənˈkluːsɪv/", "pos": "adj.", "cn": "不确定的；无定论的", "gk": false},
+              {"w": "uncertain", "ipa": "/ʌnˈsɜːrtn/", "pos": "adj.", "cn": "不确定的", "gk": true}
+            ],
+            "syntax": [
+              "本句是省略句，完整形式为 That the evidence was inconclusive and that the science was uncertain，承接上句的 insisted that...，仍然是怀疑者坚持的内容。",
+              "science 后省略了系动词 was，这是英语中并列结构省略相同成分的常见现象。"
+            ]
+          },
+          {
+            "en": "That the antismoking lobby was out to destroy our way of life and the government should stay out of the way?",
+            "cn": "还记得怀疑者们坚持认为反对吸烟的游说团体企图毁掉我们的生活方式、而政府应该置身事外的时候吗？",
+            "vocab": [
+              {"w": "antismoking", "ipa": "/ˌæntiˈsmoʊkɪŋ/", "pos": "adj.", "cn": "反对吸烟的", "gk": false},
+              {"w": "lobby", "ipa": "/ˈlɑːbi/", "pos": "n.", "cn": "游说团体", "gk": true},
+              {"w": "be out to do sth", "ipa": "", "pos": "phr.", "cn": "企图做某事", "gk": false},
+              {"w": "stay out of", "ipa": "", "pos": "phr.", "cn": "置身事外；不介入", "gk": false}
+            ],
+            "syntax": [
+              "本句仍是省略句，承接上句的 insisted that...。",
+              "and 连接两个并列的宾语从句：① the antismoking lobby was out to destroy our way of life ② the government should stay out of the way。",
+              "<strong>stay out of the way</strong> 中的 the way 指代 the antismoking lobby 所涉及的事情，即“不干涉反吸烟这件事”。"
+            ]
+          },
+          {
+            "en": "Lots of Americans bought that nonsense, and over three decades, some 10 million smokers went to early graves.",
+            "cn": "许多美国人相信了这些胡言乱语，结果在三十多年中，大约有一千万烟民早早地进了坟墓。",
+            "vocab": [
+              {"w": "nonsense", "ipa": "/ˈnɑːnsens/", "pos": "n.", "cn": "胡说；谬论", "gk": true},
+              {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年", "gk": true},
+              {"w": "go to early graves", "ipa": "", "pos": "phr.", "cn": "过早死亡；夭折", "gk": false}
+            ],
+            "syntax": [
+              "<strong>bought that nonsense</strong> 中 buy 意为“相信（不太可能的事情）”，that nonsense 指代上文中怀疑者所说的一系列言论。",
+              "本句由 and 连接两个并列分句，第二分句含时间状语 over three decades。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "There are upsetting parallels today, as scientists in one wave after another try to awaken us to the growing threat of global warming.",
+            "cn": "现在出现了与吸烟类似的令人感到难过的事情——科学家们前仆后继，试图使我们意识到全球气候变暖所带来的日益严重的威胁。",
+            "vocab": [
+              {"w": "upsetting", "ipa": "/ʌpˈsetɪŋ/", "pos": "adj.", "cn": "令人不安的", "gk": true},
+              {"w": "parallel", "ipa": "/ˈpærəlel/", "pos": "n.", "cn": "类似的事物", "gk": true},
+              {"w": "awaken", "ipa": "/əˈweɪkən/", "pos": "v.", "cn": "唤醒；使意识到", "gk": true},
+              {"w": "threat", "ipa": "/θret/", "pos": "n.", "cn": "威胁", "gk": true},
+              {"w": "global warming", "ipa": "", "pos": "n.", "cn": "全球变暖", "gk": true}
+            ],
+            "syntax": [
+              "<strong>as scientists in one wave after another try to awaken us to the growing threat of global warming</strong> 是 as 引导的时间状语从句，意为“当……时”。",
+              "<strong>in one wave after another</strong> 是介词短语作后置定语，修饰 scientists，意为“一批又一批的”。",
+              "<strong>awaken sb to sth</strong> 意为“使某人意识到某事”。"
+            ]
+          },
+          {
+            "en": "The latest was a panel from the National Academy of Sciences, enlisted by the White House, to tell us that the Earth's atmosphere is definitely warming and that the problem is largely man-made.",
+            "cn": "最近的一次行动是由白宫召集的一个来自国家科学院的专家小组，他们告诉我们：地球的大气层毫无疑问正在变暖，而这个问题主要是人为造成的。",
+            "vocab": [
+              {"w": "panel", "ipa": "/ˈpænl/", "pos": "n.", "cn": "专家小组", "gk": true},
+              {"w": "National Academy of Sciences", "ipa": "", "pos": "n.", "cn": "国家科学院", "gk": false},
+              {"w": "enlist", "ipa": "/ɪnˈlɪst/", "pos": "v.", "cn": "征募；召集", "gk": false},
+              {"w": "atmosphere", "ipa": "/ˈætməsfɪr/", "pos": "n.", "cn": "大气层", "gk": true},
+              {"w": "definitely", "ipa": "/ˈdefɪnətli/", "pos": "adv.", "cn": "毫无疑问地", "gk": true},
+              {"w": "largely", "ipa": "/ˈlɑːrdʒli/", "pos": "adv.", "cn": "主要地", "gk": true},
+              {"w": "man-made", "ipa": "/ˌmænˈmeɪd/", "pos": "adj.", "cn": "人为的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The latest was a panel</strong>（最近的一次是一个专家小组）。",
+              "<strong>from the National Academy of Sciences</strong> 是介词短语作后置定语，修饰 panel。",
+              "<strong>enlisted by the White House</strong> 是过去分词短语作插入语/后置定语，也修饰 panel。",
+              "<strong>to tell us that the Earth's atmosphere is definitely warming and that the problem is largely man-made</strong> 是目的状语，含两个并列的 that 宾语从句。"
+            ]
+          },
+          {
+            "en": "The clear message is that we should get moving to protect ourselves.",
+            "cn": "明确的信息是：我们应该立刻着手保护自己。",
+            "vocab": [
+              {"w": "message", "ipa": "/ˈmesɪdʒ/", "pos": "n.", "cn": "信息", "gk": true},
+              {"w": "get moving", "ipa": "", "pos": "phr.", "cn": "开始行动", "gk": false},
+              {"w": "protect", "ipa": "/prəˈtekt/", "pos": "v.", "cn": "保护", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that we should get moving to protect ourselves</strong> 是 that 引导的表语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The president of the National Academy, Bruce Alberts, added this key point in the preface to the panel's report: \"Science never has all the answers.\"",
+            "cn": "国家科学院院长布鲁斯·阿尔伯茨在专家小组报告的前言中加上了这一重要观点：“科学解答不了所有问题。”",
+            "vocab": [
+              {"w": "president", "ipa": "/ˈprezɪdənt/", "pos": "n.", "cn": "院长；主席", "gk": true},
+              {"w": "preface", "ipa": "/ˈprefəs/", "pos": "n.", "cn": "前言", "gk": true},
+              {"w": "key point", "ipa": "", "pos": "n.", "cn": "关键点", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Bruce Alberts</strong> 是 The president of the National Academy 的同位语。",
+              "<strong>in the preface to the panel's report</strong> 是介词短语作地点状语。"
+            ]
+          },
+          {
+            "en": "But science does provide us with the best available guide to the future, and it is critical that our nation and the world base important policies on the best judgments that science can provide concerning the future consequences of present actions.\"",
+            "cn": "但是科学确实为我们的未来提供了最好的指导，至关重要的是，我们的国家和整个世界在做重要决策时，应该以科学能够提供的关于当前行为对未来影响的最佳判断为依据。",
+            "vocab": [
+              {"w": "provide sb with sth", "ipa": "", "pos": "phr.", "cn": "为某人提供某物", "gk": true},
+              {"w": "available", "ipa": "/əˈveɪləbl/", "pos": "adj.", "cn": "可获得的", "gk": true},
+              {"w": "critical", "ipa": "/ˈkrɪtɪkl/", "pos": "adj.", "cn": "至关重要的", "gk": true},
+              {"w": "base...on...", "ipa": "", "pos": "phr.", "cn": "把……基于……", "gk": true},
+              {"w": "judgment", "ipa": "/ˈdʒʌdʒmənt/", "pos": "n.", "cn": "判断", "gk": true},
+              {"w": "consequence", "ipa": "/ˈkɑːnsɪkwens/", "pos": "n.", "cn": "后果", "gk": true},
+              {"w": "present", "ipa": "/ˈpreznt/", "pos": "adj.", "cn": "当前的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>science does provide us with the best available guide to the future</strong> 中 does 表示强调。<strong>provide sb with sth</strong> 是固定搭配。",
+              "<strong>it is critical that...</strong> 中 it 是形式主语，that 引导主语从句。",
+              "主语从句内部：<strong>our nation and the world base important policies on the best judgments</strong>，<strong>base A on B</strong> 意为“把 A 建立在 B 的基础上”。",
+              "<strong>that science can provide concerning the future consequences of present actions</strong> 是 that 引导的定语从句，修饰 the best judgments。concerning 是介词，意为“关于”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Just as on smoking, voices now come from many quarters insisting that the science about global warming is incomplete, that it's OK to keep pouring fumes into the air until we know for sure.",
+            "cn": "正如吸烟问题一样，来自不同领域的声音坚持认为有关全球变暖的科学研究还不完整，在证实此事之前，可以向大气中继续排放废气。",
+            "vocab": [
+              {"w": "just as", "ipa": "", "pos": "phr.", "cn": "正如", "gk": true},
+              {"w": "quarter", "ipa": "/ˈkwɔːrtər/", "pos": "n.", "cn": "领域；方面", "gk": true},
+              {"w": "insist", "ipa": "/ɪnˈsɪst/", "pos": "v.", "cn": "坚持认为", "gk": true},
+              {"w": "incomplete", "ipa": "/ˌɪnkəmˈpliːt/", "pos": "adj.", "cn": "不完整的", "gk": true},
+              {"w": "pour", "ipa": "/pɔːr/", "pos": "v.", "cn": "倾倒；排放", "gk": true},
+              {"w": "fume", "ipa": "/fjuːm/", "pos": "n.", "cn": "废气；烟雾", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Just as on smoking</strong> 是方式状语，省略了谓语 come 等成分，完整形式为 Just as (voices came) on smoking。",
+              "主干：<strong>voices now come from many quarters</strong>（声音来自许多领域）。",
+              "<strong>insisting that the science about global warming is incomplete, that it's OK to keep pouring fumes into the air until we know for sure</strong> 是现在分词短语作后置定语，修饰 voices，含两个并列的 that 宾语从句。",
+              "第二个宾语从句中含 <strong>it's OK to do sth</strong> 结构（it 为形式主语）和 <strong>until</strong> 引导的时间状语从句。"
+            ]
+          },
+          {
+            "en": "This is a dangerous game: by the time 100 percent of the evidence is in, it may be too late.",
+            "cn": "这是一个危险的游戏：等到百分之百的证据都齐了，可能就太晚了。",
+            "vocab": [
+              {"w": "dangerous", "ipa": "/ˈdeɪndʒərəs/", "pos": "adj.", "cn": "危险的", "gk": true},
+              {"w": "by the time", "ipa": "", "pos": "phr.", "cn": "到……的时候", "gk": true}
+            ],
+            "syntax": [
+              "<strong>by the time 100 percent of the evidence is in</strong> 是时间状语从句，by the time 引导时间状语。",
+              "<strong>it may be too late</strong> 是主句，it 指代当前的情况。"
+            ]
+          },
+          {
+            "en": "With the risks obvious and growing, a prudent people would take out an insurance policy now.",
+            "cn": "随着风险越来越明显、不断增加，一个谨慎的民族现在就应该买一份保险。",
+            "vocab": [
+              {"w": "risk", "ipa": "/rɪsk/", "pos": "n.", "cn": "风险", "gk": true},
+              {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的", "gk": true},
+              {"w": "prudent", "ipa": "/ˈpruːdnt/", "pos": "adj.", "cn": "谨慎的", "gk": true},
+              {"w": "insurance policy", "ipa": "", "pos": "n.", "cn": "保险单", "gk": false}
+            ],
+            "syntax": [
+              "<strong>With the risks obvious and growing</strong> 是 with 复合结构（with + 宾语 + 宾语补足语），作原因/条件状语。obvious 和 growing 是形容词作宾语补足语。",
+              "<strong>would take out</strong> 表示虚拟语气，意为“就应该买”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Fortunately, the White House is starting to pay attention.",
+            "cn": "幸运的是，白宫开始关注这件事了。",
+            "vocab": [
+              {"w": "fortunately", "ipa": "/ˈfɔːrtʃənətli/", "pos": "adv.", "cn": "幸运的是", "gk": true},
+              {"w": "pay attention", "ipa": "", "pos": "phr.", "cn": "关注", "gk": true}
+            ],
+            "syntax": [
+              "<strong>is starting to pay attention</strong> 是现在进行时，表示“正在开始关注”。"
+            ]
+          },
+          {
+            "en": "But it's obvious that a majority of the president's advisers still don't take global warming seriously.",
+            "cn": "但是，显然大多数总统顾问仍然没有认真对待全球变暖问题。",
+            "vocab": [
+              {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的", "gk": true},
+              {"w": "majority", "ipa": "/məˈdʒɔːrəti/", "pos": "n.", "cn": "大多数", "gk": true},
+              {"w": "adviser", "ipa": "/ədˈvaɪzər/", "pos": "n.", "cn": "顾问", "gk": true},
+              {"w": "take sth seriously", "ipa": "", "pos": "phr.", "cn": "认真对待某事", "gk": true}
+            ],
+            "syntax": [
+              "<strong>it's obvious that...</strong> 中 it 是形式主语，that 引导主语从句。",
+              "<strong>a majority of</strong> 意为“大多数”，接可数名词复数。"
+            ]
+          },
+          {
+            "en": "Instead of a plan of action, they continue to press for more research — a classic case of \"paralysis by analysis.\"",
+            "cn": "他们没有出台行动计划，相反只是继续迫切要求进行更多的研究——这是一个经典的“分析导致麻痹”的案例。",
+            "vocab": [
+              {"w": "instead of", "ipa": "", "pos": "phr.", "cn": "而不是", "gk": true},
+              {"w": "press for", "ipa": "", "pos": "phr.", "cn": "迫切要求", "gk": true},
+              {"w": "classic case", "ipa": "", "pos": "n.", "cn": "典型案例", "gk": false},
+              {"w": "paralysis", "ipa": "/pəˈræləsɪs/", "pos": "n.", "cn": "麻痹；瘫痪", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Instead of a plan of action</strong> 是介词短语作状语，表示“不是……而是……”。",
+              "<strong>a classic case of \"paralysis by analysis\"</strong> 是同位语，解释说明前句的情况。",
+              "paralysis by analysis 是修辞表达，意为“因过度分析而导致行动瘫痪”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "To serve as responsible stewards of the planet, we must press forward on deeper atmospheric and oceanic research.",
+            "cn": "为了成为地球上有责任心的管理者，我们必须大力推进对大气的深入研究。",
+            "vocab": [
+              {"w": "serve as", "ipa": "", "pos": "phr.", "cn": "充当；担任", "gk": true},
+              {"w": "responsible", "ipa": "/rɪˈspɑːnsəbl/", "pos": "adj.", "cn": "有责任心的", "gk": true},
+              {"w": "steward", "ipa": "/ˈstuːərd/", "pos": "n.", "cn": "管理者；管家", "gk": false},
+              {"w": "press forward on", "ipa": "", "pos": "phr.", "cn": "大力推进", "gk": false},
+              {"w": "atmospheric", "ipa": "/ˌætməˈsfɪrɪk/", "pos": "adj.", "cn": "大气的", "gk": true},
+              {"w": "oceanic", "ipa": "/ˌoʊʃiˈænɪk/", "pos": "adj.", "cn": "海洋的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>To serve as responsible stewards of the planet</strong> 是目的状语，不定式短语。"
+            ]
+          },
+          {
+            "en": "But research alone is inadequate.",
+            "cn": "但只有研究是不够的。",
+            "vocab": [
+              {"w": "alone", "ipa": "/əˈloʊn/", "pos": "adv.", "cn": "仅仅", "gk": true},
+              {"w": "inadequate", "ipa": "/ɪnˈædɪkwət/", "pos": "adj.", "cn": "不充分的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>research alone</strong> 中 alone 作后置定语，意为“仅仅研究本身”。"
+            ]
+          },
+          {
+            "en": "If the Administration won't take the legislative initiative, Congress should help to begin fashioning conservation measures.",
+            "cn": "如果政府不主动采取立法行动，国会就应该帮助开始制定保护措施。",
+            "vocab": [
+              {"w": "administration", "ipa": "/ədˌmɪnɪˈstreɪʃn/", "pos": "n.", "cn": "政府；行政当局", "gk": true},
+              {"w": "legislative", "ipa": "/ˈledʒɪsleɪtɪv/", "pos": "adj.", "cn": "立法的", "gk": true},
+              {"w": "initiative", "ipa": "/ɪˈnɪʃətɪv/", "pos": "n.", "cn": "主动行动", "gk": true},
+              {"w": "Congress", "ipa": "/ˈkɑːŋɡrəs/", "pos": "n.", "cn": "国会", "gk": true},
+              {"w": "fashion", "ipa": "/ˈfæʃn/", "pos": "v.", "cn": "制定；塑造", "gk": true},
+              {"w": "conservation", "ipa": "/ˌkɑːnsərˈveɪʃn/", "pos": "n.", "cn": "保护", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If the Administration won't take the legislative initiative</strong> 是 if 引导的条件状语从句。",
+              "<strong>help to begin fashioning conservation measures</strong> 中 help to do sth 意为“帮助做某事”，fashion 在此作动词。"
+            ]
+          },
+          {
+            "en": "A bill by Democratic Senator Robert Byrd of West Virginia, which would offer financial incentives for private industry, is a promising start.",
+            "cn": "西弗吉尼亚州民主党参议员罗伯特·伯德提出的一项议案——该议案将为私人企业提供经济激励——是一个有希望的开端。",
+            "vocab": [
+              {"w": "bill", "ipa": "/bɪl/", "pos": "n.", "cn": "议案", "gk": true},
+              {"w": "Democratic", "ipa": "/ˌdeməˈkrætɪk/", "pos": "adj.", "cn": "民主党的", "gk": true},
+              {"w": "senator", "ipa": "/ˈsenətər/", "pos": "n.", "cn": "参议员", "gk": true},
+              {"w": "financial incentive", "ipa": "", "pos": "n.", "cn": "经济激励", "gk": false},
+              {"w": "promising", "ipa": "/ˈprɑːmɪsɪŋ/", "pos": "adj.", "cn": "有希望的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>A bill is a promising start</strong>。",
+              "<strong>by Democratic Senator Robert Byrd of West Virginia</strong> 是介词短语作后置定语，修饰 A bill。",
+              "<strong>which would offer financial incentives for private industry</strong> 是 which 引导的非限制性定语从句，修饰 A bill。"
+            ]
+          },
+          {
+            "en": "Many see that the country is getting ready to build lots of new power plants to meet our energy needs.",
+            "cn": "许多人看到这个国家正准备修建许多新的发电厂来满足我们的能源需求。",
+            "vocab": [
+              {"w": "power plant", "ipa": "", "pos": "n.", "cn": "发电厂", "gk": false},
+              {"w": "meet needs", "ipa": "", "pos": "phr.", "cn": "满足需求", "gk": true}
+            ],
+            "syntax": [
+              "<strong>see that...</strong> 中 that 引导宾语从句。",
+              "<strong>to build lots of new power plants</strong> 是动词不定式作定语/目的状语。",
+              "<strong>to meet our energy needs</strong> 是目的状语。"
+            ]
+          },
+          {
+            "en": "If we are ever going to protect the atmosphere, it is crucial that those new plants be environmentally sound.",
+            "cn": "如果我们想要保护大气层，这些新发电厂在环保方面过关就是至关重要的。",
+            "vocab": [
+              {"w": "protect", "ipa": "/prəˈtekt/", "pos": "v.", "cn": "保护", "gk": true},
+              {"w": "crucial", "ipa": "/ˈkruːʃl/", "pos": "adj.", "cn": "至关重要的", "gk": true},
+              {"w": "environmentally sound", "ipa": "", "pos": "phr.", "cn": "环保达标的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>If we are ever going to protect the atmosphere</strong> 是 if 引导的条件状语从句。",
+              "<strong>it is crucial that those new plants be environmentally sound</strong> 中 it 是形式主语，that 引导主语从句，从句谓语用 <strong>be</strong>（虚拟语气，省略 should）。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "认为；争论"},
+        {"w": "insist", "ipa": "/ɪnˈsɪst/", "pos": "v.", "cn": "坚持认为"},
+        {"w": "for sure", "ipa": "", "pos": "phr.", "cn": "确定地"},
+        {"w": "evidence", "ipa": "/ˈevɪdəns/", "pos": "n.", "cn": "证据"},
+        {"w": "inconclusive", "ipa": "/ˌɪnkənˈkluːsɪv/", "pos": "adj.", "cn": "不确定的；无定论的"},
+        {"w": "uncertain", "ipa": "/ʌnˈsɜːrtn/", "pos": "adj.", "cn": "不确定的"},
+        {"w": "lobby", "ipa": "/ˈlɑːbi/", "pos": "n.", "cn": "游说团体"},
+        {"w": "nonsense", "ipa": "/ˈnɑːnsens/", "pos": "n.", "cn": "胡说；谬论"},
+        {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年"},
+        {"w": "upsetting", "ipa": "/ʌpˈsetɪŋ/", "pos": "adj.", "cn": "令人不安的"},
+        {"w": "parallel", "ipa": "/ˈpærəlel/", "pos": "n.", "cn": "类似的事物"},
+        {"w": "awaken", "ipa": "/əˈweɪkən/", "pos": "v.", "cn": "唤醒；使意识到"},
+        {"w": "threat", "ipa": "/θret/", "pos": "n.", "cn": "威胁"},
+        {"w": "global warming", "ipa": "", "pos": "n.", "cn": "全球变暖"},
+        {"w": "panel", "ipa": "/ˈpænl/", "pos": "n.", "cn": "专家小组"},
+        {"w": "atmosphere", "ipa": "/ˈætməsfɪr/", "pos": "n.", "cn": "大气层"},
+        {"w": "definitely", "ipa": "/ˈdefɪnətli/", "pos": "adv.", "cn": "毫无疑问地"},
+        {"w": "largely", "ipa": "/ˈlɑːrdʒli/", "pos": "adv.", "cn": "主要地"},
+        {"w": "man-made", "ipa": "/ˌmænˈmeɪd/", "pos": "adj.", "cn": "人为的"},
+        {"w": "message", "ipa": "/ˈmesɪdʒ/", "pos": "n.", "cn": "信息"},
+        {"w": "protect", "ipa": "/prəˈtekt/", "pos": "v.", "cn": "保护"},
+        {"w": "president", "ipa": "/ˈprezɪdənt/", "pos": "n.", "cn": "院长；主席"},
+        {"w": "preface", "ipa": "/ˈprefəs/", "pos": "n.", "cn": "前言"},
+        {"w": "provide sb with sth", "ipa": "", "pos": "phr.", "cn": "为某人提供某物"},
+        {"w": "available", "ipa": "/əˈveɪləbl/", "pos": "adj.", "cn": "可获得的"},
+        {"w": "critical", "ipa": "/ˈkrɪtɪkl/", "pos": "adj.", "cn": "至关重要的"},
+        {"w": "base...on...", "ipa": "", "pos": "phr.", "cn": "把……基于……"},
+        {"w": "judgment", "ipa": "/ˈdʒʌdʒmənt/", "pos": "n.", "cn": "判断"},
+        {"w": "consequence", "ipa": "/ˈkɑːnsɪkwens/", "pos": "n.", "cn": "后果"},
+        {"w": "present", "ipa": "/ˈpreznt/", "pos": "adj.", "cn": "当前的"},
+        {"w": "just as", "ipa": "", "pos": "phr.", "cn": "正如"},
+        {"w": "quarter", "ipa": "/ˈkwɔːrtər/", "pos": "n.", "cn": "领域；方面"},
+        {"w": "incomplete", "ipa": "/ˌɪnkəmˈpliːt/", "pos": "adj.", "cn": "不完整的"},
+        {"w": "pour", "ipa": "/pɔːr/", "pos": "v.", "cn": "倾倒；排放"},
+        {"w": "risk", "ipa": "/rɪsk/", "pos": "n.", "cn": "风险"},
+        {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的"},
+        {"w": "prudent", "ipa": "/ˈpruːdnt/", "pos": "adj.", "cn": "谨慎的"},
+        {"w": "fortunately", "ipa": "/ˈfɔːrtʃənətli/", "pos": "adv.", "cn": "幸运的是"},
+        {"w": "pay attention", "ipa": "", "pos": "phr.", "cn": "关注"},
+        {"w": "majority", "ipa": "/məˈdʒɔːrəti/", "pos": "n.", "cn": "大多数"},
+        {"w": "adviser", "ipa": "/ədˈvaɪzər/", "pos": "n.", "cn": "顾问"},
+        {"w": "take sth seriously", "ipa": "", "pos": "phr.", "cn": "认真对待某事"},
+        {"w": "instead of", "ipa": "", "pos": "phr.", "cn": "而不是"},
+        {"w": "press for", "ipa": "", "pos": "phr.", "cn": "迫切要求"},
+        {"w": "serve as", "ipa": "", "pos": "phr.", "cn": "充当；担任"},
+        {"w": "responsible", "ipa": "/rɪˈspɑːnsəbl/", "pos": "adj.", "cn": "有责任心的"},
+        {"w": "atmospheric", "ipa": "/ˌætməˈsfɪrɪk/", "pos": "adj.", "cn": "大气的"},
+        {"w": "alone", "ipa": "/əˈloʊn/", "pos": "adv.", "cn": "仅仅"},
+        {"w": "inadequate", "ipa": "/ɪnˈædɪkwət/", "pos": "adj.", "cn": "不充分的"},
+        {"w": "administration", "ipa": "/ədˌmɪnɪˈstreɪʃn/", "pos": "n.", "cn": "政府；行政当局"},
+        {"w": "legislative", "ipa": "/ˈledʒɪsleɪtɪv/", "pos": "adj.", "cn": "立法的"},
+        {"w": "initiative", "ipa": "/ɪˈnɪʃətɪv/", "pos": "n.", "cn": "主动行动"},
+        {"w": "Congress", "ipa": "/ˈkɑːŋɡrəs/", "pos": "n.", "cn": "国会"},
+        {"w": "fashion", "ipa": "/ˈfæʃn/", "pos": "v.", "cn": "制定；塑造"},
+        {"w": "conservation", "ipa": "/ˌkɑːnsərˈveɪʃn/", "pos": "n.", "cn": "保护"},
+        {"w": "bill", "ipa": "/bɪl/", "pos": "n.", "cn": "议案"},
+        {"w": "Democratic", "ipa": "/ˌdeməˈkrætɪk/", "pos": "adj.", "cn": "民主党的"},
+        {"w": "senator", "ipa": "/ˈsenətər/", "pos": "n.", "cn": "参议员"},
+        {"w": "promising", "ipa": "/ˈprɑːmɪsɪŋ/", "pos": "adj.", "cn": "有希望的"},
+        {"w": "meet needs", "ipa": "", "pos": "phr.", "cn": "满足需求"},
+        {"w": "crucial", "ipa": "/ˈkruːʃl/", "pos": "adj.", "cn": "至关重要的"}
+      ]
+    }
+  ]
+}

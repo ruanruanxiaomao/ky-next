@@ -1,0 +1,459 @@
+{
+  "articles": [
+    {
+      "category": "intensive",
+      "id": "economist-ai-jobs-bartleby-2026",
+      "vol": "The Economist · Bartleby",
+      "date": "2026-10-22",
+      "readMin": "3",
+      "tagline": "Business · Work · Artificial Intelligence · 2026",
+      "mastheadSub": [
+        "If AI displaces human workers,",
+        "they will lose more than just pay"
+      ],
+      "eyebrow": "Business · Bartleby",
+      "headline": "If AI displaces human workers,",
+      "headlineEm": "they will lose more than just pay",
+      "deck": "Paid employment provides benefits well beyond income. If AI destroys many more jobs than it creates, giving people a sense of self-worth would be as difficult as securing their incomes.",
+      "byline": "Bartleby",
+      "stamp": "Business",
+      "footer": "Work · AI · Wellbeing",
+      "pageNum": "— page 1 —",
+      "quiz": {
+        "type": "考研英语一 · 阅读理解",
+        "sub": "5 道题 · 细节 / 例证 / 推理 / 态度 / 主旨",
+        "intro": "本篇为单论点多证据议论文。建议先通读全文，再独立作答，最后对照解析复盘。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "According to Paragraph 3, which of the following is a latent benefit of employment?",
+            "options": [
+              "It frees workers from the discipline of daily routines.",
+              "It promises workers a steady rise in income over time.",
+              "It offers workers a sense of serving a shared goal.",
+              "It can be easily gained through volunteering after retirement."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换 + 句式重组）：</strong>第3段列举五项潜在益处：the structure it imposes on people's days; the social contact it involves; the sense of collective purpose; the status afforded by being in work; and the nudge it gives away from idleness and towards activity. 正确项把 the sense of collective purpose 改写为 <strong>a sense of serving a shared goal</strong>。<br><br><strong>干扰项 A（反向曲解）：</strong>原文为 imposes structure on people's days，即施加结构，而非免除日常纪律。<br><strong>干扰项 B（无中生有）：</strong>收入是显性收益，且“稳定增长”原文未提。<br><strong>干扰项 D（张冠李戴）：</strong>volunteering 收益属第5段让步内容，非就业隐性收益；easily 与 narrow path 矛盾。"
+          },
+          {
+            "tag": "例证题",
+            "stem": "The author cites the Swedish lottery study to demonstrate that ______.",
+            "options": [
+              "a bigger windfall makes winners more willing to take unpaid leave",
+              "financial security alone rarely leads people to give up working",
+              "winners tend to care less about money after receiving a windfall",
+              "paid work in Sweden is less appealing than a life of leisure"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>第4段：Even people with plenty of options seem wary of leisure... a larger windfall did make winners likelier to take unpaid leave and cut their hours—but only a small share quit work entirely. 正确项概括为 financial security alone rarely leads people to give up working。<br><br><strong>干扰项 A（答非所问）：</strong>照抄研究直接细节，不是引用该研究的目的。<br><strong>干扰项 C（过度推断）：</strong>“不再看重金钱”原文无据。<br><strong>干扰项 D（反向干扰）：</strong>与 wary of leisure 相悖。"
+          },
+          {
+            "tag": "推理题",
+            "stem": "What can be inferred from the finding that the long-term unemployed reported a big jump in well-being at retirement age?",
+            "options": [
+              "A change in one's perceived social standing can markedly affect happiness.",
+              "The jump mainly reflects the financial effect of higher pensions.",
+              "Retirement generally improves well-being for almost all adults.",
+              "The employed experience a sharper drop in happiness after retirement."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（概括提炼）：</strong>第5段末句：The authors' theory is that unemployed people have switched social categories, from an unwanted one when they are of working age to a respectable one when they reach retirement age. 正确项概括为：感知社会地位的变化会显著影响幸福感。<br><br><strong>干扰项 B（偷换概念）：</strong>把社会类别转换偷换为养老金金钱效应。<br><strong>干扰项 C（反向干扰）：</strong>与前雇员 life satisfaction barely changed 矛盾。<br><strong>干扰项 D（曲解文意）：</strong>原文为 barely changed，而非 sharper drop。"
+          },
+          {
+            "tag": "态度题",
+            "stem": "The author's attitude toward the claim that other activities can substitute for paid employment is ______.",
+            "options": [
+              "Supportive.",
+              "Doubtful.",
+              "Indifferent.",
+              "Contemptuous."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼 + 同义替换）：</strong>第6段首句：Anyone who casually claims other activities can substitute for paid employment is wishing away the evidence. 正确项将 wishing away the evidence 概括为 doubtful，即批判性怀疑。<br><br><strong>干扰项 A（反向干扰）：</strong>作者明确批驳该主张。<br><strong>干扰项 C（无中生有）：</strong>作者高度介入论证，绝非漠然。<br><strong>干扰项 D（过度推断）：</strong>第5段承认 volunteering 等收益，作者并未全盘轻蔑否定其他活动，contemptuous 程度过强。"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following best summarizes the text?",
+            "options": [
+              "AI will soon destroy far more jobs than it creates.",
+              "New funding schemes should be designed to support the jobless.",
+              "Technology firms harbour deep concerns about their own products.",
+              "If AI takes jobs away, the non-financial value of work will be hard to replace."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（概括提炼）：</strong>第1段末句核心问题 + 第6段：nothing else brings the same bundle of psychological and monetary benefits... giving people a sense of self-worth would be as difficult as securing their incomes. 正确项概括为：若AI夺走工作，工作的非货币价值将难以替代。<br><br><strong>干扰项 A（以偏概全且与原文相悖）：</strong>原文称 no sign yet。<br><strong>干扰项 B（无中生有）：</strong>文中未提政策方案设计。<br><strong>干扰项 C（细节冒充主旨）：</strong>第1段引子信息，非全文主旨。"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Anthropic, an AI firm, plans to put 5% of its shares into a public-benefit fund that might pay those affected by economic upheaval.",
+            "cn": "人工智能公司Anthropic计划将其5%的股份投入一只公共利益基金，该基金可能用于补偿受经济动荡影响的人。",
+            "vocab": [
+              {"w": "shares", "ipa": "/ʃeəz/", "pos": "n.", "cn": "股份", "gk": true},
+              {"w": "public-benefit", "ipa": "", "pos": "adj.", "cn": "公共利益的", "gk": false},
+              {"w": "affected", "ipa": "/əˈfektɪd/", "pos": "adj.", "cn": "受影响的", "gk": true},
+              {"w": "economic upheaval", "ipa": "", "pos": "n.", "cn": "经济动荡", "gk": false}
+            ],
+            "syntax": [
+              "<strong>an AI firm</strong> 是同位语，解释 Anthropic。",
+              "<strong>that might pay those affected by economic upheaval</strong> 是 that 引导的定语从句，修饰 fund；affected 是过去分词作后置定语。"
+            ]
+          },
+          {
+            "en": "Many of those building artificial intelligence, however, harbour deep misgivings about its potential effects.",
+            "cn": "然而，许多构建人工智能的人对其潜在影响深怀疑虑。",
+            "vocab": [
+              {"w": "harbour", "ipa": "/ˈhɑːbə/", "pos": "v.", "cn": "心怀；怀有", "gk": true},
+              {"w": "misgiving", "ipa": "/ˌmɪsˈɡɪvɪŋ/", "pos": "n.", "cn": "疑虑；担忧", "gk": false},
+              {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "adj.", "cn": "潜在的", "gk": true},
+              {"w": "effect", "ipa": "/ɪˈfekt/", "pos": "n.", "cn": "影响；效果", "gk": true}
+            ],
+            "syntax": [
+              "<strong>building artificial intelligence</strong> 是现在分词作后置定语，修饰 those。",
+              "<strong>its potential effects</strong> 中 its 指 artificial intelligence。"
+            ]
+          },
+          {
+            "en": "There is no sign yet of an AI jobs apocalypse.",
+            "cn": "目前还没有迹象表明会出现人工智能导致的就业末日。",
+            "vocab": [
+              {"w": "sign", "ipa": "/saɪn/", "pos": "n.", "cn": "迹象", "gk": true},
+              {"w": "apocalypse", "ipa": "/əˈpɒkəlɪps/", "pos": "n.", "cn": "末日；大灾难", "gk": false}
+            ],
+            "syntax": [
+              "<strong>There is no sign yet of…</strong> 是 there be 结构，of 短语作后置定语。"
+            ]
+          },
+          {
+            "en": "But if the technology were to destroy many more jobs than it creates, the question of how much paid employment matters, not just to people's income but also to their happiness and dignity, would become salient indeed.",
+            "cn": "但如果该技术摧毁的工作岗位远多于其创造的岗位，那么有偿就业究竟有多重要——不仅对人们的收入，而且对其幸福和尊严——这个问题就确实会变得突出。",
+            "vocab": [
+              {"w": "destroy", "ipa": "/dɪˈstrɔɪ/", "pos": "v.", "cn": "摧毁", "gk": true},
+              {"w": "paid employment", "ipa": "", "pos": "n.", "cn": "有偿就业", "gk": true},
+              {"w": "income", "ipa": "/ˈɪnkʌm/", "pos": "n.", "cn": "收入", "gk": true},
+              {"w": "dignity", "ipa": "/ˈdɪɡnəti/", "pos": "n.", "cn": "尊严", "gk": true},
+              {"w": "salient", "ipa": "/ˈseɪliənt/", "pos": "adj.", "cn": "突出的；显著的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>if the technology were to destroy…</strong> 是虚拟条件句，were to do 表对未来的假设。",
+              "<strong>how much paid employment matters</strong> 是 how 引导的宾语从句，作 of 的宾语。",
+              "<strong>not just to…but also to…</strong> 是插入的并列介词短语。",
+              "<strong>would become salient</strong> 是主句谓语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "There are rosy answers to this question: survey data show that most retired Americans report being satisfied with their lives.",
+            "cn": "对这个问题有一些乐观的答案：调查数据显示，大多数退休美国人报告对自己的生活感到满意。",
+            "vocab": [
+              {"w": "rosy", "ipa": "/ˈrəʊzi/", "pos": "adj.", "cn": "乐观的；美好的", "gk": false},
+              {"w": "survey", "ipa": "/ˈsɜːveɪ/", "pos": "n.", "cn": "调查", "gk": true},
+              {"w": "retired", "ipa": "/rɪˈtaɪəd/", "pos": "adj.", "cn": "退休的", "gk": true},
+              {"w": "satisfied", "ipa": "/ˈsætɪsfaɪd/", "pos": "adj.", "cn": "满意的", "gk": true}
+            ],
+            "syntax": [
+              "冒号后解释 rosy answers。",
+              "<strong>that most retired Americans report being satisfied with their lives</strong> 是 that 引导的宾语从句；being satisfied 是动名词作 report 的宾语。"
+            ]
+          },
+          {
+            "en": "Solve the small problem of how to fund a life without work, the thinking goes, and everyone could merrily spend their days growing prize-winning tomatoes or going on river cruises.",
+            "cn": "这种想法认为，只要解决如何为没有工作的生活提供资金这个小问题，每个人就可以愉快地种出获奖番茄或去河上巡游，度过每一天。",
+            "vocab": [
+              {"w": "fund", "ipa": "/fʌnd/", "pos": "v.", "cn": "为……提供资金", "gk": true},
+              {"w": "merrily", "ipa": "/ˈmerəli/", "pos": "adv.", "cn": "愉快地", "gk": false},
+              {"w": "prize-winning", "ipa": "", "pos": "adj.", "cn": "获奖的", "gk": false},
+              {"w": "cruise", "ipa": "/kruːz/", "pos": "n.", "cn": "巡游；乘船游览", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Solve…, and everyone could…</strong> 是祈使句 + and + 主句，相当于 if 条件句。",
+              "<strong>the thinking goes</strong> 是插入语，标明观点归属。",
+              "<strong>growing…or going…</strong> 是并列的现在分词短语作 spend days doing 的宾语。"
+            ]
+          },
+          {
+            "en": "The truth, inevitably, is more complicated.",
+            "cn": "不可避免的是，真相更为复杂。",
+            "vocab": [
+              {"w": "inevitably", "ipa": "/ɪnˈevɪtəbli/", "pos": "adv.", "cn": "不可避免地", "gk": true},
+              {"w": "complicated", "ipa": "/ˈkɒmplɪkeɪtɪd/", "pos": "adj.", "cn": "复杂的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>inevitably</strong> 是插入语。"
+            ]
+          },
+          {
+            "en": "A review of research on well-being and work by Stephanie Chan and colleagues at Google DeepMind is a helpful reminder that paid employment provides benefits well beyond income, and that the path to a good outcome in the event of real economic upheaval would be a narrow one.",
+            "cn": "谷歌DeepMind的Stephanie Chan及其同事对幸福感与工作研究的综述，有益地提醒我们：有偿就业提供的益处远不止收入，而且一旦发生真正的经济动荡，通往良好结果的路径将会很窄。",
+            "vocab": [
+              {"w": "review", "ipa": "/rɪˈvjuː/", "pos": "n.", "cn": "综述；回顾", "gk": true},
+              {"w": "well-being", "ipa": "/ˌwel ˈbiːɪŋ/", "pos": "n.", "cn": "幸福感；福祉", "gk": true},
+              {"w": "colleague", "ipa": "/ˈkɒliːɡ/", "pos": "n.", "cn": "同事", "gk": true},
+              {"w": "reminder", "ipa": "/rɪˈmaɪndə/", "pos": "n.", "cn": "提醒", "gk": true},
+              {"w": "benefit", "ipa": "/ˈbenɪfɪt/", "pos": "n.", "cn": "益处", "gk": true},
+              {"w": "outcome", "ipa": "/ˈaʊtkʌm/", "pos": "n.", "cn": "结果", "gk": true},
+              {"w": "in the event of", "ipa": "", "pos": "phr.", "cn": "如果发生", "gk": true},
+              {"w": "narrow", "ipa": "/ˈnærəʊ/", "pos": "adj.", "cn": "狭窄的", "gk": true}
+            ],
+            "syntax": [
+              "主语很长：<strong>A review of research on well-being and work by Stephanie Chan and colleagues at Google DeepMind</strong>。",
+              "<strong>that paid employment provides benefits well beyond income</strong> 与 <strong>that the path…would be a narrow one</strong> 是两个并列的 that 宾语从句，作 reminder 的同位语。",
+              "<strong>in the event of real economic upheaval</strong> 是条件状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Marie Jahoda, an influential academic, identified five latent benefits of employment: the structure it imposes on people's days; the social contact it involves; the sense of collective purpose; the status afforded by being in work; and the nudge it gives away from idleness and towards activity.",
+            "cn": "有影响力的学者Marie Jahoda指出了就业的五种潜在益处：它为人们的日子施加的结构；它带来的社会接触；集体目的感；在职所赋予的地位；以及它促使人远离闲散、走向活动的推动力。",
+            "vocab": [
+              {"w": "influential", "ipa": "/ˌɪnfluˈenʃl/", "pos": "adj.", "cn": "有影响力的", "gk": true},
+              {"w": "academic", "ipa": "/ˌækəˈdemɪk/", "pos": "n.", "cn": "学者", "gk": true},
+              {"w": "identify", "ipa": "/aɪˈdentɪfaɪ/", "pos": "v.", "cn": "指出；识别", "gk": true},
+              {"w": "latent", "ipa": "/ˈleɪtnt/", "pos": "adj.", "cn": "潜在的", "gk": false},
+              {"w": "structure", "ipa": "/ˈstrʌktʃə/", "pos": "n.", "cn": "结构", "gk": true},
+              {"w": "collective", "ipa": "/kəˈlektɪv/", "pos": "adj.", "cn": "集体的", "gk": true},
+              {"w": "purpose", "ipa": "/ˈpɜːpəs/", "pos": "n.", "cn": "目的", "gk": true},
+              {"w": "status", "ipa": "/ˈsteɪtəs/", "pos": "n.", "cn": "地位", "gk": true},
+              {"w": "afford", "ipa": "/əˈfɔːd/", "pos": "v.", "cn": "赋予；提供", "gk": true},
+              {"w": "nudge", "ipa": "/nʌdʒ/", "pos": "n.", "cn": "推动；轻推", "gk": false},
+              {"w": "idleness", "ipa": "/ˈaɪdlnəs/", "pos": "n.", "cn": "闲散；懒惰", "gk": false}
+            ],
+            "syntax": [
+              "<strong>an influential academic</strong> 是同位语，解释 Marie Jahoda。",
+              "冒号后是五个并列的名词短语，作 five latent benefits 的同位语。",
+              "<strong>it imposes on people's days</strong>、<strong>it involves</strong>、<strong>it gives</strong> 均是省略关系词的定语从句，分别修饰 structure、contact、nudge。",
+              "<strong>afforded by being in work</strong> 是过去分词作后置定语，修饰 status。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Even people with plenty of options seem wary of leisure: when Bengt Furaker and Anna Davidsson of the University of Gothenburg studied Swedish lottery winners, a larger windfall did make winners likelier to take unpaid leave and cut their hours—but only a small share quit work entirely.",
+            "cn": "甚至拥有大量选择的人似乎也对闲暇保持警惕：当哥德堡大学的Bengt Furaker和Anna Davidsson研究瑞典彩票中奖者时，更大的意外之财确实使中奖者更有可能休无薪假并减少工作时间——但只有一小部分人完全辞去工作。",
+            "vocab": [
+              {"w": "option", "ipa": "/ˈɒpʃn/", "pos": "n.", "cn": "选择", "gk": true},
+              {"w": "wary", "ipa": "/ˈweəri/", "pos": "adj.", "cn": "警惕的；谨慎的", "gk": false},
+              {"w": "leisure", "ipa": "/ˈleʒə/", "pos": "n.", "cn": "闲暇；休闲", "gk": true},
+              {"w": "lottery", "ipa": "/ˈlɒtəri/", "pos": "n.", "cn": "彩票", "gk": true},
+              {"w": "windfall", "ipa": "/ˈwɪndfɔːl/", "pos": "n.", "cn": "意外之财", "gk": false},
+              {"w": "unpaid leave", "ipa": "", "pos": "n.", "cn": "无薪假", "gk": false},
+              {"w": "share", "ipa": "/ʃeə/", "pos": "n.", "cn": "部分；份额", "gk": true},
+              {"w": "quit", "ipa": "/kwɪt/", "pos": "v.", "cn": "辞去；放弃", "gk": true}
+            ],
+            "syntax": [
+              "<strong>when Bengt Furaker and Anna Davidsson…studied Swedish lottery winners</strong> 是 when 引导的时间状语从句。",
+              "<strong>did make winners likelier to take unpaid leave and cut their hours</strong> 中 did 表强调，make + 宾语 + 宾补，likelier to do 作宾补。",
+              "<strong>but only a small share quit work entirely</strong> 是 but 连接的转折分句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Admittedly, benefits can come from elsewhere: even an hour of weekly volunteering improved Australian retirees' life satisfaction and purpose.",
+            "cn": "诚然，益处可以来自别处：每周甚至一小时的志愿服务就提高了澳大利亚退休人员的生活满意度和目的感。",
+            "vocab": [
+              {"w": "admittedly", "ipa": "/ədˈmɪtɪdli/", "pos": "adv.", "cn": "诚然；无可否认", "gk": true},
+              {"w": "elsewhere", "ipa": "/ˌelsˈweə/", "pos": "adv.", "cn": "在别处", "gk": true},
+              {"w": "weekly", "ipa": "/ˈwiːkli/", "pos": "adj.", "cn": "每周的", "gk": true},
+              {"w": "volunteering", "ipa": "/ˌvɒlənˈtɪərɪŋ/", "pos": "n.", "cn": "志愿服务", "gk": true},
+              {"w": "improve", "ipa": "/ɪmˈpruːv/", "pos": "v.", "cn": "提高；改善", "gk": true},
+              {"w": "retiree", "ipa": "/rɪˌtaɪəˈriː/", "pos": "n.", "cn": "退休人员", "gk": true},
+              {"w": "satisfaction", "ipa": "/ˌsætɪsˈfækʃn/", "pos": "n.", "cn": "满意度", "gk": true}
+            ],
+            "syntax": [
+              "冒号后是对 benefits can come from elsewhere 的举例说明。",
+              "<strong>even an hour of weekly volunteering</strong> 是主语，even 表强调。"
+            ]
+          },
+          {
+            "en": "But this is cold comfort for people who want to work.",
+            "cn": "但对于想工作的人来说，这不过是微不足道的安慰。",
+            "vocab": [
+              {"w": "cold comfort", "ipa": "", "pos": "phr.", "cn": "微不足道的安慰", "gk": false},
+              {"w": "comfort", "ipa": "/ˈkʌmfət/", "pos": "n.", "cn": "安慰", "gk": true}
+            ],
+            "syntax": [
+              "<strong>who want to work</strong> 是 who 引导的定语从句，修饰 people。"
+            ]
+          },
+          {
+            "en": "Clemens Hetschko of the University of Leeds and his colleagues traced German adults' well-being into retirement: life satisfaction barely changed for former employees, yet the long-term unemployed reported a big jump when reaching retirement age.",
+            "cn": "利兹大学的Clemens Hetschko及其同事追踪了德国成年人进入退休后的幸福感：前雇员的生活满意度几乎没有变化，但长期失业者报告在达到退休年龄时幸福感大幅跃升。",
+            "vocab": [
+              {"w": "trace", "ipa": "/treɪs/", "pos": "v.", "cn": "追踪", "gk": true},
+              {"w": "retirement", "ipa": "/rɪˈtaɪəmənt/", "pos": "n.", "cn": "退休", "gk": true},
+              {"w": "barely", "ipa": "/ˈbeəli/", "pos": "adv.", "cn": "几乎不", "gk": true},
+              {"w": "former", "ipa": "/ˈfɔːmə/", "pos": "adj.", "cn": "以前的", "gk": true},
+              {"w": "employee", "ipa": "/ɪmˈplɔɪiː/", "pos": "n.", "cn": "雇员", "gk": true},
+              {"w": "long-term unemployed", "ipa": "", "pos": "n.", "cn": "长期失业者", "gk": true},
+              {"w": "jump", "ipa": "/dʒʌmp/", "pos": "n.", "cn": "跃升；激增", "gk": true}
+            ],
+            "syntax": [
+              "冒号后解释追踪发现。",
+              "<strong>yet the long-term unemployed reported a big jump</strong> 是 yet 连接的转折分句。",
+              "<strong>when reaching retirement age</strong> 是 when + 动名词作时间状语。"
+            ]
+          },
+          {
+            "en": "This seems odd, since the employed would have faced greater upheaval to their routines and incomes.",
+            "cn": "这似乎很奇怪，因为在职者本会面临日常习惯和收入方面更大的动荡。",
+            "vocab": [
+              {"w": "odd", "ipa": "/ɒd/", "pos": "adj.", "cn": "奇怪的", "gk": true},
+              {"w": "employed", "ipa": "/ɪmˈplɔɪd/", "pos": "adj.", "cn": "在职的", "gk": true},
+              {"w": "upheaval", "ipa": "/ʌpˈhiːvl/", "pos": "n.", "cn": "动荡", "gk": false},
+              {"w": "routine", "ipa": "/ruːˈtiːn/", "pos": "n.", "cn": "日常习惯", "gk": true},
+              {"w": "income", "ipa": "/ˈɪnkʌm/", "pos": "n.", "cn": "收入", "gk": true}
+            ],
+            "syntax": [
+              "<strong>since the employed would have faced greater upheaval…</strong> 是 since 引导的原因状语从句。",
+              "<strong>would have faced</strong> 是虚拟/推测形式。"
+            ]
+          },
+          {
+            "en": "The authors' theory is that unemployed people have switched social categories, from an unwanted one when they are of working age to a respectable one when they reach retirement age.",
+            "cn": "作者的理论是，失业者已经转换了社会类别：从工作年龄时一个不受欢迎的类别，转变为达到退休年龄时一个体面的类别。",
+            "vocab": [
+              {"w": "theory", "ipa": "/ˈθɪəri/", "pos": "n.", "cn": "理论", "gk": true},
+              {"w": "switch", "ipa": "/swɪtʃ/", "pos": "v.", "cn": "转换", "gk": true},
+              {"w": "social category", "ipa": "", "pos": "n.", "cn": "社会类别", "gk": false},
+              {"w": "unwanted", "ipa": "/ˌʌnˈwɒntɪd/", "pos": "adj.", "cn": "不受欢迎的", "gk": true},
+              {"w": "respectable", "ipa": "/rɪˈspektəbl/", "pos": "adj.", "cn": "体面的", "gk": true},
+              {"w": "working age", "ipa": "", "pos": "n.", "cn": "工作年龄", "gk": false},
+              {"w": "retirement age", "ipa": "", "pos": "n.", "cn": "退休年龄", "gk": false}
+            ],
+            "syntax": [
+              "<strong>that unemployed people have switched social categories</strong> 是 that 引导的表语从句。",
+              "<strong>from an unwanted one…to a respectable one…</strong> 是 from...to... 对称结构。",
+              "<strong>when they are of working age</strong> 与 <strong>when they reach retirement age</strong> 是两个 when 引导的时间状语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Anyone who casually claims other activities can substitute for paid employment is wishing away the evidence.",
+            "cn": "任何随口声称其他活动可以替代有偿就业的人，都是在无视证据并希望它消失。",
+            "vocab": [
+              {"w": "casually", "ipa": "/ˈkæʒuəli/", "pos": "adv.", "cn": "随口地；随意地", "gk": true},
+              {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称", "gk": true},
+              {"w": "substitute for", "ipa": "", "pos": "phr.", "cn": "替代", "gk": true},
+              {"w": "evidence", "ipa": "/ˈevɪdəns/", "pos": "n.", "cn": "证据", "gk": true},
+              {"w": "wish away", "ipa": "", "pos": "phr.", "cn": "希望……消失；无视", "gk": false}
+            ],
+            "syntax": [
+              "<strong>who casually claims other activities can substitute for paid employment</strong> 是 who 引导的定语从句，内含省略 that 的宾语从句。",
+              "<strong>is wishing away the evidence</strong> 是主句谓语。"
+            ]
+          },
+          {
+            "en": "At present, nothing else brings the same bundle of psychological and monetary benefits in such a socially acceptable form.",
+            "cn": "目前，没有其他东西能以如此社会可接受的形式带来同样的心理和金钱益处组合。",
+            "vocab": [
+              {"w": "at present", "ipa": "", "pos": "phr.", "cn": "目前", "gk": true},
+              {"w": "bundle", "ipa": "/ˈbʌndl/", "pos": "n.", "cn": "组合；束", "gk": true},
+              {"w": "psychological", "ipa": "/ˌsaɪkəˈlɒdʒɪkl/", "pos": "adj.", "cn": "心理的", "gk": true},
+              {"w": "monetary", "ipa": "/ˈmʌnɪtəri/", "pos": "adj.", "cn": "金钱的；货币的", "gk": true},
+              {"w": "socially acceptable", "ipa": "", "pos": "adj.", "cn": "社会可接受的", "gk": false},
+              {"w": "form", "ipa": "/fɔːm/", "pos": "n.", "cn": "形式", "gk": true}
+            ],
+            "syntax": [
+              "<strong>nothing else brings the same bundle…</strong> 是主谓宾结构。",
+              "<strong>in such a socially acceptable form</strong> 是方式状语。"
+            ]
+          },
+          {
+            "en": "If AI takes away jobs, giving people a sense of self-worth would be as difficult as securing their incomes.",
+            "cn": "如果人工智能夺走工作，给予人们自我价值感将和保障他们的收入一样困难。",
+            "vocab": [
+              {"w": "take away", "ipa": "", "pos": "phr.", "cn": "夺走；拿走", "gk": true},
+              {"w": "sense of self-worth", "ipa": "", "pos": "n.", "cn": "自我价值感", "gk": false},
+              {"w": "difficult", "ipa": "/ˈdɪfɪkəlt/", "pos": "adj.", "cn": "困难的", "gk": true},
+              {"w": "secure", "ipa": "/sɪˈkjʊə/", "pos": "v.", "cn": "保障；获得", "gk": true},
+              {"w": "income", "ipa": "/ˈɪnkʌm/", "pos": "n.", "cn": "收入", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If AI takes away jobs</strong> 是 if 引导的条件状语从句。",
+              "<strong>giving people a sense of self-worth</strong> 是动名词短语作主语。",
+              "<strong>as difficult as securing their incomes</strong> 是 as...as 比较结构。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "shares", "ipa": "/ʃeəz/", "pos": "n.", "cn": "股份"},
+        {"w": "harbour", "ipa": "/ˈhɑːbə/", "pos": "v.", "cn": "心怀；怀有"},
+        {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "adj.", "cn": "潜在的"},
+        {"w": "effect", "ipa": "/ɪˈfekt/", "pos": "n.", "cn": "影响；效果"},
+        {"w": "sign", "ipa": "/saɪn/", "pos": "n.", "cn": "迹象"},
+        {"w": "destroy", "ipa": "/dɪˈstrɔɪ/", "pos": "v.", "cn": "摧毁"},
+        {"w": "paid employment", "ipa": "", "pos": "n.", "cn": "有偿就业"},
+        {"w": "income", "ipa": "/ˈɪnkʌm/", "pos": "n.", "cn": "收入"},
+        {"w": "dignity", "ipa": "/ˈdɪɡnəti/", "pos": "n.", "cn": "尊严"},
+        {"w": "survey", "ipa": "/ˈsɜːveɪ/", "pos": "n.", "cn": "调查"},
+        {"w": "retired", "ipa": "/rɪˈtaɪəd/", "pos": "adj.", "cn": "退休的"},
+        {"w": "satisfied", "ipa": "/ˈsætɪsfaɪd/", "pos": "adj.", "cn": "满意的"},
+        {"w": "fund", "ipa": "/fʌnd/", "pos": "v.", "cn": "为……提供资金"},
+        {"w": "cruise", "ipa": "/kruːz/", "pos": "n.", "cn": "巡游；乘船游览"},
+        {"w": "inevitably", "ipa": "/ɪnˈevɪtəbli/", "pos": "adv.", "cn": "不可避免地"},
+        {"w": "complicated", "ipa": "/ˈkɒmplɪkeɪtɪd/", "pos": "adj.", "cn": "复杂的"},
+        {"w": "review", "ipa": "/rɪˈvjuː/", "pos": "n.", "cn": "综述；回顾"},
+        {"w": "well-being", "ipa": "/ˌwel ˈbiːɪŋ/", "pos": "n.", "cn": "幸福感；福祉"},
+        {"w": "colleague", "ipa": "/ˈkɒliːɡ/", "pos": "n.", "cn": "同事"},
+        {"w": "reminder", "ipa": "/rɪˈmaɪndə/", "pos": "n.", "cn": "提醒"},
+        {"w": "benefit", "ipa": "/ˈbenɪfɪt/", "pos": "n.", "cn": "益处"},
+        {"w": "outcome", "ipa": "/ˈaʊtkʌm/", "pos": "n.", "cn": "结果"},
+        {"w": "in the event of", "ipa": "", "pos": "phr.", "cn": "如果发生"},
+        {"w": "narrow", "ipa": "/ˈnærəʊ/", "pos": "adj.", "cn": "狭窄的"},
+        {"w": "influential", "ipa": "/ˌɪnfluˈenʃl/", "pos": "adj.", "cn": "有影响力的"},
+        {"w": "academic", "ipa": "/ˌækəˈdemɪk/", "pos": "n.", "cn": "学者"},
+        {"w": "identify", "ipa": "/aɪˈdentɪfaɪ/", "pos": "v.", "cn": "指出；识别"},
+        {"w": "structure", "ipa": "/ˈstrʌktʃə/", "pos": "n.", "cn": "结构"},
+        {"w": "collective", "ipa": "/kəˈlektɪv/", "pos": "adj.", "cn": "集体的"},
+        {"w": "purpose", "ipa": "/ˈpɜːpəs/", "pos": "n.", "cn": "目的"},
+        {"w": "status", "ipa": "/ˈsteɪtəs/", "pos": "n.", "cn": "地位"},
+        {"w": "afford", "ipa": "/əˈfɔːd/", "pos": "v.", "cn": "赋予；提供"},
+        {"w": "option", "ipa": "/ˈɒpʃn/", "pos": "n.", "cn": "选择"},
+        {"w": "leisure", "ipa": "/ˈleʒə/", "pos": "n.", "cn": "闲暇；休闲"},
+        {"w": "lottery", "ipa": "/ˈlɒtəri/", "pos": "n.", "cn": "彩票"},
+        {"w": "share", "ipa": "/ʃeə/", "pos": "n.", "cn": "部分；份额"},
+        {"w": "quit", "ipa": "/kwɪt/", "pos": "v.", "cn": "辞去；放弃"},
+        {"w": "admittedly", "ipa": "/ədˈmɪtɪdli/", "pos": "adv.", "cn": "诚然；无可否认"},
+        {"w": "elsewhere", "ipa": "/ˌelsˈweə/", "pos": "adv.", "cn": "在别处"},
+        {"w": "weekly", "ipa": "/ˈwiːkli/", "pos": "adj.", "cn": "每周的"},
+        {"w": "volunteering", "ipa": "/ˌvɒlənˈtɪərɪŋ/", "pos": "n.", "cn": "志愿服务"},
+        {"w": "improve", "ipa": "/ɪmˈpruːv/", "pos": "v.", "cn": "提高；改善"},
+        {"w": "retiree", "ipa": "/rɪˌtaɪəˈriː/", "pos": "n.", "cn": "退休人员"},
+        {"w": "satisfaction", "ipa": "/ˌsætɪsˈfækʃn/", "pos": "n.", "cn": "满意度"},
+        {"w": "comfort", "ipa": "/ˈkʌmfət/", "pos": "n.", "cn": "安慰"},
+        {"w": "trace", "ipa": "/treɪs/", "pos": "v.", "cn": "追踪"},
+        {"w": "retirement", "ipa": "/rɪˈtaɪəmənt/", "pos": "n.", "cn": "退休"},
+        {"w": "barely", "ipa": "/ˈbeəli/", "pos": "adv.", "cn": "几乎不"},
+        {"w": "former", "ipa": "/ˈfɔːmə/", "pos": "adj.", "cn": "以前的"},
+        {"w": "employee", "ipa": "/ɪmˈplɔɪiː/", "pos": "n.", "cn": "雇员"},
+        {"w": "long-term unemployed", "ipa": "", "pos": "n.", "cn": "长期失业者"},
+        {"w": "odd", "ipa": "/ɒd/", "pos": "adj.", "cn": "奇怪的"},
+        {"w": "employed", "ipa": "/ɪmˈplɔɪd/", "pos": "adj.", "cn": "在职的"},
+        {"w": "routine", "ipa": "/ruːˈtiːn/", "pos": "n.", "cn": "日常习惯"},
+        {"w": "theory", "ipa": "/ˈθɪəri/", "pos": "n.", "cn": "理论"},
+        {"w": "switch", "ipa": "/swɪtʃ/", "pos": "v.", "cn": "转换"},
+        {"w": "unwanted", "ipa": "/ˌʌnˈwɒntɪd/", "pos": "adj.", "cn": "不受欢迎的"},
+        {"w": "respectable", "ipa": "/rɪˈspektəbl/", "pos": "adj.", "cn": "体面的"},
+        {"w": "casually", "ipa": "/ˈkæʒuəli/", "pos": "adv.", "cn": "随口地；随意地"},
+        {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称"},
+        {"w": "substitute for", "ipa": "", "pos": "phr.", "cn": "替代"},
+        {"w": "evidence", "ipa": "/ˈevɪdəns/", "pos": "n.", "cn": "证据"},
+        {"w": "at present", "ipa": "", "pos": "phr.", "cn": "目前"},
+        {"w": "bundle", "ipa": "/ˈbʌndl/", "pos": "n.", "cn": "组合；束"},
+        {"w": "psychological", "ipa": "/ˌsaɪkəˈlɒdʒɪkl/", "pos": "adj.", "cn": "心理的"},
+        {"w": "monetary", "ipa": "/ˈmʌnɪtəri/", "pos": "adj.", "cn": "金钱的；货币的"},
+        {"w": "form", "ipa": "/fɔːm/", "pos": "n.", "cn": "形式"},
+        {"w": "take away", "ipa": "", "pos": "phr.", "cn": "夺走；拿走"},
+        {"w": "secure", "ipa": "/sɪˈkjʊə/", "pos": "v.", "cn": "保障；获得"}
+      ]
+    }
+  ]
+}

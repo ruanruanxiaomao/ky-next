@@ -1,0 +1,571 @@
+{
+  "articles": [
+    {
+      "id": "2017-text1",
+      "category": "exam",
+      "year": "2017",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2017年 Text 1",
+      "date": "2017年真题",
+      "readMin": "16",
+      "tagline": "Society · Aviation · Security · 2017",
+      "mastheadSub": ["Hurry up and wait at major airports", "机场安检：排队排到天荒地老"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "Hurry up and Wait:",
+      "headlineEm": "The PreCheck Paradox at U.S. Airports.",
+      "deck": "First two hours, now three hours — this is how far in advance authorities are recommending people show up to catch a domestic flight, at least at some major U.S. airports with increasingly massive security lines. Americans are willing to tolerate time-consuming security procedures in return for increased safety.",
+      "byline": "2017年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Society · Aviation · Security · Argumentation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "The TSA cannot continue diverting resources into underused PreCheck lanes while most of the traveling public suffers in unnecessary lines.",
+        "cite": "— On the PreCheck paradox"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 例证 / 细节 / 词义 / 推理 / 主旨",
+        "intro": "2017年英语一 Text 1 原题。核心陷阱在于例证题的论证目的与词义题的语境推断。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "例证题",
+            "stem": "The crash of EgyptAir Flight 804 is mentioned to ______.",
+            "options": [
+              "explain American's tolerance of current security checks",
+              "stress the urgency to strengthen security worldwide",
+              "highlight the necessity of upgrading major U.S. airports",
+              "emphasize the importance of privacy protection"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（论据→论点）：</strong>定位 Para.1。段落结构为：首句描述排队时间延长的现象 → 第二句提出段落中心论点\"Americans are willing to <strong>tolerate</strong> time-consuming security procedures in return for increased safety\" → 第三句以 EgyptAir Flight 804 坠毁为例，指出它\"provides another tragic <strong>reminder of why</strong>\"。论据服务于论点——用具体事例<strong>解释为什么美国人愿意忍受安检</strong>。正确项 A 把 tolerate time-consuming security procedures 概括为 <strong>tolerance of current security checks</strong>。<br><br><strong>干扰项 B（过度推断）：</strong>\"强调全球范围内加强安全的紧迫性\"扩大了范围——原文讨论的是<strong>美国国内</strong>机场安检，而非全球安全问题。<br><strong>干扰项 C（无中生有）：</strong>\"升级美国主要机场的必要性\"在原文中完全未被提及。<br><strong>干扰项 D（无中生有）：</strong>\"隐私保护的重要性\"在定位段中未被提及。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "细节题",
+            "stem": "Which of the following contributes to long waits at major airports?",
+            "options": [
+              "New restrictions on carry-on bags.",
+              "The declining efficiency of the TSA.",
+              "An increase in the number of travelers.",
+              "Frequent unexpected secret checks."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换）：</strong>定位 Para.2：\"Enhanced security measures since then, <strong>combined with</strong> a rise in airline travel due to the improving economy and low oil prices, <strong>have resulted in</strong> long waits at major airports such as Chicago's O'Hare International.\" 题干中的 contributes to 是原文 have resulted in 的同义替换。原因有两个：①安检措施加强；②航空旅行增加。正确项 C 把 a rise in airline travel 同义替换为 <strong>an increase in the number of travelers</strong>——旅行增加意味着旅客人数增加。<br><br><strong>干扰项 A（偷换概念·强干扰）：</strong>原文 Para.2 确实提到 more people are trying to overpack their carry-on bags，但这只是\"另一个可能因素\"（Another factor <strong>may be</strong>），且紧接着说 airlines strongly <strong>dispute</strong> this（航空公司强烈否认），可见这一因素本身不确定，不能作为导致排长队的确切原因。<br><strong>干扰项 B（无中生有）：</strong>\"TSA 效率下降\"在原文中未被提及。<br><strong>干扰项 D（张冠李戴）：</strong>secret checks 出现在 Para.1 描述 TSA 秘密检查的语境中，但那是说明\"安检有效性不足\"，而非导致排长队的原因。",
+            "gene": "细节定位·不确定因素误作确定原因",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "词义题",
+            "stem": "The word \"expedited\" (Line 3, Para. 5) is closest in meaning to ______.",
+            "options": [
+              "restricted",
+              "faster",
+              "prohibited",
+              "slower"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（语境推断）：</strong>定位 Para.4：\"Passengers who pass a background check are eligible to use <strong>expedited</strong> screening lanes. This allows the TSA to focus on travelers who are higher risk, <strong>saving time for everyone involved</strong>.\" 关键线索：紧接的下一句明确说\"saving time for everyone involved\"（为所有人节省时间），说明 expedited lanes 的核心功能就是让通过背景调查的乘客<strong>更快</strong>通过安检。正确项 B 的 <strong>faster</strong> 是对 saving time 的准确对应。<br><br><strong>干扰项 A（无中生有）：</strong>restricted 意为\"受限制的\"，与 PreCheck 项目\"简化安检\"的目的相反。<br><strong>干扰项 C（反向干扰）：</strong>prohibited 意为\"被禁止的\"，与 expedited 的含义完全相反。<br><strong>干扰项 D（反向干扰）：</strong>slower 意为\"更慢的\"，与 saving time 直接矛盾。expedited 来自动词 expedite（加速、加快），词根 ped（脚）暗示\"使脚步更快\"。",
+            "gene": "词义推测·上下文线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "推理题",
+            "stem": "One problem with the PreCheck program is ______.",
+            "options": [
+              "a dramatic reduction of its scale",
+              "its wrongly-defined purpose",
+              "the government's scale of authority",
+              "its failure to attract enough participants"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（推理判断 + 概括提炼）：</strong>定位 Para.5：\"TSA wants to enroll <strong>25 million people</strong> in PreCheck. It has <strong>not gotten anywhere close to that</strong>, and one big reason is <strong>sticker shock</strong>: Passengers must pay $85 every five years...\" 原文明确说 TSA 目标招募 2500 万人，但远未达到，原因是费用过高（sticker shock）。正确项 D 的 <strong>failure to attract enough participants</strong> 是对 has not gotten anywhere close to that 的准确概括。<br><br><strong>干扰项 A（无中生有）：</strong>\"规模急剧缩小\"在原文中未被提及——原文讨论的是<strong>参与人数不足</strong>（未能扩大到目标规模），而非规模缩小。<br><strong>干扰项 B（偷换概念）：</strong>\"目标定义错误\"在原文中未被提及，PreCheck 的目标是明确的（加快低风险旅客的安检流程）。<br><strong>干扰项 C（偷换概念）：</strong>\"政府的权力尺度\"在原文中未被提及。",
+            "gene": "推理判断·概括方向误判",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following would be the best title for the text?",
+            "options": [
+              "Hurry up and Wait",
+              "PreCheck Program Is in Trouble",
+              "TSA: Under Fire",
+              "Airline Security: A Never-ending Battle"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（概括提炼）：</strong>全文论证主线：① Para.1 描述排队时间延长的现象（First two hours, now three hours）；② Para.2 分析原因（安检加强 + 旅行增加）；③ Para.3 提出解决方案（扩大 PreCheck 项目）；④ Para.4-5 分析 PreCheck 推广困境（参与人数远不及目标，费用过高）；⑤ Para.6 呼吁国会介入降低费用。全文围绕一个核心悖论展开——机场安检要求旅客\"快点到\"（hurry up），结果却是\"等着\"（wait）。正确项 A 恰好是文章原出处标题 *Hurry up and wait at major airports* 的核心表达，也是对全文主旨的精炼概括[reference:2]。<br><br><strong>干扰项 B（以偏概全）：</strong>\"PreCheck 项目陷入困境\"只涉及文章后半部分内容，未能涵盖前文对排队现象和原因的分析。<br><strong>干扰项 C（以偏概全）：</strong>\"TSA 受到抨击\"只涉及文章的一个侧面，未能概括全文对效率悖论的论证。<br><strong>干扰项 D（过度泛化）：</strong>\"航空安全：永无止境的战斗\"过于笼统，未能体现文章的核心议题——PreCheck 项目的效率悖论。",
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "现象描述—原因分析—方案提出—困境分析—呼吁行动式结构：①Para.1 以\"排队时间从两小时延长到三小时\"的现象开篇，指出美国人愿意为安全忍受耗时安检，但过度要求会损害公众支持；②Para.2 分析排长队的原因——安检措施加强（TSA 秘密检查发现安检漏洞）+ 航空旅行增加（经济好转 + 油价下跌）；③Para.3 提出解决方案——扩大 PreCheck 项目，这是不需要改造机场或紧急招聘的唯一可行步骤；④Para.4-5 分析 PreCheck 的推广困境——目标招募 2500 万人，实际远未达到，核心障碍是 85 美元的费用（sticker shock）；⑤Para.6 呼吁国会介入——帮助资助 PreCheck 注册或降低成本，TSA 不能继续将资源投入使用不足的快速通道。",
+        "mainline": "作者的核心立场是：美国机场安检面临着效率与安全的深层悖论——排队时间不断延长，而 PreCheck 快速通道项目本可以缓解这一问题，却因参与人数不足而形同虚设。作者支持 PreCheck 项目的目标（提高效率、聚焦高风险旅客），但批评其执行方式（费用过高导致推广困难），呼吁国会介入降低参与门槛。全文的态度是\"支持政策目标，批评执行方式\"[reference:3]。",
+        "recap": "本篇是考研英语一\"例证题 + 细节题 + 词义题 + 主旨题\"的经典范本，也是\"好政策执行困境\"型文章的代表作。把握三点即可通吃：①抓住 Para.1 第二句的段落中心论点——Americans are willing to tolerate...in return for increased safety，这是第21题例证题的核心定位，EgyptAir Flight 804 的例证服务于这一论点；②识别 Para.2 的 have resulted in——这是第22题细节题的关键因果关系句，注意 overpack 只是\"可能因素\"（may be）且被航空公司否认，不是确定原因；③留意 Para.5 的 sticker shock 和 $85——这是第24题推理题的核心定位，参与人数不足的根源在于费用过高。全文态度的落点在末段的 It is long past time to make the program work。",
+        "questions": [
+          {
+            "qIdx": 21,
+            "type": "例证题",
+            "answer": "A",
+            "locate": { "para": 0, "sent": 2 },
+            "quote": "The crash of EgyptAir Flight 804, which terrorists may have downed over the Mediterranean Sea, provides another tragic reminder of why.",
+            "path": "定位第一段；段落结构为：现象描述 → 中心论点（Americans are willing to tolerate...） → 举例论证（EgyptAir Flight 804 provides reminder of why）。论据服务于论点，解释为什么美国人愿意忍受安检。",
+            "distractors": [
+              { "opt": "B", "trap": "过度推断", "why": "原文讨论的是美国国内机场安检，而非全球安全问题。" },
+              { "opt": "C", "trap": "无中生有", "why": "\"升级美国主要机场\"在原文中未被提及。" },
+              { "opt": "D", "trap": "无中生有", "why": "\"隐私保护的重要性\"在定位段中未被提及。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 22,
+            "type": "细节题",
+            "answer": "C",
+            "locate": { "para": 1, "sent": 2 },
+            "quote": "Enhanced security measures since then, combined with a rise in airline travel due to the improving economy and low oil prices, have resulted in long waits at major airports such as Chicago's O'Hare International.",
+            "path": "定位第二段；have resulted in 是题干 contributes to 的同义替换。原因有两个：①安检措施加强；②航空旅行增加。a rise in airline travel 同义替换为 an increase in the number of travelers。注意干扰项 A 的 overpack 只是\"可能因素\"（may be）且被航空公司否认。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "overpack 只是\"可能因素\"（may be），且被航空公司 strongly dispute。" },
+              { "opt": "B", "trap": "无中生有", "why": "\"TSA 效率下降\"在原文中未被提及。" },
+              { "opt": "D", "trap": "张冠李戴", "why": "secret checks 是说明\"安检有效性不足\"，而非排长队原因。" }
+            ],
+            "gene": "细节定位·不确定因素误作确定原因",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 23,
+            "type": "词义题",
+            "answer": "B",
+            "locate": { "para": 3, "sent": 2 },
+            "quote": "Passengers who pass a background check are eligible to use expedited screening lanes. This allows the TSA to focus on travelers who are higher risk, saving time for everyone involved.",
+            "path": "定位第四段；关键线索：下一句 saving time for everyone involved 说明 expedited lanes 的功能是让乘客更快通过。expedited 来自 expedite（加速）。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "restricted 与 PreCheck 简化安检的目的相反。" },
+              { "opt": "C", "trap": "反向干扰", "why": "prohibited 与 expedited 含义完全相反。" },
+              { "opt": "D", "trap": "反向干扰", "why": "slower 与 saving time 直接矛盾。" }
+            ],
+            "gene": "词义推测·上下文线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 24,
+            "type": "推理题",
+            "answer": "D",
+            "locate": { "para": 4, "sent": 3 },
+            "quote": "TSA wants to enroll 25 million people in PreCheck. It has not gotten anywhere close to that, and one big reason is sticker shock: Passengers must pay $85 every five years to process their background checks.",
+            "path": "定位第五段；TSA 目标 2500 万人，实际远未达到，原因是对价格望而却步（sticker shock）。failure to attract enough participants 是对 has not gotten anywhere close to that 的概括。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "\"规模急剧缩小\"在原文中未被提及。" },
+              { "opt": "B", "trap": "偷换概念", "why": "\"目标定义错误\"在原文中未被提及。" },
+              { "opt": "C", "trap": "偷换概念", "why": "\"政府的权力尺度\"在原文中未被提及。" }
+            ],
+            "gene": "推理判断·概括方向误判",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 25,
+            "type": "主旨题",
+            "answer": "A",
+            "locate": { "para": 5, "sent": 5 },
+            "quote": "The TSA cannot continue diverting resources into underused PreCheck lanes while most of the traveling public suffers in unnecessary lines. It is long past time to make the program work.",
+            "path": "主旨题需综合全文：Para.1 现象描述；Para.2 原因分析；Para.3 方案提出；Para.4-5 困境分析；Para.6 呼吁行动。全文围绕\"快点到、等着\"的效率悖论展开。正确项 A 是文章原出处标题的核心表达。",
+            "distractors": [
+              { "opt": "B", "trap": "以偏概全", "why": "只涉及后半部分内容。" },
+              { "opt": "C", "trap": "以偏概全", "why": "只涉及文章一个侧面。" },
+              { "opt": "D", "trap": "过度泛化", "why": "过于笼统，未体现 PreCheck 悖论。" }
+            ],
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "First two hours, now three hours — this is how far in advance authorities are recommending people show up to catch a domestic flight, at least at some major U.S. airports with increasingly massive security lines.",
+            "cn": "以前是两小时，现在是三小时——这是当局建议人们提前到达机场搭乘国内航班的时间，至少在那些安检队伍日益庞大的美国主要机场是这样。",
+            "vocab": [
+              {"w": "in advance", "ipa": "", "pos": "phr.", "cn": "提前；预先", "gk": true},
+              {"w": "authority", "ipa": "/əˈθɔːrəti/", "pos": "n.", "cn": "当局；官方", "gk": true},
+              {"w": "recommend", "ipa": "/ˌrekəˈmend/", "pos": "v.", "cn": "建议；推荐", "gk": true},
+              {"w": "domestic flight", "ipa": "", "pos": "n.", "cn": "国内航班", "gk": true},
+              {"w": "massive", "ipa": "/ˈmæsɪv/", "pos": "adj.", "cn": "庞大的；大量的", "gk": true},
+              {"w": "security line", "ipa": "", "pos": "n.", "cn": "安检队伍", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>this is how far in advance authorities are recommending people show up</strong>。",
+              "<strong>First two hours, now three hours</strong> 是省略结构，完整形式为 (It was) first two hours, (it is) now three hours。",
+              "<strong>how far in advance authorities are recommending people show up to catch a domestic flight</strong> 是 how 引导的表语从句。",
+              "<strong>at least at some major U.S. airports with increasingly massive security lines</strong> 是介词短语作地点状语，with... 是后置定语修饰 airports。"
+            ]
+          },
+          {
+            "en": "Americans are willing to tolerate time-consuming security procedures in return for increased safety.",
+            "cn": "美国人愿意忍受耗时的安检程序，以换取更高的安全性。",
+            "vocab": [
+              {"w": "tolerate", "ipa": "/ˈtɑːləreɪt/", "pos": "v.", "cn": "忍受；容忍", "gk": true},
+              {"w": "time-consuming", "ipa": "/ˈtaɪmkənsuːmɪŋ/", "pos": "adj.", "cn": "耗时的", "gk": true},
+              {"w": "procedure", "ipa": "/prəˈsiːdʒər/", "pos": "n.", "cn": "程序；步骤", "gk": true},
+              {"w": "in return for", "ipa": "", "pos": "phr.", "cn": "作为……的回报", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Americans are willing to tolerate time-consuming security procedures</strong>。",
+              "<strong>in return for increased safety</strong> 是介词短语作目的状语，表示\"作为换取更高安全性的回报\"。",
+              "本句是段落中心论点句，为下文 EgyptAir Flight 804 的举例论证提供论点支撑。"
+            ]
+          },
+          {
+            "en": "The crash of EgyptAir Flight 804, which terrorists may have downed over the Mediterranean Sea, provides another tragic reminder of why.",
+            "cn": "埃及航空公司804号航班的坠毁——可能是恐怖分子在地中海上空将其击落——悲惨地再次提醒了人们为什么。",
+            "vocab": [
+              {"w": "crash", "ipa": "/kræʃ/", "pos": "n.", "cn": "坠毁；碰撞", "gk": true},
+              {"w": "terrorist", "ipa": "/ˈterərɪst/", "pos": "n.", "cn": "恐怖分子", "gk": true},
+              {"w": "down", "ipa": "/daʊn/", "pos": "v.", "cn": "击落；使倒下", "gk": true},
+              {"w": "Mediterranean Sea", "ipa": "", "pos": "n.", "cn": "地中海", "gk": false},
+              {"w": "tragic", "ipa": "/ˈtrædʒɪk/", "pos": "adj.", "cn": "悲惨的；悲剧的", "gk": true},
+              {"w": "reminder", "ipa": "/rɪˈmaɪndər/", "pos": "n.", "cn": "提醒物；暗示", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The crash of EgyptAir Flight 804 provides another tragic reminder</strong>。",
+              "<strong>which terrorists may have downed over the Mediterranean Sea</strong> 是 which 引导的非限制性定语从句，修饰 EgyptAir Flight 804。",
+              "<strong>of why</strong> 是介词短语作后置定语，修饰 reminder，why 后省略了 the reason，即\"为什么（美国人愿意忍受安检）\"。"
+            ]
+          },
+          {
+            "en": "But demanding too much of air travelers or providing too little security in return undermines public support for the process.",
+            "cn": "但对航空旅客要求过多，或提供的安全保障太少，都会削弱公众对安检程序的支持。",
+            "vocab": [
+              {"w": "demand too much of", "ipa": "", "pos": "phr.", "cn": "对……要求过多", "gk": true},
+              {"w": "undermine", "ipa": "/ˌʌndərˈmaɪn/", "pos": "v.", "cn": "削弱；暗中破坏", "gk": true},
+              {"w": "public support", "ipa": "", "pos": "n.", "cn": "公众支持", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>demanding too much of air travelers or providing too little security in return undermines public support</strong>。",
+              "主语是两个并列的动名词短语：demanding too much... 和 providing too little...。",
+              "介词短语 for the process 作后置定语修饰 public support。"
+            ]
+          },
+          {
+            "en": "And it should: Wasted time is a drag on Americans' economic and private lives, not to mention infuriating.",
+            "cn": "而且确实应该如此：浪费的时间是对美国人经济生活和私人生活的拖累，更不用说还令人愤怒了。",
+            "vocab": [
+              {"w": "drag", "ipa": "/dræɡ/", "pos": "n.", "cn": "拖累；累赘", "gk": true},
+              {"w": "not to mention", "ipa": "", "pos": "phr.", "cn": "更不用说", "gk": true},
+              {"w": "infuriating", "ipa": "/ɪnˈfjʊrieɪtɪŋ/", "pos": "adj.", "cn": "令人极度生气的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>And it should</strong> 是省略句，完整形式为 And it should undermine public support。",
+              "冒号后 <strong>Wasted time is a drag on Americans' economic and private lives, not to mention infuriating</strong> 是同位语，解释为什么公众支持应该被削弱。",
+              "<strong>not to mention infuriating</strong> 是 not to mention + 形容词结构，表示递进。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Last year, the Transportation Security Administration (TSA) found in a secret check that undercover investigators were able to sneak weapons — both fake and real — past airport security nearly every time they tried.",
+            "cn": "去年，美国运输安全管理局在一次秘密检查中发现，卧底调查人员几乎每次都能将武器——无论是假武器还是真武器——偷偷带过机场安检。",
+            "vocab": [
+              {"w": "Transportation Security Administration", "ipa": "", "pos": "n.", "cn": "美国运输安全管理局", "gk": false},
+              {"w": "undercover", "ipa": "/ˌʌndərˈkʌvər/", "pos": "adj.", "cn": "秘密工作的；卧底的", "gk": true},
+              {"w": "investigator", "ipa": "/ɪnˈvestɪɡeɪtər/", "pos": "n.", "cn": "调查人员", "gk": true},
+              {"w": "sneak", "ipa": "/sniːk/", "pos": "v.", "cn": "偷偷地做；偷带", "gk": true},
+              {"w": "fake", "ipa": "/feɪk/", "pos": "adj.", "cn": "假的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the Transportation Security Administration found in a secret check that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>undercover investigators were able to sneak weapons past airport security nearly every time they tried</strong>。",
+              "破折号之间 <strong>both fake and real</strong> 是插入语，补充说明 weapons。",
+              "<strong>nearly every time they tried</strong> 是时间状语从句。"
+            ]
+          },
+          {
+            "en": "Enhanced security measures since then, combined with a rise in airline travel due to the improving economy and low oil prices, have resulted in long waits at major airports such as Chicago's O'Hare International.",
+            "cn": "自那以后，安检措施的加强，加上经济好转和油价下跌导致的航空旅行增加，造成了如芝加哥奥黑尔国际机场等主要机场的漫长等待。",
+            "vocab": [
+              {"w": "enhanced", "ipa": "/ɪnˈhænst/", "pos": "adj.", "cn": "加强的", "gk": true},
+              {"w": "combined with", "ipa": "", "pos": "phr.", "cn": "加上；连同", "gk": true},
+              {"w": "due to", "ipa": "", "pos": "phr.", "cn": "由于；因为", "gk": true},
+              {"w": "result in", "ipa": "", "pos": "phr.", "cn": "导致；引起", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Enhanced security measures have resulted in long waits at major airports</strong>。",
+              "<strong>since then</strong> 是后置定语，修饰 Enhanced security measures。",
+              "<strong>combined with a rise in airline travel due to the improving economy and low oil prices</strong> 是过去分词短语作后置定语，也修饰 Enhanced security measures。",
+              "<strong>such as Chicago's O'Hare International</strong> 是 such as 引导的同位语，举例说明 major airports。"
+            ]
+          },
+          {
+            "en": "It is not yet clear how much more effective airline security has become — but the lines are obvious.",
+            "cn": "目前还不清楚机场安检到底变得有效了多少——但排长队是显而易见的。",
+            "vocab": [
+              {"w": "effective", "ipa": "/ɪˈfektɪv/", "pos": "adj.", "cn": "有效的", "gk": true},
+              {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>It is not yet clear how much more effective airline security has become</strong>，it 是形式主语，how much 引导主语从句。",
+              "破折号后 <strong>but the lines are obvious</strong> 是转折分句。"
+            ]
+          },
+          {
+            "en": "Part of the issue is that the government did not anticipate the steep increase in airline travel, so the TSA is now rushing to get new screeners on the line.",
+            "cn": "部分问题在于政府没有预料到航空旅行的急剧增长，因此 TSA 现在正急于让新的安检员上岗。",
+            "vocab": [
+              {"w": "anticipate", "ipa": "/ænˈtɪsɪpeɪt/", "pos": "v.", "cn": "预料；预期", "gk": true},
+              {"w": "steep", "ipa": "/stiːp/", "pos": "adj.", "cn": "急剧的；陡峭的", "gk": true},
+              {"w": "screener", "ipa": "/ˈskriːnər/", "pos": "n.", "cn": "安检员", "gk": false},
+              {"w": "rush", "ipa": "/rʌʃ/", "pos": "v.", "cn": "急于；冲", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Part of the issue is that...</strong>，that 引导表语从句。",
+              "表语从句：<strong>the government did not anticipate the steep increase in airline travel</strong>。",
+              "<strong>so the TSA is now rushing to get new screeners on the line</strong> 是 so 引导的结果状语从句。"
+            ]
+          },
+          {
+            "en": "Part of the issue is that airports have only so much room for screening lanes.",
+            "cn": "部分问题在于机场只有有限的安检通道空间。",
+            "vocab": [
+              {"w": "lane", "ipa": "/leɪn/", "pos": "n.", "cn": "通道；车道", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Part of the issue is that airports have only so much room for screening lanes</strong>，that 引导表语从句。"
+            ]
+          },
+          {
+            "en": "Another factor may be that more people are trying to overpack their carry-on bags to avoid checked-baggage fees, though the airlines strongly dispute this.",
+            "cn": "另一个因素可能是越来越多的人试图超量装填随身行李以避免托运行李费，尽管航空公司强烈否认这一点。",
+            "vocab": [
+              {"w": "overpack", "ipa": "/ˌoʊvərˈpæk/", "pos": "v.", "cn": "超量装填；过度打包", "gk": false},
+              {"w": "carry-on bag", "ipa": "", "pos": "n.", "cn": "随身行李", "gk": true},
+              {"w": "checked-baggage fee", "ipa": "", "pos": "n.", "cn": "托运行李费", "gk": false},
+              {"w": "dispute", "ipa": "/dɪˈspjuːt/", "pos": "v.", "cn": "对……表示异议；否认", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Another factor may be that...</strong>，that 引导表语从句。",
+              "表语从句：<strong>more people are trying to overpack their carry-on bags to avoid checked-baggage fees</strong>。",
+              "<strong>though the airlines strongly dispute this</strong> 是 though 引导的让步状语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "There is one step the TSA could take that would not require remodeling airports or rushing to hire: Enroll more people in the PreCheck program.",
+            "cn": "TSA 可以采取一个既不需要改造机场也不需要紧急招聘的步骤：让更多人加入 PreCheck 项目。",
+            "vocab": [
+              {"w": "remodel", "ipa": "/ˌriːˈmɑːdl/", "pos": "v.", "cn": "改造；重新塑造", "gk": false},
+              {"w": "enroll", "ipa": "/ɪnˈroʊl/", "pos": "v.", "cn": "加入；注册", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>There is one step the TSA could take</strong>，the TSA could take 是省略关系代词的定语从句，修饰 one step。",
+              "<strong>that would not require remodeling airports or rushing to hire</strong> 是 that 引导的定语从句，修饰 one step。",
+              "冒号后 <strong>Enroll more people in the PreCheck program</strong> 是同位语，解释 one step 的具体内容。"
+            ]
+          },
+          {
+            "en": "PreCheck is supposed to be a win-win for travelers and the TSA.",
+            "cn": "PreCheck 本应是旅客和 TSA 的双赢项目。",
+            "vocab": [
+              {"w": "be supposed to", "ipa": "", "pos": "phr.", "cn": "本应；应该", "gk": true},
+              {"w": "win-win", "ipa": "/ˌwɪnˈwɪn/", "pos": "adj.", "cn": "双赢的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>PreCheck is supposed to be a win-win for travelers and the TSA</strong>。",
+              "be supposed to 表示\"按预期应该\"，暗示实际上并未达到预期。"
+            ]
+          },
+          {
+            "en": "Passengers who pass a background check are eligible to use expedited screening lanes.",
+            "cn": "通过背景调查的乘客有资格使用快速安检通道。",
+            "vocab": [
+              {"w": "background check", "ipa": "", "pos": "n.", "cn": "背景调查", "gk": true},
+              {"w": "eligible", "ipa": "/ˈelɪdʒəbl/", "pos": "adj.", "cn": "有资格的", "gk": true},
+              {"w": "expedited", "ipa": "/ˈekspədaɪtɪd/", "pos": "adj.", "cn": "加速的；快速的", "gk": false},
+              {"w": "screening lane", "ipa": "", "pos": "n.", "cn": "安检通道", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Passengers are eligible to use expedited screening lanes</strong>。",
+              "<strong>who pass a background check</strong> 是 who 引导的定语从句，修饰 Passengers。"
+            ]
+          },
+          {
+            "en": "This allows the TSA to focus on travelers who are higher risk, saving time for everyone involved.",
+            "cn": "这使 TSA 能够专注于风险更高的旅客，为所有相关人员节省时间。",
+            "vocab": [
+              {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "专注于", "gk": true},
+              {"w": "involved", "ipa": "/ɪnˈvɑːlvd/", "pos": "adj.", "cn": "相关的；涉及的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>This allows the TSA to focus on travelers</strong>，allow sb to do sth 结构。",
+              "<strong>who are higher risk</strong> 是 who 引导的定语从句，修饰 travelers。",
+              "<strong>saving time for everyone involved</strong> 是现在分词短语作结果状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "TSA wants to enroll 25 million people in PreCheck.",
+            "cn": "TSA 希望在 PreCheck 项目中招募 2500 万人。",
+            "vocab": [
+              {"w": "million", "ipa": "/ˈmɪljən/", "pos": "num.", "cn": "百万", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>TSA wants to enroll 25 million people in PreCheck</strong>，want to do sth 结构。"
+            ]
+          },
+          {
+            "en": "It has not gotten anywhere close to that, and one big reason is sticker shock: Passengers must pay $85 every five years to process their background checks.",
+            "cn": "但实际人数远远没有达到这个目标，其中一个重要原因是价格令人望而却步：乘客必须每五年支付 85 美元来处理他们的背景调查。",
+            "vocab": [
+              {"w": "get anywhere close to", "ipa": "", "pos": "phr.", "cn": "接近；达到", "gk": false},
+              {"w": "sticker shock", "ipa": "", "pos": "n.", "cn": "价格冲击；对高价的震惊", "gk": false},
+              {"w": "process", "ipa": "/ˈprɑːses/", "pos": "v.", "cn": "处理；办理", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>It has not gotten anywhere close to that</strong>，get close to 意为\"接近\"，anywhere 加强语气。",
+              "第二分句：<strong>one big reason is sticker shock</strong>，冒号后解释 sticker shock 的具体内容。"
+            ]
+          },
+          {
+            "en": "Since the beginning, this price tag has been PreCheck's fatal flaw.",
+            "cn": "从一开始，这个价格标签就一直是 PreCheck 的致命缺陷。",
+            "vocab": [
+              {"w": "price tag", "ipa": "", "pos": "n.", "cn": "价格标签", "gk": true},
+              {"w": "fatal", "ipa": "/ˈfeɪtl/", "pos": "adj.", "cn": "致命的", "gk": true},
+              {"w": "flaw", "ipa": "/flɔː/", "pos": "n.", "cn": "缺陷；瑕疵", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>this price tag has been PreCheck's fatal flaw</strong>，用现在完成时表示从过去持续到现在的状态。",
+              "<strong>Since the beginning</strong> 是时间状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Upcoming reforms might bring the price to a more reasonable level.",
+            "cn": "即将进行的改革可能会将价格降到一个更合理的水平。",
+            "vocab": [
+              {"w": "upcoming", "ipa": "/ˈʌpkʌmɪŋ/", "pos": "adj.", "cn": "即将到来的", "gk": true},
+              {"w": "reform", "ipa": "/rɪˈfɔːrm/", "pos": "n.", "cn": "改革", "gk": true},
+              {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "合理的", "gk": true},
+              {"w": "level", "ipa": "/ˈlevl/", "pos": "n.", "cn": "水平；程度", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Upcoming reforms might bring the price to a more reasonable level</strong>。",
+              "bring A to B 意为\"把 A 带到 B 水平\"。"
+            ]
+          },
+          {
+            "en": "But Congress should look into doing so directly, by helping to finance PreCheck enrollment or to cut costs in other ways.",
+            "cn": "但国会应该直接研究如何做到这一点——通过帮助资助 PreCheck 注册或以其他方式降低成本。",
+            "vocab": [
+              {"w": "Congress", "ipa": "/ˈkɑːŋɡrəs/", "pos": "n.", "cn": "国会", "gk": true},
+              {"w": "look into", "ipa": "", "pos": "phr.", "cn": "研究；调查", "gk": true},
+              {"w": "finance", "ipa": "/ˈfaɪnæns/", "pos": "v.", "cn": "资助；为……提供资金", "gk": true},
+              {"w": "cut costs", "ipa": "", "pos": "phr.", "cn": "降低成本", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Congress should look into doing so directly</strong>。",
+              "<strong>by helping to finance PreCheck enrollment or to cut costs in other ways</strong> 是 by 引导的方式状语。"
+            ]
+          },
+          {
+            "en": "The TSA cannot continue diverting resources into underused PreCheck lanes while most of the traveling public suffers in unnecessary lines.",
+            "cn": "TSA 不能继续将资源投入到使用不足的 PreCheck 通道，而大多数旅客却在不必排的长队中受苦。",
+            "vocab": [
+              {"w": "divert", "ipa": "/daɪˈvɜːrt/", "pos": "v.", "cn": "转移；改变用途", "gk": true},
+              {"w": "underused", "ipa": "/ˌʌndərˈjuːzd/", "pos": "adj.", "cn": "未充分利用的", "gk": false},
+              {"w": "suffer", "ipa": "/ˈsʌfər/", "pos": "v.", "cn": "受苦；遭受", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The TSA cannot continue diverting resources into underused PreCheck lanes</strong>。",
+              "<strong>while most of the traveling public suffers in unnecessary lines</strong> 是 while 引导的对比状语从句。"
+            ]
+          },
+          {
+            "en": "It is long past time to make the program work.",
+            "cn": "早就该让这个项目发挥作用了。",
+            "vocab": [
+              {"w": "long past time", "ipa": "", "pos": "phr.", "cn": "早就该", "gk": false},
+              {"w": "program", "ipa": "/ˈproʊɡræm/", "pos": "n.", "cn": "项目；计划", "gk": true},
+              {"w": "make...work", "ipa": "", "pos": "phr.", "cn": "使……运作起来", "gk": true}
+            ],
+            "syntax": [
+              "<strong>It is long past time to make the program work</strong> 是固定句式，it 是形式主语，真正的主语是 to make the program work。",
+              "long past time 意为\"早就该做某事的时候了\"，表达强烈的呼吁语气。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "anticipate", "ipa": "/ænˈtɪsɪpeɪt/", "pos": "v.", "cn": "预料；预期"},
+        {"w": "authority", "ipa": "/əˈθɔːrəti/", "pos": "n.", "cn": "当局；官方"},
+        {"w": "background check", "ipa": "", "pos": "n.", "cn": "背景调查"},
+        {"w": "be supposed to", "ipa": "", "pos": "phr.", "cn": "本应；应该"},
+        {"w": "carry-on bag", "ipa": "", "pos": "n.", "cn": "随身行李"},
+        {"w": "combined with", "ipa": "", "pos": "phr.", "cn": "加上；连同"},
+        {"w": "Congress", "ipa": "/ˈkɑːŋɡrəs/", "pos": "n.", "cn": "国会"},
+        {"w": "crash", "ipa": "/kræʃ/", "pos": "n.", "cn": "坠毁；碰撞"},
+        {"w": "cut costs", "ipa": "", "pos": "phr.", "cn": "降低成本"},
+        {"w": "demand too much of", "ipa": "", "pos": "phr.", "cn": "对……要求过多"},
+        {"w": "dispute", "ipa": "/dɪˈspjuːt/", "pos": "v.", "cn": "对……表示异议；否认"},
+        {"w": "divert", "ipa": "/daɪˈvɜːrt/", "pos": "v.", "cn": "转移；改变用途"},
+        {"w": "domestic flight", "ipa": "", "pos": "n.", "cn": "国内航班"},
+        {"w": "down", "ipa": "/daʊn/", "pos": "v.", "cn": "击落；使倒下"},
+        {"w": "drag", "ipa": "/dræɡ/", "pos": "n.", "cn": "拖累；累赘"},
+        {"w": "due to", "ipa": "", "pos": "phr.", "cn": "由于；因为"},
+        {"w": "effective", "ipa": "/ɪˈfektɪv/", "pos": "adj.", "cn": "有效的"},
+        {"w": "eligible", "ipa": "/ˈelɪdʒəbl/", "pos": "adj.", "cn": "有资格的"},
+        {"w": "enhanced", "ipa": "/ɪnˈhænst/", "pos": "adj.", "cn": "加强的"},
+        {"w": "enroll", "ipa": "/ɪnˈroʊl/", "pos": "v.", "cn": "加入；注册"},
+        {"w": "fake", "ipa": "/feɪk/", "pos": "adj.", "cn": "假的"},
+        {"w": "fatal", "ipa": "/ˈfeɪtl/", "pos": "adj.", "cn": "致命的"},
+        {"w": "finance", "ipa": "/ˈfaɪnæns/", "pos": "v.", "cn": "资助；为……提供资金"},
+        {"w": "flaw", "ipa": "/flɔː/", "pos": "n.", "cn": "缺陷；瑕疵"},
+        {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "专注于"},
+        {"w": "in advance", "ipa": "", "pos": "phr.", "cn": "提前；预先"},
+        {"w": "in return for", "ipa": "", "pos": "phr.", "cn": "作为……的回报"},
+        {"w": "infuriating", "ipa": "/ɪnˈfjʊrieɪtɪŋ/", "pos": "adj.", "cn": "令人极度生气的"},
+        {"w": "investigator", "ipa": "/ɪnˈvestɪɡeɪtər/", "pos": "n.", "cn": "调查人员"},
+        {"w": "involved", "ipa": "/ɪnˈvɑːlvd/", "pos": "adj.", "cn": "相关的；涉及的"},
+        {"w": "lane", "ipa": "/leɪn/", "pos": "n.", "cn": "通道；车道"},
+        {"w": "level", "ipa": "/ˈlevl/", "pos": "n.", "cn": "水平；程度"},
+        {"w": "look into", "ipa": "", "pos": "phr.", "cn": "研究；调查"},
+        {"w": "massive", "ipa": "/ˈmæsɪv/", "pos": "adj.", "cn": "庞大的；大量的"},
+        {"w": "million", "ipa": "/ˈmɪljən/", "pos": "num.", "cn": "百万"},
+        {"w": "not to mention", "ipa": "", "pos": "phr.", "cn": "更不用说"},
+        {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的"},
+        {"w": "price tag", "ipa": "", "pos": "n.", "cn": "价格标签"},
+        {"w": "procedure", "ipa": "/prəˈsiːdʒər/", "pos": "n.", "cn": "程序；步骤"},
+        {"w": "process", "ipa": "/ˈprɑːses/", "pos": "v.", "cn": "处理；办理"},
+        {"w": "program", "ipa": "/ˈproʊɡræm/", "pos": "n.", "cn": "项目；计划"},
+        {"w": "public support", "ipa": "", "pos": "n.", "cn": "公众支持"},
+        {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "合理的"},
+        {"w": "recommend", "ipa": "/ˌrekəˈmend/", "pos": "v.", "cn": "建议；推荐"},
+        {"w": "reform", "ipa": "/rɪˈfɔːrm/", "pos": "n.", "cn": "改革"},
+        {"w": "reminder", "ipa": "/rɪˈmaɪndər/", "pos": "n.", "cn": "提醒物；暗示"},
+        {"w": "remodel", "ipa": "/ˌriːˈmɑːdl/", "pos": "v.", "cn": "改造；重新塑造"},
+        {"w": "result in", "ipa": "", "pos": "phr.", "cn": "导致；引起"},
+        {"w": "rush", "ipa": "/rʌʃ/", "pos": "v.", "cn": "急于；冲"},
+        {"w": "security line", "ipa": "", "pos": "n.", "cn": "安检队伍"},
+        {"w": "sneak", "ipa": "/sniːk/", "pos": "v.", "cn": "偷偷地做；偷带"},
+        {"w": "steep", "ipa": "/stiːp/", "pos": "adj.", "cn": "急剧的；陡峭的"},
+        {"w": "suffer", "ipa": "/ˈsʌfər/", "pos": "v.", "cn": "受苦；遭受"},
+        {"w": "terrorist", "ipa": "/ˈterərɪst/", "pos": "n.", "cn": "恐怖分子"},
+        {"w": "time-consuming", "ipa": "/ˈtaɪmkənsuːmɪŋ/", "pos": "adj.", "cn": "耗时的"},
+        {"w": "tolerate", "ipa": "/ˈtɑːləreɪt/", "pos": "v.", "cn": "忍受；容忍"},
+        {"w": "tragic", "ipa": "/ˈtrædʒɪk/", "pos": "adj.", "cn": "悲惨的；悲剧的"},
+        {"w": "Transportation Security Administration", "ipa": "", "pos": "n.", "cn": "美国运输安全管理局"},
+        {"w": "undercover", "ipa": "/ˌʌndərˈkʌvər/", "pos": "adj.", "cn": "秘密工作的；卧底的"},
+        {"w": "undermine", "ipa": "/ˌʌndərˈmaɪn/", "pos": "v.", "cn": "削弱；暗中破坏"},
+        {"w": "underused", "ipa": "/ˌʌndərˈjuːzd/", "pos": "adj.", "cn": "未充分利用的"},
+        {"w": "upcoming", "ipa": "/ˈʌpkʌmɪŋ/", "pos": "adj.", "cn": "即将到来的"},
+        {"w": "win-win", "ipa": "/ˌwɪnˈwɪn/", "pos": "adj.", "cn": "双赢的"}
+      ]
+    }
+  ]
+}

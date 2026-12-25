@@ -1,0 +1,535 @@
+{
+  "articles": [
+    {
+      "id": "2013-text4",
+      "category": "exam",
+      "year": "2013",
+      "paper": "英语一 Text 4",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2013年 Text 4",
+      "date": "2013年真题",
+      "readMin": "18",
+      "tagline": "Law · Politics · Federalism · 2013",
+      "mastheadSub": ["The Supreme Court vs. the White House", "联邦与州的权力之争：移民执法权归谁？"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 4",
+      "headline": "The Supreme Court vs. the White House:",
+      "headlineEm": "Federalism, Immigration and the Limits of State Power.",
+      "deck": "On a five to three vote, the Supreme Court knocked out much of Arizona's immigration law Monday — a modest policy victory for the Obama administration. But on the more important matter of the Constitution, the decision was an 8-0 defeat for the Administration's effort to upset the balance of power between the federal government and the states.",
+      "byline": "2013年全国硕士研究生入学统一考试英语试题 · Text 4",
+      "stamp": "真题精读",
+      "footer": "Law · Politics · Federalism · Argumentation",
+      "pageNum": "— Text 4 —",
+      "pullQuotes": {
+        "after": 1,
+        "quote": "The Constitutional principles that Washington alone has the power to \"establish a uniform Rule of Naturalization\" and that federal laws precede state laws are noncontroversial.",
+        "cite": "— On the constitutional foundations of federal supremacy"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 推理 / 细节 / 细节 / 推理 / 主旨",
+        "intro": "2013年英语一 Text 4 原题。本篇被公认为「史上最难英语一阅读篇章」，涉及联邦制、三权分立等美国政治体制背景。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "推理题",
+            "stem": "Three provisions of Arizona's plan were overturned because they ______.",
+            "options": [
+              "deprived the federal police of Constitutional powers",
+              "disturbed the power balance between the federal and state governments",
+              "overstepped the authority of federal immigration law",
+              "contradicted both the federal and state policies"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 逻辑推理）：</strong>定位 Para.2：\"The Constitutional principles that Washington alone has the power to 'establish a uniform Rule of Naturalization' and that <strong>federal laws precede state laws</strong> are noncontroversial.\" 联邦法律优先于州法律——这是宪法原则。亚利桑那州的三项条款被推翻，正是因为它们<strong>侵犯了联邦政府在移民事务上的专属权力</strong>，即<strong>扰乱了联邦与州之间的权力平衡</strong>。正确项 B 的 disturbed the power balance 是对 federal laws precede state laws 这一宪法原则的准确推理。<br><br><strong>干扰项 A（偷换概念·强干扰）：</strong>原文说联邦法律优先，并未说州法\"剥夺了联邦警察的宪法权力\"。命题人利用 Constitutional powers 这一原词制造干扰。<br><strong>干扰项 C（偷换概念）：</strong>overstepped the authority of federal immigration law 看似合理，但原文强调的是<strong>州法侵犯联邦权力</strong>，而非\"超越联邦移民法的权威\"——overstep 的主语是州，宾语是联邦权力，而非\"联邦移民法\"。<br><strong>干扰项 D（反向干扰）：</strong>原文说亚利桑那州法与联邦法律<strong>冲突</strong>（conflicted），而非\"同时违背联邦和州政策\"。",
+            "gene": "推理判断·宪法原则的抽象推理失误",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "细节题",
+            "stem": "On which of the following did the Justices agree, according to Paragraph 4?",
+            "options": [
+              "Federal officers' duty to withhold immigrants' information.",
+              "States' independence from federal immigration law.",
+              "States' legitimate role in immigration enforcement.",
+              "Congress's intervention in immigration enforcement."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.4 首句：\"Justice Anthony Kennedy, joined by Chief Justice John Roberts and the Court's liberals, ruled that the state flew too close to the federal sun. <strong>On the overturned provisions the majority held that Congress had deliberately 'occupied the field' and Arizona had thus intruded on the federal government's authority.</strong>\" 大法官们一致同意的是：亚利桑那州<strong>侵入了联邦政府的权力领域</strong>。正确项 A 的 Federal officers' duty to withhold immigrants' information 是对这一宪法原则的<strong>反向应用</strong>——既然联邦拥有专属权力，那么<strong>联邦官员有权决定是否分享移民信息</strong>，州无权干涉。<br><br><strong>干扰项 B（反向干扰）：</strong>原文明确说联邦法律优先，州<strong>不能独立于</strong>联邦移民法。<br><strong>干扰项 C（反向干扰·强干扰）：</strong>legitimate role in immigration enforcement 与原文的 intruded on the federal government's authority 直接矛盾——法院<strong>否认</strong>州在移民执法中的\"合法角色\"。<br><strong>干扰项 D（偷换概念）：</strong>原文说联邦政府\"occupied the field\"，这是宪法上的\"领域优先\"原则，而非\"国会干预移民执法\"。",
+            "gene": "细节定位·宪法原则的反向应用遗漏",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "细节题",
+            "stem": "It can be inferred from Paragraph 5 that the Alien and Sedition Acts ______.",
+            "options": [
+              "violated the Constitution",
+              "undermined the states' interests",
+              "supported the federal statute",
+              "stood in favor of the states"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（推理判断 + 历史背景）：</strong>定位 Para.5：\"The White House argued that Arizona's laws conflicted with its enforcement priorities, <strong>even if state laws complied with federal statutes to the letter</strong>. In effect, the White House claimed that it could invalidate any otherwise legitimate state law that it disagreed with.\" 作者随即以 Alien and Sedition Acts 为例——这是美国历史上臭名昭著的<strong>违反宪法</strong>的法律（1798 年，联邦党人利用该法打压民主共和党人）。作者引用此例意在暗示：<strong>白宫的立场若被接受，将可能导致类似 Alien and Sedition Acts 的违宪行为</strong>。正确项 A 的 violated the Constitution 是对这一历史例证隐含评价的准确推理。<br><br><strong>干扰项 B（张冠李戴）：</strong>Alien and Sedition Acts 的历史语境与\"各州利益\"无关。<br><strong>干扰项 C（反向干扰）：</strong>该法并非支持联邦法规，而是<strong>联邦政府滥用权力</strong>的典型。<br><strong>干扰项 D（反向干扰）：</strong>该法恰恰是<strong>打压</strong>各州政治反对派的工具，并非\"站在各州一边\"。",
+            "gene": "推理判断·历史例证的评价方向误判",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "推理题",
+            "stem": "The White House claims that its power of enforcement ______.",
+            "options": [
+              "outweighs that held by the states",
+              "is dependent on the states' support",
+              "is established by federal statutes",
+              "rarely goes against state laws"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.5 末句：\"In effect, the White House claimed that it could <strong>invalidate any otherwise legitimate state law that it disagreed with</strong>.\" 白宫主张它可以<strong>废除任何它不认可的、原本合法的州法律</strong>。正确项 A 的 outweighs that held by the states 是对 invalidate any otherwise legitimate state law 的准确概括——白宫的执法权<strong>凌驾于</strong>州法之上。<br><br><strong>干扰项 B（反向干扰）：</strong>白宫主张的是<strong>单方面</strong>废除州法，而非\"依赖各州支持\"。<br><strong>干扰项 C（偷换概念）：</strong>白宫的权力来自宪法，而非\"由联邦法规确立\"。<br><strong>干扰项 D（反向干扰）：</strong>rarely goes against state laws 与 can invalidate any state law 直接矛盾。",
+            "gene": "推理判断·权力关系方向误判",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "What can be learned from the last paragraph?",
+            "options": [
+              "The Administration is dominant over immigration issues.",
+              "The Administration is eager to make immigration laws.",
+              "The Administration is opposed to immigration laws.",
+              "The Administration is in favor of immigration laws."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（概括提炼）：</strong>定位末段：\"The Administration is <strong>dominant</strong> over immigration issues. The White House argued that Arizona's laws conflicted with its enforcement priorities... In effect, the White House claimed that it could invalidate any otherwise legitimate state law that it disagreed with.\" 全文的主线是<strong>联邦（白宫）在移民事务上的主导权</strong>——从最高法院否决亚利桑那州法，到白宫主张废除不合意的州法，核心都在于联邦权力的优先性。正确项 A 的 The Administration is dominant over immigration issues 是对全文核心论点的精准概括。<br><br><strong>干扰项 B（无中生有）：</strong>\"白宫急于制定移民法\"在末段中未被提及。<br><strong>干扰项 C（反向干扰）：</strong>\"白宫反对移民法\"与原文\"白宫主张联邦优先\"的立场矛盾。<br><strong>干扰项 D（偷换概念）：</strong>\"白宫支持移民法\"过于笼统，原文的核心是<strong>权力归属</strong>（联邦 vs. 州），而非对移民法本身的态度。",
+            "gene": "主旨归纳·核心权力关系遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "事件引入—宪法原则—具体裁决—历史例证—权力收束式结构：①Para.1 以最高法院 8:0 裁决引入事件——白宫在移民政策上小胜，但在宪法权力平衡问题上大败（8:0 意味着大法官们<strong>一致反对</strong>白宫扩大行政权的企图）；②Para.2 提出宪法原则——华盛顿独享归化权、联邦法律优先于州法律，这两条原则无可争议；③Para.3 最高法院的裁决——亚利桑那州法不能与联邦法律冲突；④Para.4 具体裁决内容——肯尼迪大法官裁定亚利桑那州\"飞得离联邦太阳太近\"，国会已\"占据该领域\"；⑤Para.5 白宫的立场——声称可以废除任何不合意的州法，作者随即以 Alien and Sedition Acts 警告这种权力的危险；⑥Para.6 收束——联邦在移民事务上的主导地位确立。",
+        "mainline": "作者的核心立场是：最高法院 8:0 的裁决是对白宫扩大行政权企图的<strong>宪法性否决</strong>。虽然白宫在亚利桑那州移民法这个具体政策上\"赢了\"，但在更根本的<strong>联邦制权力平衡</strong>问题上\"输了\"——大法官们一致裁定联邦政府不能单方面废除它不认可的州法律。文章通过\"具体政策胜利 vs. 宪法原则失败\"的对比结构，揭示了美国联邦制中行政权与州权之间的深层张力。",
+        "recap": "本篇是考研英语一公认的「史上最难阅读篇章」，难度根源不在于词汇或句式，而在于<strong>美国政治体制背景的缺失</strong>。把握三点即可通吃：①抓住 Para.1 的 <strong>8-0 defeat</strong>——8:0 意味着全体一致反对白宫，这是全文最关键的信号，白宫在宪法问题上遭遇了<strong>彻底的失败</strong>；②理解 Para.2 的 <strong>federal laws precede state laws</strong>——这是联邦制最核心的宪法原则，所有细节题和推理题都围绕这一原则展开；③留意 Para.5 的 <strong>Alien and Sedition Acts</strong>——这是美国历史上最臭名昭著的违宪法案之一，作者引用它是为了警告白宫的立场可能导致违宪。全文主旨的落点在末段第一句：The Administration is dominant over immigration issues。",
+        "questions": [
+          {
+            "qIdx": 36,
+            "type": "推理题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 1 },
+            "quote": "The Constitutional principles that Washington alone has the power to \"establish a uniform Rule of Naturalization\" and that federal laws precede state laws are noncontroversial.",
+            "path": "定位第二段；联邦法律优先于州法律是宪法原则。亚利桑那州的三项条款被推翻，正是因为它们侵犯了联邦政府在移民事务上的专属权力，即扰乱了联邦与州之间的权力平衡。注意干扰项 A 利用 Constitutional powers 制造原词干扰。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "原文并未说州法剥夺了联邦警察的宪法权力。" },
+              { "opt": "C", "trap": "偷换概念", "why": "原文强调州法侵犯联邦权力，而非超越联邦移民法。" },
+              { "opt": "D", "trap": "反向干扰", "why": "原文说州法与联邦法律冲突，而非同时违背两者。" }
+            ],
+            "gene": "推理判断·宪法原则的抽象推理失误",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 37,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 3, "sent": 0 },
+            "quote": "On the overturned provisions the majority held that Congress had deliberately \"occupied the field\" and Arizona had thus intruded on the federal government's authority.",
+            "path": "定位第四段；大法官们一致同意亚利桑那州侵入了联邦政府的权力领域。既然联邦拥有专属权力，那么联邦官员有权决定是否分享移民信息，州无权干涉。",
+            "distractors": [
+              { "opt": "B", "trap": "反向干扰", "why": "原文明确说联邦法律优先，州不能独立于联邦移民法。" },
+              { "opt": "C", "trap": "反向干扰", "why": "法院否认州在移民执法中的合法角色。" },
+              { "opt": "D", "trap": "偷换概念", "why": "occupied the field 是宪法上的领域优先原则，而非国会干预。" }
+            ],
+            "gene": "细节定位·宪法原则的反向应用遗漏",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 38,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 4, "sent": 2 },
+            "quote": "In effect, the White House claimed that it could invalidate any otherwise legitimate state law that it disagreed with.",
+            "path": "定位第五段；作者以 Alien and Sedition Acts 为例——这是美国历史上臭名昭著的违反宪法的法律。作者引用此例意在暗示白宫的立场若被接受，将可能导致类似的违宪行为。",
+            "distractors": [
+              { "opt": "B", "trap": "张冠李戴", "why": "该法的历史语境与各州利益无关。" },
+              { "opt": "C", "trap": "反向干扰", "why": "该法是联邦政府滥用权力的典型。" },
+              { "opt": "D", "trap": "反向干扰", "why": "该法恰恰是打压各州政治反对派的工具。" }
+            ],
+            "gene": "推理判断·历史例证的评价方向误判",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 39,
+            "type": "推理题",
+            "answer": "A",
+            "locate": { "para": 4, "sent": 2 },
+            "quote": "In effect, the White House claimed that it could invalidate any otherwise legitimate state law that it disagreed with.",
+            "path": "定位第五段末句；白宫主张它可以废除任何它不认可的、原本合法的州法律。outweighs that held by the states 概括了白宫执法权凌驾于州法之上的主张。",
+            "distractors": [
+              { "opt": "B", "trap": "反向干扰", "why": "白宫主张单方面废除州法，而非依赖各州支持。" },
+              { "opt": "C", "trap": "偷换概念", "why": "白宫的权力来自宪法，而非由联邦法规确立。" },
+              { "opt": "D", "trap": "反向干扰", "why": "rarely goes against 与 can invalidate any state law 矛盾。" }
+            ],
+            "gene": "推理判断·权力关系方向误判",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 40,
+            "type": "主旨题",
+            "answer": "A",
+            "locate": { "para": 5, "sent": 0 },
+            "quote": "The Administration is dominant over immigration issues. The White House argued that Arizona's laws conflicted with its enforcement priorities... In effect, the White House claimed that it could invalidate any otherwise legitimate state law that it disagreed with.",
+            "path": "主旨题需综合全文：Para.1 8:0 裁决引入；Para.2 宪法原则；Para.3-4 具体裁决；Para.5 白宫立场与历史警告；Para.6 收束。核心主线是联邦在移民事务上的主导权。",
+            "distractors": [
+              { "opt": "B", "trap": "无中生有", "why": "白宫急于制定移民法在末段未被提及。" },
+              { "opt": "C", "trap": "反向干扰", "why": "白宫反对移民法与原文联邦优先立场矛盾。" },
+              { "opt": "D", "trap": "偷换概念", "why": "核心是权力归属，而非对移民法本身的态度。" }
+            ],
+            "gene": "主旨归纳·核心权力关系遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "On a five to three vote, the Supreme Court knocked out much of Arizona's immigration law Monday — a modest policy victory for the Obama administration.",
+            "cn": "周一，最高法院以 5 比 3 的投票结果否决了亚利桑那州移民法的大部分内容——这是奥巴马政府在政策上的一次小胜。",
+            "vocab": [
+              {"w": "knock out", "ipa": "", "pos": "phr.", "cn": "否决；击倒", "gk": true},
+              {"w": "immigration law", "ipa": "", "pos": "n.", "cn": "移民法", "gk": true},
+              {"w": "modest", "ipa": "/ˈmɑːdɪst/", "pos": "adj.", "cn": "适度的；小规模的", "gk": true},
+              {"w": "administration", "ipa": "/ədˌmɪnɪˈstreɪʃn/", "pos": "n.", "cn": "政府；行政当局", "gk": true}
+            ],
+            "syntax": [
+              "<strong>On a five to three vote</strong> 是介词短语作方式状语。",
+              "主干：<strong>the Supreme Court knocked out much of Arizona's immigration law</strong>。",
+              "破折号后 <strong>a modest policy victory for the Obama administration</strong> 是同位语，评价这一裁决的意义。"
+            ]
+          },
+          {
+            "en": "But on the more important matter of the Constitution, the decision was an 8-0 defeat for the Administration's effort to upset the balance of power between the federal government and the states.",
+            "cn": "但在更重要的宪法问题上，这一裁决是白宫试图打破联邦政府与各州之间权力平衡的努力的一次 8 比 0 的惨败。",
+            "vocab": [
+              {"w": "Constitution", "ipa": "/ˌkɑːnstɪˈtuːʃn/", "pos": "n.", "cn": "宪法", "gk": true},
+              {"w": "defeat", "ipa": "/dɪˈfiːt/", "pos": "n.", "cn": "失败；败北", "gk": true},
+              {"w": "upset", "ipa": "/ʌpˈset/", "pos": "v.", "cn": "打破；颠覆", "gk": true},
+              {"w": "balance of power", "ipa": "", "pos": "n.", "cn": "权力平衡", "gk": true},
+              {"w": "federal government", "ipa": "", "pos": "n.", "cn": "联邦政府", "gk": true}
+            ],
+            "syntax": [
+              "<strong>on the more important matter of the Constitution</strong> 是介词短语作状语，与上句的 policy 形成对比。",
+              "主干：<strong>the decision was an 8-0 defeat</strong>。",
+              "<strong>for the Administration's effort to upset the balance of power</strong> 是介词短语作后置定语，修饰 defeat。",
+              "<strong>between the federal government and the states</strong> 是介词短语作后置定语，修饰 the balance of power。"
+            ]
+          },
+          {
+            "en": "In Arizona v. United States, the majority overturned three of the four contested provisions of Arizona's controversial plan to have state and local police enforce federal immigration law.",
+            "cn": "在\"亚利桑那州诉美国\"案中，多数法官推翻了亚利桑那州备受争议的计划中四项有争议条款中的三项，该计划旨在让州和地方警察执行联邦移民法。",
+            "vocab": [
+              {"w": "overturn", "ipa": "/ˌoʊvərˈtɜːrn/", "pos": "v.", "cn": "推翻；否决", "gk": true},
+              {"w": "contested", "ipa": "/kənˈtestɪd/", "pos": "adj.", "cn": "有争议的", "gk": true},
+              {"w": "provision", "ipa": "/prəˈvɪʒn/", "pos": "n.", "cn": "条款", "gk": true},
+              {"w": "controversial", "ipa": "/ˌkɑːntrəˈvɜːrʃl/", "pos": "adj.", "cn": "有争议的", "gk": true},
+              {"w": "enforce", "ipa": "/ɪnˈfɔːrs/", "pos": "v.", "cn": "执行；实施", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In Arizona v. United States</strong> 是介词短语作状语，标明案件名称。",
+              "主干：<strong>the majority overturned three of the four contested provisions</strong>。",
+              "<strong>of Arizona's controversial plan to have state and local police enforce federal immigration law</strong> 是介词短语作后置定语，修饰 provisions，含不定式 to have...enforce... 作后置定语修饰 plan。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The Constitutional principles that Washington alone has the power to \"establish a uniform Rule of Naturalization\" and that federal laws precede state laws are noncontroversial.",
+            "cn": "宪法原则——只有华盛顿（联邦政府）有权\"制定统一的归化规则\"，并且联邦法律优先于州法律——是无可争议的。",
+            "vocab": [
+              {"w": "Constitutional", "ipa": "/ˌkɑːnstɪˈtuːʃənl/", "pos": "adj.", "cn": "宪法的", "gk": true},
+              {"w": "principle", "ipa": "/ˈprɪnsəpl/", "pos": "n.", "cn": "原则", "gk": true},
+              {"w": "uniform", "ipa": "/ˈjuːnɪfɔːrm/", "pos": "adj.", "cn": "统一的", "gk": true},
+              {"w": "naturalization", "ipa": "/ˌnætʃrələˈzeɪʃn/", "pos": "n.", "cn": "归化；入籍", "gk": false},
+              {"w": "precede", "ipa": "/prɪˈsiːd/", "pos": "v.", "cn": "优先于；在……之前", "gk": true},
+              {"w": "noncontroversial", "ipa": "/ˌnɑːnkɑːntrəˈvɜːrʃl/", "pos": "adj.", "cn": "无可争议的", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>The Constitutional principles are noncontroversial</strong>。",
+              "两个 that 引导的<strong>同位语从句</strong>并列解释 principles：① <strong>that Washington alone has the power to \"establish a uniform Rule of Naturalization\"</strong>；② <strong>that federal laws precede state laws</strong>。",
+              "两个同位语从句被 are noncontroversial 隔开，这是考研长难句的经典结构——主谓被修饰成分分割。"
+            ]
+          },
+          {
+            "en": "Arizona had attempted to fashion state policies that ran parallel to the existing federal ones.",
+            "cn": "亚利桑那州曾试图制定与现行联邦政策平行的州政策。",
+            "vocab": [
+              {"w": "fashion", "ipa": "/ˈfæʃn/", "pos": "v.", "cn": "制定；塑造", "gk": true},
+              {"w": "run parallel to", "ipa": "", "pos": "phr.", "cn": "与……平行", "gk": false},
+              {"w": "existing", "ipa": "/ɪɡˈzɪstɪŋ/", "pos": "adj.", "cn": "现有的；现行的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Arizona had attempted to fashion state policies</strong>。",
+              "<strong>that ran parallel to the existing federal ones</strong> 是 that 引导的定语从句，修饰 state policies，ones 指代 policies。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Justice Anthony Kennedy, joined by Chief Justice John Roberts and the Court's liberals, ruled that the state flew too close to the federal sun.",
+            "cn": "安东尼·肯尼迪大法官——首席大法官约翰·罗伯茨和法院的自由派法官也加入了他的阵营——裁定亚利桑那州\"飞得离联邦太阳太近\"。",
+            "vocab": [
+              {"w": "Justice", "ipa": "/ˈdʒʌstɪs/", "pos": "n.", "cn": "大法官", "gk": true},
+              {"w": "Chief Justice", "ipa": "", "pos": "n.", "cn": "首席大法官", "gk": false},
+              {"w": "rule", "ipa": "/ruːl/", "pos": "v.", "cn": "裁定；裁决", "gk": true},
+              {"w": "fly too close to the sun", "ipa": "", "pos": "phr.", "cn": "飞得离太阳太近（喻自取灭亡）", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Justice Anthony Kennedy ruled that...</strong>。",
+              "<strong>joined by Chief Justice John Roberts and the Court's liberals</strong> 是过去分词短语作伴随状语。",
+              "<strong>that the state flew too close to the federal sun</strong> 是 that 引导的宾语从句，flew too close to the federal sun 是比喻用法，源自伊卡洛斯神话，暗示亚利桑那州挑战联邦权威是自取灭亡。"
+            ]
+          },
+          {
+            "en": "On the overturned provisions the majority held that Congress had deliberately \"occupied the field\" and Arizona had thus intruded on the federal government's authority.",
+            "cn": "就那些被推翻的条款而言，多数法官认为国会已经有意\"占据了该领域\"，而亚利桑那州因此侵犯了联邦政府的权力。",
+            "vocab": [
+              {"w": "majority", "ipa": "/məˈdʒɔːrəti/", "pos": "n.", "cn": "多数派；多数法官", "gk": true},
+              {"w": "deliberately", "ipa": "/dɪˈlɪbərətli/", "pos": "adv.", "cn": "有意地；故意地", "gk": true},
+              {"w": "occupy the field", "ipa": "", "pos": "phr.", "cn": "占据该领域（法律术语）", "gk": false},
+              {"w": "intrude on", "ipa": "", "pos": "phr.", "cn": "侵犯；侵入", "gk": true},
+              {"w": "authority", "ipa": "/əˈθɔːrəti/", "pos": "n.", "cn": "权力；权威", "gk": true}
+            ],
+            "syntax": [
+              "<strong>On the overturned provisions</strong> 是介词短语作状语。",
+              "主干：<strong>the majority held that...</strong>，that 引导宾语从句。",
+              "宾语从句含两个并列分句：① <strong>Congress had deliberately \"occupied the field\"</strong>；② <strong>Arizona had thus intruded on the federal government's authority</strong>。"
+            ]
+          },
+          {
+            "en": "However, the Justices said that Arizona police would be allowed to verify the legal status of people who come in contact with law enforcement.",
+            "cn": "然而，大法官们表示，亚利桑那州警察将被允许核查与执法部门接触者的合法身份。",
+            "vocab": [
+              {"w": "verify", "ipa": "/ˈverɪfaɪ/", "pos": "v.", "cn": "核查；核实", "gk": true},
+              {"w": "legal status", "ipa": "", "pos": "n.", "cn": "合法身份", "gk": true},
+              {"w": "come in contact with", "ipa": "", "pos": "phr.", "cn": "与……接触", "gk": true},
+              {"w": "law enforcement", "ipa": "", "pos": "n.", "cn": "执法部门；执法", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the Justices said that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>Arizona police would be allowed to verify the legal status of people</strong>，被动语态。",
+              "<strong>who come in contact with law enforcement</strong> 是 who 引导的定语从句，修饰 people。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The White House argued that Arizona's laws conflicted with its enforcement priorities, even if state laws complied with federal statutes to the letter.",
+            "cn": "白宫辩称，亚利桑那州的法律与其执法优先事项相冲突，即使州法律严格遵循了联邦法规。",
+            "vocab": [
+              {"w": "conflict with", "ipa": "", "pos": "phr.", "cn": "与……冲突", "gk": true},
+              {"w": "enforcement priority", "ipa": "", "pos": "n.", "cn": "执法优先事项", "gk": false},
+              {"w": "comply with", "ipa": "", "pos": "phr.", "cn": "遵守；符合", "gk": true},
+              {"w": "federal statute", "ipa": "", "pos": "n.", "cn": "联邦法规", "gk": true},
+              {"w": "to the letter", "ipa": "", "pos": "phr.", "cn": "严格地；一字不差地", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>The White House argued that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>Arizona's laws conflicted with its enforcement priorities</strong>。",
+              "<strong>even if state laws complied with federal statutes to the letter</strong> 是 even if 引导的让步状语从句。"
+            ]
+          },
+          {
+            "en": "In effect, the White House claimed that it could invalidate any otherwise legitimate state law that it disagreed with.",
+            "cn": "实际上，白宫声称它可以废除任何它不认可的、原本合法的州法律。",
+            "vocab": [
+              {"w": "in effect", "ipa": "", "pos": "phr.", "cn": "实际上；事实上", "gk": true},
+              {"w": "invalidate", "ipa": "/ɪnˈvælɪdeɪt/", "pos": "v.", "cn": "使无效；废除", "gk": true},
+              {"w": "otherwise", "ipa": "/ˈʌðərwaɪz/", "pos": "adv.", "cn": "原本；在其他方面", "gk": true},
+              {"w": "legitimate", "ipa": "/lɪˈdʒɪtɪmət/", "pos": "adj.", "cn": "合法的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In effect</strong> 是句子副词，表示\"实际上\"。",
+              "主干：<strong>the White House claimed that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>it could invalidate any otherwise legitimate state law</strong>。",
+              "<strong>that it disagreed with</strong> 是 that 引导的定语从句，修饰 any otherwise legitimate state law。"
+            ]
+          },
+          {
+            "en": "Some powers do belong exclusively to the federal government, and control of citizenship and the borders is among them.",
+            "cn": "有些权力确实专属于联邦政府，对公民身份和边境的控制就是其中之一。",
+            "vocab": [
+              {"w": "exclusively", "ipa": "/ɪkˈskluːsɪvli/", "pos": "adv.", "cn": "专有地；独占地", "gk": true},
+              {"w": "citizenship", "ipa": "/ˈsɪtɪzənʃɪp/", "pos": "n.", "cn": "公民身份", "gk": true},
+              {"w": "border", "ipa": "/ˈbɔːrdər/", "pos": "n.", "cn": "边境", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>Some powers do belong exclusively to the federal government</strong>，do 表示强调。",
+              "第二分句：<strong>control of citizenship and the borders is among them</strong>，them 指代 some powers。"
+            ]
+          },
+          {
+            "en": "But if Congress wanted to prevent states from using their own resources to check immigration status, it could.",
+            "cn": "但如果国会想要阻止各州利用自己的资源来核查移民身份，它是有权这样做的。",
+            "vocab": [
+              {"w": "prevent...from...", "ipa": "", "pos": "phr.", "cn": "阻止……做……", "gk": true},
+              {"w": "resource", "ipa": "/ˈriːsɔːrs/", "pos": "n.", "cn": "资源", "gk": true},
+              {"w": "check", "ipa": "/tʃek/", "pos": "v.", "cn": "核查；检查", "gk": true}
+            ],
+            "syntax": [
+              "<strong>if Congress wanted to prevent states from using their own resources to check immigration status</strong> 是 if 引导的条件状语从句。",
+              "主句：<strong>it could</strong>，could 后省略了 prevent them，指代国会可以阻止各州。"
+            ]
+          },
+          {
+            "en": "It never did so.",
+            "cn": "但国会从未这样做过。",
+            "vocab": [
+              {"w": "never", "ipa": "/ˈnevər/", "pos": "adv.", "cn": "从未；决不", "gk": true}
+            ],
+            "syntax": [
+              "<strong>It never did so</strong> 是简短有力的句子，It 指代 Congress，did so 指代 prevent states from using their own resources。"
+            ]
+          },
+          {
+            "en": "The administration was in essence asserting that because it didn't want to carry out Congress's immigration wishes, no state should be allowed to do so either.",
+            "cn": "政府实质上是在声称，因为它不想执行国会的移民意愿，所以任何州也不应被允许这样做。",
+            "vocab": [
+              {"w": "in essence", "ipa": "", "pos": "phr.", "cn": "实质上；本质上", "gk": true},
+              {"w": "assert", "ipa": "/əˈsɜːrt/", "pos": "v.", "cn": "声称；断言", "gk": true},
+              {"w": "carry out", "ipa": "", "pos": "phr.", "cn": "执行；实施", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The administration was in essence asserting that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>because it didn't want to carry out Congress's immigration wishes, no state should be allowed to do so either</strong>，含 because 引导的原因状语从句。",
+              "<strong>do so</strong> 指代 carry out Congress's immigration wishes。"
+            ]
+          },
+          {
+            "en": "It was not about the states' rights, as some had claimed, but about the federal government's power to enforce its own laws.",
+            "cn": "这不是像一些人声称的那样关乎各州的权利，而是关乎联邦政府执行自己法律的权力。",
+            "vocab": [
+              {"w": "states' rights", "ipa": "", "pos": "n.", "cn": "各州的权利", "gk": false},
+              {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；主张", "gk": true},
+              {"w": "enforce", "ipa": "/ɪnˈfɔːrs/", "pos": "v.", "cn": "执行；实施", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>It was not about the states' rights, but about the federal government's power</strong>，not...but... 并列结构。",
+              "<strong>as some had claimed</strong> 是 as 引导的方式状语从句。",
+              "<strong>to enforce its own laws</strong> 是动词不定式作后置定语，修饰 power。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The Administration is dominant over immigration issues.",
+            "cn": "政府在移民问题上占据主导地位。",
+            "vocab": [
+              {"w": "dominant", "ipa": "/ˈdɑːmɪnənt/", "pos": "adj.", "cn": "主导的；占优势的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>The Administration is dominant over immigration issues</strong> 是主系表结构，dominant over 意为\"在……上占主导地位\"。"
+            ]
+          },
+          {
+            "en": "Arizona had attempted to fashion state policies that ran parallel to the existing federal ones.",
+            "cn": "亚利桑那州曾试图制定与现行联邦政策平行的州政策。",
+            "vocab": [
+              {"w": "fashion", "ipa": "/ˈfæʃn/", "pos": "v.", "cn": "制定；塑造", "gk": true},
+              {"w": "run parallel to", "ipa": "", "pos": "phr.", "cn": "与……平行", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Arizona had attempted to fashion state policies</strong>。",
+              "<strong>that ran parallel to the existing federal ones</strong> 是 that 引导的定语从句，修饰 state policies。"
+            ]
+          },
+          {
+            "en": "But the Court's decision may have a more lasting impact on the balance of power between the federal government and the states.",
+            "cn": "但法院的裁决可能对联邦政府与各州之间的权力平衡产生更持久的影响。",
+            "vocab": [
+              {"w": "lasting", "ipa": "/ˈlæstɪŋ/", "pos": "adj.", "cn": "持久的；永久的", "gk": true},
+              {"w": "impact on", "ipa": "", "pos": "phr.", "cn": "对……的影响", "gk": true},
+              {"w": "balance of power", "ipa": "", "pos": "n.", "cn": "权力平衡", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the Court's decision may have a more lasting impact on the balance of power</strong>。",
+              "<strong>between the federal government and the states</strong> 是介词短语作后置定语，修饰 the balance of power。"
+            ]
+          },
+          {
+            "en": "For the first time in decades, the Supreme Court has placed a limit on the federal government's power over the states.",
+            "cn": "几十年来第一次，最高法院对联邦政府凌驾于各州之上的权力设定了限制。",
+            "vocab": [
+              {"w": "for the first time", "ipa": "", "pos": "phr.", "cn": "第一次", "gk": true},
+              {"w": "place a limit on", "ipa": "", "pos": "phr.", "cn": "对……设定限制", "gk": false},
+              {"w": "power over", "ipa": "", "pos": "phr.", "cn": "对……的权力", "gk": true}
+            ],
+            "syntax": [
+              "<strong>For the first time in decades</strong> 是时间状语。",
+              "主干：<strong>the Supreme Court has placed a limit on the federal government's power</strong>。",
+              "<strong>over the states</strong> 是介词短语作后置定语，修饰 power。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "administration", "ipa": "/ədˌmɪnɪˈstreɪʃn/", "pos": "n.", "cn": "政府；行政当局"},
+        {"w": "assert", "ipa": "/əˈsɜːrt/", "pos": "v.", "cn": "声称；断言"},
+        {"w": "authority", "ipa": "/əˈθɔːrəti/", "pos": "n.", "cn": "权力；权威"},
+        {"w": "balance of power", "ipa": "", "pos": "n.", "cn": "权力平衡"},
+        {"w": "border", "ipa": "/ˈbɔːrdər/", "pos": "n.", "cn": "边境"},
+        {"w": "carry out", "ipa": "", "pos": "phr.", "cn": "执行；实施"},
+        {"w": "check", "ipa": "/tʃek/", "pos": "v.", "cn": "核查；检查"},
+        {"w": "Chief Justice", "ipa": "", "pos": "n.", "cn": "首席大法官"},
+        {"w": "citizenship", "ipa": "/ˈsɪtɪzənʃɪp/", "pos": "n.", "cn": "公民身份"},
+        {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；主张"},
+        {"w": "come in contact with", "ipa": "", "pos": "phr.", "cn": "与……接触"},
+        {"w": "comply with", "ipa": "", "pos": "phr.", "cn": "遵守；符合"},
+        {"w": "conflict with", "ipa": "", "pos": "phr.", "cn": "与……冲突"},
+        {"w": "Constitution", "ipa": "/ˌkɑːnstɪˈtuːʃn/", "pos": "n.", "cn": "宪法"},
+        {"w": "Constitutional", "ipa": "/ˌkɑːnstɪˈtuːʃənl/", "pos": "adj.", "cn": "宪法的"},
+        {"w": "contested", "ipa": "/kənˈtestɪd/", "pos": "adj.", "cn": "有争议的"},
+        {"w": "controversial", "ipa": "/ˌkɑːntrəˈvɜːrʃl/", "pos": "adj.", "cn": "有争议的"},
+        {"w": "defeat", "ipa": "/dɪˈfiːt/", "pos": "n.", "cn": "失败；败北"},
+        {"w": "deliberately", "ipa": "/dɪˈlɪbərətli/", "pos": "adv.", "cn": "有意地；故意地"},
+        {"w": "dominant", "ipa": "/ˈdɑːmɪnənt/", "pos": "adj.", "cn": "主导的；占优势的"},
+        {"w": "enforce", "ipa": "/ɪnˈfɔːrs/", "pos": "v.", "cn": "执行；实施"},
+        {"w": "enforcement priority", "ipa": "", "pos": "n.", "cn": "执法优先事项"},
+        {"w": "exclusively", "ipa": "/ɪkˈskluːsɪvli/", "pos": "adv.", "cn": "专有地；独占地"},
+        {"w": "existing", "ipa": "/ɪɡˈzɪstɪŋ/", "pos": "adj.", "cn": "现有的；现行的"},
+        {"w": "fashion", "ipa": "/ˈfæʃn/", "pos": "v.", "cn": "制定；塑造"},
+        {"w": "federal government", "ipa": "", "pos": "n.", "cn": "联邦政府"},
+        {"w": "federal statute", "ipa": "", "pos": "n.", "cn": "联邦法规"},
+        {"w": "fly too close to the sun", "ipa": "", "pos": "phr.", "cn": "飞得离太阳太近（喻自取灭亡）"},
+        {"w": "for the first time", "ipa": "", "pos": "phr.", "cn": "第一次"},
+        {"w": "immigration law", "ipa": "", "pos": "n.", "cn": "移民法"},
+        {"w": "impact on", "ipa": "", "pos": "phr.", "cn": "对……的影响"},
+        {"w": "in effect", "ipa": "", "pos": "phr.", "cn": "实际上；事实上"},
+        {"w": "in essence", "ipa": "", "pos": "phr.", "cn": "实质上；本质上"},
+        {"w": "intrude on", "ipa": "", "pos": "phr.", "cn": "侵犯；侵入"},
+        {"w": "invalidate", "ipa": "/ɪnˈvælɪdeɪt/", "pos": "v.", "cn": "使无效；废除"},
+        {"w": "Justice", "ipa": "/ˈdʒʌstɪs/", "pos": "n.", "cn": "大法官"},
+        {"w": "knock out", "ipa": "", "pos": "phr.", "cn": "否决；击倒"},
+        {"w": "lasting", "ipa": "/ˈlæstɪŋ/", "pos": "adj.", "cn": "持久的；永久的"},
+        {"w": "law enforcement", "ipa": "", "pos": "n.", "cn": "执法部门；执法"},
+        {"w": "legal status", "ipa": "", "pos": "n.", "cn": "合法身份"},
+        {"w": "legitimate", "ipa": "/lɪˈdʒɪtɪmət/", "pos": "adj.", "cn": "合法的"},
+        {"w": "majority", "ipa": "/məˈdʒɔːrəti/", "pos": "n.", "cn": "多数派；多数法官"},
+        {"w": "modest", "ipa": "/ˈmɑːdɪst/", "pos": "adj.", "cn": "适度的；小规模的"},
+        {"w": "naturalization", "ipa": "/ˌnætʃrələˈzeɪʃn/", "pos": "n.", "cn": "归化；入籍"},
+        {"w": "never", "ipa": "/ˈnevər/", "pos": "adv.", "cn": "从未；决不"},
+        {"w": "noncontroversial", "ipa": "/ˌnɑːnkɑːntrəˈvɜːrʃl/", "pos": "adj.", "cn": "无可争议的"},
+        {"w": "occupy the field", "ipa": "", "pos": "phr.", "cn": "占据该领域（法律术语）"},
+        {"w": "otherwise", "ipa": "/ˈʌðərwaɪz/", "pos": "adv.", "cn": "原本；在其他方面"},
+        {"w": "overturn", "ipa": "/ˌoʊvərˈtɜːrn/", "pos": "v.", "cn": "推翻；否决"},
+        {"w": "place a limit on", "ipa": "", "pos": "phr.", "cn": "对……设定限制"},
+        {"w": "power over", "ipa": "", "pos": "phr.", "cn": "对……的权力"},
+        {"w": "precede", "ipa": "/prɪˈsiːd/", "pos": "v.", "cn": "优先于；在……之前"},
+        {"w": "prevent...from...", "ipa": "", "pos": "phr.", "cn": "阻止……做……"},
+        {"w": "principle", "ipa": "/ˈprɪnsəpl/", "pos": "n.", "cn": "原则"},
+        {"w": "provision", "ipa": "/prəˈvɪʒn/", "pos": "n.", "cn": "条款"},
+        {"w": "resource", "ipa": "/ˈriːsɔːrs/", "pos": "n.", "cn": "资源"},
+        {"w": "rule", "ipa": "/ruːl/", "pos": "v.", "cn": "裁定；裁决"},
+        {"w": "run parallel to", "ipa": "", "pos": "phr.", "cn": "与……平行"},
+        {"w": "states' rights", "ipa": "", "pos": "n.", "cn": "各州的权利"},
+        {"w": "to the letter", "ipa": "", "pos": "phr.", "cn": "严格地；一字不差地"},
+        {"w": "uniform", "ipa": "/ˈjuːnɪfɔːrm/", "pos": "adj.", "cn": "统一的"},
+        {"w": "upset", "ipa": "/ʌpˈset/", "pos": "v.", "cn": "打破；颠覆"},
+        {"w": "verify", "ipa": "/ˈverɪfaɪ/", "pos": "v.", "cn": "核查；核实"}
+      ]
+    }
+  ]
+}

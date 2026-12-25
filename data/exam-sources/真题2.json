@@ -1,0 +1,574 @@
+{
+  "articles": [
+    {
+      "id": "2006-text1",
+      "category": "exam",
+      "year": "2006",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2006年 Text 1",
+      "date": "2006年真题",
+      "readMin": "13",
+      "tagline": "Society · Immigration · Culture · 2006",
+      "mastheadSub": ["The Great American Melting Pot", "同化机器与移民融入"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "The Great American Melting Pot:",
+      "headlineEm": "Immigrants in the Age of Assimilation.",
+      "deck": "In spite of \"endless talk of difference,\" American society is an amazing machine for homogenizing people. Immigrants are quickly fitting into this common culture, which may not be altogether elevating but is hardly poisonous.",
+      "byline": "2006年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Society · Immigration · Culture · Assimilation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 3,
+        "quote": "By the third generation, the original language is lost in the majority of immigrant families.",
+        "cite": "— On linguistic assimilation"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 词义 / 细节 / 推理 / 例证 / 态度",
+        "intro": "2006年英语一 Text 1 原题。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "词义题",
+            "stem": "The word \"homogenizing\" (Line 2, Paragraph 1) most probably means ______.",
+            "options": ["identifying", "associating", "assimilating", "monopolizing"],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（语境推断）：</strong>定位首段首句。下文连续出现三处同义线索：① the democratizing <strong>uniformity</strong> of dress and discourse（服饰与话语趋向民主化的<strong>统一</strong>）；② People are absorbed into \"a culture of consumption\"（人们被吸收进一种消费文化）；③ The mass media, advertising and sports are other <strong>forces for homogenization</strong>（大众传媒、广告和体育是<strong>同化</strong>的其他力量）。三处共同指向 assimilating（使同化）的语义场。<br><br><strong>干扰项 A（语境不符）：</strong>identifying 意为“识别”，与“使变得相同”无关。<br><strong>干扰项 B（偷换概念）：</strong>associating 意为“联系”，只是手段不是结果。<br><strong>干扰项 D（无中生有）：</strong>monopolizing 意为“垄断”，原文未涉及。",
+            "gene": "生词猜义·语境推断失误",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "细节题",
+            "stem": "According to the author, the department stores of the 19th century ______.",
+            "options": [
+              "played a role in the spread of popular culture",
+              "became intimate shops for common consumers",
+              "satisfied the needs of a knowledgeable elite",
+              "owed its emergence to the culture of consumption"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.1 第三句：\"People are absorbed into 'a culture of consumption' launched by the 19th-century department stores...\"，即这些百货商店<strong>发起了消费文化</strong>，且是\"stores anyone could enter, regardless of class or background\"，把购物变成\"a public and democratic act\"，因此它在流行文化传播中起了作用。<br><br><strong>干扰项 B（正反混淆）：</strong>原文明确说 Instead of intimate shops... these were stores anyone could enter，与“私密商店”相反。<br><strong>干扰项 C（张冠李戴）：</strong>知识精英是 intimate shops 的客群，而非百货商店。<br><strong>干扰项 D（因果倒置）：</strong>是百货商店发起了消费文化，而非其出现归功于消费文化。",
+            "gene": "细节定位·因果倒置误选",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "推理题",
+            "stem": "The text suggests that immigrants now in the U.S. ______.",
+            "options": [
+              "are resistant to homogenization",
+              "exert a great influence on American culture",
+              "are hardly a threat to the common culture",
+              "constitute the majority of the population"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换）：</strong>定位 Para.2 首句：\"Immigrants are quickly fitting into this common culture, which may not be altogether elevating but is <strong>hardly poisonous</strong>.\" 正确项把 hardly poisonous（几乎无害）同义改写为 <strong>hardly a threat</strong>。<br><br><strong>干扰项 A（反向干扰）：</strong>原文说移民 quickly fitting in，与“抵制同化”相反。<br><strong>干扰项 B（无中生有）：</strong>全文强调移民被同化，未称其影响美国文化。<br><strong>干扰项 D（数字误读）：</strong>1998 年移民仅占人口 9.8%，非多数。",
+            "gene": "反向干扰误选",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "例证题",
+            "stem": "Why are Arnold Schwarzenegger and Garth Brooks mentioned in Paragraph 5?",
+            "options": [
+              "To prove their popularity around the world.",
+              "To reveal the public's fear of immigrants.",
+              "To give examples of successful immigrants.",
+              "To show the powerful influence of American culture."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（论据→论点）：</strong>定位 Para.5：作者转述罗德里格斯的话——\"children in remote villages around the world are fans of superstars like Arnold Schwarzenegger and Garth Brooks\"，紧接着 yet \"some Americans fear that immigrants... remain somehow immune to the nation's assimilative power.\" 论据服务于论点：连世界偏远村庄的孩子都是美国巨星的粉丝，说明<strong>美国文化有着强大的对外辐射力</strong>——与美国社会强大的同化力一脉相承，从而反衬国内担忧之荒谬。<br><br><strong>干扰项 A（停留表层）：</strong>知名度只是论据表层，作者真实意图是文化辐射力。<br><strong>干扰项 B（张冠李戴）：</strong>“对移民的担忧”是反方观点，作者引用正是为了反驳。<br><strong>干扰项 C（过度引申）：</strong>这两位是美国本土明星，非成功移民的例子。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "态度题",
+            "stem": "In the author's opinion, the absorption of immigrants into American society is ______.",
+            "options": ["rewarding", "successful", "fruitless", "harmful"],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（全文态度综合）：</strong>证据链：① Para.1-2 提出\"美国社会是同化机器\"、移民\"迅速融入\"；② Para.3-4 以三大指标（语言/房产/通婚）用数据支撑——原语言\"到第三代即失\"、移民房产拥有率 75.6% 高于本土 69.8%、异族通婚率高；③ Para.6 收束：\"today's social indices hardly suggest a dark and deteriorating social environment\"。综合判断，作者认为移民融入是<strong>成功的</strong>。<br><br><strong>干扰项 A（偷换概念）：</strong>rewarding 侧重“有回报/有益”，作者论证的是“成功/顺利”。<br><strong>干扰项 C（反向干扰）：</strong>fruitless 与全文证据相反。<br><strong>干扰项 D（反向干扰）：</strong>harmful 与原文 hardly poisonous 直接矛盾。",
+            "gene": "态度倾向误判",
+            "skill": "作者态度"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "总—分—总论证结构：①首段提出核心论点——'美国社会是一台惊人的同化机器'（以19世纪百货商店与消费文化为象喻）；②第二段用历史对比数据（1900 vs 1998 移民比例）反驳'移民空前'的错觉；③第三、四段以三大同化指标（语言、房产、异族通婚）逐层论证融入程度；④第五段转述反方担忧并反驳；⑤第六段以'社会指数'作结，态度审慎乐观。",
+        "mainline": "作者的核心立场是：当代移民不但没有抵制同化，其融入速度与程度也不弱于历史。全文通过历史对比、数据支撑、指标论证三条路径，逐层瓦解'移民威胁论'，最终给出审慎乐观的判断。",
+        "recap": "本篇是考研英语一态度题+例证题的经典范本。把握三点即可通吃：①抓住首段'homogenizing'与'forces for homogenization'这一语义场，词义题迎刃而解；②识别第三、四段的'数据+指标'论证模式，细节题精准定位；③留意第五段'论据服务于论点'的写作意图，例证题不落表层。全文态度的落点在末段'hardly suggest a dark and deteriorating social environment'——审慎乐观。",
+        "questions": [
+          {
+            "qIdx": 1,
+            "type": "词义题",
+            "answer": "C",
+            "locate": { "para": 0, "sent": 0 },
+            "quote": "In spite of \"endless talk of difference,\" American society is an amazing machine for homogenizing people.",
+            "path": "定位首段首句；下文连续出现三处同义线索：① the democratizing uniformity of dress and discourse（趋向民主化的统一）；② People are absorbed into \"a culture of consumption\"（被吸收进消费文化）；③ The mass media, advertising and sports are other forces for homogenization（其他同化力量）。三处共同指向 assimilating（使同化）。",
+            "distractors": [
+              { "opt": "A", "trap": "语境不符", "why": "identifying 意为'识别'，与'使变得相同'无关。" },
+              { "opt": "B", "trap": "偷换概念", "why": "associating 意为'联系'，只是手段不是结果。" },
+              { "opt": "D", "trap": "无中生有", "why": "monopolizing 意为'垄断'，原文未涉及。" }
+            ],
+            "gene": "生词猜义·语境推断失误",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 2,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 0, "sent": 2 },
+            "quote": "People are absorbed into \"a culture of consumption\" launched by the 19th-century department stores that offered \"vast arrays of goods in an elegant atmosphere.\"",
+            "path": "题干关键词 department stores 定位到第一段第三句；原文说这些百货商店'发起了消费文化'，且'任何人都能进入'，'使购物成为公开民主的行为'，即在大众文化传播中发挥了作用。",
+            "distractors": [
+              { "opt": "B", "trap": "正反混淆", "why": "原文明确说 these were stores anyone could enter，与 intimate shops 相反。" },
+              { "opt": "C", "trap": "张冠李戴", "why": "知识精英是 intimate shops 的客群，非百货商店。" },
+              { "opt": "D", "trap": "因果倒置", "why": "百货商店发起了消费文化，而非其出现归功于消费文化。" }
+            ],
+            "gene": "细节定位·因果倒置误选",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 3,
+            "type": "推理题",
+            "answer": "C",
+            "locate": { "para": 1, "sent": 0 },
+            "quote": "Immigrants are quickly fitting into this common culture, which may not be altogether elevating but is hardly poisonous.",
+            "path": "定位第二段首句；作者说移民'迅速融入共同文化''这种文化并非全然高雅，但几乎无害'。正确项 C 是对 is hardly poisonous 的同义改写。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说移民正迅速融入，而非抵制。" },
+              { "opt": "B", "trap": "无中生有", "why": "文章强调移民被同化，未提其对美国文化的影响。" },
+              { "opt": "D", "trap": "数字误读", "why": "1998 年移民仅占 9.8%，不是多数。" }
+            ],
+            "gene": "反向干扰误选",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 4,
+            "type": "例证题",
+            "answer": "D",
+            "locate": { "para": 4, "sent": 0 },
+            "quote": "Rodriguez notes that children in remote villages around the world are fans of superstars like Arnold Schwarzenegger and Garth Brooks, yet \"some Americans fear that immigrants living within the United States remain somehow immune to the nation's assimilative power.\"",
+            "path": "定位第五段；作者转述罗德里格斯的话——'世界偏远村庄的孩子都是美国巨星的粉丝'，用以反衬美国国内'移民不受同化'的担忧。论据服务于论点：展示美国文化强大的对外辐射力，与美国社会强大的同化力一脉相承。",
+            "distractors": [
+              { "opt": "A", "trap": "停留表层", "why": "知名度只是论据表层，作者意图是展示文化辐射力。" },
+              { "opt": "B", "trap": "张冠李戴", "why": "对移民的担忧是反方观点，作者引用它是为了反驳。" },
+              { "opt": "C", "trap": "过度引申", "why": "两位是美国本土明星，不是成功移民的例子。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 5,
+            "type": "态度题",
+            "answer": "B",
+            "locate": { "para": 5, "sent": 3 },
+            "quote": "But particularly when viewed against America's turbulent past, today's social indices hardly suggest a dark and deteriorating social environment.",
+            "path": "全文态度题，需综合判断：Para.1-4 用历史数据、语言/房产/通婚三大指标证明同化正在顺利进行；Para.5 以'美国文化全球辐射'反衬；Para.6 收束：虽有分歧，但社会指数不显示'黑暗与恶化'。综合可知作者认为移民融入是成功的。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "rewarding 侧重'有回报/有益'，作者论证的是'成功/顺利'。" },
+              { "opt": "C", "trap": "反向干扰", "why": "fruitless 与全文证据相反。" },
+              { "opt": "D", "trap": "反向干扰", "why": "harmful 与原文 hardly poisonous 直接矛盾。" }
+            ],
+            "gene": "态度倾向误判",
+            "skill": "作者态度"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "In spite of \"endless talk of difference,\" American society is an amazing machine for homogenizing people.",
+            "cn": "尽管人们无休无止地谈论差异，美国社会仍是一台令人惊叹的人类同化机器。",
+            "vocab": [
+              {"w": "in spite of", "ipa": "", "pos": "phr.", "cn": "尽管；不管", "gk": true},
+              {"w": "endless", "ipa": "/ˈendləs/", "pos": "adj.", "cn": "无休止的", "gk": true},
+              {"w": "homogenize", "ipa": "/həˈmɑːdʒənaɪz/", "pos": "v.", "cn": "使同化；使均匀", "gk": false}
+            ],
+            "syntax": [
+              "<strong>In spite of \"endless talk of difference\"</strong> 是 In spite of 引导的让步状语。",
+              "主干：<strong>American society is an amazing machine for homogenizing people</strong>，介词短语 for homogenizing people 作后置定语修饰 machine。"
+            ]
+          },
+          {
+            "en": "There is \"the democratizing uniformity of dress and discourse, and the casualness and absence of deference\" characteristic of popular culture.",
+            "cn": "流行文化的特征是“服饰和话语趋向民主化的统一，以及随意性和缺乏尊崇”。",
+            "vocab": [
+              {"w": "democratize", "ipa": "/dɪˈmɑːkrətaɪz/", "pos": "v.", "cn": "使民主化", "gk": false},
+              {"w": "uniformity", "ipa": "/ˌjuːnɪˈfɔːrməti/", "pos": "n.", "cn": "统一；一致", "gk": false},
+              {"w": "discourse", "ipa": "/ˈdɪskɔːrs/", "pos": "n.", "cn": "话语；论述", "gk": true},
+              {"w": "casualness", "ipa": "/ˈkæʒuəlnəs/", "pos": "n.", "cn": "随意；漫不经心", "gk": false},
+              {"w": "deference", "ipa": "/ˈdefərəns/", "pos": "n.", "cn": "尊崇；敬重", "gk": false},
+              {"w": "characteristic", "ipa": "/ˌkærəktəˈrɪstɪk/", "pos": "adj.", "cn": "特有的；典型的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>There is...</strong> 是 there be 存在句。",
+              "主语是 <strong>the democratizing uniformity of dress and discourse, and the casualness and absence of deference</strong>（并列名词短语）。",
+              "<strong>characteristic of popular culture</strong> 是形容词短语作后置定语，修饰前面整个主语。"
+            ]
+          },
+          {
+            "en": "People are absorbed into \"a culture of consumption\" launched by the 19th-century department stores that offered \"vast arrays of goods in an elegant atmosphere.\"",
+            "cn": "人们被一种“消费文化”所吸收，这种文化是由19世纪的百货商店发起的，它们在优雅的氛围中提供“大量的商品”。",
+            "vocab": [
+              {"w": "absorb", "ipa": "/əbˈzɔːrb/", "pos": "v.", "cn": "吸收；使专心", "gk": true},
+              {"w": "consumption", "ipa": "/kənˈsʌmpʃn/", "pos": "n.", "cn": "消费；消耗", "gk": true},
+              {"w": "launch", "ipa": "/lɔːntʃ/", "pos": "v.", "cn": "发起；发射", "gk": true},
+              {"w": "department store", "ipa": "", "pos": "n.", "cn": "百货商店", "gk": true},
+              {"w": "vast", "ipa": "/væst/", "pos": "adj.", "cn": "巨大的；大量的", "gk": true},
+              {"w": "array", "ipa": "/əˈreɪ/", "pos": "n.", "cn": "一系列；排列", "gk": true},
+              {"w": "elegant", "ipa": "/ˈelɪɡənt/", "pos": "adj.", "cn": "优雅的", "gk": true},
+              {"w": "atmosphere", "ipa": "/ˈætməsfɪr/", "pos": "n.", "cn": "气氛；大气", "gk": true}
+            ],
+            "syntax": [
+              "<strong>People are absorbed into \"a culture of consumption\"</strong> 是被动语态。",
+              "<strong>launched by the 19th-century department stores</strong> 是过去分词短语作后置定语，修饰 a culture of consumption。",
+              "<strong>that offered \"vast arrays of goods in an elegant atmosphere\"</strong> 是 that 引导的定语从句，修饰 department stores。"
+            ]
+          },
+          {
+            "en": "Instead of intimate shops catering to a knowledgeable elite,\" these were stores \"anyone could enter, regardless of class or background.",
+            "cn": "这些商店“不同于迎合知识精英的私密商店”，是“任何人，不论阶级或背景，都能进入的商店。",
+            "vocab": [
+              {"w": "instead of", "ipa": "", "pos": "phr.", "cn": "而不是；代替", "gk": true},
+              {"w": "intimate", "ipa": "/ˈɪntɪmət/", "pos": "adj.", "cn": "私密的；亲密的", "gk": true},
+              {"w": "cater to", "ipa": "", "pos": "phr.", "cn": "迎合；满足", "gk": true},
+              {"w": "knowledgeable", "ipa": "/ˈnɑːlɪdʒəbl/", "pos": "adj.", "cn": "知识渊博的", "gk": true},
+              {"w": "elite", "ipa": "/eɪˈliːt/", "pos": "n.", "cn": "精英；上层集团", "gk": true},
+              {"w": "regardless of", "ipa": "", "pos": "phr.", "cn": "不管；不顾", "gk": true},
+              {"w": "background", "ipa": "/ˈbækɡraʊnd/", "pos": "n.", "cn": "背景；出身", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Instead of intimate shops catering to a knowledgeable elite</strong> 是介词短语作状语，catering 是现在分词作后置定语修饰 shops。",
+              "主干：<strong>these were stores</strong>。",
+              "<strong>anyone could enter, regardless of class or background</strong> 是省略关系代词的定语从句，修饰 stores；regardless of 是介词短语作状语。"
+            ]
+          },
+          {
+            "en": "This turned shopping into a public and democratic act.\"",
+            "cn": "这使购物成为一种公开而民主的行为。”",
+            "vocab": [
+              {"w": "turn...into...", "ipa": "", "pos": "phr.", "cn": "把……变成……", "gk": true},
+              {"w": "public", "ipa": "/ˈpʌblɪk/", "pos": "adj.", "cn": "公开的；公众的", "gk": true},
+              {"w": "democratic", "ipa": "/ˌdeməˈkrætɪk/", "pos": "adj.", "cn": "民主的", "gk": true},
+              {"w": "act", "ipa": "/ækt/", "pos": "n.", "cn": "行为；举动", "gk": true}
+            ],
+            "syntax": [
+              "<strong>This turned shopping into a public and democratic act</strong> 是 turn A into B 结构，this 指代上句所说“任何人都能进店”。"
+            ]
+          },
+          {
+            "en": "The mass media, advertising and sports are other forces for homogenization.",
+            "cn": "大众传媒、广告和体育是同化的其他力量。",
+            "vocab": [
+              {"w": "mass media", "ipa": "", "pos": "n.", "cn": "大众传媒", "gk": true},
+              {"w": "advertising", "ipa": "/ˈædvərtaɪzɪŋ/", "pos": "n.", "cn": "广告；广告业", "gk": true},
+              {"w": "force", "ipa": "/fɔːrs/", "pos": "n.", "cn": "力量；势力", "gk": true},
+              {"w": "homogenization", "ipa": "/həˌmɑːdʒənaɪˈzeɪʃn/", "pos": "n.", "cn": "同化", "gk": false}
+            ],
+            "syntax": [
+              "<strong>The mass media, advertising and sports are other forces for homogenization</strong> 是主系表结构，句首的并列名词作主语，other forces for homogenization 作表语，与首句 homogenizing 首尾呼应。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Immigrants are quickly fitting into this common culture, which may not be altogether elevating but is hardly poisonous.",
+            "cn": "移民们正迅速融入这种共同文化，这种文化可能并不全然高雅，但也绝无害处。",
+            "vocab": [
+              {"w": "immigrant", "ipa": "/ˈɪmɪɡrənt/", "pos": "n.", "cn": "移民", "gk": true},
+              {"w": "fit into", "ipa": "", "pos": "phr.", "cn": "适应；融入", "gk": true},
+              {"w": "common culture", "ipa": "", "pos": "n.", "cn": "共同文化", "gk": false},
+              {"w": "altogether", "ipa": "/ˌɔːltəˈɡeðər/", "pos": "adv.", "cn": "完全地；总共", "gk": true},
+              {"w": "elevating", "ipa": "/ˈelɪveɪtɪŋ/", "pos": "adj.", "cn": "高雅的；提升的", "gk": true},
+              {"w": "hardly", "ipa": "/ˈhɑːrdli/", "pos": "adv.", "cn": "几乎不", "gk": true},
+              {"w": "poisonous", "ipa": "/ˈpɔɪzənəs/", "pos": "adj.", "cn": "有害的；有毒的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Immigrants are quickly fitting into this common culture</strong>。",
+              "<strong>which may not be altogether elevating but is hardly poisonous</strong> 是 which 引导的非限制性定语从句，修饰 this common culture，内含 not...but... 的对比结构。"
+            ]
+          },
+          {
+            "en": "Writing for the National Immigration Forum, Gregory Rodriguez reports that today's immigration is neither at unprecedented levels nor resistant to assimilation.",
+            "cn": "在为全国移民论坛撰写的文章中，格雷戈里·罗德里格斯报告说，如今的移民既未达到前所未有的水平，也没有抵制同化。",
+            "vocab": [
+              {"w": "forum", "ipa": "/ˈfɔːrəm/", "pos": "n.", "cn": "论坛", "gk": true},
+              {"w": "report", "ipa": "/rɪˈpɔːrt/", "pos": "v.", "cn": "报告；报道", "gk": true},
+              {"w": "unprecedented", "ipa": "/ʌnˈpresɪdentɪd/", "pos": "adj.", "cn": "前所未有的", "gk": false},
+              {"w": "resistant", "ipa": "/rɪˈzɪstənt/", "pos": "adj.", "cn": "抵制的；抵抗的", "gk": true},
+              {"w": "assimilation", "ipa": "/əˌsɪməˈleɪʃn/", "pos": "n.", "cn": "同化；吸收", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Writing for the National Immigration Forum</strong> 是现在分词短语作状语。",
+              "主干：<strong>Gregory Rodriguez reports that...</strong>，that 引导宾语从句。",
+              "宾语从句内部：<strong>today's immigration is neither at unprecedented levels nor resistant to assimilation</strong> 是 neither...nor... 结构。"
+            ]
+          },
+          {
+            "en": "In 1998 immigrants were 9.8 percent of population; in 1900, 13.6 percent.",
+            "cn": "1998 年，移民占人口的 9.8%；1900 年为 13.6%。",
+            "vocab": [
+              {"w": "percent", "ipa": "/pərˈsent/", "pos": "n.", "cn": "百分比", "gk": true},
+              {"w": "population", "ipa": "/ˌpɑːpjuˈleɪʃn/", "pos": "n.", "cn": "人口", "gk": true}
+            ],
+            "syntax": [
+              "这是分号连接的对比结构，第二分句省略了相同成分 immigrants were。"
+            ]
+          },
+          {
+            "en": "In the 10 years prior to 1990, 3.1 immigrants arrived for every 1,000 residents; in the 10 years prior to 1890, 9.2 for every 1,000.",
+            "cn": "在 1990 年之前的 10 年里，每 1000 名居民中有 3.1 名移民到来；在 1890 年之前的 10 年里，每 1000 名居民中有 9.2 名。",
+            "vocab": [
+              {"w": "prior to", "ipa": "", "pos": "phr.", "cn": "在……之前", "gk": true},
+              {"w": "resident", "ipa": "/ˈrezɪdənt/", "pos": "n.", "cn": "居民", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In the 10 years prior to 1990</strong> 是时间状语，prior to 是介词短语作后置定语，修饰 the 10 years。",
+              "分号连接两个对比分句，第二分句省略了 immigrants arrived。"
+            ]
+          },
+          {
+            "en": "Now, consider three indices of assimilation — language, home ownership and intermarriage.",
+            "cn": "现在，考虑三个同化的指标——语言、房屋所有权和异族通婚。",
+            "vocab": [
+              {"w": "consider", "ipa": "/kənˈsɪdər/", "pos": "v.", "cn": "考虑；认为", "gk": true},
+              {"w": "index", "ipa": "/ˈɪndeks/", "pos": "n.", "cn": "指标；指数（复数 indices）", "gk": true},
+              {"w": "ownership", "ipa": "/ˈoʊnərʃɪp/", "pos": "n.", "cn": "所有权", "gk": true},
+              {"w": "intermarriage", "ipa": "/ˌɪntərˈmærɪdʒ/", "pos": "n.", "cn": "异族通婚", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Now, consider...</strong> 是祈使句，引出下文三大论据。",
+              "破折号后是三个并列名词作 indices 的同位语，交代论证角度。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The 1990 Census revealed that \"a majority of immigrants from each of the fifteen most common countries of origin spoke English 'well' or 'very well' after ten years of residence.\"",
+            "cn": "1990 年的人口普查显示，“来自 15 个最常见来源国的大多数移民在居住十年后英语说得‘好’或‘很好’”。",
+            "vocab": [
+              {"w": "census", "ipa": "/ˈsensəs/", "pos": "n.", "cn": "人口普查", "gk": false},
+              {"w": "reveal", "ipa": "/rɪˈviːl/", "pos": "v.", "cn": "揭示；显示", "gk": true},
+              {"w": "majority", "ipa": "/məˈdʒɔːrəti/", "pos": "n.", "cn": "大多数", "gk": true},
+              {"w": "origin", "ipa": "/ˈɔːrɪdʒɪn/", "pos": "n.", "cn": "起源；出身", "gk": true},
+              {"w": "residence", "ipa": "/ˈrezɪdəns/", "pos": "n.", "cn": "居住；住所", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The 1990 Census revealed that...</strong>，that 引导宾语从句。",
+              "宾语从句主干：<strong>a majority of immigrants... spoke English 'well' or 'very well'</strong>，介词短语 from each of the fifteen most common countries of origin 作后置定语，after ten years of residence 作时间状语。"
+            ]
+          },
+          {
+            "en": "The children of immigrants tend to be bilingual and proficient in English.",
+            "cn": "移民的子女往往是双语的，且精通英语。",
+            "vocab": [
+              {"w": "tend to", "ipa": "", "pos": "phr.", "cn": "倾向于；往往", "gk": true},
+              {"w": "bilingual", "ipa": "/ˌbaɪˈlɪŋɡwəl/", "pos": "adj.", "cn": "双语的", "gk": false},
+              {"w": "proficient", "ipa": "/prəˈfɪʃnt/", "pos": "adj.", "cn": "精通的；熟练的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>The children of immigrants tend to be bilingual and proficient in English</strong> 是主系表结构，tend to 表示倾向性；bilingual 与 proficient 用 and 并列。"
+            ]
+          },
+          {
+            "en": "\"By the third generation, the original language is lost in the majority of immigrant families.\"",
+            "cn": "“到第三代，大多数移民家庭中原来的语言就丢失了。”",
+            "vocab": [
+              {"w": "generation", "ipa": "/ˌdʒenəˈreɪʃn/", "pos": "n.", "cn": "一代人", "gk": true},
+              {"w": "original", "ipa": "/əˈrɪdʒənl/", "pos": "adj.", "cn": "最初的；原版的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>By the third generation</strong> 是时间状语，by 表示“到……时为止”。",
+              "主干：<strong>the original language is lost in the majority of immigrant families</strong>，被动语态。"
+            ]
+          },
+          {
+            "en": "Hence the description of America as a \"graveyard\" for languages.",
+            "cn": "因此，美国被描述为语言的“坟场”。",
+            "vocab": [
+              {"w": "hence", "ipa": "/hens/", "pos": "adv.", "cn": "因此；从此", "gk": true},
+              {"w": "description", "ipa": "/dɪˈskrɪpʃn/", "pos": "n.", "cn": "描述；形容", "gk": true},
+              {"w": "graveyard", "ipa": "/ˈɡreɪvjɑːrd/", "pos": "n.", "cn": "墓地；坟场", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Hence the description...</strong> 是 Hence 引导的省略句，完整形式为 Hence (comes) the description of America as a \"graveyard\" for languages。",
+              "as a \"graveyard\" for languages 是介词短语作宾语补足语。"
+            ]
+          },
+          {
+            "en": "By 1996 foreign-born immigrants who had arrived before 1970 had a home ownership rate of 75.6 percent, higher than the 69.8 percent rate among native-born Americans.",
+            "cn": "到 1996 年，1970 年前到达的外国出生的移民拥有房屋的比例为 75.6%，高于本土出生的美国人的 69.8%。",
+            "vocab": [
+              {"w": "foreign-born", "ipa": "", "pos": "adj.", "cn": "外国出生的", "gk": false},
+              {"w": "ownership rate", "ipa": "", "pos": "n.", "cn": "拥有率", "gk": false},
+              {"w": "native-born", "ipa": "", "pos": "adj.", "cn": "本土出生的", "gk": false}
+            ],
+            "syntax": [
+              "<strong>By 1996</strong> 是时间状语，by 表示“到……为止”。",
+              "主干：<strong>foreign-born immigrants... had a home ownership rate of 75.6 percent</strong>。",
+              "<strong>who had arrived before 1970</strong> 是 who 引导的定语从句，修饰 immigrants。",
+              "<strong>higher than the 69.8 percent rate among native-born Americans</strong> 是形容词比较结构作后置定语，修饰 75.6 percent。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Foreign-born Asians and Hispanics \"have higher rates of intermarriage than do U.S.-born whites and blacks.\"",
+            "cn": "外国出生的亚裔和西班牙裔“比美国出生的白人和黑人通婚率更高”。",
+            "vocab": [
+              {"w": "Hispanic", "ipa": "/hɪˈspænɪk/", "pos": "n.", "cn": "西班牙裔", "gk": false},
+              {"w": "intermarriage", "ipa": "/ˌɪntərˈmærɪdʒ/", "pos": "n.", "cn": "异族通婚", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Foreign-born Asians and Hispanics have higher rates of intermarriage</strong>。",
+              "<strong>than do U.S.-born whites and blacks</strong> 是 than 引导的比较状语从句，do 代替 have，且用倒装。"
+            ]
+          },
+          {
+            "en": "By the third generation, one third of Hispanic women are married to non-Hispanics, and 41 percent of Asian-American women are married to non-Asians.",
+            "cn": "到第三代，三分之一的西班牙裔女性嫁给了非西班牙裔，41% 的亚裔美国女性嫁给了非亚裔。",
+            "vocab": [
+              {"w": "be married to", "ipa": "", "pos": "phr.", "cn": "与……结婚", "gk": true},
+              {"w": "Asian-American", "ipa": "", "pos": "n.", "cn": "亚裔美国人", "gk": false}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句，构成对异族通婚率的进一步举证。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Rodriguez notes that children in remote villages around the world are fans of superstars like Arnold Schwarzenegger and Garth Brooks, yet \"some Americans fear that immigrants living within the United States remain somehow immune to the nation's assimilative power.\"",
+            "cn": "罗德里格斯指出，世界偏远村庄的孩子们是阿诺德·施瓦辛格和加思·布鲁克斯等巨星的粉丝，然而“一些美国人担心居住在美国的移民在某种程度上不受这个国家同化力量的影响”。",
+            "vocab": [
+              {"w": "remote", "ipa": "/rɪˈmoʊt/", "pos": "adj.", "cn": "遥远的；偏僻的", "gk": true},
+              {"w": "superstar", "ipa": "/ˈsuːpərstɑːr/", "pos": "n.", "cn": "超级明星", "gk": false},
+              {"w": "fear", "ipa": "/fɪr/", "pos": "v.", "cn": "担心；恐惧", "gk": true},
+              {"w": "immune", "ipa": "/ɪˈmjuːn/", "pos": "adj.", "cn": "免疫的；不受影响的", "gk": true},
+              {"w": "assimilative", "ipa": "/əˈsɪməleɪtɪv/", "pos": "adj.", "cn": "同化的", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Rodriguez notes that...</strong>，that 引导宾语从句。",
+              "宾语从句由 yet 连接两个分句：① <strong>children in remote villages around the world are fans of superstars...</strong>；② <strong>some Americans fear that immigrants... remain somehow immune to the nation's assimilative power</strong>。",
+              "第二个分句中 that 引导的宾语从句是 <strong>immigrants... remain somehow immune to the nation's assimilative power</strong>，living within the United States 是现在分词短语作后置定语修饰 immigrants，be immune to 是固定搭配，意为“对……免疫/不受影响”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Are there divisive issues and pockets of seething anger in America?",
+            "cn": "美国是否存在分裂性问题和酝酿着愤怒的角落？",
+            "vocab": [
+              {"w": "divisive", "ipa": "/dɪˈvaɪsɪv/", "pos": "adj.", "cn": "引起分歧的", "gk": false},
+              {"w": "pocket", "ipa": "/ˈpɑːkɪt/", "pos": "n.", "cn": "小块地区；口袋", "gk": true},
+              {"w": "seething", "ipa": "/ˈsiːðɪŋ/", "pos": "adj.", "cn": "沸腾的；汹涌的", "gk": false},
+              {"w": "anger", "ipa": "/ˈæŋɡər/", "pos": "n.", "cn": "愤怒", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Are there...</strong> 是 there be 结构的一般疑问句。"
+            ]
+          },
+          {
+            "en": "Indeed.",
+            "cn": "确实存在。",
+            "vocab": [
+              {"w": "indeed", "ipa": "/ɪnˈdiːd/", "pos": "adv.", "cn": "确实；事实上", "gk": true}
+            ],
+            "syntax": [
+              "省略句，对上句的肯定回答。"
+            ]
+          },
+          {
+            "en": "It is big enough to have a bit of everything.",
+            "cn": "它大到足以容纳一切。",
+            "vocab": [
+              {"w": "enough", "ipa": "/ɪˈnʌf/", "pos": "adv.", "cn": "足够地", "gk": true},
+              {"w": "a bit of", "ipa": "", "pos": "phr.", "cn": "一点儿；少量的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>enough to do sth</strong> 是“足以做某事”的固定结构。"
+            ]
+          },
+          {
+            "en": "But particularly when viewed against America's turbulent past, today's social indices hardly suggest a dark and deteriorating social environment.",
+            "cn": "但特别是与美国动荡的过去相比，今天的社会指数几乎没有表明一个黑暗和恶化的社会环境。",
+            "vocab": [
+              {"w": "particularly", "ipa": "/pərˈtɪkjələrli/", "pos": "adv.", "cn": "特别地；尤其", "gk": true},
+              {"w": "turbulent", "ipa": "/ˈtɜːrbjələnt/", "pos": "adj.", "cn": "动荡的；混乱的", "gk": true},
+              {"w": "index", "ipa": "/ˈɪndeks/", "pos": "n.", "cn": "指数；指标", "gk": true},
+              {"w": "deteriorate", "ipa": "/dɪˈtɪriəreɪt/", "pos": "v.", "cn": "恶化；变坏", "gk": true},
+              {"w": "environment", "ipa": "/ɪnˈvaɪrənmənt/", "pos": "n.", "cn": "环境", "gk": true}
+            ],
+            "syntax": [
+              "<strong>when viewed against America's turbulent past</strong> 是 when + 过去分词短语作时间状语，view...against... 意为“与……作对照”。",
+              "主干：<strong>today's social indices hardly suggest a dark and deteriorating social environment</strong>，hardly 表否定，deteriorating 是现在分词作定语修饰 environment。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "absorb", "ipa": "/əbˈzɔːrb/", "pos": "v.", "cn": "吸收；使专心"},
+        {"w": "advertising", "ipa": "/ˈædvərtaɪzɪŋ/", "pos": "n.", "cn": "广告；广告业"},
+        {"w": "altogether", "ipa": "/ˌɔːltəˈɡeðər/", "pos": "adv.", "cn": "完全地；总共"},
+        {"w": "anger", "ipa": "/ˈæŋɡər/", "pos": "n.", "cn": "愤怒"},
+        {"w": "array", "ipa": "/əˈreɪ/", "pos": "n.", "cn": "一系列；排列"},
+        {"w": "assimilation", "ipa": "/əˌsɪməˈleɪʃn/", "pos": "n.", "cn": "同化；吸收"},
+        {"w": "atmosphere", "ipa": "/ˈætməsfɪr/", "pos": "n.", "cn": "气氛；大气"},
+        {"w": "background", "ipa": "/ˈbækɡraʊnd/", "pos": "n.", "cn": "背景；出身"},
+        {"w": "be married to", "ipa": "", "pos": "phr.", "cn": "与……结婚"},
+        {"w": "cater to", "ipa": "", "pos": "phr.", "cn": "迎合；满足"},
+        {"w": "characteristic", "ipa": "/ˌkærəktəˈrɪstɪk/", "pos": "adj.", "cn": "特有的；典型的"},
+        {"w": "consider", "ipa": "/kənˈsɪdər/", "pos": "v.", "cn": "考虑；认为"},
+        {"w": "consumption", "ipa": "/kənˈsʌmpʃn/", "pos": "n.", "cn": "消费；消耗"},
+        {"w": "democratic", "ipa": "/ˌdeməˈkrætɪk/", "pos": "adj.", "cn": "民主的"},
+        {"w": "department store", "ipa": "", "pos": "n.", "cn": "百货商店"},
+        {"w": "deteriorate", "ipa": "/dɪˈtɪriəreɪt/", "pos": "v.", "cn": "恶化；变坏"},
+        {"w": "discourse", "ipa": "/ˈdɪskɔːrs/", "pos": "n.", "cn": "话语；论述"},
+        {"w": "elegant", "ipa": "/ˈelɪɡənt/", "pos": "adj.", "cn": "优雅的"},
+        {"w": "elite", "ipa": "/eɪˈliːt/", "pos": "n.", "cn": "精英；上层集团"},
+        {"w": "endless", "ipa": "/ˈendləs/", "pos": "adj.", "cn": "无休止的"},
+        {"w": "enough", "ipa": "/ɪˈnʌf/", "pos": "adv.", "cn": "足够地"},
+        {"w": "environment", "ipa": "/ɪnˈvaɪrənmənt/", "pos": "n.", "cn": "环境"},
+        {"w": "fear", "ipa": "/fɪr/", "pos": "v.", "cn": "担心；恐惧"},
+        {"w": "fit into", "ipa": "", "pos": "phr.", "cn": "适应；融入"},
+        {"w": "force", "ipa": "/fɔːrs/", "pos": "n.", "cn": "力量；势力"},
+        {"w": "forum", "ipa": "/ˈfɔːrəm/", "pos": "n.", "cn": "论坛"},
+        {"w": "generation", "ipa": "/ˌdʒenəˈreɪʃn/", "pos": "n.", "cn": "一代人"},
+        {"w": "hardly", "ipa": "/ˈhɑːrdli/", "pos": "adv.", "cn": "几乎不"},
+        {"w": "hence", "ipa": "/hens/", "pos": "adv.", "cn": "因此；从此"},
+        {"w": "immigrant", "ipa": "/ˈɪmɪɡrənt/", "pos": "n.", "cn": "移民"},
+        {"w": "immune", "ipa": "/ɪˈmjuːn/", "pos": "adj.", "cn": "免疫的；不受影响的"},
+        {"w": "in spite of", "ipa": "", "pos": "phr.", "cn": "尽管；不管"},
+        {"w": "index", "ipa": "/ˈɪndeks/", "pos": "n.", "cn": "指标；指数"},
+        {"w": "indeed", "ipa": "/ɪnˈdiːd/", "pos": "adv.", "cn": "确实；事实上"},
+        {"w": "instead of", "ipa": "", "pos": "phr.", "cn": "而不是；代替"},
+        {"w": "intimate", "ipa": "/ˈɪntɪmət/", "pos": "adj.", "cn": "私密的；亲密的"},
+        {"w": "knowledgeable", "ipa": "/ˈnɑːlɪdʒəbl/", "pos": "adj.", "cn": "知识渊博的"},
+        {"w": "launch", "ipa": "/lɔːntʃ/", "pos": "v.", "cn": "发起；发射"},
+        {"w": "majority", "ipa": "/məˈdʒɔːrəti/", "pos": "n.", "cn": "大多数"},
+        {"w": "mass media", "ipa": "", "pos": "n.", "cn": "大众传媒"},
+        {"w": "origin", "ipa": "/ˈɔːrɪdʒɪn/", "pos": "n.", "cn": "起源；出身"},
+        {"w": "original", "ipa": "/əˈrɪdʒənl/", "pos": "adj.", "cn": "最初的；原版的"},
+        {"w": "ownership", "ipa": "/ˈoʊnərʃɪp/", "pos": "n.", "cn": "所有权"},
+        {"w": "particularly", "ipa": "/pərˈtɪkjələrli/", "pos": "adv.", "cn": "特别地；尤其"},
+        {"w": "percent", "ipa": "/pərˈsent/", "pos": "n.", "cn": "百分比"},
+        {"w": "pocket", "ipa": "/ˈpɑːkɪt/", "pos": "n.", "cn": "小块地区；口袋"},
+        {"w": "poisonous", "ipa": "/ˈpɔɪzənəs/", "pos": "adj.", "cn": "有害的；有毒的"},
+        {"w": "population", "ipa": "/ˌpɑːpjuˈleɪʃn/", "pos": "n.", "cn": "人口"},
+        {"w": "prior to", "ipa": "", "pos": "phr.", "cn": "在……之前"},
+        {"w": "public", "ipa": "/ˈpʌblɪk/", "pos": "adj.", "cn": "公开的；公众的"},
+        {"w": "regardless of", "ipa": "", "pos": "phr.", "cn": "不管；不顾"},
+        {"w": "remote", "ipa": "/rɪˈmoʊt/", "pos": "adj.", "cn": "遥远的；偏僻的"},
+        {"w": "report", "ipa": "/rɪˈpɔːrt/", "pos": "v.", "cn": "报告；报道"},
+        {"w": "residence", "ipa": "/ˈrezɪdəns/", "pos": "n.", "cn": "居住；住所"},
+        {"w": "resident", "ipa": "/ˈrezɪdənt/", "pos": "n.", "cn": "居民"},
+        {"w": "resistant", "ipa": "/rɪˈzɪstənt/", "pos": "adj.", "cn": "抵制的；抵抗的"},
+        {"w": "reveal", "ipa": "/rɪˈviːl/", "pos": "v.", "cn": "揭示；显示"},
+        {"w": "tend to", "ipa": "", "pos": "phr.", "cn": "倾向于；往往"},
+        {"w": "turbulent", "ipa": "/ˈtɜːrbjələnt/", "pos": "adj.", "cn": "动荡的；混乱的"},
+        {"w": "turn...into...", "ipa": "", "pos": "phr.", "cn": "把……变成……"},
+        {"w": "uniformity", "ipa": "/ˌjuːnɪˈfɔːrməti/", "pos": "n.", "cn": "统一；一致"},
+        {"w": "vast", "ipa": "/væst/", "pos": "adj.", "cn": "巨大的；大量的"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "articles": [
+    {
+      "id": "2010-text2",
+      "category": "exam",
+      "year": "2010",
+      "paper": "英语一 Text 2",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2010年 Text 2",
+      "date": "2010年真题",
+      "readMin": "18",
+      "tagline": "Law · Business · Patent · 2010",
+      "mastheadSub": ["A Pending Threat to Patents", "商业方法专利：一场被叫停的\"圈地运动\""],
+      "eyebrow": "考研英语一 · 阅读理解 Text 2",
+      "headline": "A Pending Threat to Patents:",
+      "headlineEm": "The Coming Retreat from Business-Method Patents.",
+      "deck": "Over the past decade, thousands of patents have been granted for what are called business methods. Amazon.com received one for its \"one-click\" online payment system. Merrill Lynch got legal protection for an asset allocation strategy. One inventor patented a technique for lifting a box. Now the nation's top patent court appears completely ready to scale back on business-method patents, which have been controversial ever since they were first authorized 10 years ago.",
+      "byline": "2010年全国硕士研究生入学统一考试英语试题 · Text 2",
+      "stamp": "真题精读",
+      "footer": "Law · Business · Patent · Argumentation",
+      "pageNum": "— Text 2 —",
+      "pullQuotes": {
+        "after": 1,
+        "quote": "Curbs on business-method claims would be a dramatic about-face, because it was the federal circuit itself that introduced such patents with its 1998 decision in the so-called State Street Bank case.",
+        "cite": "— On the Federal Circuit's reversal"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 细节 / 词汇 / 细节 / 主旨",
+        "intro": "2010年英语一 Text 2 原题。本篇难度标注为「难」，法律类文章术语多、逻辑链条长。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "Business-method patents have recently aroused concern because of ______.",
+            "options": [
+              "their limited value to business",
+              "their connection with asset allocation",
+              "the possible restriction on their granting",
+              "the controversy over authorization"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换）：</strong>定位 Para.2 首句：\"Now the nation's top patent court appears completely ready to <strong>scale back on</strong> business-method patents\"。正确项 C 的 <strong>the possible restriction on their granting</strong> 是对 scale back on（缩减）的同义替换——scale back 意为\"缩减、削减\"，与 restriction 对应。<br><br><strong>干扰项 A（张冠李戴）：</strong>原文提到 asset allocation strategy 是美林证券获得的专利，而非商业方法专利价值的说明。<br><strong>干扰项 B（张冠李戴）：</strong>asset allocation 是美林证券案例中的具体内容，不是引起关注的原因。<br><strong>干扰项 D（偷换概念）：</strong>原文说 business-method patents \"have been controversial ever since they were first authorized\"，controversial 是<strong>过去十年一直存在的状态</strong>，而非\"最近引起关注\"的原因。命题人利用同段中的 controversial 制造原词复现式干扰。",
+            "gene": "细节定位·时态与因果关系混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "细节题",
+            "stem": "Which of the following is true of the Bilski case?",
+            "options": [
+              "Its ruling complies with the court decisions.",
+              "It involves a very big business transaction.",
+              "It has been dismissed by the Federal Circuit.",
+              "It may change the legal practices in the U.S."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换）：</strong>定位 Para.2 末句：\"In re Bilski, as the case is known, is 'a very big deal,' says Dennis D. Crouch... It <strong>has the potential to eliminate an entire class of patents</strong>.\" 正确项 D 的 <strong>may change the legal practices</strong> 是对 has the potential to eliminate an entire class of patents 的同义替换——potential 对应 may，eliminate an entire class of patents 对应 change the legal practices。<br><br><strong>干扰项 A（反向干扰）：</strong>原文说法院想\"reconsider\"其 State Street Bank 裁决，即可能<strong>推翻</strong>而非\"符合\"已有判决。<br><strong>干扰项 B（偷换概念·强干扰）：</strong>a very big deal 在原文中是引语，意为\"一件非常重要的事\"，而非\"一笔大生意\"。命题人利用 deal 的多义性制造干扰——deal 在此处意为\"事情\"而非\"交易\"。<br><strong>干扰项 C（无中生有）：</strong>原文说案件将由 12 名法官审理，说明案件<strong>正在被审理</strong>，而非已被驳回。",
+            "gene": "细节定位·多义词deal的语境误判",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "词汇题",
+            "stem": "The word \"about-face\" (Line 1, Para. 3) most probably means ______.",
+            "options": [
+              "loss of goodwill",
+              "increase of hostility",
+              "change of attitude",
+              "enhancement of dignity"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（语境推断）：</strong>定位 Para.3 首句：\"Curbs on business-method claims would be a dramatic <strong>about-face</strong>, because it was the federal circuit itself that introduced such patents with its 1998 decision in the so-called State Street Bank case.\" 关键线索在 because 从句：CAFC 在 1998 年<strong>自己引入</strong>了商业方法专利，现在要<strong>限制</strong>——前后形成鲜明对比，about-face 意为\"态度的重大转变\"。正确项 C 的 <strong>change of attitude</strong> 是对这一含义的准确释义。<br><br><strong>干扰项 A（无中生有）：</strong>loss of goodwill 意为\"商誉损失\"，原文未涉及商誉问题。<br><strong>干扰项 B（无中生有）：</strong>increase of hostility 意为\"敌意增加\"，原文未涉及敌意。<br><strong>干扰项 D（无中生有）：</strong>enhancement of dignity 意为\"尊严提升\"，与原文语境完全无关。about-face 本义为\"（军队）向后转\"，引申为\"态度的彻底转变\"。",
+            "gene": "词义推测·复合词引申义推断失误",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "细节题",
+            "stem": "We learn from the last two paragraphs that business-method patents ______.",
+            "options": [
+              "are immune to legal challenges",
+              "are often unnecessarily issued",
+              "lower the esteem for patent holders",
+              "increase the incidence of risks"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换）：</strong>定位 Para.6：\"Last April, for example, the justices signaled that <strong>too many patents were being upheld for 'inventions' that are obvious</strong>.\" 正确项 B 的 <strong>often unnecessarily issued</strong> 是对 too many patents were being upheld for \"inventions\" that are obvious 的准确概括——too many 对应 often，obvious inventions 对应 unnecessarily。<br><br><strong>干扰项 A（反向干扰·强干扰）：</strong>原文说\"法院准备对商业方法专利进行缩减审查\"，说明其<strong>正面临法律挑战</strong>，而非 immune to（不受影响）。本题[A][B]两项相反必去其一。<br><strong>干扰项 C（偷换概念·强干扰）：</strong>原文说\"narrowed the scope of <strong>protections</strong> for patent holders\"（缩小了对专利持有者的<strong>保护</strong>范围），选项 C 将 protection（保护）偷换为 esteem（尊重）。<br><strong>干扰项 D（无中生有）：</strong>\"增加风险发生率\"在原文中完全未被提及。",
+            "gene": "细节定位·保护与尊重偷换",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following would be the subject of the text?",
+            "options": [
+              "A looming threat to business-method patents.",
+              "Protection for business-method patent holders.",
+              "A legal case regarding business-method patents.",
+              "A prevailing trend against business-method patents."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（概括提炼）：</strong>全文论证主线：① Para.1 商业方法专利大量授予的背景；② Para.2 核心转折——CAFC 准备缩减（scale back）商业方法专利；③ Para.3 这一转变是对 1998 年 State Street Bank 裁决的 dramatic about-face；④ Para.4-5 具体案例（IBM、华尔街公司）展示专利授予的混乱；⑤ Para.6 最高法院的 anti-patent trend。正确项 A 的 <strong>A looming threat</strong>（迫在眉睫的威胁）精准概括了全文主线——商业方法专利正面临\"缩减审查\"的威胁。looming 对应原文的 \"a pending case\"，threat 对应 \"scale back\" 和 \"curbs\"。<br><br><strong>干扰项 B（反向干扰）：</strong>原文讨论的是<strong>缩减</strong>商业方法专利，而非\"保护\"专利持有者。<br><strong>干扰项 C（以偏概全）：</strong>Bilski 案只是文章的一个论据，不足以概括全文主旨。<br><strong>干扰项 D（过度推断）：</strong>\"反对商业方法专利的流行趋势\"过于宽泛，原文聚焦于 CAFC 的具体行动和法律层面的变化，而非社会\"流行趋势\"。",
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "背景铺陈—核心转折—具体论证—趋势收束式结构：①Para.1 介绍背景——过去十年间商业方法专利大量涌现（亚马逊一键购物、美林证券资产配置策略等），但国家最高专利法院准备缩减此类专利；②Para.2 核心转折——CAFC 将利用 Bilski 案进行全面审查，这一案件可能\"消除一整类专利\"；③Para.3 进一步分析——CAFC 的态度转变是对 1998 年 State Street Bank 裁决的 dramatic about-face，该裁决曾引发商业方法专利申请的爆炸式增长；④Para.4-5 具体论据——IBM 在质疑法律基础的同时申请了 300 多项专利，华尔街公司一边申请专利一边在法庭上反对这种做法；⑤Para.6 趋势收束——最高法院的一系列裁决已缩小了对专利持有者的保护范围，CAFC 法官正在\"对最高法院的反专利趋势做出反应\"。",
+        "mainline": "作者的核心立场是：商业方法专利正面临来自联邦巡回上诉法院（CAFC）的实质性威胁。文章通过回顾 1998 年 State Street Bank 裁决引发商业方法专利\"圈地运动\"的历史，到如今 CAFC 准备\"缩减审查\"的 dramatic about-face，揭示了美国专利制度在这一领域的重大转向。全文呈现\"谁做了什么→为什么做→影响是什么\"的清晰逻辑链，核心信号词是 scale back（缩减）、curb（限制）和 about-face（态度转变）。",
+        "recap": "本篇是考研英语一\"细节题 + 词汇题 + 主旨题\"的法律类经典范本，被多家机构列为\"高难度法律类文章\"的代表。把握三点即可通吃：①抓住 Para.2 首句的 scale back on——这是全文的核心转折信号，scale back 与 curb、restriction 构成同义替换链，是第26题的关键定位；②识别 Para.2 的 a very big deal——deal 在此处意为\"重要的事情\"而非\"生意/交易\"，这是第27题的核心陷阱；③留意 Para.6 的 too many patents were being upheld for \"inventions\" that are obvious——too many 对应 often，obvious 对应 unnecessarily，这是第29题的核心同义替换。全文主旨的落点在 Para.2 的 scale back 和 Para.3 的 about-face——商业方法专利正面临迫在眉睫的威胁。文章原出处标题为 *A Pending Threat to Patents*。",
+        "questions": [
+          {
+            "qIdx": 26,
+            "type": "细节题",
+            "answer": "C",
+            "locate": { "para": 1, "sent": 0 },
+            "quote": "Now the nation's top patent court appears completely ready to scale back on business-method patents, which have been controversial ever since they were first authorized 10 years ago.",
+            "path": "定位第二段首句；scale back on（缩减）是核心动词，正确项 C 的 possible restriction on their granting 是对这一动词的同义替换。注意干扰项 D 的 controversy 虽然出现在同句中，但它是\"过去十年一直存在的状态\"，而非\"最近引起关注的原因\"。",
+            "distractors": [
+              { "opt": "A", "trap": "张冠李戴", "why": "asset allocation 是美林证券案例的具体内容，不是引起关注的原因。" },
+              { "opt": "B", "trap": "张冠李戴", "why": "asset allocation 同上，属于具体案例的细节。" },
+              { "opt": "D", "trap": "偷换概念", "why": "controversial 是过去十年一直存在的状态，而非最近引起关注的原因。" }
+            ],
+            "gene": "细节定位·时态与因果关系混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 27,
+            "type": "细节题",
+            "answer": "D",
+            "locate": { "para": 1, "sent": 5 },
+            "quote": "In re Bilski, as the case is known, is \"a very big deal,\" says Dennis D. Crouch of the University of Missouri School of Law. It \"has the potential to eliminate an entire class of patents.\"",
+            "path": "定位第二段末句；正确项 D 的 may change the legal practices 是对 has the potential to eliminate an entire class of patents 的同义替换。注意干扰项 B 的 big deal——deal 在此处意为\"重要的事情\"而非\"生意/交易\"。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说法院想 reconsider 其裁决，即可能推翻而非符合。" },
+              { "opt": "B", "trap": "偷换概念", "why": "a very big deal 意为\"一件非常重要的事\"，而非\"一笔大生意\"。" },
+              { "opt": "C", "trap": "无中生有", "why": "案件将由 12 名法官审理，说明正在被审理，而非已被驳回。" }
+            ],
+            "gene": "细节定位·多义词deal的语境误判",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 28,
+            "type": "词汇题",
+            "answer": "C",
+            "locate": { "para": 2, "sent": 0 },
+            "quote": "Curbs on business-method claims would be a dramatic about-face, because it was the federal circuit itself that introduced such patents with its 1998 decision in the so-called State Street Bank case.",
+            "path": "定位第三段首句；because 从句说明 CAFC 在 1998 年自己引入了商业方法专利，现在要限制——前后形成鲜明对比。about-face 意为\"态度的重大转变\"。about-face 本义为\"（军队）向后转\"，引申为\"态度的彻底转变\"。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "loss of goodwill 意为\"商誉损失\"，原文未涉及。" },
+              { "opt": "B", "trap": "无中生有", "why": "increase of hostility 意为\"敌意增加\"，原文未涉及。" },
+              { "opt": "D", "trap": "无中生有", "why": "enhancement of dignity 意为\"尊严提升\"，与语境无关。" }
+            ],
+            "gene": "词义推测·复合词引申义推断失误",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 29,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 5, "sent": 1 },
+            "quote": "Last April, for example, the justices signaled that too many patents were being upheld for \"inventions\" that are obvious.",
+            "path": "定位第六段；正确项 B 的 often unnecessarily issued 是对 too many patents were being upheld for \"inventions\" that are obvious 的概括。too many 对应 often，obvious inventions 对应 unnecessarily。注意干扰项 C 将 protection（保护）偷换为 esteem（尊重）。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说法院准备缩减审查，说明其正面临法律挑战。" },
+              { "opt": "C", "trap": "偷换概念", "why": "原文是 protections（保护）被偷换为 esteem（尊重）。" },
+              { "opt": "D", "trap": "无中生有", "why": "\"增加风险发生率\"在原文中未被提及。" }
+            ],
+            "gene": "细节定位·保护与尊重偷换",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 30,
+            "type": "主旨题",
+            "answer": "A",
+            "locate": { "para": 1, "sent": 0 },
+            "quote": "Now the nation's top patent court appears completely ready to scale back on business-method patents, which have been controversial ever since they were first authorized 10 years ago.",
+            "path": "主旨题需综合全文：Para.1 背景铺陈；Para.2 核心转折（scale back）；Para.3 about-face 分析；Para.4-5 具体论据；Para.6 趋势收束。核心主线是商业方法专利正面临\"缩减审查\"的威胁。正确项 A 的 looming threat 对应原文的 pending case 和 scale back。",
+            "distractors": [
+              { "opt": "B", "trap": "反向干扰", "why": "原文讨论的是缩减商业方法专利，而非保护专利持有者。" },
+              { "opt": "C", "trap": "以偏概全", "why": "Bilski 案只是文章的一个论据，不足以概括全文。" },
+              { "opt": "D", "trap": "过度推断", "why": "过于宽泛，原文聚焦于 CAFC 的具体行动。" }
+            ],
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Over the past decade, thousands of patents have been granted for what are called business methods.",
+            "cn": "在过去的十年中，数千项所谓的商业方法被授予了专利。",
+            "vocab": [
+              {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年", "gk": true},
+              {"w": "patent", "ipa": "/ˈpætnt/", "pos": "n.", "cn": "专利", "gk": true},
+              {"w": "grant", "ipa": "/ɡrænt/", "pos": "v.", "cn": "授予；批准", "gk": true},
+              {"w": "business method", "ipa": "", "pos": "n.", "cn": "商业方法", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>thousands of patents have been granted</strong>，现在完成时的被动语态。",
+              "<strong>Over the past decade</strong> 是时间状语，与现在完成时搭配使用。",
+              "<strong>for what are called business methods</strong> 是介词短语作状语，含 what 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "Amazon.com received one for its \"one-click\" online payment system.",
+            "cn": "亚马逊网站获得了一项\"一键点击\"在线支付系统的专利。",
+            "vocab": [
+              {"w": "receive", "ipa": "/rɪˈsiːv/", "pos": "v.", "cn": "获得；收到", "gk": true},
+              {"w": "online payment system", "ipa": "", "pos": "n.", "cn": "在线支付系统", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Amazon.com received one</strong>，one 指代上文中的 a patent。",
+              "<strong>for its \"one-click\" online payment system</strong> 是介词短语作后置定语，修饰 one。"
+            ]
+          },
+          {
+            "en": "Merrill Lynch got legal protection for an asset allocation strategy.",
+            "cn": "美林证券公司为其资产配置策略获得了法律保护。",
+            "vocab": [
+              {"w": "legal protection", "ipa": "", "pos": "n.", "cn": "法律保护", "gk": true},
+              {"w": "asset allocation", "ipa": "", "pos": "n.", "cn": "资产配置", "gk": false},
+              {"w": "strategy", "ipa": "/ˈstrætədʒi/", "pos": "n.", "cn": "策略；战略", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Merrill Lynch got legal protection</strong>。",
+              "<strong>for an asset allocation strategy</strong> 是介词短语作后置定语，修饰 legal protection。"
+            ]
+          },
+          {
+            "en": "One inventor patented a technique for lifting a box.",
+            "cn": "一位发明者为一箱子的提举技术申请了专利。",
+            "vocab": [
+              {"w": "inventor", "ipa": "/ɪnˈventər/", "pos": "n.", "cn": "发明者", "gk": true},
+              {"w": "technique", "ipa": "/tekˈniːk/", "pos": "n.", "cn": "技术；技巧", "gk": true},
+              {"w": "lift", "ipa": "/lɪft/", "pos": "v.", "cn": "提起；举起", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>One inventor patented a technique</strong>，patent 在此作动词，意为\"为……申请专利\"。",
+              "<strong>for lifting a box</strong> 是介词短语作后置定语，修饰 a technique。"
+            ]
+          },
+          {
+            "en": "Now the nation's top patent court appears completely ready to scale back on business-method patents, which have been controversial ever since they were first authorized 10 years ago.",
+            "cn": "现在，美国最高专利法院似乎已经完全准备好缩减商业方法专利的授权，而此类专利自十年前首次被授权以来就一直备受争议。",
+            "vocab": [
+              {"w": "scale back on", "ipa": "", "pos": "phr.", "cn": "缩减；削减", "gk": false},
+              {"w": "controversial", "ipa": "/ˌkɑːntrəˈvɜːrʃl/", "pos": "adj.", "cn": "有争议的", "gk": true},
+              {"w": "authorize", "ipa": "/ˈɔːθəraɪz/", "pos": "v.", "cn": "授权；批准", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the nation's top patent court appears completely ready to scale back on business-method patents</strong>。",
+              "<strong>which have been controversial ever since they were first authorized 10 years ago</strong> 是 which 引导的非限制性定语从句，修饰 business-method patents。",
+              "<strong>ever since they were first authorized 10 years ago</strong> 是时间状语从句，与现在完成时搭配。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "In a move that has intellectual-property lawyers abuzz, the U.S. Court of Appeals for the Federal Circuit said it would use a particular case to conduct a broad review of business-method patents.",
+            "cn": "美国联邦巡回上诉法院表示，它将利用一个特别的案件来对商业方法专利进行广泛的审查。这一举动在知识产权律师中引起了热议。",
+            "vocab": [
+              {"w": "intellectual property", "ipa": "", "pos": "n.", "cn": "知识产权", "gk": true},
+              {"w": "abuzz", "ipa": "/əˈbʌz/", "pos": "adj.", "cn": "嘈杂的；议论纷纷的", "gk": false},
+              {"w": "Court of Appeals", "ipa": "", "pos": "n.", "cn": "上诉法院", "gk": false},
+              {"w": "Federal Circuit", "ipa": "", "pos": "n.", "cn": "联邦巡回法院", "gk": false},
+              {"w": "conduct", "ipa": "/kənˈdʌkt/", "pos": "v.", "cn": "进行；实施", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In a move that has intellectual-property lawyers abuzz</strong> 是介词短语作状语，含 that 引导的定语从句修饰 a move。",
+              "主干：<strong>the U.S. Court of Appeals for the Federal Circuit said...</strong>，said 后省略了 that，引导宾语从句。",
+              "宾语从句：<strong>it would use a particular case to conduct a broad review of business-method patents</strong>。"
+            ]
+          },
+          {
+            "en": "In re Bilski, as the case is known, is \"a very big deal,\" says Dennis D. Crouch of the University of Missouri School of Law.",
+            "cn": "密苏里大学法学院的丹尼斯·D.克劳奇说，众所周知，Bilski 案\"是一件非常重要的事情\"。",
+            "vocab": [
+              {"w": "as the case is known", "ipa": "", "pos": "phr.", "cn": "众所周知", "gk": false},
+              {"w": "a very big deal", "ipa": "", "pos": "phr.", "cn": "一件非常重要的事", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>In re Bilski is \"a very big deal\"</strong>。",
+              "<strong>as the case is known</strong> 是 as 引导的非限制性定语从句，as 指代 In re Bilski 这个案件。",
+              "<strong>says Dennis D. Crouch of the University of Missouri School of Law</strong> 是倒装结构，主语后置。"
+            ]
+          },
+          {
+            "en": "It \"has the potential to eliminate an entire class of patents.\"",
+            "cn": "它\"有可能导致一整类专利被取消\"。",
+            "vocab": [
+              {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "n.", "cn": "潜力；可能性", "gk": true},
+              {"w": "eliminate", "ipa": "/ɪˈlɪmɪneɪt/", "pos": "v.", "cn": "消除；取消", "gk": true},
+              {"w": "entire", "ipa": "/ɪnˈtaɪər/", "pos": "adj.", "cn": "整个的；全部的", "gk": true},
+              {"w": "a class of", "ipa": "", "pos": "phr.", "cn": "一类", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>It has the potential to eliminate an entire class of patents</strong>。",
+              "It 指代上文的 Bilski 案。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Curbs on business-method claims would be a dramatic about-face, because it was the federal circuit itself that introduced such patents with its 1998 decision in the so-called State Street Bank case, approving a patent on a way of pooling mutual-fund assets.",
+            "cn": "对商业方法专利申请的限制将是一个戏剧性的态度大转变，因为正是联邦巡回法院自己在 1998 年的\"道富银行案\"中引入这类专利的，当时它批准了一项关于共同基金资产池化方法的专利。",
+            "vocab": [
+              {"w": "curb", "ipa": "/kɜːrb/", "pos": "n.", "cn": "限制；抑制", "gk": true},
+              {"w": "about-face", "ipa": "/əˈbaʊt feɪs/", "pos": "n.", "cn": "态度的重大转变", "gk": false},
+              {"w": "pool", "ipa": "/puːl/", "pos": "v.", "cn": "集中；汇集", "gk": true},
+              {"w": "mutual-fund", "ipa": "", "pos": "n.", "cn": "共同基金", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>Curbs on business-method claims would be a dramatic about-face</strong>。",
+              "<strong>because it was the federal circuit itself that introduced such patents</strong> 是 because 引导的原因状语从句，含 it was...that... 强调句，强调 the federal circuit itself。",
+              "<strong>with its 1998 decision in the so-called State Street Bank case</strong> 是介词短语作方式状语。",
+              "<strong>approving a patent on a way of pooling mutual-fund assets</strong> 是现在分词短语作伴随状语。"
+            ]
+          },
+          {
+            "en": "That ruling produced an explosion in business-method patent filings, initially by emerging internet companies trying to stake out exclusive rights to specific types of online transactions.",
+            "cn": "这一裁决引发了商业方法专利申请的爆炸式增长，最初是新兴互联网公司试图为特定类型的在线交易争取独家权利。",
+            "vocab": [
+              {"w": "ruling", "ipa": "/ˈruːlɪŋ/", "pos": "n.", "cn": "裁决；判决", "gk": true},
+              {"w": "explosion", "ipa": "/ɪkˈsploʊʒn/", "pos": "n.", "cn": "爆炸式增长", "gk": true},
+              {"w": "filing", "ipa": "/ˈfaɪlɪŋ/", "pos": "n.", "cn": "申请；归档", "gk": true},
+              {"w": "emerge", "ipa": "/ɪˈmɜːrdʒ/", "pos": "v.", "cn": "出现；兴起", "gk": true},
+              {"w": "stake out", "ipa": "", "pos": "phr.", "cn": "争取；划定", "gk": false},
+              {"w": "exclusive", "ipa": "/ɪkˈskluːsɪv/", "pos": "adj.", "cn": "独家的；排他的", "gk": true},
+              {"w": "transaction", "ipa": "/trænˈzækʃn/", "pos": "n.", "cn": "交易", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>That ruling produced an explosion in business-method patent filings</strong>。",
+              "<strong>initially by emerging internet companies trying to stake out exclusive rights to specific types of online transactions</strong> 是介词短语作状语，含现在分词短语 trying... 作后置定语修饰 companies。"
+            ]
+          },
+          {
+            "en": "Later, more established companies raced to add such patents to their files, if only as a defensive move against rivals that might beat them to the punch.",
+            "cn": "后来，更多老牌公司竞相将此类专利加入自己的档案，哪怕只是作为一项防御性措施，以应对可能抢先一步的竞争对手。",
+            "vocab": [
+              {"w": "established", "ipa": "/ɪˈstæblɪʃt/", "pos": "adj.", "cn": "老牌的；已确立的", "gk": true},
+              {"w": "race", "ipa": "/reɪs/", "pos": "v.", "cn": "竞相；快速做", "gk": true},
+              {"w": "defensive", "ipa": "/dɪˈfensɪv/", "pos": "adj.", "cn": "防御性的", "gk": true},
+              {"w": "rival", "ipa": "/ˈraɪvl/", "pos": "n.", "cn": "竞争对手", "gk": true},
+              {"w": "beat to the punch", "ipa": "", "pos": "phr.", "cn": "抢先一步", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>more established companies raced to add such patents to their files</strong>。",
+              "<strong>if only as a defensive move against rivals</strong> 是 if only 引导的让步状语，意为\"哪怕只是作为……\"。",
+              "<strong>that might beat them to the punch</strong> 是 that 引导的定语从句，修饰 rivals。"
+            ]
+          },
+          {
+            "en": "In 2005, IBM noted in a court filing that it had been issued more than 300 business-method patents despite the fact that it questioned the legal basis for granting them.",
+            "cn": "2005 年，IBM 在一份法庭文件中指出，尽管它质疑授予这些专利的法律依据，但它仍被授予了 300 多项商业方法专利。",
+            "vocab": [
+              {"w": "note", "ipa": "/noʊt/", "pos": "v.", "cn": "指出；注意到", "gk": true},
+              {"w": "court filing", "ipa": "", "pos": "n.", "cn": "法庭文件", "gk": false},
+              {"w": "issue", "ipa": "/ˈɪʃuː/", "pos": "v.", "cn": "授予；发布", "gk": true},
+              {"w": "question", "ipa": "/ˈkwestʃən/", "pos": "v.", "cn": "质疑；怀疑", "gk": true},
+              {"w": "legal basis", "ipa": "", "pos": "n.", "cn": "法律依据", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>IBM noted in a court filing that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>it had been issued more than 300 business-method patents</strong>。",
+              "<strong>despite the fact that it questioned the legal basis for granting them</strong> 是 despite 引导的让步状语，含 that 同位语从句解释 the fact。"
+            ]
+          },
+          {
+            "en": "Similarly, some Wall Street investment firms armed themselves with patents for financial products, even as they took positions in court cases opposing the practice.",
+            "cn": "同样，一些华尔街投资公司用金融产品专利武装自己，尽管它们在法庭案件中采取了反对这种做法的立场。",
+            "vocab": [
+              {"w": "similarly", "ipa": "/ˈsɪmələrli/", "pos": "adv.", "cn": "同样地", "gk": true},
+              {"w": "arm with", "ipa": "", "pos": "phr.", "cn": "用……武装", "gk": true},
+              {"w": "financial product", "ipa": "", "pos": "n.", "cn": "金融产品", "gk": true},
+              {"w": "take positions", "ipa": "", "pos": "phr.", "cn": "采取立场", "gk": true},
+              {"w": "oppose", "ipa": "/əˈpoʊz/", "pos": "v.", "cn": "反对", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>some Wall Street investment firms armed themselves with patents for financial products</strong>。",
+              "<strong>even as they took positions in court cases opposing the practice</strong> 是 even as 引导的让步状语从句，含现在分词短语 opposing the practice 作后置定语修饰 court cases。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The Bilski case involves a claimed patent on a method for hedging risk in the energy market.",
+            "cn": "Bilski 案涉及一项关于能源市场风险对冲方法的专利申请。",
+            "vocab": [
+              {"w": "involve", "ipa": "/ɪnˈvɑːlv/", "pos": "v.", "cn": "涉及；包含", "gk": true},
+              {"w": "claimed", "ipa": "/kleɪmd/", "pos": "adj.", "cn": "声称的；申请的", "gk": true},
+              {"w": "hedge", "ipa": "/hedʒ/", "pos": "v.", "cn": "对冲；规避", "gk": true},
+              {"w": "energy market", "ipa": "", "pos": "n.", "cn": "能源市场", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The Bilski case involves a claimed patent</strong>。",
+              "<strong>on a method for hedging risk in the energy market</strong> 是介词短语作后置定语，修饰 patent。"
+            ]
+          },
+          {
+            "en": "The Federal Circuit issued an unusual order stating that the case would be heard by all 12 of the court's judges, rather than a typical panel of three, and that one issue it wants to evaluate is whether it should \"reconsider\" its State Street Bank ruling.",
+            "cn": "联邦巡回法院发布了一项不寻常的命令，声明此案将由法院全部 12 名法官共同审理，而不是由通常的三人小组审理，并且声明它想要评估的一个问题是，它是否应该\"重新考虑\"其在道富银行案中的裁决。",
+            "vocab": [
+              {"w": "unusual", "ipa": "/ʌnˈjuːʒuəl/", "pos": "adj.", "cn": "不寻常的", "gk": true},
+              {"w": "hear", "ipa": "/hɪr/", "pos": "v.", "cn": "审理；听取", "gk": true},
+              {"w": "panel", "ipa": "/ˈpænl/", "pos": "n.", "cn": "专门小组", "gk": true},
+              {"w": "evaluate", "ipa": "/ɪˈvæljueɪt/", "pos": "v.", "cn": "评估；评价", "gk": true},
+              {"w": "reconsider", "ipa": "/ˌriːkənˈsɪdər/", "pos": "v.", "cn": "重新考虑", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The Federal Circuit issued an unusual order</strong>。",
+              "<strong>stating that...</strong> 是现在分词短语作后置定语，修饰 an order。",
+              "stating 后接两个并列的 that 宾语从句：① <strong>the case would be heard by all 12 of the court's judges, rather than a typical panel of three</strong>；② <strong>one issue it wants to evaluate is whether it should \"reconsider\" its State Street Bank ruling</strong>。",
+              "第二个宾语从句中含 <strong>it wants to evaluate</strong> 省略关系代词的定语从句修饰 one issue，以及 <strong>whether</strong> 引导的表语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The Federal Circuit's action comes in the wake of a series of recent decisions by the Supreme Court that has narrowed the scope of protections for patent holders.",
+            "cn": "联邦巡回法院的这一行动是在最高法院最近一系列裁决之后发生的，这些裁决缩小了对专利持有者的保护范围。",
+            "vocab": [
+              {"w": "in the wake of", "ipa": "", "pos": "phr.", "cn": "在……之后；随……而来", "gk": true},
+              {"w": "a series of", "ipa": "", "pos": "phr.", "cn": "一系列", "gk": true},
+              {"w": "Supreme Court", "ipa": "", "pos": "n.", "cn": "最高法院", "gk": true},
+              {"w": "narrow", "ipa": "/ˈnæroʊ/", "pos": "v.", "cn": "缩小；缩减", "gk": true},
+              {"w": "scope", "ipa": "/skoʊp/", "pos": "n.", "cn": "范围", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The Federal Circuit's action comes in the wake of a series of recent decisions</strong>。",
+              "<strong>by the Supreme Court that has narrowed the scope of protections for patent holders</strong> 是介词短语作后置定语，修饰 decisions，含 that 引导的定语从句修饰 decisions。"
+            ]
+          },
+          {
+            "en": "Last April, for example, the justices signaled that too many patents were being upheld for \"inventions\" that are obvious.",
+            "cn": "例如，去年四月，法官们表示，过多显而易见的\"发明\"被授予了专利。",
+            "vocab": [
+              {"w": "justice", "ipa": "/ˈdʒʌstɪs/", "pos": "n.", "cn": "法官", "gk": true},
+              {"w": "signal", "ipa": "/ˈsɪɡnəl/", "pos": "v.", "cn": "表示；示意", "gk": true},
+              {"w": "uphold", "ipa": "/ʌpˈhoʊld/", "pos": "v.", "cn": "支持；维持", "gk": true},
+              {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的；显而易见的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the justices signaled that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>too many patents were being upheld for \"inventions\" that are obvious</strong>，含 that 引导的定语从句修饰 inventions。"
+            ]
+          },
+          {
+            "en": "The judges on the Federal Circuit are \"reacting to the anti-patent trend at the Supreme Court,\" says Harold C. Wegner, a patent attorney and professor at George Washington University Law School.",
+            "cn": "乔治·华盛顿大学法学院的专利律师兼教授哈罗德·C.韦格纳说，联邦巡回法院的法官们\"正在对最高法院的反专利趋势做出反应\"。",
+            "vocab": [
+              {"w": "react to", "ipa": "", "pos": "phr.", "cn": "对……做出反应", "gk": true},
+              {"w": "anti-patent", "ipa": "", "pos": "adj.", "cn": "反专利的", "gk": false},
+              {"w": "trend", "ipa": "/trend/", "pos": "n.", "cn": "趋势", "gk": true},
+              {"w": "attorney", "ipa": "/əˈtɜːrni/", "pos": "n.", "cn": "律师", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The judges on the Federal Circuit are \"reacting to the anti-patent trend at the Supreme Court\"</strong>。",
+              "<strong>says Harold C. Wegner</strong> 是倒装结构，主语后置。",
+              "<strong>a patent attorney and professor at George Washington University Law School</strong> 是 Harold C. Wegner 的同位语。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "a class of", "ipa": "", "pos": "phr.", "cn": "一类"},
+        {"w": "a series of", "ipa": "", "pos": "phr.", "cn": "一系列"},
+        {"w": "about-face", "ipa": "/əˈbaʊt feɪs/", "pos": "n.", "cn": "态度的重大转变"},
+        {"w": "abuzz", "ipa": "/əˈbʌz/", "pos": "adj.", "cn": "嘈杂的；议论纷纷的"},
+        {"w": "anti-patent", "ipa": "", "pos": "adj.", "cn": "反专利的"},
+        {"w": "arm with", "ipa": "", "pos": "phr.", "cn": "用……武装"},
+        {"w": "asset allocation", "ipa": "", "pos": "n.", "cn": "资产配置"},
+        {"w": "attorney", "ipa": "/əˈtɜːrni/", "pos": "n.", "cn": "律师"},
+        {"w": "authorize", "ipa": "/ˈɔːθəraɪz/", "pos": "v.", "cn": "授权；批准"},
+        {"w": "beat to the punch", "ipa": "", "pos": "phr.", "cn": "抢先一步"},
+        {"w": "conduct", "ipa": "/kənˈdʌkt/", "pos": "v.", "cn": "进行；实施"},
+        {"w": "controversial", "ipa": "/ˌkɑːntrəˈvɜːrʃl/", "pos": "adj.", "cn": "有争议的"},
+        {"w": "court filing", "ipa": "", "pos": "n.", "cn": "法庭文件"},
+        {"w": "curb", "ipa": "/kɜːrb/", "pos": "n.", "cn": "限制；抑制"},
+        {"w": "decade", "ipa": "/ˈdekeɪd/", "pos": "n.", "cn": "十年"},
+        {"w": "defensive", "ipa": "/dɪˈfensɪv/", "pos": "adj.", "cn": "防御性的"},
+        {"w": "eliminate", "ipa": "/ɪˈlɪmɪneɪt/", "pos": "v.", "cn": "消除；取消"},
+        {"w": "emerge", "ipa": "/ɪˈmɜːrdʒ/", "pos": "v.", "cn": "出现；兴起"},
+        {"w": "energy market", "ipa": "", "pos": "n.", "cn": "能源市场"},
+        {"w": "entire", "ipa": "/ɪnˈtaɪər/", "pos": "adj.", "cn": "整个的；全部的"},
+        {"w": "established", "ipa": "/ɪˈstæblɪʃt/", "pos": "adj.", "cn": "老牌的；已确立的"},
+        {"w": "evaluate", "ipa": "/ɪˈvæljueɪt/", "pos": "v.", "cn": "评估；评价"},
+        {"w": "exclusive", "ipa": "/ɪkˈskluːsɪv/", "pos": "adj.", "cn": "独家的；排他的"},
+        {"w": "explosion", "ipa": "/ɪkˈsploʊʒn/", "pos": "n.", "cn": "爆炸式增长"},
+        {"w": "filing", "ipa": "/ˈfaɪlɪŋ/", "pos": "n.", "cn": "申请；归档"},
+        {"w": "financial product", "ipa": "", "pos": "n.", "cn": "金融产品"},
+        {"w": "grant", "ipa": "/ɡrænt/", "pos": "v.", "cn": "授予；批准"},
+        {"w": "hear", "ipa": "/hɪr/", "pos": "v.", "cn": "审理；听取"},
+        {"w": "hedge", "ipa": "/hedʒ/", "pos": "v.", "cn": "对冲；规避"},
+        {"w": "in the wake of", "ipa": "", "pos": "phr.", "cn": "在……之后；随……而来"},
+        {"w": "intellectual property", "ipa": "", "pos": "n.", "cn": "知识产权"},
+        {"w": "inventor", "ipa": "/ɪnˈventər/", "pos": "n.", "cn": "发明者"},
+        {"w": "involve", "ipa": "/ɪnˈvɑːlv/", "pos": "v.", "cn": "涉及；包含"},
+        {"w": "issue", "ipa": "/ˈɪʃuː/", "pos": "v.", "cn": "授予；发布"},
+        {"w": "justice", "ipa": "/ˈdʒʌstɪs/", "pos": "n.", "cn": "法官"},
+        {"w": "legal basis", "ipa": "", "pos": "n.", "cn": "法律依据"},
+        {"w": "legal protection", "ipa": "", "pos": "n.", "cn": "法律保护"},
+        {"w": "lift", "ipa": "/lɪft/", "pos": "v.", "cn": "提起；举起"},
+        {"w": "mutual-fund", "ipa": "", "pos": "n.", "cn": "共同基金"},
+        {"w": "narrow", "ipa": "/ˈnæroʊ/", "pos": "v.", "cn": "缩小；缩减"},
+        {"w": "note", "ipa": "/noʊt/", "pos": "v.", "cn": "指出；注意到"},
+        {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的；显而易见的"},
+        {"w": "online payment system", "ipa": "", "pos": "n.", "cn": "在线支付系统"},
+        {"w": "oppose", "ipa": "/əˈpoʊz/", "pos": "v.", "cn": "反对"},
+        {"w": "panel", "ipa": "/ˈpænl/", "pos": "n.", "cn": "专门小组"},
+        {"w": "patent", "ipa": "/ˈpætnt/", "pos": "n.", "cn": "专利"},
+        {"w": "pool", "ipa": "/puːl/", "pos": "v.", "cn": "集中；汇集"},
+        {"w": "potential", "ipa": "/pəˈtenʃl/", "pos": "n.", "cn": "潜力；可能性"},
+        {"w": "question", "ipa": "/ˈkwestʃən/", "pos": "v.", "cn": "质疑；怀疑"},
+        {"w": "race", "ipa": "/reɪs/", "pos": "v.", "cn": "竞相；快速做"},
+        {"w": "react to", "ipa": "", "pos": "phr.", "cn": "对……做出反应"},
+        {"w": "receive", "ipa": "/rɪˈsiːv/", "pos": "v.", "cn": "获得；收到"},
+        {"w": "reconsider", "ipa": "/ˌriːkənˈsɪdər/", "pos": "v.", "cn": "重新考虑"},
+        {"w": "rival", "ipa": "/ˈraɪvl/", "pos": "n.", "cn": "竞争对手"},
+        {"w": "ruling", "ipa": "/ˈruːlɪŋ/", "pos": "n.", "cn": "裁决；判决"},
+        {"w": "scale back on", "ipa": "", "pos": "phr.", "cn": "缩减；削减"},
+        {"w": "scope", "ipa": "/skoʊp/", "pos": "n.", "cn": "范围"},
+        {"w": "signal", "ipa": "/ˈsɪɡnəl/", "pos": "v.", "cn": "表示；示意"},
+        {"w": "similarly", "ipa": "/ˈsɪmələrli/", "pos": "adv.", "cn": "同样地"},
+        {"w": "stake out", "ipa": "", "pos": "phr.", "cn": "争取；划定"},
+        {"w": "strategy", "ipa": "/ˈstrætədʒi/", "pos": "n.", "cn": "策略；战略"},
+        {"w": "Supreme Court", "ipa": "", "pos": "n.", "cn": "最高法院"},
+        {"w": "take positions", "ipa": "", "pos": "phr.", "cn": "采取立场"},
+        {"w": "technique", "ipa": "/tekˈniːk/", "pos": "n.", "cn": "技术；技巧"},
+        {"w": "transaction", "ipa": "/trænˈzækʃn/", "pos": "n.", "cn": "交易"},
+        {"w": "trend", "ipa": "/trend/", "pos": "n.", "cn": "趋势"},
+        {"w": "unusual", "ipa": "/ʌnˈjuːʒuəl/", "pos": "adj.", "cn": "不寻常的"},
+        {"w": "uphold", "ipa": "/ʌpˈhoʊld/", "pos": "v.", "cn": "支持；维持"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "articles": [
+    {
+      "category": "intensive",
+      "id": "economist-neolabs-2026",
+      "vol": "The Economist · Business",
+      "date": "2026-10-15",
+      "readMin": "5",
+      "tagline": "Business · Technology · Venture Capital · 2026",
+      "mastheadSub": [
+        "Testing the limits: The neolab era",
+        "Superstar researchers have raised huge sums. Most have little to show for it"
+      ],
+      "eyebrow": "Business · Venture Capital",
+      "headline": "Testing the limits: The neolab era",
+      "headlineEm": "Superstar researchers have raised huge sums. Most have little to show for it",
+      "deck": "A string of AI superstars with little more than a vague ambition have raised billions from VC investors to decamp from established model-makers and set up their own so-called neolabs. So far most have little to show for it.",
+      "byline": "Business Desk",
+      "stamp": "Business",
+      "footer": "Technology · Venture Capital · Artificial Intelligence",
+      "pageNum": "— page 1 —",
+      "paragraphs": [
+        [
+          {
+            "en": "GEORGES DORIOT, a founding father of venture capital (VC), described his job as judging \"a man and an idea\".",
+            "cn": "风险投资（VC）的创始人乔治·多里奥特将自己的工作描述为判断「一个人和一个想法」。",
+            "vocab": [
+              {"w": "founding father", "ipa": "", "pos": "n.", "cn": "创始人；奠基人", "gk": false},
+              {"w": "venture capital", "ipa": "", "pos": "n.", "cn": "风险投资", "gk": true},
+              {"w": "describe as", "ipa": "", "pos": "phr.", "cn": "把……描述为", "gk": true},
+              {"w": "judge", "ipa": "/dʒʌdʒ/", "pos": "v.", "cn": "判断；评判", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a founding father of venture capital (VC)</strong> 是同位语，解释 GEORGES DORIOT。",
+              "<strong>described his job as judging \"a man and an idea\"</strong> 是 describe + 宾语 + as + 动名词结构。"
+            ]
+          },
+          {
+            "en": "Many Silicon Valley investors looking to make mega-bucks from the artificial-intelligence boom have embraced a similarly minimalist philosophy.",
+            "cn": "许多希望从人工智能热潮中赚取巨额财富的硅谷投资者，也接受了类似极简主义的理念。",
+            "vocab": [
+              {"w": "investor", "ipa": "/ɪnˈvestə/", "pos": "n.", "cn": "投资者", "gk": true},
+              {"w": "look to", "ipa": "", "pos": "phr.", "cn": "期望；指望", "gk": true},
+              {"w": "boom", "ipa": "/buːm/", "pos": "n.", "cn": "繁荣；热潮", "gk": true},
+              {"w": "embrace", "ipa": "/ɪmˈbreɪs/", "pos": "v.", "cn": "拥抱；接受", "gk": true},
+              {"w": "similarly", "ipa": "/ˈsɪmələli/", "pos": "adv.", "cn": "类似地；同样地", "gk": true},
+              {"w": "philosophy", "ipa": "/fɪˈlɒsəfi/", "pos": "n.", "cn": "哲学；理念", "gk": true}
+            ],
+            "syntax": [
+              "<strong>looking to make mega-bucks from the artificial-intelligence boom</strong> 是现在分词作后置定语，修饰 investors。",
+              "<strong>have embraced a similarly minimalist philosophy</strong> 是现在完成时。"
+            ]
+          },
+          {
+            "en": "A string of AI superstars with little more than a vague ambition have raised billions from VC investors to decamp from established model-makers and set up their own so-called neolabs.",
+            "cn": "一连串人工智能超级明星，仅凭模糊的雄心，就从风险投资者那里筹集了数十亿美元，从老牌模型制造商那里出走，建立自己所谓的「新实验室」。",
+            "vocab": [
+              {"w": "a string of", "ipa": "", "pos": "phr.", "cn": "一连串；一系列", "gk": true},
+              {"w": "superstar", "ipa": "/ˈsuːpəstɑː/", "pos": "n.", "cn": "超级明星", "gk": true},
+              {"w": "vague", "ipa": "/veɪɡ/", "pos": "adj.", "cn": "模糊的；含糊的", "gk": true},
+              {"w": "ambition", "ipa": "/æmˈbɪʃn/", "pos": "n.", "cn": "雄心；抱负", "gk": true},
+              {"w": "raise", "ipa": "/reɪz/", "pos": "v.", "cn": "筹集；提高", "gk": true},
+              {"w": "decamp", "ipa": "/dɪˈkæmp/", "pos": "v.", "cn": "撤离；出走", "gk": false},
+              {"w": "established", "ipa": "/ɪˈstæblɪʃt/", "pos": "adj.", "cn": "已建立的；老牌的", "gk": true},
+              {"w": "set up", "ipa": "", "pos": "phr.", "cn": "建立；设立", "gk": true},
+              {"w": "so-called", "ipa": "/ˌsəʊ ˈkɔːld/", "pos": "adj.", "cn": "所谓的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>with little more than a vague ambition</strong> 是 with 复合结构作后置定语，修饰 superstars。",
+              "<strong>to decamp from established model-makers and set up their own so-called neolabs</strong> 是两个并列的不定式作目的状语。"
+            ]
+          },
+          {
+            "en": "So far most have little to show for it.",
+            "cn": "到目前为止，大多数人都拿不出什么成果。",
+            "vocab": [
+              {"w": "so far", "ipa": "", "pos": "phr.", "cn": "到目前为止", "gk": true},
+              {"w": "have little to show for", "ipa": "", "pos": "phr.", "cn": "几乎没有成果可展示", "gk": false}
+            ],
+            "syntax": [
+              "<strong>have little to show for it</strong> 是 have little to show for + 名词/代词结构，意为「在……方面几乎没有成果」。"
+            ]
+          },
+          {
+            "en": "The neolab era began in June 2024 with the launch of Safe Superintelligence (SSI) by Ilya Sutskever, a co-founder of OpenAI.",
+            "cn": "新实验室时代始于 2024 年 6 月，OpenAI 联合创始人伊利亚·苏茨克维推出了「安全超级智能」（SSI）。",
+            "vocab": [
+              {"w": "era", "ipa": "/ˈɪərə/", "pos": "n.", "cn": "时代", "gk": true},
+              {"w": "launch", "ipa": "/lɔːntʃ/", "pos": "n.", "cn": "推出；启动", "gk": true},
+              {"w": "co-founder", "ipa": "/ˌkəʊ ˈfaʊndə/", "pos": "n.", "cn": "联合创始人", "gk": false}
+            ],
+            "syntax": [
+              "<strong>with the launch of Safe Superintelligence (SSI) by Ilya Sutskever</strong> 是 with 复合结构作状语。",
+              "<strong>a co-founder of OpenAI</strong> 是同位语，解释 Ilya Sutskever。"
+            ]
+          },
+          {
+            "en": "Two years later a total of 29 neolabs had been founded, according to a count by Radical Ventures, a VC firm.",
+            "cn": "两年后，据风险投资公司 Radical Ventures 的统计，总共成立了 29 家新实验室。",
+            "vocab": [
+              {"w": "total", "ipa": "/ˈtəʊtl/", "pos": "n.", "cn": "总数", "gk": true},
+              {"w": "found", "ipa": "/faʊnd/", "pos": "v.", "cn": "创立；建立", "gk": true},
+              {"w": "according to", "ipa": "", "pos": "phr.", "cn": "根据", "gk": true},
+              {"w": "count", "ipa": "/kaʊnt/", "pos": "n.", "cn": "计数；统计", "gk": true}
+            ],
+            "syntax": [
+              "<strong>had been founded</strong> 是过去完成时的被动语态。",
+              "<strong>a VC firm</strong> 是同位语，解释 Radical Ventures。"
+            ]
+          },
+          {
+            "en": "This cohort has now raised a combined $23bn, according to figures from PitchBook, a data provider.",
+            "cn": "根据数据提供商 PitchBook 的数据，这一群体如今已合计筹集了 230 亿美元。",
+            "vocab": [
+              {"w": "cohort", "ipa": "/ˈkəʊhɔːt/", "pos": "n.", "cn": "群体；同批人", "gk": false},
+              {"w": "combined", "ipa": "/kəmˈbaɪnd/", "pos": "adj.", "cn": "合计的；合并的", "gk": true},
+              {"w": "figure", "ipa": "/ˈfɪɡə/", "pos": "n.", "cn": "数字；数据", "gk": true},
+              {"w": "provider", "ipa": "/prəˈvaɪdə/", "pos": "n.", "cn": "提供商", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a data provider</strong> 是同位语，解释 PitchBook。"
+            ]
+          },
+          {
+            "en": "Among the list is Reflection AI, whose open-weight Beam model, announced on October 5th, was hailed as America's answer to the cheap Chinese models that have rapidly gained ground in the West.",
+            "cn": "名单中包括 Reflection AI，其 10 月 5 日发布的开放权重 Beam 模型被誉为美国对廉价中国模型的回应，后者在西方迅速占领了市场。",
+            "vocab": [
+              {"w": "among", "ipa": "/əˈmʌŋ/", "pos": "prep.", "cn": "在……之中", "gk": true},
+              {"w": "open-weight", "ipa": "", "pos": "adj.", "cn": "开放权重的", "gk": false},
+              {"w": "announce", "ipa": "/əˈnaʊns/", "pos": "v.", "cn": "宣布；发布", "gk": true},
+              {"w": "hail", "ipa": "/heɪl/", "pos": "v.", "cn": "称赞；被誉为", "gk": true},
+              {"w": "answer", "ipa": "/ˈɑːnsə/", "pos": "n.", "cn": "回应；答案", "gk": true},
+              {"w": "cheap", "ipa": "/tʃiːp/", "pos": "adj.", "cn": "便宜的；廉价的", "gk": true},
+              {"w": "rapidly", "ipa": "/ˈræpɪdli/", "pos": "adv.", "cn": "迅速地", "gk": true},
+              {"w": "gain ground", "ipa": "", "pos": "phr.", "cn": "取得进展；占领市场", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Among the list is Reflection AI</strong> 是倒装句，正常语序为 Reflection AI is among the list。",
+              "<strong>whose open-weight Beam model…was hailed as America's answer</strong> 是 whose 引导的非限制性定语从句。",
+              "<strong>announced on October 5th</strong> 是过去分词作插入语。",
+              "<strong>that have rapidly gained ground in the West</strong> 是 that 引导的定语从句修饰 models。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Other neolabs, however, have not yet achieved much with their funding.",
+            "cn": "然而，其他新实验室在融资方面尚未取得多少成果。",
+            "vocab": [
+              {"w": "achieve", "ipa": "/əˈtʃiːv/", "pos": "v.", "cn": "取得；实现", "gk": true},
+              {"w": "funding", "ipa": "/ˈfʌndɪŋ/", "pos": "n.", "cn": "资金；融资", "gk": true}
+            ],
+            "syntax": [
+              "<strong>have not yet achieved much with their funding</strong> 是现在完成时的否定形式。"
+            ]
+          },
+          {
+            "en": "Under 35% of the startups in Radical Ventures' cohort have released commercial offerings, according to The Economist's analysis of public announcements.",
+            "cn": "根据《经济学人》对公开公告的分析，Radical Ventures 所统计的初创企业中，不到 35% 发布了商业产品。",
+            "vocab": [
+              {"w": "startup", "ipa": "/ˈstɑːtʌp/", "pos": "n.", "cn": "初创企业", "gk": true},
+              {"w": "release", "ipa": "/rɪˈliːs/", "pos": "v.", "cn": "发布；推出", "gk": true},
+              {"w": "commercial", "ipa": "/kəˈmɜːʃl/", "pos": "adj.", "cn": "商业的", "gk": true},
+              {"w": "offering", "ipa": "/ˈɒfərɪŋ/", "pos": "n.", "cn": "产品；提供物", "gk": true},
+              {"w": "analysis", "ipa": "/əˈnæləsɪs/", "pos": "n.", "cn": "分析", "gk": true},
+              {"w": "public", "ipa": "/ˈpʌblɪk/", "pos": "adj.", "cn": "公开的；公共的", "gk": true},
+              {"w": "announcement", "ipa": "/əˈnaʊnsmənt/", "pos": "n.", "cn": "公告；宣布", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Under 35% of the startups…have released commercial offerings</strong> 是主谓宾结构，Under 35% 作主语。",
+              "<strong>according to The Economist's analysis of public announcements</strong> 是介词短语作状语。"
+            ]
+          },
+          {
+            "en": "A greater share—slightly over half—have released code that developers can incorporate into their own products, but these are often billed as research demos meant only to showcase the approach a neolab is taking.",
+            "cn": "更大一部分——略超过一半——发布了代码，开发者可以将其整合到自己的产品中，但这些通常被宣传为研究演示，仅用于展示新实验室所采用的方法。",
+            "vocab": [
+              {"w": "share", "ipa": "/ʃeə/", "pos": "n.", "cn": "份额；部分", "gk": true},
+              {"w": "slightly", "ipa": "/ˈslaɪtli/", "pos": "adv.", "cn": "稍微；略微", "gk": true},
+              {"w": "code", "ipa": "/kəʊd/", "pos": "n.", "cn": "代码", "gk": true},
+              {"w": "developer", "ipa": "/dɪˈveləpə/", "pos": "n.", "cn": "开发者", "gk": true},
+              {"w": "incorporate", "ipa": "/ɪnˈkɔːpəreɪt/", "pos": "v.", "cn": "纳入；整合", "gk": true},
+              {"w": "bill as", "ipa": "", "pos": "phr.", "cn": "宣传为；标榜为", "gk": false},
+              {"w": "demo", "ipa": "/ˈdeməʊ/", "pos": "n.", "cn": "演示", "gk": false},
+              {"w": "showcase", "ipa": "/ˈʃəʊkeɪs/", "pos": "v.", "cn": "展示", "gk": true},
+              {"w": "approach", "ipa": "/əˈprəʊtʃ/", "pos": "n.", "cn": "方法；路径", "gk": true}
+            ],
+            "syntax": [
+              "<strong>A greater share—slightly over half—have released code</strong> 中破折号之间是插入语，对 A greater share 作补充说明。",
+              "<strong>that developers can incorporate into their own products</strong> 是 that 引导的定语从句修饰 code。",
+              "<strong>but these are often billed as research demos meant only to showcase the approach</strong> 中 meant 是过去分词作后置定语。",
+              "<strong>a neolab is taking</strong> 是省略关系词的定语从句，修饰 approach。"
+            ]
+          },
+          {
+            "en": "SSI, last valued at $32bn, may be the least hurried of the bunch.",
+            "cn": "SSI 最近估值 320 亿美元，可能是这批公司中最不着急的。",
+            "vocab": [
+              {"w": "value", "ipa": "/ˈvæljuː/", "pos": "v.", "cn": "估值；重视", "gk": true},
+              {"w": "hurried", "ipa": "/ˈhʌrid/", "pos": "adj.", "cn": "匆忙的；急迫的", "gk": true},
+              {"w": "bunch", "ipa": "/bʌntʃ/", "pos": "n.", "cn": "一群；一批", "gk": true}
+            ],
+            "syntax": [
+              "<strong>last valued at $32bn</strong> 是过去分词作后置定语，修饰 SSI。",
+              "<strong>the least hurried of the bunch</strong> 是最高级结构。"
+            ]
+          },
+          {
+            "en": "Mr Sutskever, one of AI's most decorated researchers, has said that his neolab does not plan to release a product until it reaches \"superintelligence\".",
+            "cn": "苏茨克维先生是人工智能领域最受赞誉的研究者之一，他表示他的新实验室不打算发布产品，直到达到「超级智能」。",
+            "vocab": [
+              {"w": "decorated", "ipa": "/ˈdekəreɪtɪd/", "pos": "adj.", "cn": "受勋的；著名的", "gk": false},
+              {"w": "researcher", "ipa": "/rɪˈsɜːtʃə/", "pos": "n.", "cn": "研究者", "gk": true},
+              {"w": "plan", "ipa": "/plæn/", "pos": "v.", "cn": "计划", "gk": true},
+              {"w": "release", "ipa": "/rɪˈliːs/", "pos": "v.", "cn": "发布", "gk": true},
+              {"w": "reach", "ipa": "/riːtʃ/", "pos": "v.", "cn": "达到", "gk": true}
+            ],
+            "syntax": [
+              "<strong>one of AI's most decorated researchers</strong> 是同位语，解释 Mr Sutskever。",
+              "<strong>that his neolab does not plan to release a product until it reaches \"superintelligence\"</strong> 是 that 引导的宾语从句，内含 not…until… 结构。"
+            ]
+          },
+          {
+            "en": "(It hasn't yet.)",
+            "cn": "（它还没有达到。）",
+            "vocab": [
+              {"w": "yet", "ipa": "/jet/", "pos": "adv.", "cn": "还（用于否定句）", "gk": true}
+            ],
+            "syntax": [
+              "<strong>It hasn't yet</strong> 是省略句，完整形式为 It hasn't reached superintelligence yet。"
+            ]
+          },
+          {
+            "en": "In July he declared that SSI at last had research \"worthy of scaling up\", without revealing any details.",
+            "cn": "7 月，他宣布 SSI 终于有了「值得扩大规模」的研究，但没有透露任何细节。",
+            "vocab": [
+              {"w": "declare", "ipa": "/dɪˈkleə/", "pos": "v.", "cn": "宣布；宣称", "gk": true},
+              {"w": "worthy of", "ipa": "", "pos": "phr.", "cn": "值得", "gk": true},
+              {"w": "scale up", "ipa": "", "pos": "phr.", "cn": "扩大规模", "gk": true},
+              {"w": "reveal", "ipa": "/rɪˈviːl/", "pos": "v.", "cn": "透露；揭示", "gk": true},
+              {"w": "detail", "ipa": "/ˈdiːteɪl/", "pos": "n.", "cn": "细节", "gk": true}
+            ],
+            "syntax": [
+              "<strong>that SSI at last had research \"worthy of scaling up\"</strong> 是 that 引导的宾语从句。",
+              "<strong>without revealing any details</strong> 是介词 + 动名词作状语。"
+            ]
+          },
+          {
+            "en": "Nvidia, a chip colossus, got a peek and handed the startup a further $5bn in funding, bringing its total to $8bn.",
+            "cn": "芯片巨头英伟达看了一眼，又向这家初创企业追加了 50 亿美元资金，使其总额达到 80 亿美元。",
+            "vocab": [
+              {"w": "chip", "ipa": "/tʃɪp/", "pos": "n.", "cn": "芯片", "gk": true},
+              {"w": "colossus", "ipa": "/kəˈlɒsəs/", "pos": "n.", "cn": "巨头；巨人", "gk": false},
+              {"w": "peek", "ipa": "/piːk/", "pos": "n.", "cn": "一瞥", "gk": false},
+              {"w": "hand", "ipa": "/hænd/", "pos": "v.", "cn": "交给；递给", "gk": true},
+              {"w": "further", "ipa": "/ˈfɜːðə/", "pos": "adj.", "cn": "进一步的", "gk": true},
+              {"w": "total", "ipa": "/ˈtəʊtl/", "pos": "n.", "cn": "总额", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a chip colossus</strong> 是同位语，解释 Nvidia。",
+              "<strong>bringing its total to $8bn</strong> 是现在分词作结果状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Mira Murati, a former colleague of Mr Sutskever's at OpenAI, has been quicker to ship products at her startup, Thinking Machines Lab (TML).",
+            "cn": "米拉·穆拉蒂曾是苏茨克维先生在 OpenAI 的同事，她在自己的初创公司 Thinking Machines Lab（TML）中更快地推出了产品。",
+            "vocab": [
+              {"w": "former", "ipa": "/ˈfɔːmə/", "pos": "adj.", "cn": "以前的；前", "gk": true},
+              {"w": "colleague", "ipa": "/ˈkɒliːɡ/", "pos": "n.", "cn": "同事", "gk": true},
+              {"w": "ship", "ipa": "/ʃɪp/", "pos": "v.", "cn": "交付；推出", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a former colleague of Mr Sutskever's at OpenAI</strong> 是同位语，解释 Mira Murati。",
+              "<strong>has been quicker to ship products</strong> 是现在完成时的主系表结构。"
+            ]
+          },
+          {
+            "en": "In December, a few months after raising its first $2bn at a $12bn valuation, it released Tinker, a service that allows engineers to customise open-weight models developed by others.",
+            "cn": "12 月，在以 120 亿美元估值完成首轮 20 亿美元融资几个月后，它发布了 Tinker，这是一项允许工程师定制他人开发的开放权重模型的服务。",
+            "vocab": [
+              {"w": "valuation", "ipa": "/ˌvæljuˈeɪʃn/", "pos": "n.", "cn": "估值", "gk": true},
+              {"w": "release", "ipa": "/rɪˈliːs/", "pos": "v.", "cn": "发布", "gk": true},
+              {"w": "service", "ipa": "/ˈsɜːvɪs/", "pos": "n.", "cn": "服务", "gk": true},
+              {"w": "allow", "ipa": "/əˈlaʊ/", "pos": "v.", "cn": "允许", "gk": true},
+              {"w": "engineer", "ipa": "/ˌendʒɪˈnɪə/", "pos": "n.", "cn": "工程师", "gk": true},
+              {"w": "customise", "ipa": "/ˈkʌstəmaɪz/", "pos": "v.", "cn": "定制", "gk": true},
+              {"w": "develop", "ipa": "/dɪˈveləp/", "pos": "v.", "cn": "开发", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a few months after raising its first $2bn at a $12bn valuation</strong> 是时间状语。",
+              "<strong>a service that allows engineers to customise open-weight models developed by others</strong> 中 that 引导定语从句修饰 service，developed 是过去分词作后置定语。"
+            ]
+          },
+          {
+            "en": "It followed up in July with its own model, Inkling, which it defended as being \"strong across many domains\", even if not the best overall.",
+            "cn": "7 月，它又推出了自己的模型 Inkling，并辩称该模型「在许多领域都很强」，即使总体上不是最好的。",
+            "vocab": [
+              {"w": "follow up", "ipa": "", "pos": "phr.", "cn": "跟进；接着推出", "gk": true},
+              {"w": "defend", "ipa": "/dɪˈfend/", "pos": "v.", "cn": "辩护；为……辩解", "gk": true},
+              {"w": "domain", "ipa": "/dəˈmeɪn/", "pos": "n.", "cn": "领域", "gk": true},
+              {"w": "overall", "ipa": "/ˌəʊvərˈɔːl/", "pos": "adv.", "cn": "总体上", "gk": true}
+            ],
+            "syntax": [
+              "<strong>which it defended as being \"strong across many domains\"</strong> 是 which 引导的非限制性定语从句。",
+              "<strong>even if not the best overall</strong> 是 even if 引导的让步状语从句（省略成分）。"
+            ]
+          },
+          {
+            "en": "According to a person briefed on the figures, TML's annualised revenue has crossed $200m.",
+            "cn": "据一位了解相关数据的人士透露，TML 的年化收入已超过 2 亿美元。",
+            "vocab": [
+              {"w": "brief", "ipa": "/briːf/", "pos": "v.", "cn": "向……简要介绍；告知", "gk": true},
+              {"w": "annualised", "ipa": "/ˈænjuəlaɪzd/", "pos": "adj.", "cn": "年化的", "gk": false},
+              {"w": "revenue", "ipa": "/ˈrevənjuː/", "pos": "n.", "cn": "收入", "gk": true},
+              {"w": "cross", "ipa": "/krɒs/", "pos": "v.", "cn": "超过；越过", "gk": true}
+            ],
+            "syntax": [
+              "<strong>According to a person briefed on the figures</strong> 是介词短语作状语，briefed 是过去分词作后置定语。",
+              "<strong>has crossed $200m</strong> 是现在完成时。"
+            ]
+          },
+          {
+            "en": "That is much more than other neolabs, but still a trifling figure compared with the roughly $40bn valuation that TML is reportedly targeting in a new fundraising round.",
+            "cn": "这比其他新实验室多得多，但与 TML 据报道在新一轮融资中瞄准的约 400 亿美元估值相比，仍然是一个微不足道的数字。",
+            "vocab": [
+              {"w": "trifling", "ipa": "/ˈtraɪflɪŋ/", "pos": "adj.", "cn": "微不足道的；不重要的", "gk": false},
+              {"w": "figure", "ipa": "/ˈfɪɡə/", "pos": "n.", "cn": "数字", "gk": true},
+              {"w": "compare with", "ipa": "", "pos": "phr.", "cn": "与……相比", "gk": true},
+              {"w": "roughly", "ipa": "/ˈrʌfli/", "pos": "adv.", "cn": "大约", "gk": true},
+              {"w": "valuation", "ipa": "/ˌvæljuˈeɪʃn/", "pos": "n.", "cn": "估值", "gk": true},
+              {"w": "reportedly", "ipa": "/rɪˈpɔːtɪdli/", "pos": "adv.", "cn": "据报道", "gk": true},
+              {"w": "target", "ipa": "/ˈtɑːɡɪt/", "pos": "v.", "cn": "以……为目标", "gk": true},
+              {"w": "fundraising", "ipa": "/ˈfʌndreɪzɪŋ/", "pos": "n.", "cn": "融资", "gk": true}
+            ],
+            "syntax": [
+              "<strong>much more than other neolabs, but still a trifling figure compared with…</strong> 是并列的表语。",
+              "<strong>that TML is reportedly targeting in a new fundraising round</strong> 是 that 引导的定语从句修饰 valuation。"
+            ]
+          },
+          {
+            "en": "Inkling misses the cut-off for a closely watched list of the 20 most popular models on OpenRouter, an AI marketplace.",
+            "cn": "Inkling 未能进入 OpenRouter（一个人工智能市场）上备受关注的 20 个最受欢迎模型榜单的截止线。",
+            "vocab": [
+              {"w": "miss", "ipa": "/mɪs/", "pos": "v.", "cn": "错过；未达到", "gk": true},
+              {"w": "cut-off", "ipa": "/ˈkʌt ɒf/", "pos": "n.", "cn": "截止线；截止点", "gk": false},
+              {"w": "closely", "ipa": "/ˈkləʊsli/", "pos": "adv.", "cn": "密切地；仔细地", "gk": true},
+              {"w": "popular", "ipa": "/ˈpɒpjələ/", "pos": "adj.", "cn": "受欢迎的", "gk": true},
+              {"w": "marketplace", "ipa": "/ˈmɑːkɪtpleɪs/", "pos": "n.", "cn": "市场", "gk": true}
+            ],
+            "syntax": [
+              "<strong>closely watched</strong> 是过去分词作前置定语，修饰 list。",
+              "<strong>an AI marketplace</strong> 是同位语，解释 OpenRouter。"
+            ]
+          },
+          {
+            "en": "The only neolab offering on that list is Jev, an ultra-cheap model that does not output text but is skilled as a traffic cop, directing tasks to other models.",
+            "cn": "该名单上唯一的新实验室产品是 Jev，这是一个超便宜的模型，它不输出文本，但擅长充当「交通警察」，将任务分配给其他模型。",
+            "vocab": [
+              {"w": "offering", "ipa": "/ˈɒfərɪŋ/", "pos": "n.", "cn": "产品", "gk": true},
+              {"w": "ultra-cheap", "ipa": "", "pos": "adj.", "cn": "超便宜的", "gk": false},
+              {"w": "output", "ipa": "/ˈaʊtpʊt/", "pos": "v.", "cn": "输出", "gk": true},
+              {"w": "skilled", "ipa": "/skɪld/", "pos": "adj.", "cn": "熟练的；擅长的", "gk": true},
+              {"w": "direct", "ipa": "/dəˈrekt/", "pos": "v.", "cn": "引导；指挥", "gk": true},
+              {"w": "task", "ipa": "/tɑːsk/", "pos": "n.", "cn": "任务", "gk": true}
+            ],
+            "syntax": [
+              "<strong>an ultra-cheap model that does not output text but is skilled as a traffic cop</strong> 中 that 引导定语从句，内含 but 连接的并列谓语。",
+              "<strong>directing tasks to other models</strong> 是现在分词作伴随状语。"
+            ]
+          },
+          {
+            "en": "Typesafe, the neolab behind Jev, raised only a modest $40m before releasing the model in September, but this month brought in an additional $870m from VC investors.",
+            "cn": "Jev 背后的新实验室 Typesafe 在 9 月发布该模型前仅筹集了适度的 4000 万美元，但本月又从风险投资者那里获得了额外的 8.7 亿美元。",
+            "vocab": [
+              {"w": "modest", "ipa": "/ˈmɒdɪst/", "pos": "adj.", "cn": "适度的；不大的", "gk": true},
+              {"w": "additional", "ipa": "/əˈdɪʃənl/", "pos": "adj.", "cn": "额外的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>the neolab behind Jev</strong> 是同位语，解释 Typesafe。",
+              "<strong>before releasing the model in September</strong> 是 before + 动名词作时间状语。",
+              "<strong>but this month brought in an additional $870m</strong> 是并列谓语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Neolabs and their backers are betting that smaller and focused teams are more likely to produce novel breakthroughs.",
+            "cn": "新实验室及其支持者押注于更小、更专注的团队更有可能产生新颖的突破。",
+            "vocab": [
+              {"w": "backer", "ipa": "/ˈbækə/", "pos": "n.", "cn": "支持者；资助者", "gk": true},
+              {"w": "bet", "ipa": "/bet/", "pos": "v.", "cn": "打赌；押注", "gk": true},
+              {"w": "focused", "ipa": "/ˈfəʊkəst/", "pos": "adj.", "cn": "专注的", "gk": true},
+              {"w": "likely", "ipa": "/ˈlaɪkli/", "pos": "adj.", "cn": "可能的", "gk": true},
+              {"w": "produce", "ipa": "/prəˈdjuːs/", "pos": "v.", "cn": "产生；生产", "gk": true},
+              {"w": "novel", "ipa": "/ˈnɒvl/", "pos": "adj.", "cn": "新颖的", "gk": true},
+              {"w": "breakthrough", "ipa": "/ˈbreɪkθruː/", "pos": "n.", "cn": "突破", "gk": true}
+            ],
+            "syntax": [
+              "<strong>are betting that smaller and focused teams are more likely to produce novel breakthroughs</strong> 是 that 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "But they face various challenges.",
+            "cn": "但它们面临各种挑战。",
+            "vocab": [
+              {"w": "face", "ipa": "/feɪs/", "pos": "v.", "cn": "面对", "gk": true},
+              {"w": "various", "ipa": "/ˈveəriəs/", "pos": "adj.", "cn": "各种的", "gk": true},
+              {"w": "challenge", "ipa": "/ˈtʃælɪndʒ/", "pos": "n.", "cn": "挑战", "gk": true}
+            ],
+            "syntax": [
+              "<strong>face various challenges</strong> 是主谓宾结构。"
+            ]
+          },
+          {
+            "en": "One is staying ahead of copycat offerings.",
+            "cn": "一个是保持领先于模仿产品。",
+            "vocab": [
+              {"w": "stay ahead of", "ipa": "", "pos": "phr.", "cn": "保持领先于", "gk": true},
+              {"w": "copycat", "ipa": "/ˈkɒpikæt/", "pos": "adj.", "cn": "模仿的", "gk": false},
+              {"w": "offering", "ipa": "/ˈɒfərɪŋ/", "pos": "n.", "cn": "产品", "gk": true}
+            ],
+            "syntax": [
+              "<strong>staying ahead of copycat offerings</strong> 是动名词短语作表语。"
+            ]
+          },
+          {
+            "en": "A number of competitors to Jev, for example, have already surfaced since its release.",
+            "cn": "例如，自 Jev 发布以来，已经出现了许多竞争对手。",
+            "vocab": [
+              {"w": "a number of", "ipa": "", "pos": "phr.", "cn": "许多", "gk": true},
+              {"w": "competitor", "ipa": "/kəmˈpetɪtə/", "pos": "n.", "cn": "竞争者", "gk": true},
+              {"w": "surface", "ipa": "/ˈsɜːfɪs/", "pos": "v.", "cn": "出现；浮出水面", "gk": true}
+            ],
+            "syntax": [
+              "<strong>since its release</strong> 是 since 引导的时间状语。"
+            ]
+          },
+          {
+            "en": "Another challenge is competing with established labs for computing power.",
+            "cn": "另一个挑战是与老牌实验室争夺算力。",
+            "vocab": [
+              {"w": "compete with", "ipa": "", "pos": "phr.", "cn": "与……竞争", "gk": true},
+              {"w": "established", "ipa": "/ɪˈstæblɪʃt/", "pos": "adj.", "cn": "已建立的；老牌的", "gk": true},
+              {"w": "computing power", "ipa": "", "pos": "n.", "cn": "算力", "gk": false}
+            ],
+            "syntax": [
+              "<strong>competing with established labs for computing power</strong> 是动名词短语作表语，compete with sb for sth 结构。"
+            ]
+          },
+          {
+            "en": "That has pushed many neolabs into the arms of Nvidia, which can grant access to its chips.",
+            "cn": "这促使许多新实验室投入英伟达的怀抱，英伟达可以授予其芯片使用权。",
+            "vocab": [
+              {"w": "push into", "ipa": "", "pos": "phr.", "cn": "推入；促使进入", "gk": true},
+              {"w": "arms", "ipa": "/ɑːmz/", "pos": "n.", "cn": "怀抱；臂膀", "gk": true},
+              {"w": "grant", "ipa": "/ɡrɑːnt/", "pos": "v.", "cn": "授予；给予", "gk": true},
+              {"w": "access", "ipa": "/ˈækses/", "pos": "n.", "cn": "使用权；进入", "gk": true}
+            ],
+            "syntax": [
+              "<strong>which can grant access to its chips</strong> 是 which 引导的非限制性定语从句修饰 Nvidia。"
+            ]
+          },
+          {
+            "en": "It has made 32 investments in startup model-makers, reckons Radical Ventures, more than any other company or VC firm.",
+            "cn": "据 Radical Ventures 估算，它对初创模型制造商进行了 32 笔投资，超过任何其他公司或风险投资机构。",
+            "vocab": [
+              {"w": "investment", "ipa": "/ɪnˈvestmənt/", "pos": "n.", "cn": "投资", "gk": true},
+              {"w": "reckon", "ipa": "/ˈrekən/", "pos": "v.", "cn": "估算；认为", "gk": true},
+              {"w": "firm", "ipa": "/fɜːm/", "pos": "n.", "cn": "公司；机构", "gk": true}
+            ],
+            "syntax": [
+              "<strong>reckons Radical Ventures</strong> 是插入语。",
+              "<strong>more than any other company or VC firm</strong> 是比较结构作补充说明。"
+            ]
+          },
+          {
+            "en": "Reflection, which has already raised $800m from Nvidia, is reportedly in talks about another big investment or even an acquisition.",
+            "cn": "据报道，已从英伟达筹集 8 亿美元的 Reflection 正在就另一笔大额投资甚至收购进行谈判。",
+            "vocab": [
+              {"w": "reportedly", "ipa": "/rɪˈpɔːtɪdli/", "pos": "adv.", "cn": "据报道", "gk": true},
+              {"w": "talks", "ipa": "/tɔːks/", "pos": "n.", "cn": "谈判", "gk": true},
+              {"w": "acquisition", "ipa": "/ˌækwɪˈzɪʃn/", "pos": "n.", "cn": "收购", "gk": true}
+            ],
+            "syntax": [
+              "<strong>which has already raised $800m from Nvidia</strong> 是 which 引导的非限制性定语从句修饰 Reflection。",
+              "<strong>is reportedly in talks about another big investment or even an acquisition</strong> 是 be in talks about 结构。"
+            ]
+          },
+          {
+            "en": "AMD, a rival to Nvidia, has been active, too.",
+            "cn": "英伟达的竞争对手 AMD 也很活跃。",
+            "vocab": [
+              {"w": "rival", "ipa": "/ˈraɪvl/", "pos": "n.", "cn": "竞争对手", "gk": true},
+              {"w": "active", "ipa": "/ˈæktɪv/", "pos": "adj.", "cn": "活跃的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a rival to Nvidia</strong> 是同位语，解释 AMD。"
+            ]
+          },
+          {
+            "en": "In September it paid $8bn to purchase World Labs, a neolab founded by Fei-Fei Li, another AI superstar.",
+            "cn": "9 月，它以 80 亿美元收购了由另一位人工智能超级明星李飞飞创立的新实验室 World Labs。",
+            "vocab": [
+              {"w": "purchase", "ipa": "/ˈpɜːtʃəs/", "pos": "v.", "cn": "购买；收购", "gk": true},
+              {"w": "found", "ipa": "/faʊnd/", "pos": "v.", "cn": "创立", "gk": true}
+            ],
+            "syntax": [
+              "<strong>a neolab founded by Fei-Fei Li</strong> 是同位语，founded 是过去分词作后置定语。",
+              "<strong>another AI superstar</strong> 是同位语，解释 Fei-Fei Li。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "It took OpenAI and Anthropic years to turn their research into commercial offerings.",
+            "cn": "OpenAI 和 Anthropic 花了数年时间才将研究转化为商业产品。",
+            "vocab": [
+              {"w": "turn into", "ipa": "", "pos": "phr.", "cn": "转化为", "gk": true},
+              {"w": "commercial", "ipa": "/kəˈmɜːʃl/", "pos": "adj.", "cn": "商业的", "gk": true},
+              {"w": "offering", "ipa": "/ˈɒfərɪŋ/", "pos": "n.", "cn": "产品", "gk": true}
+            ],
+            "syntax": [
+              "<strong>It took OpenAI and Anthropic years to turn their research into commercial offerings</strong> 是 It takes sb time to do sth 结构。"
+            ]
+          },
+          {
+            "en": "Investors in neolabs, especially those working on novel research approaches, might therefore need to be patient.",
+            "cn": "因此，新实验室的投资者，尤其是那些从事新颖研究方法的投资者，可能需要有耐心。",
+            "vocab": [
+              {"w": "especially", "ipa": "/ɪˈspeʃəli/", "pos": "adv.", "cn": "尤其", "gk": true},
+              {"w": "novel", "ipa": "/ˈnɒvl/", "pos": "adj.", "cn": "新颖的", "gk": true},
+              {"w": "therefore", "ipa": "/ˈðeəfɔː/", "pos": "adv.", "cn": "因此", "gk": true},
+              {"w": "patient", "ipa": "/ˈpeɪʃnt/", "pos": "adj.", "cn": "有耐心的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>those working on novel research approaches</strong> 是同位语，working 是现在分词作后置定语。",
+              "<strong>might therefore need to be patient</strong> 是情态动词 + need to be 结构。"
+            ]
+          },
+          {
+            "en": "Many startup model-makers will fail.",
+            "cn": "许多初创模型制造商将会失败。",
+            "vocab": [
+              {"w": "fail", "ipa": "/feɪl/", "pos": "v.", "cn": "失败", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Many startup model-makers will fail</strong> 是主谓结构。"
+            ]
+          },
+          {
+            "en": "But those that don't could, in time, generate enormous returns for the early backers.",
+            "cn": "但那些没有失败的公司，随着时间的推移，可能会为早期支持者带来巨额回报。",
+            "vocab": [
+              {"w": "in time", "ipa": "", "pos": "phr.", "cn": "最终；随着时间的推移", "gk": true},
+              {"w": "generate", "ipa": "/ˈdʒenəreɪt/", "pos": "v.", "cn": "产生", "gk": true},
+              {"w": "enormous", "ipa": "/ɪˈnɔːməs/", "pos": "adj.", "cn": "巨大的", "gk": true},
+              {"w": "return", "ipa": "/rɪˈtɜːn/", "pos": "n.", "cn": "回报；收益", "gk": true}
+            ],
+            "syntax": [
+              "<strong>those that don't</strong> 是省略句，that 引导定语从句，don't 后省略 fail。",
+              "<strong>could, in time, generate enormous returns</strong> 是情态动词 + 动词原形结构，in time 是插入语。"
+            ]
+          },
+          {
+            "en": "In other fields, such as biotech, VCs are comfortable taking such risks.",
+            "cn": "在其他领域，例如生物技术，风险投资者乐于承担这样的风险。",
+            "vocab": [
+              {"w": "field", "ipa": "/fiːld/", "pos": "n.", "cn": "领域", "gk": true},
+              {"w": "comfortable", "ipa": "/ˈkʌmftəbl/", "pos": "adj.", "cn": "舒适的；乐意的", "gk": true},
+              {"w": "risk", "ipa": "/rɪsk/", "pos": "n.", "cn": "风险", "gk": true}
+            ],
+            "syntax": [
+              "<strong>are comfortable taking such risks</strong> 是 be comfortable doing sth 结构。"
+            ]
+          },
+          {
+            "en": "But as one investor points out, biotechs have pre-defined milestones against which progress can be measured.",
+            "cn": "但正如一位投资者所指出的，生物技术公司有预先定义的里程碑，可以据此衡量进展。",
+            "vocab": [
+              {"w": "point out", "ipa": "", "pos": "phr.", "cn": "指出", "gk": true},
+              {"w": "pre-defined", "ipa": "", "pos": "adj.", "cn": "预先定义的", "gk": false},
+              {"w": "milestone", "ipa": "/ˈmaɪlstəʊn/", "pos": "n.", "cn": "里程碑", "gk": true},
+              {"w": "progress", "ipa": "/ˈprəʊɡres/", "pos": "n.", "cn": "进展", "gk": true},
+              {"w": "measure", "ipa": "/ˈmeʒə/", "pos": "v.", "cn": "衡量", "gk": true}
+            ],
+            "syntax": [
+              "<strong>as one investor points out</strong> 是 as 引导的非限制性定语从句。",
+              "<strong>against which progress can be measured</strong> 是 against which 引导的定语从句，修饰 milestones。"
+            ]
+          },
+          {
+            "en": "If the first phase of human trials goes well, a startup can expect to raise more funding.",
+            "cn": "如果第一阶段人体试验进展顺利，初创企业可以预期筹集更多资金。",
+            "vocab": [
+              {"w": "phase", "ipa": "/feɪz/", "pos": "n.", "cn": "阶段", "gk": true},
+              {"w": "human trial", "ipa": "", "pos": "n.", "cn": "人体试验", "gk": false},
+              {"w": "expect", "ipa": "/ɪkˈspekt/", "pos": "v.", "cn": "预期", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If the first phase of human trials goes well</strong> 是 if 引导的条件状语从句。",
+              "<strong>can expect to raise more funding</strong> 是 expect to do 结构。"
+            ]
+          },
+          {
+            "en": "Neolabs have not been around long enough to have developed such a process, and VCs have yet to insist on one.",
+            "cn": "新实验室存在的时间还不够长，尚未发展出这样的机制，而风险投资者也尚未坚持要求这样的机制。",
+            "vocab": [
+              {"w": "be around", "ipa": "", "pos": "phr.", "cn": "存在；出现", "gk": true},
+              {"w": "process", "ipa": "/ˈprəʊses/", "pos": "n.", "cn": "过程；机制", "gk": true},
+              {"w": "insist on", "ipa": "", "pos": "phr.", "cn": "坚持要求", "gk": true}
+            ],
+            "syntax": [
+              "<strong>have not been around long enough to have developed such a process</strong> 是现在完成时的否定形式，内含 enough to do 结构。",
+              "<strong>have yet to insist on one</strong> 是 have yet to do 结构，意为「尚未」。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "If the neolab era is to continue, the startups will need to start producing more frequent results.",
+            "cn": "如果新实验室时代要继续下去，这些初创企业将需要开始更频繁地产出成果。",
+            "vocab": [
+              {"w": "continue", "ipa": "/kənˈtɪnjuː/", "pos": "v.", "cn": "继续", "gk": true},
+              {"w": "frequent", "ipa": "/ˈfriːkwənt/", "pos": "adj.", "cn": "频繁的", "gk": true},
+              {"w": "result", "ipa": "/rɪˈzʌlt/", "pos": "n.", "cn": "结果；成果", "gk": true}
+            ],
+            "syntax": [
+              "<strong>If the neolab era is to continue</strong> 是 if 引导的条件状语从句，内含 be to do 结构表示将来。",
+              "<strong>will need to start producing more frequent results</strong> 是 need to do 结构 + start doing 结构。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "venture capital", "ipa": "", "pos": "n.", "cn": "风险投资"},
+        {"w": "describe as", "ipa": "", "pos": "phr.", "cn": "把……描述为"},
+        {"w": "judge", "ipa": "/dʒʌdʒ/", "pos": "v.", "cn": "判断；评判"},
+        {"w": "investor", "ipa": "/ɪnˈvestə/", "pos": "n.", "cn": "投资者"},
+        {"w": "look to", "ipa": "", "pos": "phr.", "cn": "期望；指望"},
+        {"w": "boom", "ipa": "/buːm/", "pos": "n.", "cn": "繁荣；热潮"},
+        {"w": "embrace", "ipa": "/ɪmˈbreɪs/", "pos": "v.", "cn": "拥抱；接受"},
+        {"w": "similarly", "ipa": "/ˈsɪmələli/", "pos": "adv.", "cn": "类似地；同样地"},
+        {"w": "philosophy", "ipa": "/fɪˈlɒsəfi/", "pos": "n.", "cn": "哲学；理念"},
+        {"w": "a string of", "ipa": "", "pos": "phr.", "cn": "一连串；一系列"},
+        {"w": "superstar", "ipa": "/ˈsuːpəstɑː/", "pos": "n.", "cn": "超级明星"},
+        {"w": "vague", "ipa": "/veɪɡ/", "pos": "adj.", "cn": "模糊的；含糊的"},
+        {"w": "ambition", "ipa": "/æmˈbɪʃn/", "pos": "n.", "cn": "雄心；抱负"},
+        {"w": "raise", "ipa": "/reɪz/", "pos": "v.", "cn": "筹集；提高"},
+        {"w": "established", "ipa": "/ɪˈstæblɪʃt/", "pos": "adj.", "cn": "已建立的；老牌的"},
+        {"w": "set up", "ipa": "", "pos": "phr.", "cn": "建立；设立"},
+        {"w": "so-called", "ipa": "/ˌsəʊ ˈkɔːld/", "pos": "adj.", "cn": "所谓的"},
+        {"w": "so far", "ipa": "", "pos": "phr.", "cn": "到目前为止"},
+        {"w": "era", "ipa": "/ˈɪərə/", "pos": "n.", "cn": "时代"},
+        {"w": "launch", "ipa": "/lɔːntʃ/", "pos": "n.", "cn": "推出；启动"},
+        {"w": "total", "ipa": "/ˈtəʊtl/", "pos": "n.", "cn": "总数"},
+        {"w": "found", "ipa": "/faʊnd/", "pos": "v.", "cn": "创立；建立"},
+        {"w": "according to", "ipa": "", "pos": "phr.", "cn": "根据"},
+        {"w": "count", "ipa": "/kaʊnt/", "pos": "n.", "cn": "计数；统计"},
+        {"w": "combined", "ipa": "/kəmˈbaɪnd/", "pos": "adj.", "cn": "合计的；合并的"},
+        {"w": "figure", "ipa": "/ˈfɪɡə/", "pos": "n.", "cn": "数字；数据"},
+        {"w": "provider", "ipa": "/prəˈvaɪdə/", "pos": "n.", "cn": "提供商"},
+        {"w": "among", "ipa": "/əˈmʌŋ/", "pos": "prep.", "cn": "在……之中"},
+        {"w": "announce", "ipa": "/əˈnaʊns/", "pos": "v.", "cn": "宣布；发布"},
+        {"w": "hail", "ipa": "/heɪl/", "pos": "v.", "cn": "称赞；被誉为"},
+        {"w": "answer", "ipa": "/ˈɑːnsə/", "pos": "n.", "cn": "回应；答案"},
+        {"w": "cheap", "ipa": "/tʃiːp/", "pos": "adj.", "cn": "便宜的；廉价的"},
+        {"w": "rapidly", "ipa": "/ˈræpɪdli/", "pos": "adv.", "cn": "迅速地"},
+        {"w": "gain ground", "ipa": "", "pos": "phr.", "cn": "取得进展；占领市场"},
+        {"w": "achieve", "ipa": "/əˈtʃiːv/", "pos": "v.", "cn": "取得；实现"},
+        {"w": "funding", "ipa": "/ˈfʌndɪŋ/", "pos": "n.", "cn": "资金；融资"},
+        {"w": "startup", "ipa": "/ˈstɑːtʌp/", "pos": "n.", "cn": "初创企业"},
+        {"w": "release", "ipa": "/rɪˈliːs/", "pos": "v.", "cn": "发布；推出"},
+        {"w": "commercial", "ipa": "/kəˈmɜːʃl/", "pos": "adj.", "cn": "商业的"},
+        {"w": "offering", "ipa": "/ˈɒfərɪŋ/", "pos": "n.", "cn": "产品；提供物"},
+        {"w": "analysis", "ipa": "/əˈnæləsɪs/", "pos": "n.", "cn": "分析"},
+        {"w": "public", "ipa": "/ˈpʌblɪk/", "pos": "adj.", "cn": "公开的；公共的"},
+        {"w": "announcement", "ipa": "/əˈnaʊnsmənt/", "pos": "n.", "cn": "公告；宣布"},
+        {"w": "share", "ipa": "/ʃeə/", "pos": "n.", "cn": "份额；部分"},
+        {"w": "slightly", "ipa": "/ˈslaɪtli/", "pos": "adv.", "cn": "稍微；略微"},
+        {"w": "code", "ipa": "/kəʊd/", "pos": "n.", "cn": "代码"},
+        {"w": "developer", "ipa": "/dɪˈveləpə/", "pos": "n.", "cn": "开发者"},
+        {"w": "incorporate", "ipa": "/ɪnˈkɔːpəreɪt/", "pos": "v.", "cn": "纳入；整合"},
+        {"w": "showcase", "ipa": "/ˈʃəʊkeɪs/", "pos": "v.", "cn": "展示"},
+        {"w": "approach", "ipa": "/əˈprəʊtʃ/", "pos": "n.", "cn": "方法；路径"},
+        {"w": "value", "ipa": "/ˈvæljuː/", "pos": "v.", "cn": "估值；重视"},
+        {"w": "hurried", "ipa": "/ˈhʌrid/", "pos": "adj.", "cn": "匆忙的；急迫的"},
+        {"w": "bunch", "ipa": "/bʌntʃ/", "pos": "n.", "cn": "一群；一批"},
+        {"w": "researcher", "ipa": "/rɪˈsɜːtʃə/", "pos": "n.", "cn": "研究者"},
+        {"w": "plan", "ipa": "/plæn/", "pos": "v.", "cn": "计划"},
+        {"w": "reach", "ipa": "/riːtʃ/", "pos": "v.", "cn": "达到"},
+        {"w": "yet", "ipa": "/jet/", "pos": "adv.", "cn": "还（用于否定句）"},
+        {"w": "declare", "ipa": "/dɪˈkleə/", "pos": "v.", "cn": "宣布；宣称"},
+        {"w": "worthy of", "ipa": "", "pos": "phr.", "cn": "值得"},
+        {"w": "scale up", "ipa": "", "pos": "phr.", "cn": "扩大规模"},
+        {"w": "reveal", "ipa": "/rɪˈviːl/", "pos": "v.", "cn": "透露；揭示"},
+        {"w": "detail", "ipa": "/ˈdiːteɪl/", "pos": "n.", "cn": "细节"},
+        {"w": "chip", "ipa": "/tʃɪp/", "pos": "n.", "cn": "芯片"},
+        {"w": "hand", "ipa": "/hænd/", "pos": "v.", "cn": "交给；递给"},
+        {"w": "further", "ipa": "/ˈfɜːðə/", "pos": "adj.", "cn": "进一步的"},
+        {"w": "former", "ipa": "/ˈfɔːmə/", "pos": "adj.", "cn": "以前的；前"},
+        {"w": "colleague", "ipa": "/ˈkɒliːɡ/", "pos": "n.", "cn": "同事"},
+        {"w": "ship", "ipa": "/ʃɪp/", "pos": "v.", "cn": "交付；推出"},
+        {"w": "valuation", "ipa": "/ˌvæljuˈeɪʃn/", "pos": "n.", "cn": "估值"},
+        {"w": "service", "ipa": "/ˈsɜːvɪs/", "pos": "n.", "cn": "服务"},
+        {"w": "allow", "ipa": "/əˈlaʊ/", "pos": "v.", "cn": "允许"},
+        {"w": "engineer", "ipa": "/ˌendʒɪˈnɪə/", "pos": "n.", "cn": "工程师"},
+        {"w": "customise", "ipa": "/ˈkʌstəmaɪz/", "pos": "v.", "cn": "定制"},
+        {"w": "develop", "ipa": "/dɪˈveləp/", "pos": "v.", "cn": "开发"},
+        {"w": "follow up", "ipa": "", "pos": "phr.", "cn": "跟进；接着推出"},
+        {"w": "defend", "ipa": "/dɪˈfend/", "pos": "v.", "cn": "辩护；为……辩解"},
+        {"w": "domain", "ipa": "/dəˈmeɪn/", "pos": "n.", "cn": "领域"},
+        {"w": "overall", "ipa": "/ˌəʊvərˈɔːl/", "pos": "adv.", "cn": "总体上"},
+        {"w": "brief", "ipa": "/briːf/", "pos": "v.", "cn": "向……简要介绍；告知"},
+        {"w": "revenue", "ipa": "/ˈrevənjuː/", "pos": "n.", "cn": "收入"},
+        {"w": "cross", "ipa": "/krɒs/", "pos": "v.", "cn": "超过；越过"},
+        {"w": "compare with", "ipa": "", "pos": "phr.", "cn": "与……相比"},
+        {"w": "roughly", "ipa": "/ˈrʌfli/", "pos": "adv.", "cn": "大约"},
+        {"w": "reportedly", "ipa": "/rɪˈpɔːtɪdli/", "pos": "adv.", "cn": "据报道"},
+        {"w": "target", "ipa": "/ˈtɑːɡɪt/", "pos": "v.", "cn": "以……为目标"},
+        {"w": "fundraising", "ipa": "/ˈfʌndreɪzɪŋ/", "pos": "n.", "cn": "融资"},
+        {"w": "miss", "ipa": "/mɪs/", "pos": "v.", "cn": "错过；未达到"},
+        {"w": "closely", "ipa": "/ˈkləʊsli/", "pos": "adv.", "cn": "密切地；仔细地"},
+        {"w": "popular", "ipa": "/ˈpɒpjələ/", "pos": "adj.", "cn": "受欢迎的"},
+        {"w": "marketplace", "ipa": "/ˈmɑːkɪtpleɪs/", "pos": "n.", "cn": "市场"},
+        {"w": "output", "ipa": "/ˈaʊtpʊt/", "pos": "v.", "cn": "输出"},
+        {"w": "skilled", "ipa": "/skɪld/", "pos": "adj.", "cn": "熟练的；擅长的"},
+        {"w": "direct", "ipa": "/dəˈrekt/", "pos": "v.", "cn": "引导；指挥"},
+        {"w": "task", "ipa": "/tɑːsk/", "pos": "n.", "cn": "任务"},
+        {"w": "modest", "ipa": "/ˈmɒdɪst/", "pos": "adj.", "cn": "适度的；不大的"},
+        {"w": "additional", "ipa": "/əˈdɪʃənl/", "pos": "adj.", "cn": "额外的"},
+        {"w": "backer", "ipa": "/ˈbækə/", "pos": "n.", "cn": "支持者；资助者"},
+        {"w": "bet", "ipa": "/bet/", "pos": "v.", "cn": "打赌；押注"},
+        {"w": "focused", "ipa": "/ˈfəʊkəst/", "pos": "adj.", "cn": "专注的"},
+        {"w": "likely", "ipa": "/ˈlaɪkli/", "pos": "adj.", "cn": "可能的"},
+        {"w": "produce", "ipa": "/prəˈdjuːs/", "pos": "v.", "cn": "产生；生产"},
+        {"w": "novel", "ipa": "/ˈnɒvl/", "pos": "adj.", "cn": "新颖的"},
+        {"w": "breakthrough", "ipa": "/ˈbreɪkθruː/", "pos": "n.", "cn": "突破"},
+        {"w": "face", "ipa": "/feɪs/", "pos": "v.", "cn": "面对"},
+        {"w": "various", "ipa": "/ˈveəriəs/", "pos": "adj.", "cn": "各种的"},
+        {"w": "challenge", "ipa": "/ˈtʃælɪndʒ/", "pos": "n.", "cn": "挑战"},
+        {"w": "stay ahead of", "ipa": "", "pos": "phr.", "cn": "保持领先于"},
+        {"w": "a number of", "ipa": "", "pos": "phr.", "cn": "许多"},
+        {"w": "competitor", "ipa": "/kəmˈpetɪtə/", "pos": "n.", "cn": "竞争者"},
+        {"w": "surface", "ipa": "/ˈsɜːfɪs/", "pos": "v.", "cn": "出现；浮出水面"},
+        {"w": "compete with", "ipa": "", "pos": "phr.", "cn": "与……竞争"},
+        {"w": "push into", "ipa": "", "pos": "phr.", "cn": "推入；促使进入"},
+        {"w": "arms", "ipa": "/ɑːmz/", "pos": "n.", "cn": "怀抱；臂膀"},
+        {"w": "grant", "ipa": "/ɡrɑːnt/", "pos": "v.", "cn": "授予；给予"},
+        {"w": "access", "ipa": "/ˈækses/", "pos": "n.", "cn": "使用权；进入"},
+        {"w": "investment", "ipa": "/ɪnˈvestmənt/", "pos": "n.", "cn": "投资"},
+        {"w": "reckon", "ipa": "/ˈrekən/", "pos": "v.", "cn": "估算；认为"},
+        {"w": "firm", "ipa": "/fɜːm/", "pos": "n.", "cn": "公司；机构"},
+        {"w": "talks", "ipa": "/tɔːks/", "pos": "n.", "cn": "谈判"},
+        {"w": "acquisition", "ipa": "/ˌækwɪˈzɪʃn/", "pos": "n.", "cn": "收购"},
+        {"w": "rival", "ipa": "/ˈraɪvl/", "pos": "n.", "cn": "竞争对手"},
+        {"w": "active", "ipa": "/ˈæktɪv/", "pos": "adj.", "cn": "活跃的"},
+        {"w": "purchase", "ipa": "/ˈpɜːtʃəs/", "pos": "v.", "cn": "购买；收购"},
+        {"w": "turn into", "ipa": "", "pos": "phr.", "cn": "转化为"},
+        {"w": "especially", "ipa": "/ɪˈspeʃəli/", "pos": "adv.", "cn": "尤其"},
+        {"w": "therefore", "ipa": "/ˈðeəfɔː/", "pos": "adv.", "cn": "因此"},
+        {"w": "patient", "ipa": "/ˈpeɪʃnt/", "pos": "adj.", "cn": "有耐心的"},
+        {"w": "fail", "ipa": "/feɪl/", "pos": "v.", "cn": "失败"},
+        {"w": "in time", "ipa": "", "pos": "phr.", "cn": "最终；随着时间的推移"},
+        {"w": "generate", "ipa": "/ˈdʒenəreɪt/", "pos": "v.", "cn": "产生"},
+        {"w": "enormous", "ipa": "/ɪˈnɔːməs/", "pos": "adj.", "cn": "巨大的"},
+        {"w": "return", "ipa": "/rɪˈtɜːn/", "pos": "n.", "cn": "回报；收益"},
+        {"w": "field", "ipa": "/fiːld/", "pos": "n.", "cn": "领域"},
+        {"w": "comfortable", "ipa": "/ˈkʌmftəbl/", "pos": "adj.", "cn": "舒适的；乐意的"},
+        {"w": "risk", "ipa": "/rɪsk/", "pos": "n.", "cn": "风险"},
+        {"w": "point out", "ipa": "", "pos": "phr.", "cn": "指出"},
+        {"w": "milestone", "ipa": "/ˈmaɪlstəʊn/", "pos": "n.", "cn": "里程碑"},
+        {"w": "progress", "ipa": "/ˈprəʊɡres/", "pos": "n.", "cn": "进展"},
+        {"w": "measure", "ipa": "/ˈmeʒə/", "pos": "v.", "cn": "衡量"},
+        {"w": "phase", "ipa": "/feɪz/", "pos": "n.", "cn": "阶段"},
+        {"w": "expect", "ipa": "/ɪkˈspekt/", "pos": "v.", "cn": "预期"},
+        {"w": "be around", "ipa": "", "pos": "phr.", "cn": "存在；出现"},
+        {"w": "process", "ipa": "/ˈprəʊses/", "pos": "n.", "cn": "过程；机制"},
+        {"w": "insist on", "ipa": "", "pos": "phr.", "cn": "坚持要求"},
+        {"w": "continue", "ipa": "/kənˈtɪnjuː/", "pos": "v.", "cn": "继续"},
+        {"w": "frequent", "ipa": "/ˈfriːkwənt/", "pos": "adj.", "cn": "频繁的"},
+        {"w": "result", "ipa": "/rɪˈzʌlt/", "pos": "n.", "cn": "结果；成果"}
+      ]
+    }
+  ]
+}

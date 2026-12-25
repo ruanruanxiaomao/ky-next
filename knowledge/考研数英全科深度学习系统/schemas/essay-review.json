@@ -1,0 +1,82 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ky.skillpack/v1/essay-review.json",
+  "title": "写作评改",
+  "x-frozen": true,
+  "x-frozenNote": "2026-10-28 冻结：APP 侧暂无消费者。KY_WV8_essay.js 的作文评改走 fmt:'md' 的自由 Markdown，未解析本契约字段；KY_WV33_kaoyan.js:270 只是提示词槽位声明 schema:'essayReview'，不读写这些字段。解冻条件：作文评改要出结构化分数/逐句标签时，先在 KY_WV8_essay.js 落地解析器，再由 tools/dev/validate_json.mjs 的冻结检查（checkFrozen）放行。",
+  "description": "英语一写作（大小作文）与翻译的评改结果。五维评分 + 逐句六标签 + 三稿推进（草稿 → 修改稿 → 定稿）。",
+  "type": "object",
+  "required": ["subject", "task", "dimensions", "totalScore", "sentenceNotes", "coach"],
+  "additionalProperties": false,
+  "properties": {
+    "subject": { "enum": ["eng1", "math1", "math2", "math3"] },
+    "task": {
+      "type": "object",
+      "required": ["type", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["letter", "notice", "essay", "translation", "summary"] },
+        "title": { "type": "string", "minLength": 2 },
+        "requirement": { "type": "string" },
+        "minWords": { "type": "integer", "minimum": 0 },
+        "maxWords": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "draftNo": { "type": "integer", "minimum": 1, "maximum": 3, "description": "当前是第几稿" },
+    "wordCount": { "type": "integer", "minimum": 0 },
+    "dimensions": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["key", "score", "max", "comment"],
+        "additionalProperties": false,
+        "properties": {
+          "key": { "enum": ["content", "structure", "language", "logic", "format"] },
+          "score": { "type": "number", "minimum": 0 },
+          "max": { "type": "number", "exclusiveMinimum": 0 },
+          "comment": { "type": "string", "minLength": 2 },
+          "fixes": { "type": "array", "items": { "type": "string", "minLength": 2 } }
+        }
+      }
+    },
+    "totalScore": { "type": "number", "minimum": 0 },
+    "fullScore": { "type": "number", "exclusiveMinimum": 0 },
+    "band": { "type": "integer", "minimum": 1, "maximum": 5, "description": "换算成五档水平" },
+    "sentenceNotes": {
+      "type": "array",
+      "description": "逐句六标签",
+      "items": {
+        "type": "object",
+        "required": ["index", "sentence", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "index": { "type": "integer", "minimum": 1 },
+          "sentence": { "type": "string", "minLength": 1 },
+          "label": { "enum": ["ok", "grammar", "word", "structure", "upgrade", "logic"] },
+          "comment": { "type": "string" },
+          "rewrite": { "type": "string" }
+        }
+      }
+    },
+    "nextDraft": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "focus": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "mustUse": { "type": "array", "items": { "type": "string" }, "description": "这一稿必须用上的句式/连接词" },
+        "banList": { "type": "array", "items": { "type": "string" }, "description": "这一稿禁止再犯的表达" }
+      }
+    },
+    "modelEssay": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string" },
+        "highlights": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "coach": { "type": "string", "minLength": 4 }
+  }
+}

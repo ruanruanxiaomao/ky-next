@@ -1,0 +1,562 @@
+{
+  "articles": [
+    {
+      "id": "2012-text3",
+      "category": "exam",
+      "year": "2012",
+      "paper": "英语一 Text 3",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2012年 Text 3",
+      "date": "2012年真题",
+      "readMin": "16",
+      "tagline": "Science · Sociology · Credibility · 2012",
+      "mastheadSub": ["Everyday Practice of Science", "科学发现的信用之旅"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 3",
+      "headline": "The Credibility of Science:",
+      "headlineEm": "How a Discovery Claim Becomes Accepted Fact.",
+      "deck": "In the idealized version of how science is done, facts about the world are waiting to be observed and collected by objective researchers who use the scientific method to carry out their work. But in the everyday practice of science, discovery frequently follows an ambiguous and complicated route.",
+      "byline": "2012年全国硕士研究生入学统一考试英语试题 · Text 3",
+      "stamp": "真题精读",
+      "footer": "Science · Sociology · Credibility · Argumentation",
+      "pageNum": "— Text 3 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "In the end, credibility 'happens' to a discovery claim — a process that corresponds to what philosopher Annette Baier has described as the commons of the mind.",
+        "cite": "— On the social nature of scientific credibility"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 推理 / 主旨",
+        "intro": "2012年英语一 Text 3 原题。本篇难度标注为「中上」，选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "According to the first paragraph, the process of discovery is characterized by its ______.",
+            "options": [
+              "uncertainty and complexity",
+              "misconception and deceptiveness",
+              "logicality and objectivity",
+              "systematicness and regularity"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.1 第二句：\"But in the everyday practice of science, discovery frequently follows an <strong>ambiguous and complicated</strong> route.\" 题干中的 characterized by 和 process 分别是 frequently 和 route 的同义再现。正确项把 ambiguous and complicated 同义替换为 <strong>uncertainty and complexity</strong>。<br><br><strong>干扰项 B（偷换概念）：</strong>misconception and deceptiveness 意为\"误解和欺骗\"，原文未提及。<br><strong>干扰项 C（反向干扰）：</strong>logicality and objectivity 是理想化版本中科学的特征，而非日常实践中发现过程的特征。<br><strong>干扰项 D（反向干扰）：</strong>systematicness and regularity 与原文 ambiguous and complicated 正好相反。",
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "推理题",
+            "stem": "It can be inferred from Paragraph 2 that credibility process requires ______.",
+            "options": [
+              "strict inspection",
+              "shared efforts",
+              "individual wisdom",
+              "persistent innovation"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换 + 推理）：</strong>定位 Para.2：\"This is the credibility process.\" 上文关键句：\"But it takes <strong>collective</strong> scrutiny and acceptance to transform a discovery claim into a mature discovery.\" 题干中的 requires 是 takes 的同义替换。正确项把 collective scrutiny and acceptance 概括为 <strong>shared efforts</strong>（共同的努力）。<br><br><strong>干扰项 A（偷换概念·强干扰）：</strong>inspection 与 scrutiny 形近，但原文强调的是 collective（集体的），而非 strict（严格的）。命题人利用近义词制造干扰。<br><strong>干扰项 C（反向干扰）：</strong>individual wisdom 与 collective scrutiny 相反，原文恰恰否定个人智慧的决定性作用。<br><strong>干扰项 D（无中生有）：</strong>persistent innovation 在定位段中未被提及。",
+            "gene": "推理判断·近义词辨析失误",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "细节题",
+            "stem": "Paragraph 3 shows that a discovery claim becomes credible after it ______.",
+            "options": [
+              "has attracted the attention of the general public",
+              "has been examined by the scientific community",
+              "has received recognition from editors and reviewers",
+              "has been frequently quoted by peer scientists"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>定位 Para.3 末句：\"As a discovery claim works its way through the <strong>community</strong>, the interaction and confrontation... transforms an individual's discovery claim into the community's credible discovery.\" 正确项把 the community 概括为 <strong>the scientific community</strong>，把 transforms...into the community's credible discovery 概括为 <strong>has been examined</strong>。<br><br><strong>干扰项 A（偷换概念）：</strong>public（公众）在原文中指\"被发现者公开\"，而非\"吸引公众注意\"。<br><strong>干扰项 C（缩小范围）：</strong>editors and reviewers 是认证过程中的参与者，但不能涵盖 community 的全部含义。<br><strong>干扰项 D（以偏概全）：</strong>quoted by peer scientists 只是认证过程中的一种行为，不能概括全段。",
+            "gene": "细节定位·概括范围失当",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "推理题",
+            "stem": "Albert Szent-Gyorgyi would most likely agree that ______.",
+            "options": [
+              "scientific claims will survive challenges",
+              "discoveries today inspire future research",
+              "efforts to make discoveries are justified",
+              "scientific work calls for a critical mind"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换 + 人物观点推理）：</strong>定位 Para.4：\"Albert Szent-Gyorgyi once described discovery as 'seeing what everybody has seen and <strong>thinking what nobody has thought</strong>'.\" 这句话的核心是：科学发现需要\"批判性思维\"——看到别人看到的，但想到别人没想到的。正确项 D 把 thinking what nobody has thought 概括为 <strong>calls for a critical mind</strong>。<br><br><strong>干扰项 A（张冠李戴）：</strong>challenges 出现在引文前一句，是关于科学声明会面临挑战的论述，而非 Szent-Gyorgyi 的观点。<br><strong>干扰项 B（张冠李戴）：</strong>future research 同样出现在引文前的句子中，与 Szent-Gyorgyi 无直接关联。<br><strong>干扰项 C（无中生有）：</strong>efforts...are justified 在定位段中未被提及。",
+            "gene": "人物观点·张冠李戴",
+            "skill": "观点态度"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following best summarizes the main idea of the passage?",
+            "options": [
+              "The idealized version of science is misleading.",
+              "Scientific discovery is a collective credibility-building process, not an individual achievement.",
+              "Scientists should prioritize public recognition over experimental rigor.",
+              "The history of science shows that most discoveries are eventually overturned."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（概括提炼）：</strong>全文论证主线：① Para.1 提出理想化版本与日常实践的反差——发现过程是 ambiguous and complicated 的；② Para.2 提出 credibility process 的核心概念；③ Para.3 论证发现的可信度来自 community 而非个人权威；④ Para.4-5 讨论发现过程中的挑战与修正，最终以 \"In the end, credibility 'happens' to a discovery claim\" 收束。正确项 B 的 <strong>collective credibility-building process</strong> 精准概括了全文主旨。<br><br><strong>干扰项 A（以偏概全）：</strong>\"理想化版本是误导的\"只是文章第一段的起点，不能概括全文。<br><strong>干扰项 C（无中生有）：</strong>文章从未主张公众认可优先于实验严谨性。<br><strong>干扰项 D（过度推断）：</strong>\"大多数发现最终被推翻\"是文章未做的推断。",
+            "gene": "主旨归纳·核心论点遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "概念提出—过程论证—本质分析—结论升华式结构：①Para.1 以\"理想化版本 vs. 日常实践\"的对比开篇，指出科学发现的实际路径是模糊而复杂的（ambiguous and complicated）；②Para.2 提出核心概念\"credibility process\"（信用认证过程），指出科学发现需要集体验证（collective scrutiny and acceptance）；③Para.3 深入论证——可信度来自社区（community）的互动与对抗，而非个人权威；④Para.4 讨论认证过程中科学声明面临的挑战与修正，引用 Szent-Gyorgyi 的名言强调批判性思维；⑤Para.5 以 \"credibility 'happens' to a discovery claim\" 收束，将科学发现的可信度提升为\"集体心智的公共资源\"（the commons of the mind）。",
+        "mainline": "作者的核心立场是：科学发现的可信度不是个人洞察的产物，而是科学共同体通过集体验证（collective scrutiny）逐步建立的集体成就。文章用\"信用交易\"的比喻贯穿全文——发现者提出声明，其他科学家进行验证、挑战和完善，最终\"信用\"被建立起来。这一论证结构揭示了科学知识的社会性本质：它不是个人天才的独白，而是学术共同体的对话。",
+        "recap": "本篇是考研英语一\"细节题 + 推理题 + 人物观点题 + 主旨题\"的综合范本。把握三点即可通吃：①抓住 Para.1 的\"ambiguous and complicated\"——这是第31题的关键同义替换；②识别 Para.2 的\"collective scrutiny and acceptance\"——这是第32题的核心定位，注意与 strict inspection 的辨析；③留意 Para.5 的末句\"credibility 'happens' to a discovery claim\"——引号暗示\"信用不是自然产生的，而是被赋予的\"，这是全文主旨的升华句。",
+        "questions": [
+          {
+            "qIdx": 31,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 0, "sent": 1 },
+            "quote": "But in the everyday practice of science, discovery frequently follows an ambiguous and complicated route.",
+            "path": "定位第一段第二句；题干中的 characterized by 和 process 分别是 frequently 和 route 的同义再现。ambiguous and complicated 同义替换为 uncertainty and complexity。",
+            "distractors": [
+              { "opt": "B", "trap": "偷换概念", "why": "misconception and deceptiveness 在原文中未被提及。" },
+              { "opt": "C", "trap": "反向干扰", "why": "logicality and objectivity 是理想化版本的特征。" },
+              { "opt": "D", "trap": "反向干扰", "why": "systematicness and regularity 与 ambiguous and complicated 相反。" }
+            ],
+            "gene": "细节定位·同义替换识别失败",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 32,
+            "type": "推理题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 4 },
+            "quote": "But it takes collective scrutiny and acceptance to transform a discovery claim into a mature discovery.",
+            "path": "定位第二段；题干中的 requires 是 takes 的同义替换。collective scrutiny and acceptance 概括为 shared efforts。注意与 strict inspection 的辨析——原文强调 collective（集体的），而非 strict（严格的）。",
+            "distractors": [
+              { "opt": "A", "trap": "近义词干扰", "why": "inspection 与 scrutiny 形近，但原文强调的是 collective，而非 strict。" },
+              { "opt": "C", "trap": "反向干扰", "why": "individual wisdom 与 collective scrutiny 相反。" },
+              { "opt": "D", "trap": "无中生有", "why": "persistent innovation 在定位段中未被提及。" }
+            ],
+            "gene": "推理判断·近义词辨析失误",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 33,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 2, "sent": 5 },
+            "quote": "As a discovery claim works its way through the community, the interaction and confrontation... transforms an individual's discovery claim into the community's credible discovery.",
+            "path": "定位第三段末句；the community 概括为 the scientific community，transforms...into the community's credible discovery 概括为 has been examined by the scientific community。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "public 在原文中指\"被发现者公开\"，而非\"吸引公众注意\"。" },
+              { "opt": "C", "trap": "缩小范围", "why": "editors and reviewers 不能涵盖 community 的全部含义。" },
+              { "opt": "D", "trap": "以偏概全", "why": "quoted by peer scientists 只是认证过程中的一种行为。" }
+            ],
+            "gene": "细节定位·概括范围失当",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 34,
+            "type": "推理题",
+            "answer": "D",
+            "locate": { "para": 3, "sent": 4 },
+            "quote": "Albert Szent-Gyorgyi once described discovery as 'seeing what everybody has seen and thinking what nobody has thought'.",
+            "path": "定位第四段；Szent-Gyorgyi 的名言核心是\"看到别人看到的，想到别人没想到的\"，即批判性思维。正确项把 thinking what nobody has thought 概括为 calls for a critical mind。",
+            "distractors": [
+              { "opt": "A", "trap": "张冠李戴", "why": "challenges 出现在引文前一句，而非 Szent-Gyorgyi 的观点。" },
+              { "opt": "B", "trap": "张冠李戴", "why": "future research 同样出现在引文前一句。" },
+              { "opt": "C", "trap": "无中生有", "why": "efforts...are justified 在定位段中未被提及。" }
+            ],
+            "gene": "人物观点·张冠李戴",
+            "skill": "观点态度"
+          },
+          {
+            "qIdx": 35,
+            "type": "主旨题",
+            "answer": "B",
+            "locate": { "para": 4, "sent": 4 },
+            "quote": "In the end, credibility 'happens' to a discovery claim, a process that corresponds to what philosopher Annette Baier has described as the commons of the mind.",
+            "path": "主旨题需综合全文：Para.1 提出反差；Para.2 提出 credibility process；Para.3 论证 community 的作用；Para.4-5 讨论挑战与修正。核心论点是科学发现是 collective credibility-building process。",
+            "distractors": [
+              { "opt": "A", "trap": "以偏概全", "why": "只是文章第一段的起点，不能概括全文。" },
+              { "opt": "C", "trap": "无中生有", "why": "文章从未主张公众认可优先于实验严谨性。" },
+              { "opt": "D", "trap": "过度推断", "why": "\"大多数发现最终被推翻\"是文章未做的推断。" }
+            ],
+            "gene": "主旨归纳·核心论点遗漏",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "In the idealized version of how science is done, facts about the world are waiting to be observed and collected by objective researchers who use the scientific method to carry out their work.",
+            "cn": "在理想化的科学运作模式中，关于世界的事实等待着客观的研究人员去观察和收集，他们运用科学方法开展工作。",
+            "vocab": [
+              {"w": "idealized", "ipa": "/aɪˈdiːəlaɪzd/", "pos": "adj.", "cn": "理想化的", "gk": true},
+              {"w": "version", "ipa": "/ˈvɜːrʒn/", "pos": "n.", "cn": "版本；说法", "gk": true},
+              {"w": "observe", "ipa": "/əbˈzɜːrv/", "pos": "v.", "cn": "观察", "gk": true},
+              {"w": "objective", "ipa": "/əbˈdʒektɪv/", "pos": "adj.", "cn": "客观的", "gk": true},
+              {"w": "researcher", "ipa": "/rɪˈsɜːrtʃər/", "pos": "n.", "cn": "研究人员", "gk": true},
+              {"w": "scientific method", "ipa": "", "pos": "n.", "cn": "科学方法", "gk": true},
+              {"w": "carry out", "ipa": "", "pos": "phr.", "cn": "开展；执行", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>facts about the world are waiting to be observed and collected by objective researchers</strong>。",
+              "<strong>In the idealized version of how science is done</strong> 是介词短语作状语，内含 how 引导的宾语从句。",
+              "<strong>who use the scientific method to carry out their work</strong> 是 who 引导的定语从句，修饰 researchers。"
+            ]
+          },
+          {
+            "en": "But in the everyday practice of science, discovery frequently follows an ambiguous and complicated route.",
+            "cn": "但在日常的科学实践中，发现往往沿着一条模糊而复杂的路径前行。",
+            "vocab": [
+              {"w": "everyday practice", "ipa": "", "pos": "n.", "cn": "日常实践", "gk": true},
+              {"w": "discovery", "ipa": "/dɪˈskʌvəri/", "pos": "n.", "cn": "发现", "gk": true},
+              {"w": "frequently", "ipa": "/ˈfriːkwəntli/", "pos": "adv.", "cn": "频繁地；经常", "gk": true},
+              {"w": "ambiguous", "ipa": "/æmˈbɪɡjuəs/", "pos": "adj.", "cn": "模糊的；不明确的", "gk": true},
+              {"w": "complicated", "ipa": "/ˈkɑːmplɪkeɪtɪd/", "pos": "adj.", "cn": "复杂的", "gk": true},
+              {"w": "route", "ipa": "/ruːt/", "pos": "n.", "cn": "路径；路线", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>discovery frequently follows an ambiguous and complicated route</strong>。",
+              "<strong>But in the everyday practice of science</strong> 是转折词 + 介词短语作状语，与上文理想化版本形成对比。"
+            ]
+          },
+          {
+            "en": "However, we do not always observe nature in an unbiased manner.",
+            "cn": "然而，我们并不总是以不带偏见的方式观察自然。",
+            "vocab": [
+              {"w": "unbiased", "ipa": "/ʌnˈbaɪəst/", "pos": "adj.", "cn": "不带偏见的；公正的", "gk": true},
+              {"w": "manner", "ipa": "/ˈmænər/", "pos": "n.", "cn": "方式；态度", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>we do not always observe nature in an unbiased manner</strong>，do not always 表示部分否定，意为\"并不总是\"。"
+            ]
+          },
+          {
+            "en": "We unconsciously form. hypotheses and interpret observations through the lens of our own expectations and prior knowledge.",
+            "cn": "我们无意识地形成假设，并通过自身期望和已有知识的视角来解释观察结果。",
+            "vocab": [
+              {"w": "unconsciously", "ipa": "/ʌnˈkɑːnʃəsli/", "pos": "adv.", "cn": "无意识地", "gk": true},
+              {"w": "hypothesis", "ipa": "/haɪˈpɑːθəsɪs/", "pos": "n.", "cn": "假设", "gk": true},
+              {"w": "interpret", "ipa": "/ɪnˈtɜːrprət/", "pos": "v.", "cn": "解释；理解", "gk": true},
+              {"w": "observation", "ipa": "/ˌɑːbzərˈveɪʃn/", "pos": "n.", "cn": "观察结果", "gk": true},
+              {"w": "lens", "ipa": "/lenz/", "pos": "n.", "cn": "视角；透镜", "gk": true},
+              {"w": "expectation", "ipa": "/ˌekspekˈteɪʃn/", "pos": "n.", "cn": "期望；预期", "gk": true},
+              {"w": "prior", "ipa": "/ˈpraɪər/", "pos": "adj.", "cn": "先前的；已有的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>We unconsciously form hypotheses and interpret observations</strong>。",
+              "<strong>through the lens of our own expectations and prior knowledge</strong> 是介词短语作方式状语，through the lens of 是比喻用法，意为\"通过……的视角\"。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "But in the everyday practice of science, discovery frequently follows an ambiguous and complicated route.",
+            "cn": "但在日常的科学实践中，发现往往沿着一条模糊而复杂的路径前行。",
+            "vocab": [
+              {"w": "everyday practice", "ipa": "", "pos": "n.", "cn": "日常实践", "gk": true},
+              {"w": "ambiguous", "ipa": "/æmˈbɪɡjuəs/", "pos": "adj.", "cn": "模糊的；不明确的", "gk": true},
+              {"w": "complicated", "ipa": "/ˈkɑːmplɪkeɪtɪd/", "pos": "adj.", "cn": "复杂的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>discovery frequently follows an ambiguous and complicated route</strong>。",
+              "本段以 But 转折开篇，与第一段的理想化版本形成对比。"
+            ]
+          },
+          {
+            "en": "In the everyday practice of science, discovery frequently follows an ambiguous and complicated route.",
+            "cn": "在日常的科学实践中，发现往往沿着一条模糊而复杂的路径前行。",
+            "vocab": [
+              {"w": "frequently", "ipa": "/ˈfriːkwəntli/", "pos": "adv.", "cn": "频繁地；经常", "gk": true},
+              {"w": "route", "ipa": "/ruːt/", "pos": "n.", "cn": "路径；路线", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>discovery frequently follows an ambiguous and complicated route</strong>。",
+              "本句为段落主题句，引出下文对 discovery 实际过程的讨论。"
+            ]
+          },
+          {
+            "en": "And, unlike what happens in the idealized version, a discovery claim is often the end result of a complicated process.",
+            "cn": "而且，与理想化版本中发生的情况不同，一项科学发现声明往往是复杂过程的最终结果。",
+            "vocab": [
+              {"w": "unlike", "ipa": "/ʌnˈlaɪk/", "pos": "prep.", "cn": "与……不同", "gk": true},
+              {"w": "claim", "ipa": "/kleɪm/", "pos": "n.", "cn": "声明；主张", "gk": true},
+              {"w": "end result", "ipa": "", "pos": "n.", "cn": "最终结果", "gk": true}
+            ],
+            "syntax": [
+              "<strong>unlike what happens in the idealized version</strong> 是介词短语作状语，内含 what 引导的宾语从句。",
+              "主干：<strong>a discovery claim is often the end result of a complicated process</strong>。"
+            ]
+          },
+          {
+            "en": "But it takes collective scrutiny and acceptance to transform a discovery claim into a mature discovery.",
+            "cn": "但将一项发现声明转变为成熟的科学发现，需要集体的审查和认可。",
+            "vocab": [
+              {"w": "collective", "ipa": "/kəˈlektɪv/", "pos": "adj.", "cn": "集体的；共同的", "gk": true},
+              {"w": "scrutiny", "ipa": "/ˈskruːtəni/", "pos": "n.", "cn": "仔细审查", "gk": true},
+              {"w": "acceptance", "ipa": "/əkˈseptəns/", "pos": "n.", "cn": "认可；接受", "gk": true},
+              {"w": "transform...into...", "ipa": "", "pos": "phr.", "cn": "把……转变成……", "gk": true},
+              {"w": "mature", "ipa": "/məˈtʃʊr/", "pos": "adj.", "cn": "成熟的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>it takes collective scrutiny and acceptance to transform a discovery claim into a mature discovery</strong>。",
+              "it 是形式主语，真正的主语是 to transform a discovery claim into a mature discovery。"
+            ]
+          },
+          {
+            "en": "This is the credibility process, through which the individual researcher's me, here, now becomes the community's anyone, anywhere, anytime.",
+            "cn": "这就是信用认证过程——通过这个过程，个体研究者的\"我、这里、现在\"变成了学术共同体的\"任何人、任何地方、任何时间\"。",
+            "vocab": [
+              {"w": "credibility", "ipa": "/ˌkredəˈbɪləti/", "pos": "n.", "cn": "可信度；信用", "gk": true},
+              {"w": "individual", "ipa": "/ˌɪndɪˈvɪdʒuəl/", "pos": "adj.", "cn": "个体的", "gk": true},
+              {"w": "community", "ipa": "/kəˈmjuːnəti/", "pos": "n.", "cn": "共同体；社区", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>This is the credibility process</strong>。",
+              "<strong>through which the individual researcher's me, here, now becomes the community's anyone, anywhere, anytime</strong> 是\"介词 + which\"引导的定语从句，修饰 the credibility process。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Once a discovery claim becomes public, the discoverer receives intellectual credit.",
+            "cn": "一旦一项科学发现声明被公开，发现者就获得了学术认可。",
+            "vocab": [
+              {"w": "once", "ipa": "/wʌns/", "pos": "conj.", "cn": "一旦", "gk": true},
+              {"w": "public", "ipa": "/ˈpʌblɪk/", "pos": "adj.", "cn": "公开的；公众的", "gk": true},
+              {"w": "discoverer", "ipa": "/dɪˈskʌvərər/", "pos": "n.", "cn": "发现者", "gk": true},
+              {"w": "intellectual", "ipa": "/ˌɪntəˈlektʃuəl/", "pos": "adj.", "cn": "学术的；智力的", "gk": true},
+              {"w": "credit", "ipa": "/ˈkredɪt/", "pos": "n.", "cn": "认可；赞誉", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Once a discovery claim becomes public</strong> 是 once 引导的时间状语从句，意为\"一旦\"。",
+              "主干：<strong>the discoverer receives intellectual credit</strong>。"
+            ]
+          },
+          {
+            "en": "But the human mind has an interest in seeing itself as objective; researchers tend to see their own hypotheses as more credible than they really are.",
+            "cn": "但人类思维倾向于将自己视为客观的；研究人员往往把自己的假设看得比实际上更可信。",
+            "vocab": [
+              {"w": "objective", "ipa": "/əbˈdʒektɪv/", "pos": "adj.", "cn": "客观的", "gk": true},
+              {"w": "tend to", "ipa": "", "pos": "phr.", "cn": "倾向于", "gk": true},
+              {"w": "credible", "ipa": "/ˈkredəbl/", "pos": "adj.", "cn": "可信的", "gk": true}
+            ],
+            "syntax": [
+              "本句由分号连接两个分句。",
+              "第一分句：<strong>the human mind has an interest in seeing itself as objective</strong>，have an interest in doing sth 意为\"有做某事的兴趣/倾向\"。",
+              "第二分句：<strong>researchers tend to see their own hypotheses as more credible than they really are</strong>，see A as B 结构，含 more...than... 比较结构。"
+            ]
+          },
+          {
+            "en": "But the scientific community has developed a set of procedures to counteract this bias.",
+            "cn": "但科学共同体已经发展出一套程序来抵消这种偏见。",
+            "vocab": [
+              {"w": "procedure", "ipa": "/prəˈsiːdʒər/", "pos": "n.", "cn": "程序；步骤", "gk": true},
+              {"w": "counteract", "ipa": "/ˌkaʊntərˈækt/", "pos": "v.", "cn": "抵消；对抗", "gk": true},
+              {"w": "bias", "ipa": "/ˈbaɪəs/", "pos": "n.", "cn": "偏见；偏差", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the scientific community has developed a set of procedures to counteract this bias</strong>。",
+              "to counteract this bias 是动词不定式作目的状语。"
+            ]
+          },
+          {
+            "en": "As a discovery claim works its way through the community, the interaction and confrontation between shared and competing beliefs about the science and the technology involved transforms an individual's discovery claim into the community's credible discovery.",
+            "cn": "当一项发现声明在科学共同体中逐步推进时，关于所涉科学和技术的共有信念与竞争信念之间的互动和对抗，将个体的发现声明转变为共同体的可信发现。",
+            "vocab": [
+              {"w": "work one's way through", "ipa": "", "pos": "phr.", "cn": "在……中逐步推进", "gk": false},
+              {"w": "interaction", "ipa": "/ˌɪntərˈækʃn/", "pos": "n.", "cn": "互动；交互", "gk": true},
+              {"w": "confrontation", "ipa": "/ˌkɑːnfrənˈteɪʃn/", "pos": "n.", "cn": "对抗；冲突", "gk": true},
+              {"w": "shared", "ipa": "/ʃerd/", "pos": "adj.", "cn": "共有的；共享的", "gk": true},
+              {"w": "competing", "ipa": "/kəmˈpiːtɪŋ/", "pos": "adj.", "cn": "竞争的", "gk": true},
+              {"w": "belief", "ipa": "/bɪˈliːf/", "pos": "n.", "cn": "信念；信仰", "gk": true}
+            ],
+            "syntax": [
+              "<strong>As a discovery claim works its way through the community</strong> 是 as 引导的时间状语从句。",
+              "主干：<strong>the interaction and confrontation...transforms an individual's discovery claim into the community's credible discovery</strong>。",
+              "<strong>between shared and competing beliefs about the science and the technology involved</strong> 是介词短语作后置定语，修饰 the interaction and confrontation。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Two paradoxes exist throughout this credibility process.",
+            "cn": "在这一信用认证过程中存在两个悖论。",
+            "vocab": [
+              {"w": "paradox", "ipa": "/ˈpærədɑːks/", "pos": "n.", "cn": "悖论；矛盾", "gk": true},
+              {"w": "throughout", "ipa": "/θruːˈaʊt/", "pos": "prep.", "cn": "贯穿；遍及", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Two paradoxes exist throughout this credibility process</strong>，倒装句，正常语序为 Two paradoxes exist...。"
+            ]
+          },
+          {
+            "en": "First, scientific work tends to focus on some aspect of prevailing knowledge that is viewed as incomplete or incorrect.",
+            "cn": "首先，科学工作倾向于聚焦于现有知识中被认为不完整或不正确的某个方面。",
+            "vocab": [
+              {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "聚焦于", "gk": true},
+              {"w": "aspect", "ipa": "/ˈæspekt/", "pos": "n.", "cn": "方面", "gk": true},
+              {"w": "prevailing", "ipa": "/prɪˈveɪlɪŋ/", "pos": "adj.", "cn": "盛行的；主流的", "gk": true},
+              {"w": "incomplete", "ipa": "/ˌɪnkəmˈpliːt/", "pos": "adj.", "cn": "不完整的", "gk": true},
+              {"w": "incorrect", "ipa": "/ˌɪnkəˈrekt/", "pos": "adj.", "cn": "不正确的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>scientific work tends to focus on some aspect of prevailing knowledge</strong>。",
+              "<strong>that is viewed as incomplete or incorrect</strong> 是 that 引导的定语从句，修饰 prevailing knowledge。"
+            ]
+          },
+          {
+            "en": "Little reward accompanies duplication and confirmation of what is already known and believed.",
+            "cn": "对已知和已信之事进行重复和确认，几乎没有什么回报。",
+            "vocab": [
+              {"w": "reward", "ipa": "/rɪˈwɔːrd/", "pos": "n.", "cn": "回报；奖励", "gk": true},
+              {"w": "accompany", "ipa": "/əˈkʌmpəni/", "pos": "v.", "cn": "伴随；伴随发生", "gk": true},
+              {"w": "duplication", "ipa": "/ˌduːplɪˈkeɪʃn/", "pos": "n.", "cn": "重复", "gk": true},
+              {"w": "confirmation", "ipa": "/ˌkɑːnfərˈmeɪʃn/", "pos": "n.", "cn": "确认", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Little reward accompanies duplication and confirmation</strong>，Little 表示否定含义\"几乎没有\"。",
+              "<strong>of what is already known and believed</strong> 是介词短语作后置定语，修饰 duplication and confirmation，内含 what 引导的宾语从句。"
+            ]
+          },
+          {
+            "en": "The goal of the credibility process is not to establish truth but to arrive at the best possible approximation of it.",
+            "cn": "信用认证过程的目标不是确立真理，而是达成对真理的最佳近似。",
+            "vocab": [
+              {"w": "establish", "ipa": "/ɪˈstæblɪʃ/", "pos": "v.", "cn": "确立；建立", "gk": true},
+              {"w": "truth", "ipa": "/truːθ/", "pos": "n.", "cn": "真理", "gk": true},
+              {"w": "arrive at", "ipa": "", "pos": "phr.", "cn": "达成；到达", "gk": true},
+              {"w": "approximation", "ipa": "/əˌprɑːksɪˈmeɪʃn/", "pos": "n.", "cn": "近似；接近", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The goal of the credibility process is not to establish truth but to arrive at the best possible approximation of it</strong>。",
+              "not...but... 是\"不是……而是……\"的并列结构，it 指代 truth。"
+            ]
+          },
+          {
+            "en": "Albert Szent-Gyorgyi once described discovery as \"seeing what everybody has seen and thinking what nobody has thought.\"",
+            "cn": "阿尔伯特·圣捷尔吉曾将发现描述为\"看到所有人都看到的，想到没有人想到的\"。",
+            "vocab": [
+              {"w": "describe...as...", "ipa": "", "pos": "phr.", "cn": "把……描述为……", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Albert Szent-Gyorgyi once described discovery as...</strong>，describe A as B 结构。",
+              "引号内是两个并列的动名词短语：<strong>seeing what everybody has seen</strong> 和 <strong>thinking what nobody has thought</strong>，各含 what 引导的宾语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "In the end, credibility \"happens\" to a discovery claim, a process that corresponds to what philosopher Annette Baier has described as the commons of the mind.",
+            "cn": "最终，可信度\"降临\"到一项科学发现声明上——这个过程与哲学家安妮特·贝尔所描述的\"心灵的公共资源\"相对应。",
+            "vocab": [
+              {"w": "in the end", "ipa": "", "pos": "phr.", "cn": "最终；最后", "gk": true},
+              {"w": "correspond to", "ipa": "", "pos": "phr.", "cn": "与……相对应", "gk": true},
+              {"w": "philosopher", "ipa": "/fəˈlɑːsəfər/", "pos": "n.", "cn": "哲学家", "gk": true},
+              {"w": "commons", "ipa": "/ˈkɑːmənz/", "pos": "n.", "cn": "公共资源", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>credibility \"happens\" to a discovery claim</strong>，引号暗示\"信用不是自然产生的，而是被赋予的\"。",
+              "<strong>a process that corresponds to what philosopher Annette Baier has described as the commons of the mind</strong> 是同位语，解释整个主句，含 that 引导的定语从句修饰 a process，以及 what 引导的宾语从句作 corresponds to 的宾语。"
+            ]
+          },
+          {
+            "en": "It is a process that is both social and collective.",
+            "cn": "这是一个兼具社会性和集体性的过程。",
+            "vocab": [
+              {"w": "social", "ipa": "/ˈsoʊʃl/", "pos": "adj.", "cn": "社会的", "gk": true},
+              {"w": "collective", "ipa": "/kəˈlektɪv/", "pos": "adj.", "cn": "集体的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>It is a process</strong>。",
+              "<strong>that is both social and collective</strong> 是 that 引导的定语从句，修饰 a process，both...and... 表示并列。"
+            ]
+          },
+          {
+            "en": "The goal is not individual credit but the establishment of reliable knowledge.",
+            "cn": "目标不是个人的荣誉，而是可靠知识的建立。",
+            "vocab": [
+              {"w": "individual", "ipa": "/ˌɪndɪˈvɪdʒuəl/", "pos": "adj.", "cn": "个人的", "gk": true},
+              {"w": "establishment", "ipa": "/ɪˈstæblɪʃmənt/", "pos": "n.", "cn": "建立；确立", "gk": true},
+              {"w": "reliable", "ipa": "/rɪˈlaɪəbl/", "pos": "adj.", "cn": "可靠的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The goal is not individual credit but the establishment of reliable knowledge</strong>。",
+              "not...but... 是\"不是……而是……\"的并列结构，与上段末句的 not...but... 形成呼应。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "acceptance", "ipa": "/əkˈseptəns/", "pos": "n.", "cn": "认可；接受"},
+        {"w": "accompany", "ipa": "/əˈkʌmpəni/", "pos": "v.", "cn": "伴随；伴随发生"},
+        {"w": "ambiguous", "ipa": "/æmˈbɪɡjuəs/", "pos": "adj.", "cn": "模糊的；不明确的"},
+        {"w": "approximation", "ipa": "/əˌprɑːksɪˈmeɪʃn/", "pos": "n.", "cn": "近似；接近"},
+        {"w": "arrive at", "ipa": "", "pos": "phr.", "cn": "达成；到达"},
+        {"w": "aspect", "ipa": "/ˈæspekt/", "pos": "n.", "cn": "方面"},
+        {"w": "belief", "ipa": "/bɪˈliːf/", "pos": "n.", "cn": "信念；信仰"},
+        {"w": "bias", "ipa": "/ˈbaɪəs/", "pos": "n.", "cn": "偏见；偏差"},
+        {"w": "carry out", "ipa": "", "pos": "phr.", "cn": "开展；执行"},
+        {"w": "claim", "ipa": "/kleɪm/", "pos": "n.", "cn": "声明；主张"},
+        {"w": "collective", "ipa": "/kəˈlektɪv/", "pos": "adj.", "cn": "集体的；共同的"},
+        {"w": "community", "ipa": "/kəˈmjuːnəti/", "pos": "n.", "cn": "共同体；社区"},
+        {"w": "competing", "ipa": "/kəmˈpiːtɪŋ/", "pos": "adj.", "cn": "竞争的"},
+        {"w": "complicated", "ipa": "/ˈkɑːmplɪkeɪtɪd/", "pos": "adj.", "cn": "复杂的"},
+        {"w": "confirmation", "ipa": "/ˌkɑːnfərˈmeɪʃn/", "pos": "n.", "cn": "确认"},
+        {"w": "confrontation", "ipa": "/ˌkɑːnfrənˈteɪʃn/", "pos": "n.", "cn": "对抗；冲突"},
+        {"w": "correspond to", "ipa": "", "pos": "phr.", "cn": "与……相对应"},
+        {"w": "counteract", "ipa": "/ˌkaʊntərˈækt/", "pos": "v.", "cn": "抵消；对抗"},
+        {"w": "credibility", "ipa": "/ˌkredəˈbɪləti/", "pos": "n.", "cn": "可信度；信用"},
+        {"w": "credible", "ipa": "/ˈkredəbl/", "pos": "adj.", "cn": "可信的"},
+        {"w": "credit", "ipa": "/ˈkredɪt/", "pos": "n.", "cn": "认可；赞誉"},
+        {"w": "describe...as...", "ipa": "", "pos": "phr.", "cn": "把……描述为……"},
+        {"w": "discoverer", "ipa": "/dɪˈskʌvərər/", "pos": "n.", "cn": "发现者"},
+        {"w": "discovery", "ipa": "/dɪˈskʌvəri/", "pos": "n.", "cn": "发现"},
+        {"w": "duplication", "ipa": "/ˌduːplɪˈkeɪʃn/", "pos": "n.", "cn": "重复"},
+        {"w": "end result", "ipa": "", "pos": "n.", "cn": "最终结果"},
+        {"w": "establish", "ipa": "/ɪˈstæblɪʃ/", "pos": "v.", "cn": "确立；建立"},
+        {"w": "establishment", "ipa": "/ɪˈstæblɪʃmənt/", "pos": "n.", "cn": "建立；确立"},
+        {"w": "everyday practice", "ipa": "", "pos": "n.", "cn": "日常实践"},
+        {"w": "expectation", "ipa": "/ˌekspekˈteɪʃn/", "pos": "n.", "cn": "期望；预期"},
+        {"w": "focus on", "ipa": "", "pos": "phr.", "cn": "聚焦于"},
+        {"w": "frequently", "ipa": "/ˈfriːkwəntli/", "pos": "adv.", "cn": "频繁地；经常"},
+        {"w": "hypothesis", "ipa": "/haɪˈpɑːθəsɪs/", "pos": "n.", "cn": "假设"},
+        {"w": "idealized", "ipa": "/aɪˈdiːəlaɪzd/", "pos": "adj.", "cn": "理想化的"},
+        {"w": "in the end", "ipa": "", "pos": "phr.", "cn": "最终；最后"},
+        {"w": "incorrect", "ipa": "/ˌɪnkəˈrekt/", "pos": "adj.", "cn": "不正确的"},
+        {"w": "individual", "ipa": "/ˌɪndɪˈvɪdʒuəl/", "pos": "adj.", "cn": "个体的；个人的"},
+        {"w": "incomplete", "ipa": "/ˌɪnkəmˈpliːt/", "pos": "adj.", "cn": "不完整的"},
+        {"w": "intellectual", "ipa": "/ˌɪntəˈlektʃuəl/", "pos": "adj.", "cn": "学术的；智力的"},
+        {"w": "interaction", "ipa": "/ˌɪntərˈækʃn/", "pos": "n.", "cn": "互动；交互"},
+        {"w": "interpret", "ipa": "/ɪnˈtɜːrprət/", "pos": "v.", "cn": "解释；理解"},
+        {"w": "lens", "ipa": "/lenz/", "pos": "n.", "cn": "视角；透镜"},
+        {"w": "manner", "ipa": "/ˈmænər/", "pos": "n.", "cn": "方式；态度"},
+        {"w": "mature", "ipa": "/məˈtʃʊr/", "pos": "adj.", "cn": "成熟的"},
+        {"w": "objective", "ipa": "/əbˈdʒektɪv/", "pos": "adj.", "cn": "客观的"},
+        {"w": "observation", "ipa": "/ˌɑːbzərˈveɪʃn/", "pos": "n.", "cn": "观察结果"},
+        {"w": "observe", "ipa": "/əbˈzɜːrv/", "pos": "v.", "cn": "观察"},
+        {"w": "once", "ipa": "/wʌns/", "pos": "conj.", "cn": "一旦"},
+        {"w": "paradox", "ipa": "/ˈpærədɑːks/", "pos": "n.", "cn": "悖论；矛盾"},
+        {"w": "philosopher", "ipa": "/fəˈlɑːsəfər/", "pos": "n.", "cn": "哲学家"},
+        {"w": "prevailing", "ipa": "/prɪˈveɪlɪŋ/", "pos": "adj.", "cn": "盛行的；主流的"},
+        {"w": "prior", "ipa": "/ˈpraɪər/", "pos": "adj.", "cn": "先前的；已有的"},
+        {"w": "procedure", "ipa": "/prəˈsiːdʒər/", "pos": "n.", "cn": "程序；步骤"},
+        {"w": "public", "ipa": "/ˈpʌblɪk/", "pos": "adj.", "cn": "公开的；公众的"},
+        {"w": "reliable", "ipa": "/rɪˈlaɪəbl/", "pos": "adj.", "cn": "可靠的"},
+        {"w": "researcher", "ipa": "/rɪˈsɜːrtʃər/", "pos": "n.", "cn": "研究人员"},
+        {"w": "reward", "ipa": "/rɪˈwɔːrd/", "pos": "n.", "cn": "回报；奖励"},
+        {"w": "route", "ipa": "/ruːt/", "pos": "n.", "cn": "路径；路线"},
+        {"w": "scientific method", "ipa": "", "pos": "n.", "cn": "科学方法"},
+        {"w": "scrutiny", "ipa": "/ˈskruːtəni/", "pos": "n.", "cn": "仔细审查"},
+        {"w": "shared", "ipa": "/ʃerd/", "pos": "adj.", "cn": "共有的；共享的"},
+        {"w": "social", "ipa": "/ˈsoʊʃl/", "pos": "adj.", "cn": "社会的"},
+        {"w": "tend to", "ipa": "", "pos": "phr.", "cn": "倾向于"},
+        {"w": "transform...into...", "ipa": "", "pos": "phr.", "cn": "把……转变成……"},
+        {"w": "truth", "ipa": "/truːθ/", "pos": "n.", "cn": "真理"},
+        {"w": "unbiased", "ipa": "/ʌnˈbaɪəst/", "pos": "adj.", "cn": "不带偏见的；公正的"},
+        {"w": "unconsciously", "ipa": "/ʌnˈkɑːnʃəsli/", "pos": "adv.", "cn": "无意识地"},
+        {"w": "unlike", "ipa": "/ʌnˈlaɪk/", "pos": "prep.", "cn": "与……不同"},
+        {"w": "version", "ipa": "/ˈvɜːrʒn/", "pos": "n.", "cn": "版本；说法"}
+      ]
+    }
+  ]
+}

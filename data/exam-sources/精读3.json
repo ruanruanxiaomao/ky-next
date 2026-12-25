@@ -1,0 +1,538 @@
+{
+  "articles": [
+    {
+      "id": "ext-011-girl-trend",
+      "category": "intensive",
+      "vol": "The Guardian · Opinion",
+      "date": "2026-10-03",
+      "readMin": "5",
+      "tagline": "Opinion · Culture · Gender · 2026",
+      "mastheadSub": ["Stop Gendering and Infantilising It All", "The 'Girl' Trend Isn't Harmless"],
+      "eyebrow": "Opinion · Culture & Gender",
+      "headline": "Stop gendering and infantilising it all:",
+      "headlineEm": "the 'girl' trend isn't harmless.",
+      "deck": "从 'hot girl walks' 到 'clean girl makeup'，把成年女性的一切日常冠以 'girl' 之名的潮流看似俏皮，实则是消费主义的特洛伊木马和自我幼龄化。当女性权利在全球范围内倒退，拒绝这套语言就是坚守政治力量。",
+      "byline": "Elle Hunt · 2026-10-03",
+      "stamp": "Opinion",
+      "footer": "Gender · Culture · Consumerism · Political Power",
+      "pageNum": "— EXT-011 —",
+      "pullQuotes": {
+        "after": 4,
+        "quote": "In an equal world, sure, grown women could feel free to joke about being just girls, blissfully free from responsibilities such as voting; but at a time when so many are actively working to disenfranchise us, it feels a bit like cooperating.",
+        "cite": "— On the cost of 'just girls'"
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "This morning, after waking up with my girl cats, I made myself a cup of girl coffee then got stuck into some girl work.",
+            "cn": "今天早上，和我的女孩猫们一起醒来后，我给自己冲了一杯女孩咖啡，然后埋头做起了一些女孩工作。",
+            "vocab": [
+              { "w": "morning", "ipa": "/ˈmɔːrnɪŋ/", "pos": "n.", "cn": "早晨", "gk": true },
+              { "w": "wake", "ipa": "/weɪk/", "pos": "v.", "cn": "醒来", "gk": true },
+              { "w": "cat", "ipa": "/kæt/", "pos": "n.", "cn": "猫", "gk": true },
+              { "w": "make", "ipa": "/meɪk/", "pos": "v.", "cn": "制作、冲", "gk": true },
+              { "w": "cup", "ipa": "/kʌp/", "pos": "n.", "cn": "杯", "gk": true },
+              { "w": "coffee", "ipa": "/ˈkɔːfi/", "pos": "n.", "cn": "咖啡", "gk": true },
+              { "w": "stick", "ipa": "/stɪk/", "pos": "v.", "cn": "投入、坚持", "gk": true },
+              { "w": "work", "ipa": "/wɜːrk/", "pos": "n.", "cn": "工作", "gk": true }
+            ],
+            "syntax": [
+              "<strong>after waking up with my girl cats</strong> 是 after + 动名词短语作时间状语。",
+              "<strong>I made myself a cup of girl coffee then got stuck into some girl work</strong> 中 made 与 got 是并列谓语，then 表顺承。"
+            ]
+          },
+          {
+            "en": "I took a break to lift some girl weights, then sent some more girl emails.",
+            "cn": "我休息了一下，举了举女孩哑铃，然后又发了一些女孩邮件。",
+            "vocab": [
+              { "w": "take", "ipa": "/teɪk/", "pos": "v.", "cn": "拿、取", "gk": true },
+              { "w": "break", "ipa": "/breɪk/", "pos": "n.", "cn": "休息", "gk": true },
+              { "w": "lift", "ipa": "/lɪft/", "pos": "v.", "cn": "举", "gk": true },
+              { "w": "weight", "ipa": "/weɪt/", "pos": "n.", "cn": "重量、砝码", "gk": true },
+              { "w": "send", "ipa": "/send/", "pos": "v.", "cn": "发送", "gk": true },
+              { "w": "more", "ipa": "/mɔːr/", "pos": "adv.", "cn": "更多", "gk": true },
+              { "w": "email", "ipa": "/ˈiːmeɪl/", "pos": "n.", "cn": "电子邮件", "gk": true }
+            ],
+            "syntax": [
+              "<strong>to lift some girl weights</strong> 是不定式作目的状语。",
+              "全句为 took 与 sent 的并列谓语结构。"
+            ]
+          },
+          {
+            "en": "Finally, after my girl dinner, it was time to get some sleep ahead of another long, hard day of being a girl.",
+            "cn": "最后，吃完我的女孩晚餐，在又一个漫长而艰难的做女孩的日子到来之前，该睡一觉了。",
+            "vocab": [
+              { "w": "finally", "ipa": "/ˈfaɪnəli/", "pos": "adv.", "cn": "最终", "gk": true },
+              { "w": "dinner", "ipa": "/ˈdɪnər/", "pos": "n.", "cn": "晚餐", "gk": true },
+              { "w": "time", "ipa": "/taɪm/", "pos": "n.", "cn": "时间", "gk": true },
+              { "w": "sleep", "ipa": "/sliːp/", "pos": "n.", "cn": "睡眠", "gk": true },
+              { "w": "ahead", "ipa": "/əˈhed/", "pos": "adv.", "cn": "提前、在前", "gk": true },
+              { "w": "another", "ipa": "/əˈnʌðər/", "pos": "det.", "cn": "另一个", "gk": true },
+              { "w": "long", "ipa": "/lɔːŋ/", "pos": "adj.", "cn": "长的", "gk": true },
+              { "w": "hard", "ipa": "/hɑːrd/", "pos": "adj.", "cn": "艰难的", "gk": true },
+              { "w": "day", "ipa": "/deɪ/", "pos": "n.", "cn": "日子", "gk": true }
+            ],
+            "syntax": [
+              "<strong>it was time to get some sleep</strong> 是 it is time to do sth 句型。",
+              "<strong>ahead of another long, hard day of being a girl</strong> 是介词短语作时间状语。"
+            ]
+          },
+          {
+            "en": "I know what you are thinking—why is this woman so insistent on gendering her unremarkable activities, and infantilising herself when she is clearly an adult?—and it is a fair question, for since the pandemic, when \"hot girl walks\" followed Megan Thee Stallion's 2019 song Hot Girl Summer to become one of the first big TikTok trends, this framing has become dismayingling ubiquitous, in person and online.",
+            "cn": "我知道你在想什么——这个女人为什么如此执意要给自己那些平淡无奇的活动冠上“女孩”之名，明明是个成年人却把自己幼龄化？——这问题问得公道，因为自疫情以来，当“辣妹散步”跟随梅根·西·斯塔莉安2019年的歌曲《辣妹夏天》成为TikTok最早的大趋势之一后，这种说法就已无处不在，无论线下还是线上，令人沮丧。",
+            "vocab": [
+              { "w": "know", "ipa": "/noʊ/", "pos": "v.", "cn": "知道", "gk": true },
+              { "w": "think", "ipa": "/θɪŋk/", "pos": "v.", "cn": "思考、认为", "gk": true },
+              { "w": "woman", "ipa": "/ˈwʊmən/", "pos": "n.", "cn": "女人", "gk": true },
+              { "w": "insistent", "ipa": "/ɪnˈsɪstənt/", "pos": "adj.", "cn": "坚持的、执意的", "gk": true },
+              { "w": "gender", "ipa": "/ˈdʒendər/", "pos": "v.", "cn": "使……性别化", "gk": false },
+              { "w": "unremarkable", "ipa": "/ˌʌnrɪˈmɑːrkəbl/", "pos": "adj.", "cn": "不引人注目的、平凡的", "gk": false },
+              { "w": "activity", "ipa": "/ækˈtɪvəti/", "pos": "n.", "cn": "活动", "gk": true },
+              { "w": "infantilise", "ipa": "/ɪnˈfæntəlaɪz/", "pos": "v.", "cn": "使幼龄化", "gk": false },
+              { "w": "clearly", "ipa": "/ˈklɪrli/", "pos": "adv.", "cn": "明显地", "gk": true },
+              { "w": "adult", "ipa": "/əˈdʌlt/", "pos": "n.", "cn": "成年人", "gk": true },
+              { "w": "fair", "ipa": "/fer/", "pos": "adj.", "cn": "公平的、公道的", "gk": true },
+              { "w": "question", "ipa": "/ˈkwestʃən/", "pos": "n.", "cn": "问题", "gk": true },
+              { "w": "pandemic", "ipa": "/pænˈdemɪk/", "pos": "n.", "cn": "大流行病", "gk": true },
+              { "w": "follow", "ipa": "/ˈfɑːloʊ/", "pos": "v.", "cn": "跟随", "gk": true },
+              { "w": "song", "ipa": "/sɔːŋ/", "pos": "n.", "cn": "歌曲", "gk": true },
+              { "w": "trend", "ipa": "/trend/", "pos": "n.", "cn": "趋势", "gk": true },
+              { "w": "framing", "ipa": "/ˈfreɪmɪŋ/", "pos": "n.", "cn": "框架、表达方式", "gk": false },
+              { "w": "ubiquitous", "ipa": "/juːˈbɪkwɪtəs/", "pos": "adj.", "cn": "无处不在的", "gk": false },
+              { "w": "person", "ipa": "/ˈpɜːrsn/", "pos": "n.", "cn": "人", "gk": true },
+              { "w": "online", "ipa": "/ˌɑːnˈlaɪn/", "pos": "adv.", "cn": "在线", "gk": true }
+            ],
+            "syntax": [
+              "<strong>what you are thinking</strong> 是 what 引导的宾语从句，作 know 的宾语。",
+              "破折号之间是一个疑问句，作 thinking 的同位内容；其内部 <strong>why is this woman so insistent on gendering...</strong> 是特殊疑问句，<strong>when she is clearly an adult</strong> 是 when 引导的时间状语从句。",
+              "<strong>it is a fair question</strong> 是与 I know 并列的主句。",
+              "<strong>for since the pandemic...</strong> 是 for 引导的原因从句；<strong>since the pandemic</strong> 是时间状语；<strong>when \"hot girl walks\" followed...to become one of the first big TikTok trends</strong> 是 when 引导的非限制性定语从句；<strong>to become...</strong> 是不定式作结果状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Today you might be a \"clean girl\" (wearing natural-looking makeup) or a \"cool girl\" (projecting an unbothered image) or a \"tomato girl\" (pass).",
+            "cn": "今天你可能是“干净女孩”（化着自然妆容），或“酷女孩”（摆出一副无所谓的样子），或“番茄女孩”（算了）。",
+            "vocab": [
+              { "w": "today", "ipa": "/təˈdeɪ/", "pos": "adv.", "cn": "今天", "gk": true },
+              { "w": "wear", "ipa": "/wer/", "pos": "v.", "cn": "穿、化", "gk": true },
+              { "w": "natural", "ipa": "/ˈnætʃrəl/", "pos": "adj.", "cn": "自然的", "gk": true },
+              { "w": "look", "ipa": "/lʊk/", "pos": "v.", "cn": "看起来", "gk": true },
+              { "w": "makeup", "ipa": "/ˈmeɪkʌp/", "pos": "n.", "cn": "化妆品", "gk": true },
+              { "w": "project", "ipa": "/prəˈdʒekt/", "pos": "v.", "cn": "投射、展现", "gk": true },
+              { "w": "image", "ipa": "/ˈɪmɪdʒ/", "pos": "n.", "cn": "形象", "gk": true },
+              { "w": "pass", "ipa": "/pæs/", "pos": "v.", "cn": "略过、算了", "gk": true }
+            ],
+            "syntax": [
+              "三个引号内名词短语并列作表语，每个后面括号内为现在分词短语作补充说明。",
+              "<strong>might be</strong> 表示推测。"
+            ]
+          },
+          {
+            "en": "To insist that you are an adult woman, however, marks you as a killjoy.",
+            "cn": "然而，坚持说自己是个成年女性，就会让你被贴上“扫兴鬼”的标签。",
+            "vocab": [
+              { "w": "insist", "ipa": "/ɪnˈsɪst/", "pos": "v.", "cn": "坚持", "gk": true },
+              { "w": "adult", "ipa": "/əˈdʌlt/", "pos": "adj.", "cn": "成年的", "gk": true },
+              { "w": "woman", "ipa": "/ˈwʊmən/", "pos": "n.", "cn": "女性", "gk": true },
+              { "w": "mark", "ipa": "/mɑːrk/", "pos": "v.", "cn": "标记、使显得", "gk": true },
+              { "w": "killjoy", "ipa": "/ˈkɪldʒɔɪ/", "pos": "n.", "cn": "扫兴的人", "gk": false }
+            ],
+            "syntax": [
+              "<strong>To insist that you are an adult woman</strong> 是不定式短语作主语；<strong>that you are an adult woman</strong> 是宾语从句。",
+              "<strong>however</strong> 是插入语。",
+              "<strong>marks you as a killjoy</strong> 是 mark sb as sth 结构。"
+            ]
+          },
+          {
+            "en": "This trend infuriates me, to a humourless and even antisocial degree.",
+            "cn": "这股潮流令我愤怒，到了一种毫无幽默感甚至反社会的程度。",
+            "vocab": [
+              { "w": "trend", "ipa": "/trend/", "pos": "n.", "cn": "潮流", "gk": true },
+              { "w": "infuriate", "ipa": "/ɪnˈfjʊrieɪt/", "pos": "v.", "cn": "使愤怒", "gk": true },
+              { "w": "humourless", "ipa": "/ˈhjuːmərləs/", "pos": "adj.", "cn": "缺乏幽默感的", "gk": false },
+              { "w": "antisocial", "ipa": "/ˌæntiˈsoʊʃl/", "pos": "adj.", "cn": "反社会的", "gk": false },
+              { "w": "degree", "ipa": "/dɪˈɡriː/", "pos": "n.", "cn": "程度", "gk": true }
+            ],
+            "syntax": [
+              "<strong>to a humourless and even antisocial degree</strong> 是 to...degree 程度状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "My self-restraint ran out while on holiday in Paris with my poor sister, whose unwitting proposal of a lighter evening meal sparked a minutes-long tirade from me, stemmed only by the arrival of our charcuterie board.",
+            "cn": "我的自我克制在巴黎度假时耗尽了——当时我那可怜的妹妹无意中提议晚餐吃得清淡点，结果引发了我长达数分钟的滔滔不绝，直到我们的熟食拼盘上桌才止住。",
+            "vocab": [
+              { "w": "self-restraint", "ipa": "/ˌself rɪˈstreɪnt/", "pos": "n.", "cn": "自我克制", "gk": false },
+              { "w": "run out", "ipa": "", "pos": "phr.", "cn": "耗尽", "gk": true },
+              { "w": "holiday", "ipa": "/ˈhɑːlədeɪ/", "pos": "n.", "cn": "假日", "gk": true },
+              { "w": "poor", "ipa": "/pʊr/", "pos": "adj.", "cn": "可怜的", "gk": true },
+              { "w": "sister", "ipa": "/ˈsɪstər/", "pos": "n.", "cn": "姐妹", "gk": true },
+              { "w": "unwitting", "ipa": "/ʌnˈwɪtɪŋ/", "pos": "adj.", "cn": "无意的、不知情的", "gk": false },
+              { "w": "proposal", "ipa": "/prəˈpoʊzl/", "pos": "n.", "cn": "提议", "gk": true },
+              { "w": "light", "ipa": "/laɪt/", "pos": "adj.", "cn": "清淡的、轻的", "gk": true },
+              { "w": "evening", "ipa": "/ˈiːvnɪŋ/", "pos": "n.", "cn": "傍晚", "gk": true },
+              { "w": "meal", "ipa": "/miːl/", "pos": "n.", "cn": "一餐", "gk": true },
+              { "w": "spark", "ipa": "/spɑːrk/", "pos": "v.", "cn": "引发、激起", "gk": true },
+              { "w": "tirade", "ipa": "/ˈtaɪreɪd/", "pos": "n.", "cn": "长篇激烈演说", "gk": false },
+              { "w": "stem", "ipa": "/stem/", "pos": "v.", "cn": "阻止、遏制", "gk": true },
+              { "w": "arrival", "ipa": "/əˈraɪvl/", "pos": "n.", "cn": "到达", "gk": true },
+              { "w": "charcuterie", "ipa": "/ʃɑːrˌkuːtəˈriː/", "pos": "n.", "cn": "熟食拼盘", "gk": false },
+              { "w": "board", "ipa": "/bɔːrd/", "pos": "n.", "cn": "板、拼盘", "gk": true }
+            ],
+            "syntax": [
+              "<strong>while on holiday in Paris</strong> 是省略结构，相当于 while I was on holiday。",
+              "<strong>whose unwitting proposal of a lighter evening meal sparked a minutes-long tirade from me</strong> 是 whose 引导的非限制性定语从句，修饰 sister。",
+              "<strong>stemmed only by the arrival of our charcuterie board</strong> 是过去分词短语作后置定语，修饰 tirade。"
+            ]
+          },
+          {
+            "en": "It transpired then that I was just hangry, and I apologised for ranting.",
+            "cn": "后来才发现，我不过是饿急了，我为自己的发作道了歉。",
+            "vocab": [
+              { "w": "transpire", "ipa": "/trænˈspaɪər/", "pos": "v.", "cn": "为人所知、发生", "gk": false },
+              { "w": "hangry", "ipa": "/ˈhæŋɡri/", "pos": "adj.", "cn": "饿怒的（饿到发怒）", "gk": false },
+              { "w": "apologise", "ipa": "/əˈpɑːlədʒaɪz/", "pos": "v.", "cn": "道歉", "gk": true },
+              { "w": "rant", "ipa": "/rænt/", "pos": "v.", "cn": "咆哮、大发议论", "gk": false }
+            ],
+            "syntax": [
+              "<strong>It transpired then that I was just hangry</strong> 中 it 是形式主语，that 引导真正主语从句。",
+              "and 连接另一个并列主句。"
+            ]
+          },
+          {
+            "en": "On the upside: my sister hasn't referred to \"girl dinner\" around me since.",
+            "cn": "往好处想：自那以后，我妹妹再也没在我面前提过“女孩晚餐”。",
+            "vocab": [
+              { "w": "upside", "ipa": "/ˈʌpsaɪd/", "pos": "n.", "cn": "好处、积极面", "gk": true },
+              { "w": "sister", "ipa": "/ˈsɪstər/", "pos": "n.", "cn": "姐妹", "gk": true },
+              { "w": "refer", "ipa": "/rɪˈfɜːr/", "pos": "v.", "cn": "提及", "gk": true }
+            ],
+            "syntax": [
+              "冒号后是对 upside 的具体说明。",
+              "<strong>since</strong> 是副词，位于句末表示“自那以后”。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "I know my response is disproportionate – that it's only fun, a lighthearted attempt to wring levity from daily mundanity.",
+            "cn": "我知道我的反应有些过激——这不过是好玩，是一种想从日常琐碎中挤出点轻松来的轻快尝试。",
+            "vocab": [
+              { "w": "know", "ipa": "/noʊ/", "pos": "v.", "cn": "知道", "gk": true },
+              { "w": "response", "ipa": "/rɪˈspɑːns/", "pos": "n.", "cn": "反应", "gk": true },
+              { "w": "disproportionate", "ipa": "/ˌdɪsprəˈpɔːrʃənət/", "pos": "adj.", "cn": "不成比例的、过激的", "gk": false },
+              { "w": "fun", "ipa": "/fʌn/", "pos": "n.", "cn": "乐趣", "gk": true },
+              { "w": "lighthearted", "ipa": "/ˌlaɪtˈhɑːrtɪd/", "pos": "adj.", "cn": "轻松的", "gk": false },
+              { "w": "attempt", "ipa": "/əˈtempt/", "pos": "n.", "cn": "尝试", "gk": true },
+              { "w": "wring", "ipa": "/rɪŋ/", "pos": "v.", "cn": "拧、挤出", "gk": true },
+              { "w": "levity", "ipa": "/ˈlevəti/", "pos": "n.", "cn": "轻松、轻浮", "gk": false },
+              { "w": "daily", "ipa": "/ˈdeɪli/", "pos": "adj.", "cn": "日常的", "gk": true },
+              { "w": "mundanity", "ipa": "/mʌnˈdænəti/", "pos": "n.", "cn": "平凡、单调", "gk": false }
+            ],
+            "syntax": [
+              "破折号后 that 从句是 know 的第二个宾语从句（与 my response is disproportionate 并列）。",
+              "<strong>a lighthearted attempt to wring levity from daily mundanity</strong> 是 fun 的同位语。"
+            ]
+          },
+          {
+            "en": "One could argue that the \"girl\" trend is an effort to elevate young women, a powerful cultural force that has historically been dismissed (see: pop music).",
+            "cn": "有人可能会说，“女孩”潮流是一种提升年轻女性的努力——一股历史上一直遭到贬低的有力文化力量（参见：流行音乐）。",
+            "vocab": [
+              { "w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "论证、主张", "gk": true },
+              { "w": "trend", "ipa": "/trend/", "pos": "n.", "cn": "潮流", "gk": true },
+              { "w": "effort", "ipa": "/ˈefərt/", "pos": "n.", "cn": "努力", "gk": true },
+              { "w": "elevate", "ipa": "/ˈelɪveɪt/", "pos": "v.", "cn": "提升、抬高", "gk": true },
+              { "w": "young", "ipa": "/jʌŋ/", "pos": "adj.", "cn": "年轻的", "gk": true },
+              { "w": "woman", "ipa": "/ˈwʊmən/", "pos": "n.", "cn": "女性", "gk": true },
+              { "w": "powerful", "ipa": "/ˈpaʊərfl/", "pos": "adj.", "cn": "有力的", "gk": true },
+              { "w": "cultural", "ipa": "/ˈkʌltʃərəl/", "pos": "adj.", "cn": "文化的", "gk": true },
+              { "w": "force", "ipa": "/fɔːrs/", "pos": "n.", "cn": "力量", "gk": true },
+              { "w": "historically", "ipa": "/hɪˈstɔːrɪkli/", "pos": "adv.", "cn": "历史上", "gk": true },
+              { "w": "dismiss", "ipa": "/dɪsˈmɪs/", "pos": "v.", "cn": "贬低、不予考虑", "gk": true },
+              { "w": "pop", "ipa": "/pɑːp/", "pos": "adj.", "cn": "流行的", "gk": true },
+              { "w": "music", "ipa": "/ˈmjuːzɪk/", "pos": "n.", "cn": "音乐", "gk": true }
+            ],
+            "syntax": [
+              "<strong>that the \"girl\" trend is an effort to elevate young women</strong> 是 that 引导的宾语从句。",
+              "<strong>a powerful cultural force that has historically been dismissed</strong> 是 young women 的同位语，内含 that 引导的定语从句。"
+            ]
+          },
+          {
+            "en": "With girls often socialised into taking care of others, some women may be trying to conjure up the playfulness and freedom they felt denied as children.",
+            "cn": "由于女孩们往往被社会化成照顾他人的角色，一些女性可能是在试图唤回她们童年时感到被剥夺的俏皮和自由。",
+            "vocab": [
+              { "w": "girl", "ipa": "/ɡɜːrl/", "pos": "n.", "cn": "女孩", "gk": true },
+              { "w": "socialise", "ipa": "/ˈsoʊʃəlaɪz/", "pos": "v.", "cn": "使社会化", "gk": false },
+              { "w": "take care", "ipa": "", "pos": "phr.", "cn": "照顾", "gk": true },
+              { "w": "woman", "ipa": "/ˈwʊmən/", "pos": "n.", "cn": "女性", "gk": true },
+              { "w": "try", "ipa": "/traɪ/", "pos": "v.", "cn": "尝试", "gk": true },
+              { "w": "conjure up", "ipa": "", "pos": "phr.", "cn": "唤起、变出", "gk": false },
+              { "w": "playfulness", "ipa": "/ˈpleɪflnəs/", "pos": "n.", "cn": "俏皮、好玩", "gk": false },
+              { "w": "freedom", "ipa": "/ˈfriːdəm/", "pos": "n.", "cn": "自由", "gk": true },
+              { "w": "deny", "ipa": "/dɪˈnaɪ/", "pos": "v.", "cn": "剥夺、否认", "gk": true },
+              { "w": "child", "ipa": "/tʃaɪld/", "pos": "n.", "cn": "孩子", "gk": true }
+            ],
+            "syntax": [
+              "<strong>With girls often socialised into taking care of others</strong> 是 with + 名词 + 过去分词的独立主格结构，作原因状语。",
+              "<strong>they felt denied as children</strong> 是省略关系代词的定语从句，修饰 freedom。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "You might also reasonably say: it's just not that deep.",
+            "cn": "你可能也会合理地说：这事根本没那么深刻。",
+            "vocab": [
+              { "w": "reasonably", "ipa": "/ˈriːznəbli/", "pos": "adv.", "cn": "合理地", "gk": true },
+              { "w": "deep", "ipa": "/diːp/", "pos": "adj.", "cn": "深刻的", "gk": true }
+            ],
+            "syntax": [
+              "<strong>might also reasonably say</strong> 表示推测性让步。",
+              "冒号后是 say 的内容。"
+            ]
+          },
+          {
+            "en": "I'd argue, however, that the \"girl\" trend is far from harmless.",
+            "cn": "但我认为，这股“女孩”潮流远非无害。",
+            "vocab": [
+              { "w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "论证、主张", "gk": true },
+              { "w": "however", "ipa": "/haʊˈevər/", "pos": "adv.", "cn": "然而", "gk": true },
+              { "w": "trend", "ipa": "/trend/", "pos": "n.", "cn": "潮流", "gk": true },
+              { "w": "harmless", "ipa": "/ˈhɑːrmləs/", "pos": "adj.", "cn": "无害的", "gk": true }
+            ],
+            "syntax": [
+              "<strong>that the \"girl\" trend is far from harmless</strong> 是 that 引导的宾语从句。",
+              "<strong>far from</strong> 表示“远非”。"
+            ]
+          },
+          {
+            "en": "For one, it is frequently a Trojan horse for consumerism, with beauty products and fashions prescribed with each new iteration.",
+            "cn": "其一，它常常是消费主义的特洛伊木马——每一个新版本都伴随着相应的美妆产品和时尚被推销出来。",
+            "vocab": [
+              { "w": "frequently", "ipa": "/ˈfriːkwəntli/", "pos": "adv.", "cn": "频繁地", "gk": true },
+              { "w": "Trojan horse", "ipa": "", "pos": "n.", "cn": "特洛伊木马", "gk": false },
+              { "w": "consumerism", "ipa": "/kənˈsuːmərɪzəm/", "pos": "n.", "cn": "消费主义", "gk": false },
+              { "w": "beauty", "ipa": "/ˈbjuːti/", "pos": "n.", "cn": "美、美容", "gk": true },
+              { "w": "product", "ipa": "/ˈprɑːdʌkt/", "pos": "n.", "cn": "产品", "gk": true },
+              { "w": "fashion", "ipa": "/ˈfæʃn/", "pos": "n.", "cn": "时尚", "gk": true },
+              { "w": "prescribe", "ipa": "/prɪˈskraɪb/", "pos": "v.", "cn": "规定、开处方", "gk": true },
+              { "w": "new", "ipa": "/nuː/", "pos": "adj.", "cn": "新的", "gk": true },
+              { "w": "iteration", "ipa": "/ˌɪtəˈreɪʃn/", "pos": "n.", "cn": "版本、迭代", "gk": false }
+            ],
+            "syntax": [
+              "<strong>with beauty products and fashions prescribed with each new iteration</strong> 是 with 独立主格结构，prescribed 是过去分词作后置定语。"
+            ]
+          },
+          {
+            "en": "More importantly, the trend is self-infantilising and insidious, all the more so for seeming so innocuous.",
+            "cn": "更重要的是，这股潮流是自我幼龄化且阴险的，尤其是因为它看上去如此无害。",
+            "vocab": [
+              { "w": "importantly", "ipa": "/ɪmˈpɔːrtəntli/", "pos": "adv.", "cn": "重要地", "gk": true },
+              { "w": "trend", "ipa": "/trend/", "pos": "n.", "cn": "潮流", "gk": true },
+              { "w": "self-infantilising", "ipa": "", "pos": "adj.", "cn": "自我幼龄化的", "gk": false },
+              { "w": "insidious", "ipa": "/ɪnˈsɪdiəs/", "pos": "adj.", "cn": "阴险的、隐伏的", "gk": false },
+              { "w": "seem", "ipa": "/siːm/", "pos": "v.", "cn": "看似", "gk": true },
+              { "w": "innocuous", "ipa": "/ɪˈnɑːkjuəs/", "pos": "adj.", "cn": "无害的", "gk": false }
+            ],
+            "syntax": [
+              "<strong>all the more so for seeming so innocuous</strong> 是固定结构，表示“尤其因为……而更甚”。",
+              "<strong>for seeming so innocuous</strong> 是介词短语作原因状语。"
+            ]
+          },
+          {
+            "en": "In an equal world, sure, grown women could feel free to joke about being just girls, blissfully free from responsibilities such as voting; but at a time when so many are actively working to disenfranchise us, it feels a bit like cooperating.",
+            "cn": "在一个平等的世界里，当然，成年女性可以自在地开玩笑说自己只是女孩，幸福地免于投票等责任；但在如今这么多人正积极剥夺我们权利的时候，这感觉有点像在配合他们。",
+            "vocab": [
+              { "w": "equal", "ipa": "/ˈiːkwəl/", "pos": "adj.", "cn": "平等的", "gk": true },
+              { "w": "world", "ipa": "/wɜːrld/", "pos": "n.", "cn": "世界", "gk": true },
+              { "w": "grown", "ipa": "/ɡroʊn/", "pos": "adj.", "cn": "成年的", "gk": true },
+              { "w": "woman", "ipa": "/ˈwʊmən/", "pos": "n.", "cn": "女性", "gk": true },
+              { "w": "free", "ipa": "/friː/", "pos": "adj.", "cn": "自由的", "gk": true },
+              { "w": "joke", "ipa": "/dʒoʊk/", "pos": "v.", "cn": "开玩笑", "gk": true },
+              { "w": "blissfully", "ipa": "/ˈblɪsfəli/", "pos": "adv.", "cn": "幸福地、极乐地", "gk": false },
+              { "w": "responsibility", "ipa": "/rɪˌspɑːnsəˈbɪləti/", "pos": "n.", "cn": "责任", "gk": true },
+              { "w": "voting", "ipa": "/ˈvoʊtɪŋ/", "pos": "n.", "cn": "投票", "gk": true },
+              { "w": "time", "ipa": "/taɪm/", "pos": "n.", "cn": "时候", "gk": true },
+              { "w": "actively", "ipa": "/ˈæktɪvli/", "pos": "adv.", "cn": "积极地", "gk": true },
+              { "w": "disenfranchise", "ipa": "/ˌdɪsɪnˈfræntʃaɪz/", "pos": "v.", "cn": "剥夺……的权利", "gk": false },
+              { "w": "feel", "ipa": "/fiːl/", "pos": "v.", "cn": "感觉", "gk": true },
+              { "w": "bit", "ipa": "/bɪt/", "pos": "n.", "cn": "一点", "gk": true },
+              { "w": "cooperate", "ipa": "/koʊˈɑːpəreɪt/", "pos": "v.", "cn": "配合、合作", "gk": true }
+            ],
+            "syntax": [
+              "<strong>In an equal world</strong> 是反事实条件状语。",
+              "<strong>blissfully free from responsibilities such as voting</strong> 是形容词短语作伴随状语。",
+              "分号连接对比的两个分句；<strong>at a time when so many are actively working to disenfranchise us</strong> 是时间状语，内含 when 引导的定语从句。",
+              "<strong>it feels a bit like cooperating</strong> 中 it 指代前面所述“开玩笑”这件事。"
+            ]
+          },
+          {
+            "en": "With women's rights \"regressing worldwide\", per the UN, we can't risk giving ammunition to those who want to take them away; we should be standing firm in our political power and taking every opportunity to express it.",
+            "cn": "据联合国称，女性权利正在全球范围内倒退，我们不能冒险给那些想剥夺这些权利的人提供弹药；我们应当坚定地守住自己的政治力量，并抓住一切机会表达出来。",
+            "vocab": [
+              { "w": "woman", "ipa": "/ˈwʊmən/", "pos": "n.", "cn": "女性", "gk": true },
+              { "w": "right", "ipa": "/raɪt/", "pos": "n.", "cn": "权利", "gk": true },
+              { "w": "regress", "ipa": "/rɪˈɡres/", "pos": "v.", "cn": "倒退、回归", "gk": false },
+              { "w": "worldwide", "ipa": "/ˌwɜːrldˈwaɪd/", "pos": "adv.", "cn": "在全世界", "gk": true },
+              { "w": "per", "ipa": "/pɜːr/", "pos": "prep.", "cn": "根据", "gk": true },
+              { "w": "risk", "ipa": "/rɪsk/", "pos": "v.", "cn": "冒险", "gk": true },
+              { "w": "give", "ipa": "/ɡɪv/", "pos": "v.", "cn": "给、提供", "gk": true },
+              { "w": "ammunition", "ipa": "/ˌæmjuˈnɪʃn/", "pos": "n.", "cn": "弹药", "gk": false },
+              { "w": "take", "ipa": "/teɪk/", "pos": "v.", "cn": "拿走、剥夺", "gk": true },
+              { "w": "away", "ipa": "/əˈweɪ/", "pos": "adv.", "cn": "离开、远去", "gk": true },
+              { "w": "stand", "ipa": "/stænd/", "pos": "v.", "cn": "站、坚持", "gk": true },
+              { "w": "firm", "ipa": "/fɜːrm/", "pos": "adj.", "cn": "坚定的", "gk": true },
+              { "w": "political", "ipa": "/pəˈlɪtɪkl/", "pos": "adj.", "cn": "政治的", "gk": true },
+              { "w": "power", "ipa": "/ˈpaʊər/", "pos": "n.", "cn": "力量", "gk": true },
+              { "w": "opportunity", "ipa": "/ˌɑːpərˈtuːnəti/", "pos": "n.", "cn": "机会", "gk": true },
+              { "w": "express", "ipa": "/ɪkˈspres/", "pos": "v.", "cn": "表达", "gk": true }
+            ],
+            "syntax": [
+              "<strong>With women's rights \"regressing worldwide\"</strong> 是 with 独立主格结构，表原因或伴随。",
+              "<strong>per the UN</strong> 是插入语。",
+              "<strong>who want to take them away</strong> 是 who 引导的定语从句，修饰 those。",
+              "分号连接两个并列的独立分句。"
+            ]
+          },
+          {
+            "en": "Today's girls are counting on us.",
+            "cn": "今天的女孩们指望着我们。",
+            "vocab": [
+              { "w": "today", "ipa": "/təˈdeɪ/", "pos": "n.", "cn": "今天", "gk": true },
+              { "w": "girl", "ipa": "/ɡɜːrl/", "pos": "n.", "cn": "女孩", "gk": true },
+              { "w": "count", "ipa": "/kaʊnt/", "pos": "v.", "cn": "依赖、指望", "gk": true }
+            ],
+            "syntax": [
+              "<strong>count on</strong> 依赖、指望。",
+              "简短有力的收束句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Meanwhile, whenever I hear grown women talking about their hot girl walks or clean girl makeup or messy girl desks, I'm reminded of Malibu Stacy, the Barbie-parodying doll from The Simpsons, vacuously trilling \"Don't ask me – I'm just a girl!\".",
+            "cn": "与此同时，每当我听到成年女性谈论她们的辣妹散步、干净女孩妆容或凌乱女孩书桌时，我都会想起《辛普森一家》里那个戏仿芭比的娃娃马利布·斯泰西，空洞地尖声说着“别问我——我只是个女孩！”。",
+            "vocab": [
+              { "w": "meanwhile", "ipa": "/ˈmiːnwaɪl/", "pos": "adv.", "cn": "与此同时", "gk": true },
+              { "w": "whenever", "ipa": "/wenˈevər/", "pos": "conj.", "cn": "每当", "gk": true },
+              { "w": "hear", "ipa": "/hɪr/", "pos": "v.", "cn": "听到", "gk": true },
+              { "w": "grown", "ipa": "/ɡroʊn/", "pos": "adj.", "cn": "成年的", "gk": true },
+              { "w": "woman", "ipa": "/ˈwʊmən/", "pos": "n.", "cn": "女性", "gk": true },
+              { "w": "talk", "ipa": "/tɔːk/", "pos": "v.", "cn": "谈论", "gk": true },
+              { "w": "hot", "ipa": "/hɑːt/", "pos": "adj.", "cn": "辣的、性感的", "gk": true },
+              { "w": "clean", "ipa": "/kliːn/", "pos": "adj.", "cn": "干净的", "gk": true },
+              { "w": "messy", "ipa": "/ˈmesi/", "pos": "adj.", "cn": "凌乱的", "gk": true },
+              { "w": "desk", "ipa": "/desk/", "pos": "n.", "cn": "书桌", "gk": true },
+              { "w": "remind", "ipa": "/rɪˈmaɪnd/", "pos": "v.", "cn": "使想起", "gk": true },
+              { "w": "doll", "ipa": "/dɑːl/", "pos": "n.", "cn": "玩偶", "gk": true },
+              { "w": "vacuously", "ipa": "/ˈvækjuəsli/", "pos": "adv.", "cn": "空洞地", "gk": false },
+              { "w": "trill", "ipa": "/trɪl/", "pos": "v.", "cn": "用颤声说、尖声说", "gk": false },
+              { "w": "ask", "ipa": "/æsk/", "pos": "v.", "cn": "问", "gk": true }
+            ],
+            "syntax": [
+              "<strong>whenever I hear grown women talking about...</strong> 是 whenever 引导的时间状语从句，内含 hear sb doing 结构。",
+              "<strong>the Barbie-parodying doll from The Simpsons</strong> 是 Malibu Stacy 的同位语。",
+              "<strong>vacuously trilling \"Don't ask me – I'm just a girl!\"</strong> 是现在分词短语作伴随状语。"
+            ]
+          },
+          {
+            "en": "Lisa Simpson, an actual child, didn't play along, and I shan't either.",
+            "cn": "丽莎·辛普森，一个真正的孩子，都没有随声附和，我也不会。",
+            "vocab": [
+              { "w": "actual", "ipa": "/ˈæktʃuəl/", "pos": "adj.", "cn": "真正的、实际的", "gk": true },
+              { "w": "child", "ipa": "/tʃaɪld/", "pos": "n.", "cn": "孩子", "gk": true },
+              { "w": "play along", "ipa": "", "pos": "phr.", "cn": "随声附和、配合", "gk": false },
+              { "w": "shall", "ipa": "/ʃæl/", "pos": "v.", "cn": "将要（shan't = shall not）", "gk": true }
+            ],
+            "syntax": [
+              "<strong>an actual child</strong> 是 Lisa Simpson 的同位语。",
+              "<strong>and I shan't either</strong> 是并列句，either 呼应前句否定。"
+            ]
+          }
+        ]
+      ],
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "6 道题 · 推理 / 细节 / 词汇 / 态度 / 主旨",
+        "intro": "<strong>通读型训练 · 6 题</strong><br>作答范围：整段整合 4 题、全文级 2 题——<strong>零单句定位题</strong>。干扰项含“局部真实、整体错误”与“让步陷阱”双重设计，单读一句极易误选，请务必通读相关段落并区分让步段与反驳段的边界。",
+        "questions": [
+          {
+            "tag": "推理题 · 段落级整合",
+            "stem": "Why does the author recount the episode in Paris with her sister?",
+            "options": [
+              "To concede that her objections to the trend amount to no more than an overreaction to a harmless joke.",
+              "To admit that her outburst—rooted in hunger rather than principle—was disproportionate, while suggesting the label can provoke even a level-headed person, which sets up her concessions and rebuttal.",
+              "To show that a quarrel over \"girl dinner\" seriously damaged her relationship with her sister.",
+              "To argue that food-related labels are the most objectionable branch of the trend."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（功能概括提炼）：</strong>原文 P3 整段跨 4 句：\"My self-restraint ran out…tirade from me, stemmed only by the arrival of our charcuterie board.\" + \"It transpired then that I was just hangry, and I apologised for ranting.\" + \"On the upside: my sister hasn't referred to 'girl dinner' around me since.\" 正确项把承认过度（self-restraint ran out + disproportionate）+ hangry 归因 + 标签能激怒通情达理者（由让步段 \"my response is disproportionate\" 回扣）+ 铺垫功能（为下文让步与反驳蓄势）概括为完整答案。<br><br><strong>干扰项 A（让步陷阱·反向）：</strong>把轶事自嘲读成立场放弃，与 P4—P5 的正式反驳矛盾。<br><strong>干扰项 C（例证误读）：</strong>\"hasn't referred to…since\" 表明妹妹此后避讳该词、关系未损。<br><strong>干扰项 D（无中生有 + 以偏概全）：</strong>\"most objectionable\" 原文无此比较。"
+          },
+          {
+            "tag": "细节题 · 段落级整合",
+            "stem": "Which of the following does the author cite, before criticising the trend, as possible defences of the \"girl\" fad?",
+            "options": [
+              "That it lightens daily drudgery, elevates a cultural force long belittled, and revives a playfulness many women were denied as children.",
+              "That it gives young women a rare chance to showcase beauty routines and win followings online.",
+              "That it was originally created by feminist campaigners to reclaim the word \"girl\" from misogynists.",
+              "That it signals a healthy disregard for the stuffy conventions of grown-up behaviour."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（三让步同义组合）：</strong>原文 P4 整段跨 3 句让步：\"…it's only fun, a lighthearted attempt to wring levity from daily mundanity.\" + \"One could argue that the 'girl' trend is an effort to elevate young women, a powerful cultural force that has historically been dismissed…\" + \"…some women may be trying to conjure up the playfulness and freedom they felt denied as children.\" 正确项逐条转述：wrings levity from mundanity → lightens daily drudgery；elevate…historically dismissed → elevates a cultural force long belittled；playfulness…denied as children → revives a playfulness denied。<br><br><strong>干扰项 B（跨段陷阱·强混淆）：</strong>beauty products 真实见于 P5 反驳段（\"with beauty products and fashions prescribed…\"），将其移入让步位；只读单段、未辨让步与反驳边界者必误选。<br><strong>干扰项 C（无中生有）：</strong>女权运动发起说全文无据。<br><strong>干扰项 D（过度推断）：</strong>\"healthy disregard for conventions\" 非原文所列辩护理由。"
+          },
+          {
+            "tag": "推理题 · 段落级整合",
+            "stem": "According to the author, why does joking about being \"just girls\" feel \"a bit like cooperating\" at the present time?",
+            "options": [
+              "Because in an equal world such jokes would already be harmless, and the world has since become equal.",
+              "Because while such banter might be harmless in a world of equality, at a time when many are working to strip women of the vote it concedes the political ground those women are fighting to hold.",
+              "Because making such jokes actively discourages women from voting in upcoming elections.",
+              "Because the joke itself constitutes a form of political lobbying against women's rights."
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（条件反转还原）：</strong>原文 P5 条件句（LC-01）：\"In an equal world, sure, grown women could feel free to joke about being just girls, blissfully free from responsibilities such as voting; but at a time when so many are actively working to disenfranchise us, it feels a bit like cooperating.\" + 下句 UN 论据（\"we can't risk giving ammunition to those who want to take them away\"）。正确项把 equal world（反事实假设）+ at a time when（现实约束）+ cooperating（让渡政治姿态）重组为 <strong>while…might be harmless in a world of equality…concedes the political ground</strong>。<br><br><strong>干扰项 A（条件偷换·最高价值陷阱）：</strong>把 \"an equal world\" 的反事实假设当作既成现实，与 \"at a time when so many are actively working to disenfranchise us\" 的现实判断直接冲突。<br><strong>干扰项 C（无中生有）：</strong>原文明言玩笑是姿态问题（\"feels like\"），非实际劝阻投票。<br><strong>干扰项 D（偷换概念）：</strong>\"cooperating\" 是近似配合的评价，非“构成游说”的定性。"
+          },
+          {
+            "tag": "词汇题 · 整段语境",
+            "stem": "The phrase \"Trojan horse\" (Para. 5) most probably refers to ______.",
+            "options": [
+              "a seemingly harmless trend serving as a disguise behind which commercial promotion is smuggled in",
+              "a military stratagem employed to infiltrate and defeat a rival culture",
+              "an outright assault on women's dignity launched by hostile commentators",
+              "a gift carrying unexpected benefits for those who receive it"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>原文 P5 整段语境：\"it is frequently a Trojan horse for consumerism, with beauty products and fashions prescribed with each new iteration. More importantly, the trend is self-infantilising and insidious, all the more so for seeming so innocuous.\" 正确项把 for consumerism 改写为 <strong>commercial promotion</strong>，把 seeming so innocuous 改写为 <strong>seemingly harmless</strong>，把 prescribed with each new iteration 改写为 <strong>smuggled in</strong>（伪装渗透义）。<br><br><strong>干扰项 B（字面义干扰）：</strong>特洛伊木马的军事本义。<br><strong>干扰项 C（近义混淆）：</strong>原文强调隐蔽性（seeming innocuous），非 \"outright assault\"。<br><strong>干扰项 D（字面义反用）：</strong>\"gift\" 义与批判语境相反。"
+          },
+          {
+            "tag": "态度题 · 全文级整合",
+            "stem": "What is the author's overall stance on the \"girl\" trend?",
+            "options": [
+              "She regards it as an unambiguous threat to women's rights and urges an immediate ban on all such labels.",
+              "She now sees it as a harmless joke and regrets having reacted so strongly in Paris.",
+              "She is furiously opposed to it, without conceding any merit or nuance in the trend at all.",
+              "She attacks it as consumerist self-infantilisation that quietly erodes women's standing, while openly granting its playful appeal and possible compensatory motives."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（双面立场合成）：</strong>全文五区——P2 立场句（\"infuriates me\"）+ P3 自嘲（承认过度）+ P4 三条让步 + P5 反驳三要素 + P6 不合作宣言（\"I shan't either\"）。正确项把批判面（consumerist + self-infantilising + disenfranchise 语境 → erodes women's standing）与让步面（only fun / possible motives → playful appeal and compensatory motives）双面合成。<br><br><strong>干扰项 A（态度极端化）：</strong>\"ban\" 无据，且忽略全部让步。<br><strong>干扰项 B（反向）：</strong>只读 P3 自嘲会落入（把承认反应过激读成立场软化）。<br><strong>干扰项 C（态度极端化·分辨率最高陷阱）：</strong>\"without conceding any merit\" 与 P4 三条让步直接矛盾。"
+          },
+          {
+            "tag": "主旨题 · 全文级整合",
+            "stem": "Which of the following best summarizes the main idea of the passage?",
+            "options": [
+              "The growing popularity of gendered labels on social media shows that young women are regressing into childish habits.",
+              "TikTok trends come and go, but few leave a lasting mark on how people speak and behave.",
+              "Labelling adult women's ordinary activities as \"girl\" things, though superficially playful, amounts to consumerist self-infantilisation—and, with women's rights under pressure, refusing that language is a way of standing firm in political power.",
+              "Women should reject every form of humour that touches on their everyday lives."
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（三线整合升维）：</strong>全文三区——标题（\"stop gendering and infantilising it all\"）+ P5 反驳（far from harmless + 三要素 + 政治警告）+ P6 收束（\"I shan't either\"）。正确项把表里二分（superficially playful vs consumerist self-infantilisation）+ 权利语境（rights under pressure）+ 立场收束（standing firm in political power，直接回收 P5 原句）三线整合。<br><br><strong>干扰项 A（观点归属混淆）：</strong>把被批判的现象（\"regressing into childish habits\" 的幼龄化）当作作者的结论；且 \"shows that\" 的判断无据。<br><strong>干扰项 B（以偏概全）：</strong>潮流短暂性仅涉现象描述，遗漏全部论证。<br><strong>干扰项 D（以偏概全 + 偷换）：</strong>\"every form of humour\" 将批评范围从幼龄化标签扩大到一切幽默，与 P4 承认其娱乐性矛盾。"
+          }
+        ]
+      }
+    }
+  ]
+}

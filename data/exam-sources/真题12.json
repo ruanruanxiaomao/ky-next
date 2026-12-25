@@ -1,0 +1,527 @@
+{
+  "articles": [
+    {
+      "id": "2014-text1",
+      "category": "exam",
+      "year": "2014",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2014年 Text 1",
+      "date": "2014年真题",
+      "readMin": "16",
+      "tagline": "Society · Welfare · Politics · 2014",
+      "mastheadSub": ["New Brutalism at Westminster", "失业救济金：领钱还要“被审查”？"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "New Brutalism at Westminster:",
+      "headlineEm": "The Truth Behind Osborne's Welfare \"Reforms\".",
+      "deck": "In order to \"change lives for the better\" and reduce \"dependency,\" George Osborne, Chancellor of the Exchequer, introduced the \"upfront work search\" scheme. Only if the jobless arrive at the jobcentre with a CV, register for online job search, and start looking for work will they be eligible for benefit — and then they should report weekly rather than fortnightly. What could be more reasonable?",
+      "byline": "2014年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Society · Welfare · Politics · Argumentation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 3,
+        "quote": "Losing a job is hurting: you don't skip down to the jobcentre with a song in your heart, delighted at the prospect of doubling your income from the generous state.",
+        "cite": "— On the humiliation of unemployment"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 词义 / 细节 / 态度 / 推理",
+        "intro": "2014年英语一 Text 1 原题。难度标注为「中上」，核心陷阱在于「表面合理→实质批评」的转折结构。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "George Osborne's scheme was intended to ______.",
+            "options": [
+              "provide the unemployed with easier access to benefits",
+              "encourage jobseekers' active engagement in job seeking",
+              "motivate the unemployed to report voluntarily",
+              "guarantee jobseekers' legitimate right to benefits"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换）：</strong>定位 Para.1 首句：\"In order to '<strong>change lives for the better</strong>' and <strong>reduce 'dependency</strong>,' George Osborne... introduced the 'upfront work search' scheme.\" 该计划的目的就是“改善生活、减少依赖性”，即鼓励失业者<strong>主动求职</strong>。紧接着第二句以 Only if 引导的条件状语从句进一步明确：只有携带简历、网上注册并开始找工作的失业者才有资格领取救济金。正确项 B 的 <strong>encourage active engagement in job seeking</strong> 是对 change lives for the better 和 reduce dependency 的准确概括。<br><br><strong>干扰项 A（反向干扰·强干扰）：</strong>\"provide easier access to benefits\" 表面上看似合理，但原文明确说 Only if...will they be eligible（只有……才有资格），这是<strong>提高了门槛</strong>，而非使领取更<strong>容易</strong>。命题人利用\"失业救济金\"这一话题制造认知偏差。<br><strong>干扰项 C（偷换概念）：</strong>motivate...to report voluntarily 中的 voluntarily（自愿地）与原文要求 weekly rather than fortnightly（每周而非每两周<strong>必须</strong>汇报）的强制性不符。<br><strong>干扰项 D（反向干扰）：</strong>guarantee legitimate right 与原文末段 \"no entitlement and no insurance\"（无权利、无保险）直接矛盾。",
+            "gene": "细节定位·措施效果方向误判",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "词义题",
+            "stem": "The phrase \"to sign on\" (Line 3, Para. 2) most probably means ______.",
+            "options": [
+              "to check on the availability of jobs at the jobcentre",
+              "to accept the government's restriction on the allowance",
+              "to register for an allowance from the government",
+              "to attend a government job-training program"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（语境推断）：</strong>定位 Para.2：\"Those first few days should be spent looking for work, <strong>not</strong> looking to <strong>sign on</strong>.\" 关键在于 not...looking to sign on 与 looking for work 构成<strong>语义对立</strong>——财政大臣的意思是\"头几天应该用来找工作，而不是去<strong>登记领救济</strong>\"。在英国的失业救济体系中，sign on 是固定表达，意为\"（到就业中心）登记领取失业救济金\"。正确项 C 的 <strong>register for an allowance from the government</strong> 是对这一固定表达的准确释义。<br><br><strong>干扰项 A（偷换概念）：</strong>check on the availability of jobs 意为\"查看工作机会\"，但 sign on 强调的是<strong>登记领取救济金</strong>这一行为，而非查询工作。<br><strong>干扰项 B（偷换概念）：</strong>accept the government's restriction 意为\"接受政府限制\"，与 sign on 的\"登记领取\"这一中性动作不符。<br><strong>干扰项 D（无中生有）：</strong>attend a job-training program（参加职业培训）在定位句中完全未被提及。",
+            "gene": "词义推测·上下文对立线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "tag": "细节题",
+            "stem": "What prompted the chancellor to develop his scheme?",
+            "options": [
+              "A desire to secure a better life for all.",
+              "An eagerness to protect the unemployed.",
+              "An urge to be generous to the claimants.",
+              "A passion to ensure fairness for taxpayers."
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换）：</strong>定位 Para.2 末句：\"What <strong>motivated</strong> him, we were to understand, was his <strong>zeal for \"fundamental fairness\"</strong> — protecting the taxpayer, controlling spending and ensuring that only the most deserving claimants received their benefits.\" 题干中的 prompted 是原文 motivated 的同义替换，正确项 D 的 <strong>a passion to ensure fairness for taxpayers</strong> 是对 his zeal for \"fundamental fairness\" 和 protecting the taxpayer 的准确概括。<br><br><strong>干扰项 A（偷换概念·强干扰）：</strong>\"A desire to secure a better life for all\" 与 Para.1 首句 \"change lives for the better\" 形近，但那是奥斯本<strong>自我宣称</strong>的计划目的，而非题干所问的<strong>驱动他制定计划的动机</strong>（prompted/motivated）。命题人利用同源表述制造跨段干扰。<br><strong>干扰项 B（反向干扰）：</strong>\"protect the unemployed\" 与原文 protecting the taxpayer 相反，保护对象不同。<br><strong>干扰项 C（反向干扰）：</strong>\"generous to the claimants\" 与原文 controlling spending 和 only the most deserving claimants 直接矛盾。",
+            "gene": "细节定位·动机与宣称混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "态度题",
+            "stem": "According to Paragraph 3, being unemployed makes one feel ______.",
+            "options": [
+              "uneasy",
+              "enraged",
+              "insulted",
+              "guilty"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换 + 段落概括）：</strong>定位 Para.3：\"Losing a job is hurting: you don't skip down to the jobcentre with a song in your heart... It is <strong>financially terrifying, psychologically embarrassing</strong> and you know that support is minimal and extraordinarily hard to get. You are now not wanted; you are now <strong>excluded</strong> from the work environment...\" 原文用 terrifying、embarrassing、not wanted、excluded 等一系列词汇描绘失业者的心理状态。正确项 A 的 <strong>uneasy</strong>（不安的、焦虑的）是对这些情绪的综合概括，涵盖了经济上的恐惧（terrifying）、心理上的尴尬（embarrassing）和社会排斥感（excluded）。<br><br><strong>干扰项 B（程度过重）：</strong>enraged（暴怒的）程度过重，原文描述的是\"不安、尴尬、被排斥\"，而非\"暴怒\"。<br><strong>干扰项 C（偷换概念）：</strong>insulted（受辱的）虽与 embarrassed 相关，但原文强调的是<strong>经济上的恐惧</strong>和心理上的<strong>尴尬</strong>，而非\"受辱\"。<br><strong>干扰项 D（无中生有）：</strong>guilty（内疚的）在原文中完全未被提及。失业者在原文中是被同情的对象，而非需要感到内疚的人。",
+            "gene": "态度判断·情绪程度与性质误判",
+            "skill": "作者态度"
+          },
+          {
+            "tag": "推理题",
+            "stem": "To which of the following would the author most probably agree?",
+            "options": [
+              "Unemployment benefits should not be made conditional.",
+              "The British welfare system indulges jobseekers' laziness.",
+              "The jobseekers' allowance has met their actual needs.",
+              "Osborne's reforms will reduce the risk of unemployment."
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（推理判断 + 全文态度综合）：</strong>全文论证主线：① Para.1-2 呈现奥斯本改革的\"表面合理性\"；② Para.3 以失业者的真实感受作为反证——失业本就伤人，不需要再被\"审查\"；③ Para.4（核心转折）作者质疑改革逻辑；④ 末段明确指出 <strong>no entitlement and no insurance</strong>，福利原则已不再是\"无条件支付\"。综合全文，作者的核心立场是<strong>反对将失业救济金条件化</strong>。正确项 A 是对全文批评态度的准确推理。<br><br><strong>干扰项 B（反向干扰）：</strong>\"indulges jobseekers' laziness\" 是奥斯本的观点（他称旧体系 subsidises laziness），而非作者的观点。命题人利用\"归因之争\"制造干扰——政府怪个人懒惰，作者怪结构性失业[reference:2]。<br><strong>干扰项 C（反向干扰）：</strong>\"met their actual needs\" 与原文末段 ￡71.70 a week, one of the least generous in the EU 直接矛盾。<br><strong>干扰项 D（反向干扰）：</strong>\"reduce the risk of unemployment\" 偷换了概念——改革减少的是\"依赖性\"，而非\"失业风险\"。作者恰恰认为真正的问题是<strong>工作机会不足</strong>，而非失业者不够努力[reference:3]。",
+            "gene": "推理判断·作者观点与政策立场混淆",
+            "skill": "推理判断"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "表面合理—实质批评式论证结构：①Para.1 以奥斯本推出\"upfront work search\"计划的事件引入，呈现政策表面的合理性（What could be more reasonable?）；②Para.2 详述政策细节（签署协议、每周汇报、七天等待期），并点明奥斯本的自我宣称动机——\"fundamental fairness\"；③Para.3 以失业者的真实感受作为反证——失业本就伤人（financially terrifying, psychologically embarrassing），不需要再被\"审查\"；④Para.4（核心转折）作者质疑改革逻辑：把失业归咎于个人懒惰，忽视了经济结构性问题；⑤末段深化批评——福利原则已变质，\"求职者津贴\"将失业者重新定义为\"求职者\"，剥夺了其通过缴纳国民保险应得的权利。",
+        "mainline": "作者的核心立场是：奥斯本的失业救济改革表面上在\"帮助\"失业者，实质上是将失业归咎于个人懒惰，忽视了结构性失业问题，并通过语言重构（将失业者重新定义为\"求职者\"）剥夺了失业者应有的权利。文章以\"表面合理→实质批评\"的转折结构展开，转折后的态度才是作者的真实立场——对改革持批评态度[reference:4]。",
+        "recap": "本篇是考研英语一\"细节题 + 词义题 + 态度题 + 推理题\"的综合范本，也是\"表面合理→实质批评\"结构的最典型代表。把握三点即可通吃：①抓住 Para.2 末句的 What motivated him...was his zeal for \"fundamental fairness\"——这是第23题的核心定位，motivated 与题干 prompted 构成同义替换；②识别 Para.3 首句的 Losing a job is hurting——这是第24题态度题的灵魂句，terrifying、embarrassing、excluded 共同指向 uneasy；③留意末段的 no entitlement and no insurance——这是第25题推理题的关键反证。全文态度的落点在\"no longer unconditional payments\"——对福利条件化的批评。",
+        "questions": [
+          {
+            "qIdx": 21,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 0, "sent": 0 },
+            "quote": "In order to \"change lives for the better\" and reduce \"dependency,\" George Osborne, Chancellor of the Exchequer, introduced the \"upfront work search\" scheme.",
+            "path": "定位第一段首句；计划目的是\"改善生活、减少依赖性\"，即鼓励失业者主动求职。第二句 Only if...will they be eligible 进一步明确：只有携带简历、注册求职并开始找工作才有资格领取救济金。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说 Only if...will they be eligible，是提高门槛而非使领取更容易。" },
+              { "opt": "C", "trap": "偷换概念", "why": "voluntarily 与原文 weekly rather than fortnightly 的强制性不符。" },
+              { "opt": "D", "trap": "反向干扰", "why": "与末段 no entitlement and no insurance 直接矛盾。" }
+            ],
+            "gene": "细节定位·措施效果方向误判",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 22,
+            "type": "词义题",
+            "answer": "C",
+            "locate": { "para": 1, "sent": 3 },
+            "quote": "\"Those first few days should be spent looking for work, not looking to sign on.\"",
+            "path": "定位第二段；not looking to sign on 与 looking for work 构成语义对立。sign on 在英国失业救济体系中是固定表达，意为\"登记领取失业救济金\"。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "sign on 强调登记领取救济金，而非查询工作机会。" },
+              { "opt": "B", "trap": "偷换概念", "why": "accept restriction 与 sign on 的中性动作不符。" },
+              { "opt": "D", "trap": "无中生有", "why": "job-training 在定位句中未被提及。" }
+            ],
+            "gene": "词义推测·上下文对立线索遗漏",
+            "skill": "词义推测"
+          },
+          {
+            "qIdx": 23,
+            "type": "细节题",
+            "answer": "D",
+            "locate": { "para": 1, "sent": 6 },
+            "quote": "What motivated him, we were to understand, was his zeal for \"fundamental fairness\" — protecting the taxpayer, controlling spending and ensuring that only the most deserving claimants received their benefits.",
+            "path": "定位第二段末句；题干 prompted 是原文 motivated 的同义替换。his zeal for \"fundamental fairness\" 和 protecting the taxpayer 概括为 a passion to ensure fairness for taxpayers。注意干扰项 A 的 \"change lives for the better\" 是奥斯本自我宣称的计划目的，而非驱动他的动机。",
+            "distractors": [
+              { "opt": "A", "trap": "跨段干扰", "why": "change lives for the better 是计划目的（Para.1），而非动机（motivated）。" },
+              { "opt": "B", "trap": "反向干扰", "why": "protect the unemployed 与 protecting the taxpayer 相反。" },
+              { "opt": "C", "trap": "反向干扰", "why": "generous to the claimants 与 controlling spending 矛盾。" }
+            ],
+            "gene": "细节定位·动机与宣称混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 24,
+            "type": "态度题",
+            "answer": "A",
+            "locate": { "para": 2, "sent": 0 },
+            "quote": "Losing a job is hurting: you don't skip down to the jobcentre with a song in your heart, delighted at the prospect of doubling your income from the generous state.",
+            "path": "定位第三段；terrifying、embarrassing、not wanted、excluded 等一系列词汇共同描绘失业者的心理状态。uneasy 是对这些情绪的综合概括——经济恐惧 + 心理尴尬 + 社会排斥感。",
+            "distractors": [
+              { "opt": "B", "trap": "程度过重", "why": "enraged 程度过重，原文描述的是不安、尴尬、被排斥。" },
+              { "opt": "C", "trap": "偷换概念", "why": "insulted 与 embarrassed 相关，但原文强调经济恐惧和心理尴尬。" },
+              { "opt": "D", "trap": "无中生有", "why": "guilty 在原文中完全未被提及。" }
+            ],
+            "gene": "态度判断·情绪程度与性质误判",
+            "skill": "作者态度"
+          },
+          {
+            "qIdx": 25,
+            "type": "推理题",
+            "answer": "A",
+            "locate": { "para": 5, "sent": 2 },
+            "quote": "The principle of British welfare is no longer that you can insure yourself against the risk of unemployment and receive unconditional payments if the disaster happens.",
+            "path": "推理题需综合全文：Para.1-2 表面合理；Para.3 以失业者感受反证；Para.4 转折质疑；末段明确 no entitlement and no insurance。作者的核心立场是反对将失业救济金条件化。",
+            "distractors": [
+              { "opt": "B", "trap": "反向干扰", "why": "indulges laziness 是奥斯本的观点，而非作者的观点。" },
+              { "opt": "C", "trap": "反向干扰", "why": "与 ￡71.70 a week, one of the least generous in the EU 矛盾。" },
+              { "opt": "D", "trap": "偷换概念", "why": "改革减少的是依赖性，而非失业风险。" }
+            ],
+            "gene": "推理判断·作者观点与政策立场混淆",
+            "skill": "推理判断"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "In order to \"change lives for the better\" and reduce \"dependency,\" George Osborne, Chancellor of the Exchequer, introduced the \"upfront work search\" scheme.",
+            "cn": "为了“改善生活”并减少“依赖性”，英国财政大臣乔治·奥斯本推出了“预先求职”计划。",
+            "vocab": [
+              {"w": "in order to", "ipa": "", "pos": "phr.", "cn": "为了", "gk": true},
+              {"w": "dependency", "ipa": "/dɪˈpendənsi/", "pos": "n.", "cn": "依赖性", "gk": true},
+              {"w": "Chancellor of the Exchequer", "ipa": "", "pos": "n.", "cn": "英国财政大臣", "gk": false},
+              {"w": "scheme", "ipa": "/skiːm/", "pos": "n.", "cn": "计划；方案", "gk": true}
+            ],
+            "syntax": [
+              "<strong>In order to \"change lives for the better\" and reduce \"dependency\"</strong> 是目的状语。",
+              "主干：<strong>George Osborne...introduced the \"upfront work search\" scheme</strong>。",
+              "<strong>Chancellor of the Exchequer</strong> 是 George Osborne 的同位语。"
+            ]
+          },
+          {
+            "en": "Only if the jobless arrive at the jobcentre with a CV, register for online job search, and start looking for work will they be eligible for benefit — and then they should report weekly rather than fortnightly.",
+            "cn": "只有失业者携带简历来到就业服务中心、在网上注册求职信息并开始寻找工作，他们才有资格领取失业救济金——然后他们应该每周汇报一次求职情况，而非以前的两周一次。",
+            "vocab": [
+              {"w": "jobless", "ipa": "/ˈdʒɑːbləs/", "pos": "adj.", "cn": "失业的", "gk": true},
+              {"w": "jobcentre", "ipa": "/ˈdʒɑːbsentər/", "pos": "n.", "cn": "就业服务中心", "gk": false},
+              {"w": "CV", "ipa": "", "pos": "n.", "cn": "简历", "gk": true},
+              {"w": "register", "ipa": "/ˈredʒɪstər/", "pos": "v.", "cn": "注册；登记", "gk": true},
+              {"w": "eligible", "ipa": "/ˈelɪdʒəbl/", "pos": "adj.", "cn": "有资格的；合格的", "gk": true},
+              {"w": "fortnightly", "ipa": "/ˈfɔːrtnaɪtli/", "pos": "adv.", "cn": "每两周一次地", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Only if the jobless arrive at the jobcentre with a CV, register for online job search, and start looking for work</strong> 是 Only if 引导的条件状语从句，含三个并列谓语（arrive、register、start）。",
+              "主句使用部分倒装：<strong>will they be eligible for benefit</strong>。",
+              "破折号后 <strong>and then they should report weekly rather than fortnightly</strong> 是并列分句。"
+            ]
+          },
+          {
+            "en": "What could be more reasonable?",
+            "cn": "还有什么比这更合理的呢？",
+            "vocab": [
+              {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "合理的", "gk": true}
+            ],
+            "syntax": [
+              "<strong>What could be more reasonable?</strong> 是反问句，表示\"这看起来再合理不过了\"，为下文的转折埋下伏笔。"
+            ]
+          },
+          {
+            "en": "More apparent reasonableness followed.",
+            "cn": "接下来是更多表面上的合理性。",
+            "vocab": [
+              {"w": "apparent", "ipa": "/əˈpærənt/", "pos": "adj.", "cn": "表面上的；明显的", "gk": true},
+              {"w": "reasonableness", "ipa": "/ˈriːznəblnəs/", "pos": "n.", "cn": "合理性", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>More apparent reasonableness followed</strong>。",
+              "apparent 意为\"表面上的\"，暗示这些\"合理性\"只是表象。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "There will now be a seven-day wait for the jobseeker's allowance.",
+            "cn": "现在，求职者津贴将会有七天的等待期。",
+            "vocab": [
+              {"w": "jobseeker's allowance", "ipa": "", "pos": "n.", "cn": "求职者津贴（英国失业救济金）", "gk": false},
+              {"w": "allowance", "ipa": "/əˈlaʊəns/", "pos": "n.", "cn": "津贴；补助", "gk": true}
+            ],
+            "syntax": [
+              "<strong>There will now be a seven-day wait for the jobseeker's allowance</strong> 是 there be 结构，wait for 表示\"等待\"。"
+            ]
+          },
+          {
+            "en": "\"Those first few days should be spent looking for work, not looking to sign on.\" he claimed.",
+            "cn": "“头几天应该用来找工作，而不是去登记领救济金。”他声称。",
+            "vocab": [
+              {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；主张", "gk": true},
+              {"w": "sign on", "ipa": "", "pos": "phr.", "cn": "登记领取失业救济金", "gk": false}
+            ],
+            "syntax": [
+              "<strong>Those first few days should be spent looking for work, not looking to sign on</strong> 是被动语态 + 两个并列的现在分词短语。",
+              "<strong>he claimed</strong> 是插入语，标明说话人。"
+            ]
+          },
+          {
+            "en": "\"We're doing these things because we know they help people stay off benefits and help those on benefits get into work faster\" Help? Really?",
+            "cn": "“我们做这些事情是因为我们知道它们能帮助人们不靠救济金生活，并帮助那些靠救济金生活的人更快地找到工作。”帮助？真的吗？",
+            "vocab": [
+              {"w": "stay off", "ipa": "", "pos": "phr.", "cn": "不靠……生活；远离", "gk": true},
+              {"w": "benefits", "ipa": "/ˈbenɪfɪts/", "pos": "n.", "cn": "救济金", "gk": true}
+            ],
+            "syntax": [
+              "<strong>because we know they help people stay off benefits and help those on benefits get into work faster</strong> 是 because 引导的原因状语从句，含两个并列的宾语从句。",
+              "<strong>Help? Really?</strong> 是两个独立的疑问词，构成反讽——作者对奥斯本的\"帮助\"说法表示质疑。"
+            ]
+          },
+          {
+            "en": "On first hearing, this was the socially concerned chancellor, trying to change lives for the better, complete with \"reforms\" to an obviously indulgent system that demands too little effort from the newly unemployed to find work, and subsidises laziness.",
+            "cn": "乍一听，这是一位关注民生的财政大臣，他试图改善民众的生活，措施包括对过于纵容的社会保障体系的“改革”。这种保障体系基本不需要刚失业者努力去找工作，从而滋生了懒惰。",
+            "vocab": [
+              {"w": "on first hearing", "ipa": "", "pos": "phr.", "cn": "乍一听", "gk": false},
+              {"w": "socially concerned", "ipa": "", "pos": "adj.", "cn": "关注民生的", "gk": false},
+              {"w": "complete with", "ipa": "", "pos": "phr.", "cn": "包括；具有", "gk": true},
+              {"w": "indulgent", "ipa": "/ɪnˈdʌldʒənt/", "pos": "adj.", "cn": "纵容的；放纵的", "gk": true},
+              {"w": "subsidise", "ipa": "/ˈsʌbsɪdaɪz/", "pos": "v.", "cn": "资助；补贴", "gk": true},
+              {"w": "laziness", "ipa": "/ˈleɪzinəs/", "pos": "n.", "cn": "懒惰", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>this was the socially concerned chancellor</strong>。",
+              "<strong>trying to change lives for the better</strong> 是现在分词短语作伴随状语。",
+              "<strong>complete with \"reforms\" to an obviously indulgent system</strong> 是形容词短语作伴随状语。",
+              "<strong>that demands too little effort from the newly unemployed to find work, and subsidises laziness</strong> 是 that 引导的定语从句，修饰 system。"
+            ]
+          },
+          {
+            "en": "What motivated him, we were to understand, was his zeal for \"fundamental fairness\" — protecting the taxpayer, controlling spending and ensuring that only the most deserving claimants received their benefits.",
+            "cn": "据我们了解，驱动他的是他对“基本公平”的热忱——保护纳税人、控制开支，并确保只有最应得的申请者才能领取救济金。",
+            "vocab": [
+              {"w": "motivate", "ipa": "/ˈmoʊtɪveɪt/", "pos": "v.", "cn": "驱动；激发", "gk": true},
+              {"w": "zeal", "ipa": "/ziːl/", "pos": "n.", "cn": "热忱；热情", "gk": true},
+              {"w": "fundamental fairness", "ipa": "", "pos": "n.", "cn": "基本公平", "gk": false},
+              {"w": "taxpayer", "ipa": "/ˈtækspeɪər/", "pos": "n.", "cn": "纳税人", "gk": true},
+              {"w": "claimant", "ipa": "/ˈkleɪmənt/", "pos": "n.", "cn": "申请者；索赔者", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>What motivated him was his zeal for \"fundamental fairness\"</strong>，What 引导主语从句。",
+              "<strong>we were to understand</strong> 是插入语。",
+              "破折号后 <strong>protecting the taxpayer, controlling spending and ensuring that only the most deserving claimants received their benefits</strong> 是三个并列的动名词短语，解释 fundamental fairness 的具体内容。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Losing a job is hurting: you don't skip down to the jobcentre with a song in your heart, delighted at the prospect of doubling your income from the generous state.",
+            "cn": "失业本就伤人：你不会一路蹦蹦跳跳去就业服务中心，同时心里哼着歌，高兴地想着从慷慨的政府那里领取比工资还高一倍的失业救济金。",
+            "vocab": [
+              {"w": "hurting", "ipa": "/ˈhɜːrtɪŋ/", "pos": "adj.", "cn": "令人痛苦的", "gk": true},
+              {"w": "skip down", "ipa": "", "pos": "phr.", "cn": "蹦蹦跳跳地走", "gk": false},
+              {"w": "prospect", "ipa": "/ˈprɑːspekt/", "pos": "n.", "cn": "前景；预期", "gk": true},
+              {"w": "generous", "ipa": "/ˈdʒenərəs/", "pos": "adj.", "cn": "慷慨的", "gk": true},
+              {"w": "state", "ipa": "/steɪt/", "pos": "n.", "cn": "政府；国家", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Losing a job is hurting</strong>。",
+              "冒号后 <strong>you don't skip down to the jobcentre with a song in your heart</strong> 是同位语，解释主句。",
+              "<strong>delighted at the prospect of doubling your income from the generous state</strong> 是形容词短语作伴随状语。"
+            ]
+          },
+          {
+            "en": "It is financially terrifying, psychologically embarrassing and you know that support is minimal and extraordinarily hard to get.",
+            "cn": "失业在经济上令人恐惧，在心理上令人尴尬，而且你知道救济金少得可怜，且极难获得。",
+            "vocab": [
+              {"w": "financially", "ipa": "/faɪˈnænʃəli/", "pos": "adv.", "cn": "经济上", "gk": true},
+              {"w": "terrifying", "ipa": "/ˈterɪfaɪɪŋ/", "pos": "adj.", "cn": "令人恐惧的", "gk": true},
+              {"w": "psychologically", "ipa": "/ˌsaɪkəˈlɑːdʒɪkli/", "pos": "adv.", "cn": "心理上", "gk": true},
+              {"w": "embarrassing", "ipa": "/ɪmˈbærəsɪŋ/", "pos": "adj.", "cn": "令人尴尬的", "gk": true},
+              {"w": "minimal", "ipa": "/ˈmɪnɪml/", "pos": "adj.", "cn": "极少的；最小的", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>It is financially terrifying, psychologically embarrassing</strong>，两个副词分别修饰两个形容词。",
+              "第二分句：<strong>you know that support is minimal and extraordinarily hard to get</strong>，that 引导宾语从句。"
+            ]
+          },
+          {
+            "en": "You are now not wanted; you are now excluded from the work environment that offers purpose and structure in your life.",
+            "cn": "你现在不被需要了；你被排除在为你提供生活目标和结构的工作环境之外。",
+            "vocab": [
+              {"w": "exclude", "ipa": "/ɪkˈskluːd/", "pos": "v.", "cn": "排除；排斥", "gk": true},
+              {"w": "work environment", "ipa": "", "pos": "n.", "cn": "工作环境", "gk": true},
+              {"w": "purpose", "ipa": "/ˈpɜːrpəs/", "pos": "n.", "cn": "目标；目的", "gk": true},
+              {"w": "structure", "ipa": "/ˈstrʌktʃər/", "pos": "n.", "cn": "结构；条理", "gk": true}
+            ],
+            "syntax": [
+              "本句由分号连接两个分句。",
+              "第一分句：<strong>You are now not wanted</strong>，被动语态。",
+              "第二分句：<strong>you are now excluded from the work environment</strong>，被动语态；<strong>that offers purpose and structure in your life</strong> 是 that 引导的定语从句，修饰 the work environment。"
+            ]
+          },
+          {
+            "en": "Worse, the crucial income to feed yourself and your family and pay the bills has disappeared.",
+            "cn": "更糟糕的是，用来养活自己和家人、支付账单的关键收入已经消失了。",
+            "vocab": [
+              {"w": "crucial", "ipa": "/ˈkruːʃl/", "pos": "adj.", "cn": "关键的；至关重要的", "gk": true},
+              {"w": "feed", "ipa": "/fiːd/", "pos": "v.", "cn": "养活；喂养", "gk": true},
+              {"w": "pay the bills", "ipa": "", "pos": "phr.", "cn": "支付账单", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Worse</strong> 是句子副词，表示递进。",
+              "主干：<strong>the crucial income...has disappeared</strong>。",
+              "<strong>to feed yourself and your family and pay the bills</strong> 是动词不定式短语作后置定语，修饰 the crucial income。"
+            ]
+          },
+          {
+            "en": "Ask anyone newly unemployed what they want and the answer is always: a job.",
+            "cn": "问问任何一个刚失业的人想要什么，答案总是：一份工作。",
+            "vocab": [
+              {"w": "newly unemployed", "ipa": "", "pos": "adj.", "cn": "刚失业的", "gk": false}
+            ],
+            "syntax": [
+              "本句是 <strong>祈使句 + and + 陈述句</strong> 结构：<strong>Ask anyone...and the answer is always: a job</strong>。",
+              "<strong>what they want</strong> 是 what 引导的宾语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "But in Osborneland, your first instinct is to fall into dependency — permanent dependency if you can get it — supported by a state only too ready to indulge your falsehood.",
+            "cn": "但在奥斯本的世界里，你的第一本能是陷入依赖——如果可能的话，是永久依赖——由一个随时准备纵容你虚假说辞的政府来支持。",
+            "vocab": [
+              {"w": "instinct", "ipa": "/ˈɪnstɪŋkt/", "pos": "n.", "cn": "本能；直觉", "gk": true},
+              {"w": "fall into", "ipa": "", "pos": "phr.", "cn": "陷入", "gk": true},
+              {"w": "permanent", "ipa": "/ˈpɜːrmənənt/", "pos": "adj.", "cn": "永久的", "gk": true},
+              {"w": "indulge", "ipa": "/ɪnˈdʌldʒ/", "pos": "v.", "cn": "纵容；放纵", "gk": true},
+              {"w": "falsehood", "ipa": "/ˈfɔːlshʊd/", "pos": "n.", "cn": "虚假；谎言", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>your first instinct is to fall into dependency</strong>。",
+              "破折号之间 <strong>permanent dependency if you can get it</strong> 是插入语，补充说明 dependency。",
+              "<strong>supported by a state only too ready to indulge your falsehood</strong> 是过去分词短语作后置定语，修饰 dependency。"
+            ]
+          },
+          {
+            "en": "It is as though 20 years of ever-tougher reforms of the job search and benefit administration system never happened.",
+            "cn": "就好像20年来对求职和福利管理制度越来越严厉的改革从未发生过一样。",
+            "vocab": [
+              {"w": "as though", "ipa": "", "pos": "phr.", "cn": "好像；仿佛", "gk": true},
+              {"w": "ever-tougher", "ipa": "", "pos": "adj.", "cn": "越来越严厉的", "gk": false},
+              {"w": "administration", "ipa": "/ədˌmɪnɪˈstreɪʃn/", "pos": "n.", "cn": "管理；行政", "gk": true}
+            ],
+            "syntax": [
+              "<strong>as though 20 years of ever-tougher reforms...never happened</strong> 是 as though 引导的方式状语从句，使用虚拟语气。"
+            ]
+          },
+          {
+            "en": "The principle of British welfare is no longer that you can insure yourself against the risk of unemployment and receive unconditional payments if the disaster happens.",
+            "cn": "英国福利的原则不再是：你可以为自己投保以抵御失业风险，并在灾难发生时获得无条件支付。",
+            "vocab": [
+              {"w": "principle", "ipa": "/ˈprɪnsəpl/", "pos": "n.", "cn": "原则", "gk": true},
+              {"w": "welfare", "ipa": "/ˈwelfer/", "pos": "n.", "cn": "福利", "gk": true},
+              {"w": "insure", "ipa": "/ɪnˈʃʊr/", "pos": "v.", "cn": "投保；确保", "gk": true},
+              {"w": "unconditional", "ipa": "/ˌʌnkənˈdɪʃənl/", "pos": "adj.", "cn": "无条件的", "gk": true},
+              {"w": "disaster", "ipa": "/dɪˈzæstər/", "pos": "n.", "cn": "灾难", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The principle of British welfare is no longer that...</strong>。",
+              "<strong>that you can insure yourself against the risk of unemployment and receive unconditional payments</strong> 是 that 引导的表语从句。",
+              "<strong>if the disaster happens</strong> 是 if 引导的条件状语从句。"
+            ]
+          },
+          {
+            "en": "Even the very phrase \"jobseeker's allowance\" is about redefining the unemployed as a \"jobseeker\" who had no fundamental right to a benefit he or she has earned through making national insurance contributions.",
+            "cn": "甚至“求职者津贴”这个短语本身，就是将失业者重新定义为“求职者”——而“求职者”没有领取救济金这一根本权利，而救济金本是他或她通过缴纳国民保险应得的。",
+            "vocab": [
+              {"w": "phrase", "ipa": "/freɪz/", "pos": "n.", "cn": "短语；说法", "gk": true},
+              {"w": "redefine", "ipa": "/ˌriːdɪˈfaɪn/", "pos": "v.", "cn": "重新定义", "gk": true},
+              {"w": "fundamental", "ipa": "/ˌfʌndəˈmentl/", "pos": "adj.", "cn": "根本的；基本的", "gk": true},
+              {"w": "national insurance contributions", "ipa": "", "pos": "n.", "cn": "国民保险缴款", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>the very phrase \"jobseeker's allowance\" is about redefining the unemployed as a \"jobseeker\"</strong>。",
+              "<strong>who had no fundamental right to a benefit</strong> 是 who 引导的定语从句，修饰 jobseeker。",
+              "<strong>he or she has earned through making national insurance contributions</strong> 是省略关系代词的定语从句，修饰 a benefit。"
+            ]
+          },
+          {
+            "en": "Instead, the claimant receives a time-limited \"allowance,\" conditional on actively seeking a job; no entitlement and no insurance, at ￡71.70 a week, one of the least generous in the EU.",
+            "cn": "相反，申请者获得的是一个有时间限制的“津贴”，条件是积极求职；没有权利，没有保险，每周71.70英镑，是欧盟中最不慷慨的救济金之一。",
+            "vocab": [
+              {"w": "time-limited", "ipa": "", "pos": "adj.", "cn": "有时间限制的", "gk": false},
+              {"w": "conditional on", "ipa": "", "pos": "phr.", "cn": "以……为条件", "gk": true},
+              {"w": "entitlement", "ipa": "/ɪnˈtaɪtlmənt/", "pos": "n.", "cn": "权利；资格", "gk": true},
+              {"w": "EU", "ipa": "", "pos": "n.", "cn": "欧盟", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the claimant receives a time-limited \"allowance\"</strong>。",
+              "<strong>conditional on actively seeking a job</strong> 是形容词短语作后置定语，修饰 allowance。",
+              "分号后 <strong>no entitlement and no insurance, at ￡71.70 a week, one of the least generous in the EU</strong> 是省略结构，补充说明津贴的性质。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "administration", "ipa": "/ədˌmɪnɪˈstreɪʃn/", "pos": "n.", "cn": "管理；行政"},
+        {"w": "allowance", "ipa": "/əˈlaʊəns/", "pos": "n.", "cn": "津贴；补助"},
+        {"w": "apparent", "ipa": "/əˈpærənt/", "pos": "adj.", "cn": "表面上的；明显的"},
+        {"w": "as though", "ipa": "", "pos": "phr.", "cn": "好像；仿佛"},
+        {"w": "benefits", "ipa": "/ˈbenɪfɪts/", "pos": "n.", "cn": "救济金"},
+        {"w": "claim", "ipa": "/kleɪm/", "pos": "v.", "cn": "声称；主张"},
+        {"w": "claimant", "ipa": "/ˈkleɪmənt/", "pos": "n.", "cn": "申请者；索赔者"},
+        {"w": "complete with", "ipa": "", "pos": "phr.", "cn": "包括；具有"},
+        {"w": "conditional on", "ipa": "", "pos": "phr.", "cn": "以……为条件"},
+        {"w": "crucial", "ipa": "/ˈkruːʃl/", "pos": "adj.", "cn": "关键的；至关重要的"},
+        {"w": "CV", "ipa": "", "pos": "n.", "cn": "简历"},
+        {"w": "dependency", "ipa": "/dɪˈpendənsi/", "pos": "n.", "cn": "依赖性"},
+        {"w": "disaster", "ipa": "/dɪˈzæstər/", "pos": "n.", "cn": "灾难"},
+        {"w": "eligible", "ipa": "/ˈelɪdʒəbl/", "pos": "adj.", "cn": "有资格的；合格的"},
+        {"w": "embarrassing", "ipa": "/ɪmˈbærəsɪŋ/", "pos": "adj.", "cn": "令人尴尬的"},
+        {"w": "entitlement", "ipa": "/ɪnˈtaɪtlmənt/", "pos": "n.", "cn": "权利；资格"},
+        {"w": "EU", "ipa": "", "pos": "n.", "cn": "欧盟"},
+        {"w": "exclude", "ipa": "/ɪkˈskluːd/", "pos": "v.", "cn": "排除；排斥"},
+        {"w": "fall into", "ipa": "", "pos": "phr.", "cn": "陷入"},
+        {"w": "falsehood", "ipa": "/ˈfɔːlshʊd/", "pos": "n.", "cn": "虚假；谎言"},
+        {"w": "feed", "ipa": "/fiːd/", "pos": "v.", "cn": "养活；喂养"},
+        {"w": "financially", "ipa": "/faɪˈnænʃəli/", "pos": "adv.", "cn": "经济上"},
+        {"w": "fortnightly", "ipa": "/ˈfɔːrtnaɪtli/", "pos": "adv.", "cn": "每两周一次地"},
+        {"w": "fundamental", "ipa": "/ˌfʌndəˈmentl/", "pos": "adj.", "cn": "根本的；基本的"},
+        {"w": "generous", "ipa": "/ˈdʒenərəs/", "pos": "adj.", "cn": "慷慨的"},
+        {"w": "hurting", "ipa": "/ˈhɜːrtɪŋ/", "pos": "adj.", "cn": "令人痛苦的"},
+        {"w": "in order to", "ipa": "", "pos": "phr.", "cn": "为了"},
+        {"w": "indulge", "ipa": "/ɪnˈdʌldʒ/", "pos": "v.", "cn": "纵容；放纵"},
+        {"w": "indulgent", "ipa": "/ɪnˈdʌldʒənt/", "pos": "adj.", "cn": "纵容的；放纵的"},
+        {"w": "insure", "ipa": "/ɪnˈʃʊr/", "pos": "v.", "cn": "投保；确保"},
+        {"w": "instinct", "ipa": "/ˈɪnstɪŋkt/", "pos": "n.", "cn": "本能；直觉"},
+        {"w": "jobless", "ipa": "/ˈdʒɑːbləs/", "pos": "adj.", "cn": "失业的"},
+        {"w": "jobseeker's allowance", "ipa": "", "pos": "n.", "cn": "求职者津贴"},
+        {"w": "laziness", "ipa": "/ˈleɪzinəs/", "pos": "n.", "cn": "懒惰"},
+        {"w": "minimal", "ipa": "/ˈmɪnɪml/", "pos": "adj.", "cn": "极少的；最小的"},
+        {"w": "motivate", "ipa": "/ˈmoʊtɪveɪt/", "pos": "v.", "cn": "驱动；激发"},
+        {"w": "on first hearing", "ipa": "", "pos": "phr.", "cn": "乍一听"},
+        {"w": "pay the bills", "ipa": "", "pos": "phr.", "cn": "支付账单"},
+        {"w": "permanent", "ipa": "/ˈpɜːrmənənt/", "pos": "adj.", "cn": "永久的"},
+        {"w": "phrase", "ipa": "/freɪz/", "pos": "n.", "cn": "短语；说法"},
+        {"w": "principle", "ipa": "/ˈprɪnsəpl/", "pos": "n.", "cn": "原则"},
+        {"w": "prospect", "ipa": "/ˈprɑːspekt/", "pos": "n.", "cn": "前景；预期"},
+        {"w": "psychologically", "ipa": "/ˌsaɪkəˈlɑːdʒɪkli/", "pos": "adv.", "cn": "心理上"},
+        {"w": "purpose", "ipa": "/ˈpɜːrpəs/", "pos": "n.", "cn": "目标；目的"},
+        {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "合理的"},
+        {"w": "redefine", "ipa": "/ˌriːdɪˈfaɪn/", "pos": "v.", "cn": "重新定义"},
+        {"w": "register", "ipa": "/ˈredʒɪstər/", "pos": "v.", "cn": "注册；登记"},
+        {"w": "scheme", "ipa": "/skiːm/", "pos": "n.", "cn": "计划；方案"},
+        {"w": "sign on", "ipa": "", "pos": "phr.", "cn": "登记领取失业救济金"},
+        {"w": "state", "ipa": "/steɪt/", "pos": "n.", "cn": "政府；国家"},
+        {"w": "stay off", "ipa": "", "pos": "phr.", "cn": "不靠……生活；远离"},
+        {"w": "structure", "ipa": "/ˈstrʌktʃər/", "pos": "n.", "cn": "结构；条理"},
+        {"w": "subsidise", "ipa": "/ˈsʌbsɪdaɪz/", "pos": "v.", "cn": "资助；补贴"},
+        {"w": "taxpayer", "ipa": "/ˈtækspeɪər/", "pos": "n.", "cn": "纳税人"},
+        {"w": "terrifying", "ipa": "/ˈterɪfaɪɪŋ/", "pos": "adj.", "cn": "令人恐惧的"},
+        {"w": "unconditional", "ipa": "/ˌʌnkənˈdɪʃənl/", "pos": "adj.", "cn": "无条件的"},
+        {"w": "welfare", "ipa": "/ˈwelfer/", "pos": "n.", "cn": "福利"},
+        {"w": "zeal", "ipa": "/ziːl/", "pos": "n.", "cn": "热忱；热情"}
+      ]
+    }
+  ]
+}

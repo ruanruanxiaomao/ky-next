@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>线性代数 · 知识点总表 · 数学框架</title>
+<script>
+window.MathJax = {
+  startup: { typeset: false },
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="../vendor/mathjax/tex-svg.js"></script>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --card:#fffdf8; --accent:#b45f06; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 22px 16px 90px; }
+  .bar { position: sticky; top:0; z-index:5; display:flex; align-items:center; gap:10px;
+    padding:10px 4px; margin:-22px -16px 14px; background:rgba(250,247,240,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar a { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:.2em 0 .6em; }
+  h2 { font-size:1.22rem; margin:1.6em 0 .5em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.06rem; margin:1.3em 0 .4em; }
+  h4 { font-size:1rem; margin:1.1em 0 .35em; color:var(--soft); }
+  p, li { color:var(--ink); }
+  a { color:var(--accent); }
+  code { background:rgba(180,95,6,.09); padding:.1em .35em; border-radius:4px; font-size:.92em; }
+  pre { background:#2b2419; color:#f4ecd8; padding:12px 14px; border-radius:10px; overflow:auto; }
+  pre code { background:none; color:inherit; padding:0; }
+  blockquote { margin:1em 0; padding:.4em 1em; border-left:3px solid var(--accent);
+    background:rgba(180,95,6,.05); color:var(--soft); }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { background:rgba(180,95,6,.08); }
+  hr { border:0; border-top:1px solid var(--line); margin:1.6em 0; }
+  mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; }
+</style>
+</head>
+<body data-ky-doc="doc-07">
+<div class="wrap">
+  <div class="bar"><a href="./index.html">← 框架·速记目录</a> <span style="color:var(--soft);font-size:13px">线性代数 · 知识点总表</span></div>
+<h1 id="_1">线性代数知识点总表</h1>
+<blockquote>
+<p>使用顺序：先补前置知识，再过章节知识点，最后用错题卡回收。</p>
+</blockquote>
+<h2 id="1">第1章 行列式</h2>
+<ul>
+<li>前置知识：排列、符号规则、乘法分配、三角化思想</li>
+<li>核心知识点：二阶/三阶/n阶行列式定义、性质、按行列展开、余子式与代数余子式、克拉默法则</li>
+<li>常见题型：展开计算、化简求值、参数行列式、方程组求解</li>
+<li>易错点：交换行列变号、展开符号出错、克拉默法则适用条件漏看</li>
+</ul>
+<h2 id="2">第2章 矩阵及其运算</h2>
+<ul>
+<li>前置知识：矩阵表示、方程组、运算顺序、单位矩阵</li>
+<li>核心知识点：矩阵概念、加减乘、转置、逆矩阵、初等矩阵、分块矩阵</li>
+<li>常见题型：矩阵乘法、求逆、矩阵方程、分块化简、逆矩阵性质应用</li>
+<li>易错点：乘法不交换、维度不匹配、逆矩阵存在条件混淆</li>
+</ul>
+<h2 id="3">第3章 矩阵的初等变换与线性方程组</h2>
+<ul>
+<li>前置知识：消元法、阶梯形、参数表示、增广矩阵</li>
+<li>核心知识点：初等行变换、矩阵秩、阶梯形与最简形、线性方程组的解结构、基础解系</li>
+<li>常见题型：求秩、判断解的个数、求通解、求基础解系、参数讨论</li>
+<li>易错点：秩与未知数个数关系判断错、自由变量选取不规范</li>
+</ul>
+<h2 id="4">第4章 向量组的线性相关性</h2>
+<ul>
+<li>前置知识：线性组合、方程组、坐标向量、消元思想</li>
+<li>核心知识点：线性相关/无关、向量组的秩、极大无关组、向量组张成、基与维数</li>
+<li>常见题型：判相关性、求极大无关组、求秩、求坐标表示、讨论可表示性</li>
+<li>易错点：相关与可表述关系混淆、极大无关组与任意无关组混淆</li>
+</ul>
+<h2 id="5">第5章 相似矩阵及二次型</h2>
+<ul>
+<li>前置知识：多项式因式分解、方阵、正交概念、特征方程</li>
+<li>核心知识点：特征值与特征向量、相似矩阵、矩阵对角化、对称矩阵正交对角化、二次型标准形、正定性</li>
+<li>常见题型：求特征值、判断可对角化、化二次型、判正定、求正交矩阵</li>
+<li>易错点：特征向量个数与可对角化条件错、二次型配方漏项、正定判别条件混乱</li>
+</ul>
+<h2 id="6">第6章 线性空间与线性变换【拓展】</h2>
+<ul>
+<li>前置知识：集合、映射、向量组、矩阵表示</li>
+<li>核心知识点：线性空间、子空间、基、维数、坐标、基变换、线性变换、核与像、矩阵表示</li>
+<li>常见题型：判子空间、求基与维数、求线性变换矩阵、坐标变换</li>
+<li>易错点：子空间条件漏掉、基变换矩阵方向搞反</li>
+</ul>
+</div>
+<script>
+/* 分块渐进排版（KY-Toolkit）*/
+(function(){
+  var CHUNK = 30;
+  function groups(){
+    var root=document.querySelector(".wrap")||document.body;
+    var kids=[],all=root.children,i,t;
+    for(i=0;i<all.length;i++){var tg=all[i].tagName;if(tg!=="SCRIPT"&&tg!=="STYLE")kids.push(all[i]);}
+    var out=[],cur=[],cnt=0,d2=0,br=0;
+    function flush(){if(cur.length){out.push(cur);cur=[];cnt=0;d2=0;br=0;}}
+    for(i=0;i<kids.length;i++){
+      t=kids[i].textContent||"";
+      cur.push(kids[i]);
+      cnt+=t.split("$").length-1;
+      d2+=(t.split("$$").length-1)%2;
+      br+=(t.split("\\[").length-1)-(t.split("\\]").length-1);
+      if(cnt>=CHUNK&&d2%2===0&&br===0)flush();
+    }
+    flush();return out;
+  }
+  function run(){
+    var gs=groups(),i=0;
+    function step(){
+      if(i>=gs.length)return;
+      var batch=gs[i++],p=null;
+      try{p=MathJax.typesetPromise(batch);}catch(e){p=null;}
+      if(p&&p.then)p.then(function(){setTimeout(step,0);},function(){setTimeout(step,30);});
+      else setTimeout(step,30);
+    }
+    step();
+  }
+  function boot(){
+    try{
+      if(window.MathJax&&window.MathJax.startup&&window.MathJax.startup.promise){window.MathJax.startup.promise.then(run,run);return;}
+    }catch(e){}
+    setTimeout(boot,150);
+  }
+  boot();
+})();
+</script>
+
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+<script src="ky-fbridge.js"></script>
+</body>
+</html>

@@ -1,0 +1,622 @@
+{
+  "articles": [
+    {
+      "id": "2015-text2",
+      "category": "exam",
+      "year": "2015",
+      "paper": "英语一 Text 2",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2015年 Text 2",
+      "date": "2015年真题",
+      "readMin": "16",
+      "tagline": "Law · Technology · Privacy · 2015",
+      "mastheadSub": ["Privacy Protections for Smartphones", "智能手机隐私：最高法院面临的新挑战"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 2",
+      "headline": "Privacy Protections for Smartphones:",
+      "headlineEm": "Does the Constitution Protect Your Digital Data?",
+      "deck": "Just how much does the Constitution protect your digital data? The Supreme Court will now consider whether police can search the contents of a mobile phone without a warrant if the phone is on or around a person during an arrest.",
+      "byline": "2015年全国硕士研究生入学统一考试英语试题 · Text 2",
+      "stamp": "真题精读",
+      "footer": "Law · Technology · Privacy · Argumentation",
+      "pageNum": "— Text 2 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "New, disruptive technology sometimes demands novel applications of the Constitution's protections.",
+        "cite": "— On technology and constitutional reinterpretation"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 态度 / 细节 / 推理 / 例证",
+        "intro": "2015年英语一 Text 2 原题。核心陷阱在于加州论点的辨析与Orin Kerr类比的意图判断。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "The Supreme Court will work out whether, during an arrest, it is legitimate to ______.",
+            "options": [
+              "search for suspects' mobile phones without a warrant",
+              "check suspects' phone contents without being authorized",
+              "prevent suspects from deleting their phone contents",
+              "prohibit suspects from using their mobile phones"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（同义替换）：</strong>定位 Para.1 第二句：\"The Supreme Court will now consider whether police can search the <strong>contents of a mobile phone without a warrant</strong> if the phone is on or around a person during an arrest.\" 原文的核心是\"无搜查令查看手机<strong>内容</strong>\"。正确项 B 把 search the contents of a mobile phone without a warrant 同义替换为 <strong>check suspects' phone contents without being authorized</strong>——authorized 对应 warrant，contents 对应 contents。quest<br><br><strong>干扰项 A（偷换概念）：</strong>search for suspects' mobile phones 意为\"寻找/搜查嫌疑人的手机\"，而原文讨论的是\"搜查手机的<strong>内容</strong>\"（contents），不是\"寻找手机\"本身。命题人利用 search for 与 search 的搭配差异制造干扰。<br><strong>干扰项 C（无中生有）：</strong>\"防止嫌疑人删除手机内容\"在原文中未被提及。<br><strong>干扰项 D（无中生有）：</strong>\"禁止嫌疑人使用手机\"在原文中未被提及。",
+            "gene": "细节定位·search for与search的语义混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "态度题",
+            "stem": "The author's attitude toward California's argument is one of ______.",
+            "options": [
+              "tolerance",
+              "indifference",
+              "disapproval",
+              "cautiousness"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（态度判断 + 措辞分析）：</strong>定位 Para.3：\"They should start by <strong>discarding</strong> California's <strong>lame argument</strong>...\" 以及 Para.2：\"The court would be <strong>recklessly modest</strong> if it followed California's advice.\" discard（抛弃）、lame（站不住脚的）、recklessly modest（鲁莽的谦逊）三个表达共同指向作者对加州论点的<strong>否定态度</strong>。正确项 C 的 <strong>disapproval</strong> 精准概括了这一立场。<br><br><strong>干扰项 A（反向干扰）：</strong>tolerance（宽容）与 discard、lame 的否定措辞完全相反。<br><strong>干扰项 B（反向干扰）：</strong>indifference（漠不关心）与作者积极反驳加州论点的论证行为相反。<br><strong>干扰项 D（程度不足）：</strong>cautiousness（谨慎）虽然看似合理，但原文中作者明确使用 discard 和 lame 等否定性词汇，态度是明确的<strong>否定</strong>，而非\"谨慎\"。",
+            "gene": "态度判断·措辞强度辨析失误",
+            "skill": "作者态度"
+          },
+          {
+            "tag": "细节题",
+            "stem": "The author believes that exploring one's phone content is comparable to ______.",
+            "options": [
+              "getting into one's residence",
+              "handing one's historical records",
+              "scanning one's correspondences",
+              "going through one's wallet"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（同义替换）：</strong>定位 Para.4：\"But exploring one's smartphone is <strong>more like entering his or her home</strong>.\" 原文直接用 more like entering his or her home 来类比查看手机内容。正确项 A 把 entering his or her home 同义替换为 <strong>getting into one's residence</strong>——residence 对应 home，getting into 对应 entering。<br><br><strong>干扰项 B（无中生有）：</strong>\"交出自己的历史记录\"在原文中未被提及。<br><strong>干扰项 C（偷换概念）：</strong>scanning one's correspondences 与原文中 smartphone may contain...comprehensive records of recent correspondence 相关，但那是手机<strong>可能包含的内容</strong>，而非作者所做的<strong>类比</strong>。<br><strong>干扰项 D（反向干扰·强干扰）：</strong>go through one's wallet 是加州论点所主张的类比（原文被作者明确否定为 lame），而非<strong>作者自己</strong>提出的类比。命题人利用同一段落中出现的对比信息制造干扰。",
+            "gene": "细节定位·作者类比与作者批驳的类比混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "推理题",
+            "stem": "In Paragraphs 5 and 6, the author shows his concern that ______.",
+            "options": [
+              "principles are hard to be clearly expressed",
+              "the court is giving police less room for action",
+              "phones are used to store sensitive information",
+              "citizens' privacy is not effectively protected"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（推理判断 + 段落概括）：</strong>定位 Para.5-6：作者讨论\"公民仍然有权期望私人文件保持私密\"（Citizens still have a right to expect private documents to remain private），但随后指出\"陈述原则并不能缓解划界的挑战\"（stating that principle doesn't ease the challenge of line-drawing），并担忧\"法院可能想给警察更多自由空间\"。综合来看，作者的担忧是：<strong>在新技术条件下，公民隐私可能得不到有效保护</strong>。正确项 D 的 <strong>citizens' privacy is not effectively protected</strong> 是对这一担忧的准确概括。<br><br><strong>干扰项 A（偷换概念）：</strong>principles are hard to be clearly expressed 是对 stating that principle doesn't ease the challenge of line-drawing 的误读——原文说的是原则的表态不能<strong>解决问题</strong>，而非原则本身<strong>难以表达</strong>。<br><strong>干扰项 B（反向干扰）：</strong>原文说\"法院可能想给警察更多自由空间\"（allow room for police to cite situations where they are entitled to more freedom），选项说 giving police <strong>less</strong> room，方向相反。<br><strong>干扰项 C（偷换概念）：</strong>phones are used to store sensitive information 是原文的事实陈述（Para.4），而非作者在 Para.5-6 中表达的<strong>担忧</strong>。",
+            "gene": "推理判断·担忧对象定位偏差",
+            "skill": "推理判断"
+          },
+          {
+            "tag": "例证题",
+            "stem": "Orin Kerr's comparison is quoted to indicate that ______.",
+            "options": [
+              "the Constitution should be implemented flexibly",
+              "new technology requires reinterpretation of the Constitution",
+              "California's argument violates principles of the Constitution",
+              "principles of the Constitution should never be altered"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（论据→论点）：</strong>定位 Para.6 末句：Orin Kerr 将 21 世纪数字信息的爆炸式增长与 20 世纪汽车的普及相类比——\"The justices had to specify novel rules for the new personal domain of the passenger car then; they <strong>must sort out how the Fourth Amendment applies to digital information now</strong>.\" 紧接着的类比结论明确指出：过去需要为汽车制定新规则，现在<strong>必须为数字信息重新解释第四修正案</strong>。正确项 B 的 <strong>new technology requires reinterpretation of the Constitution</strong> 精准概括了这一论点。<br><br><strong>干扰项 A（偷换概念）：</strong>\"宪法应灵活实施\"过于笼统，原文强调的是<strong>为新技术重新解释</strong>，而非\"灵活实施\"。<br><strong>干扰项 C（张冠李戴）：</strong>\"加州论点违反宪法原则\"在原文中未被提及，Orin Kerr 的类比与加州论点无关。<br><strong>干扰项 D（反向干扰）：</strong>\"宪法原则永远不应改变\"与原文 novel applications 和 must sort out how...applies 的\"重新解释\"立场完全相反。",
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "问题提出—批驳对方—建立己方—类比收束式结构：①Para.1 提出核心问题——宪法在多大程度上保护数字数据？最高法院将裁定警察能否在无搜查令的情况下查看手机内容；②Para.2 呈现加州论点——请求法院不要做出影响广泛的裁决，理由是新技术影响难以评估；③Para.3 作者反驳——法院若听从加州建议将是\"鲁莽的谦逊\"，暗示已足够明显，法院应提供更新指南；④Para.4 作者进一步批驳加州论点的核心类比——将查看手机比作翻钱包是 lame argument，查看手机更像进入住宅；⑤Para.5-6 作者建立己方立场——公民隐私权应受保护，但划界困难，法院应允许警察在某些情形下有更多自由，但不应全盘接受加州论点；⑥Para.7 以 Orin Kerr 的类比收束——新技术需要宪法保护的新应用。",
+        "mainline": "作者的核心立场是：在数字时代，宪法第四修正案对隐私的保护需要重新解释，以适应新技术带来的挑战。作者明确反对加州州政府的论点（认为查看手机内容等同于翻钱包），主张查看手机更像进入住宅，法院应当为数字信息提供更新、更严格的宪法保护。文章通过\"提出问题—批驳对方—建立己方—类比收束\"的结构，层层论证了\"新技术需要宪法新应用\"这一核心论点。",
+        "recap": "本篇是考研英语一\"细节题 + 态度题 + 推理题 + 例证题\"的综合范本。把握三点即可通吃：①抓住 Para.3 的 lame argument 和 discard——这是第27题态度题的核心定位，disapproval 正是通过这些否定措辞传递的；②识别 Para.4 的 more like entering his or her home——这是第28题的关键类比，注意与加州论点中的 going through one's wallet 区分；③留意 Para.7 末句的 must sort out how the Fourth Amendment applies to digital information now——这是第30题例证题的核心定位，reinterpretation 正是对 novel applications 的准确概括。全文态度的落点在\"法院不应全盘接受加州论点\"——对隐私保护的审慎支持。",
+        "questions": [
+          {
+            "qIdx": 26,
+            "type": "细节题",
+            "answer": "B",
+            "locate": { "para": 0, "sent": 1 },
+            "quote": "The Supreme Court will now consider whether police can search the contents of a mobile phone without a warrant if the phone is on or around a person during an arrest.",
+            "path": "定位第一段第二句；原文的核心是\"无搜查令查看手机内容\"。check suspects' phone contents without being authorized 是对 search the contents of a mobile phone without a warrant 的同义替换。注意干扰项 A 的 search for 意为\"寻找\"，与原文的\"搜查内容\"不同。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "search for 意为\"寻找手机\"，原文讨论的是\"搜查手机内容\"。" },
+              { "opt": "C", "trap": "无中生有", "why": "\"防止嫌疑人删除内容\"未被提及。" },
+              { "opt": "D", "trap": "无中生有", "why": "\"禁止使用手机\"未被提及。" }
+            ],
+            "gene": "细节定位·search for与search的语义混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 27,
+            "type": "态度题",
+            "answer": "C",
+            "locate": { "para": 2, "sent": 0 },
+            "quote": "They should start by discarding California's lame argument that exploring the contents of a smartphone — a vast storehouse of digital information — is similar to, say, going through a suspect's purse.",
+            "path": "定位第三段；discard（抛弃）、lame（站不住脚的）等否定性措辞明确传递了作者对加州论点的否定态度。disapproval 是对这些措辞的准确概括。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "tolerance 与 discard、lame 的否定措辞相反。" },
+              { "opt": "B", "trap": "反向干扰", "why": "indifference 与作者积极反驳的行为相反。" },
+              { "opt": "D", "trap": "程度不足", "why": "原文使用明确的否定措辞，而非\"谨慎\"。" }
+            ],
+            "gene": "态度判断·措辞强度辨析失误",
+            "skill": "作者态度"
+          },
+          {
+            "qIdx": 28,
+            "type": "细节题",
+            "answer": "A",
+            "locate": { "para": 3, "sent": 2 },
+            "quote": "But exploring one's smartphone is more like entering his or her home.",
+            "path": "定位第四段；原文直接用 more like entering his or her home 来类比查看手机内容。getting into one's residence 是对 entering his or her home 的同义替换。注意干扰项 D 的 going through one's wallet 是加州论点所主张的类比，被作者明确否定。",
+            "distractors": [
+              { "opt": "B", "trap": "无中生有", "why": "\"交出自己的历史记录\"未被提及。" },
+              { "opt": "C", "trap": "偷换概念", "why": "correspondence 是手机可能包含的内容，而非作者的类比。" },
+              { "opt": "D", "trap": "反向干扰", "why": "go through one's wallet 是加州论点的主张，被作者否定。" }
+            ],
+            "gene": "细节定位·作者类比与作者批驳的类比混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 29,
+            "type": "推理题",
+            "answer": "D",
+            "locate": { "para": 4, "sent": 4 },
+            "quote": "Citizens still have a right to expect private documents to remain private and protected by the Constitution's prohibition on unreasonable searches.",
+            "path": "定位第五段至第六段；作者讨论公民隐私权应受保护，但划界困难，担忧法院可能给警察更多自由空间。核心担忧是公民隐私在新技术条件下可能得不到有效保护。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "原文说的是原则表态不能解决问题，而非原则难以表达。" },
+              { "opt": "B", "trap": "反向干扰", "why": "原文说法院可能给警察更多自由空间，而非更少。" },
+              { "opt": "C", "trap": "偷换概念", "why": "手机存储敏感信息是事实陈述，而非作者的担忧。" }
+            ],
+            "gene": "推理判断·担忧对象定位偏差",
+            "skill": "推理判断"
+          },
+          {
+            "qIdx": 30,
+            "type": "例证题",
+            "answer": "B",
+            "locate": { "para": 5, "sent": 5 },
+            "quote": "The justices had to specify novel rules for the new personal domain of the passenger car then; they must sort out how the Fourth Amendment applies to digital information now.",
+            "path": "定位第七段末句；Orin Kerr 将数字信息与汽车普及相类比，结论是过去需要为汽车制定新规则，现在必须为数字信息重新解释第四修正案。reinterpretation 是对 novel applications 的准确概括。",
+            "distractors": [
+              { "opt": "A", "trap": "偷换概念", "why": "\"灵活实施\"过于笼统，原文强调\"重新解释\"。" },
+              { "opt": "C", "trap": "张冠李戴", "why": "Orin Kerr 的类比与加州论点无关。" },
+              { "opt": "D", "trap": "反向干扰", "why": "与原文 novel applications 的立场完全相反。" }
+            ],
+            "gene": "例证题·论据目的误判",
+            "skill": "例证题·论据论证"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "Just how much does the Constitution protect your digital data?",
+            "cn": "宪法究竟在多大程度上保护你的数字数据？",
+            "vocab": [
+              {"w": "Constitution", "ipa": "/ˌkɑːnstɪˈtuːʃn/", "pos": "n.", "cn": "宪法", "gk": true},
+              {"w": "digital", "ipa": "/ˈdɪdʒɪtl/", "pos": "adj.", "cn": "数字的", "gk": true},
+              {"w": "data", "ipa": "/ˈdeɪtə/", "pos": "n.", "cn": "数据", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Just how much does the Constitution protect your digital data?</strong> 是特殊疑问句，how much 是疑问词，does 是助动词。"
+            ]
+          },
+          {
+            "en": "The Supreme Court will now consider whether police can search the contents of a mobile phone without a warrant if the phone is on or around a person during an arrest.",
+            "cn": "最高法院现在将考虑，在逮捕过程中，如果手机在嫌疑人身上或身边，警察是否可以在没有搜查令的情况下查看手机的内容。",
+            "vocab": [
+              {"w": "Supreme Court", "ipa": "", "pos": "n.", "cn": "最高法院", "gk": true},
+              {"w": "consider", "ipa": "/kənˈsɪdər/", "pos": "v.", "cn": "考虑；审议", "gk": true},
+              {"w": "contents", "ipa": "/ˈkɑːntents/", "pos": "n.", "cn": "内容", "gk": true},
+              {"w": "warrant", "ipa": "/ˈwɔːrənt/", "pos": "n.", "cn": "搜查令；授权令", "gk": true},
+              {"w": "arrest", "ipa": "/əˈrest/", "pos": "n.", "cn": "逮捕", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The Supreme Court will now consider whether...</strong>，whether 引导宾语从句。",
+              "宾语从句：<strong>police can search the contents of a mobile phone without a warrant</strong>。",
+              "<strong>if the phone is on or around a person during an arrest</strong> 是 if 引导的条件状语从句，修饰 search 这一动作。"
+            ]
+          },
+          {
+            "en": "California has asked the justices to refrain from a sweeping ruling, particularly one that upsets the old assumptions that authorities may search through the possessions of suspects at the time of their arrest.",
+            "cn": "加利福尼亚州已请求法官们避免做出影响广泛的裁决，尤其是不要推翻当局可以在逮捕嫌疑人时搜查其财物的旧有假设。",
+            "vocab": [
+              {"w": "justice", "ipa": "/ˈdʒʌstɪs/", "pos": "n.", "cn": "法官；大法官", "gk": true},
+              {"w": "refrain from", "ipa": "", "pos": "phr.", "cn": "避免；克制不做", "gk": true},
+              {"w": "sweeping", "ipa": "/ˈswiːpɪŋ/", "pos": "adj.", "cn": "影响广泛的；全面的", "gk": true},
+              {"w": "upset", "ipa": "/ʌpˈset/", "pos": "v.", "cn": "推翻；颠覆", "gk": true},
+              {"w": "assumption", "ipa": "/əˈsʌmpʃn/", "pos": "n.", "cn": "假设；假定", "gk": true},
+              {"w": "authorities", "ipa": "/əˈθɔːrətiz/", "pos": "n.", "cn": "当局；官方", "gk": true},
+              {"w": "possessions", "ipa": "/pəˈzeʃnz/", "pos": "n.", "cn": "财物；财产", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>California has asked the justices to refrain from a sweeping ruling</strong>。",
+              "<strong>particularly one that upsets the old assumptions</strong> 是同位语，解释 a sweeping ruling，含 that 引导的定语从句修饰 one。",
+              "<strong>that authorities may search through the possessions of suspects at the time of their arrest</strong> 是 that 引导的同位语从句，解释 the old assumptions。"
+            ]
+          },
+          {
+            "en": "It is hard, the state argues, for judges to assess the implications of new and rapidly changing technologies.",
+            "cn": "加州州政府辩称，法官们很难评估新技术和快速变化的技术的潜在影响。",
+            "vocab": [
+              {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "辩称；主张", "gk": true},
+              {"w": "assess", "ipa": "/əˈses/", "pos": "v.", "cn": "评估；评价", "gk": true},
+              {"w": "implication", "ipa": "/ˌɪmplɪˈkeɪʃn/", "pos": "n.", "cn": "影响；潜在后果", "gk": true},
+              {"w": "rapidly", "ipa": "/ˈræpɪdli/", "pos": "adv.", "cn": "快速地", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>It is hard for judges to assess the implications</strong>，it 是形式主语，真正的主语是 to assess the implications。",
+              "<strong>the state argues</strong> 是插入语，标明说话人。"
+            ]
+          },
+          {
+            "en": "The court would be recklessly modest if it followed California's advice.",
+            "cn": "如果法院听从了加州的建议，那将是鲁莽的谦逊。",
+            "vocab": [
+              {"w": "recklessly", "ipa": "/ˈrekləsli/", "pos": "adv.", "cn": "鲁莽地；不顾后果地", "gk": true},
+              {"w": "modest", "ipa": "/ˈmɑːdɪst/", "pos": "adj.", "cn": "谦逊的；保守的", "gk": true},
+              {"w": "follow", "ipa": "/ˈfɑːloʊ/", "pos": "v.", "cn": "听从；遵循", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The court would be recklessly modest</strong>。",
+              "<strong>if it followed California's advice</strong> 是 if 引导的条件状语从句。",
+              "recklessly modest 是矛盾修饰法（oxymoron），意为\"过度的谦逊反而是鲁莽\"，暗示法院应当积极作为而非消极回避。"
+            ]
+          },
+          {
+            "en": "Enough of the implications are discernible, even obvious, so that the justice can and should provide updated guidelines to police, lawyers and defendants.",
+            "cn": "这些影响中有足够多的部分是可以识别的，甚至是显而易见的，因此法官们能够也应该为警察、律师和被告提供最新的指导方针。",
+            "vocab": [
+              {"w": "discernible", "ipa": "/dɪˈsɜːrnəbl/", "pos": "adj.", "cn": "可识别的；可辨别的", "gk": true},
+              {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的", "gk": true},
+              {"w": "provide", "ipa": "/prəˈvaɪd/", "pos": "v.", "cn": "提供", "gk": true},
+              {"w": "updated", "ipa": "/ˌʌpˈdeɪtɪd/", "pos": "adj.", "cn": "更新的", "gk": true},
+              {"w": "guideline", "ipa": "/ˈɡaɪdlaɪn/", "pos": "n.", "cn": "指导方针", "gk": true},
+              {"w": "defendant", "ipa": "/dɪˈfendənt/", "pos": "n.", "cn": "被告", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Enough of the implications are discernible, even obvious</strong>。",
+              "<strong>so that the justice can and should provide updated guidelines to police, lawyers and defendants</strong> 是 so that 引导的结果状语从句，can and should 并列使用，强调\"能够也应该\"。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "They should start by discarding California's lame argument that exploring the contents of a smartphone — a vast storehouse of digital information — is similar to, say, going through a suspect's purse.",
+            "cn": "法官们应该从抛弃加州站不住脚的论点开始——该论点认为，查看智能手机的内容——一个巨大的数字信息宝库——类似于翻查嫌疑人的钱包。",
+            "vocab": [
+              {"w": "discard", "ipa": "/dɪsˈkɑːrd/", "pos": "v.", "cn": "抛弃；丢弃", "gk": true},
+              {"w": "lame", "ipa": "/leɪm/", "pos": "adj.", "cn": "站不住脚的；无说服力的", "gk": true},
+              {"w": "storehouse", "ipa": "/ˈstɔːrhaʊs/", "pos": "n.", "cn": "宝库；仓库", "gk": true},
+              {"w": "be similar to", "ipa": "", "pos": "phr.", "cn": "与……相似", "gk": true},
+              {"w": "purse", "ipa": "/pɜːrs/", "pos": "n.", "cn": "钱包", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>They should start by discarding California's lame argument</strong>。",
+              "<strong>that exploring the contents of a smartphone...is similar to...going through a suspect's purse</strong> 是 that 引导的同位语从句，解释 California's lame argument。",
+              "双破折号之间 <strong>a vast storehouse of digital information</strong> 是插入语，补充说明 smartphone。"
+            ]
+          },
+          {
+            "en": "The court has ruled that police don't violate the Fourth Amendment when they go through the wallet or pocketbook of an arrestee without a warrant.",
+            "cn": "法院已经裁定，警察在没有搜查令的情况下翻查被捕者的钱包或皮夹时，并没有违反第四修正案。",
+            "vocab": [
+              {"w": "rule", "ipa": "/ruːl/", "pos": "v.", "cn": "裁定；裁决", "gk": true},
+              {"w": "violate", "ipa": "/ˈvaɪəleɪt/", "pos": "v.", "cn": "违反；侵犯", "gk": true},
+              {"w": "Fourth Amendment", "ipa": "", "pos": "n.", "cn": "第四修正案", "gk": false},
+              {"w": "pocketbook", "ipa": "/ˈpɑːkɪtbʊk/", "pos": "n.", "cn": "皮夹；钱包", "gk": true},
+              {"w": "arrestee", "ipa": "/əˌresˈtiː/", "pos": "n.", "cn": "被捕者", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>The court has ruled that...</strong>，that 引导宾语从句。",
+              "宾语从句：<strong>police don't violate the Fourth Amendment</strong>。",
+              "<strong>when they go through the wallet or pocketbook of an arrestee without a warrant</strong> 是 when 引导的时间状语从句。"
+            ]
+          },
+          {
+            "en": "But exploring one's smartphone is more like entering his or her home.",
+            "cn": "但查看一个人的智能手机更像是进入他或她的家。",
+            "vocab": [
+              {"w": "explore", "ipa": "/ɪkˈsplɔːr/", "pos": "v.", "cn": "查看；探索", "gk": true},
+              {"w": "be like", "ipa": "", "pos": "phr.", "cn": "像；类似于", "gk": true},
+              {"w": "residence", "ipa": "/ˈrezɪdəns/", "pos": "n.", "cn": "住宅；住所", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>exploring one's smartphone is more like entering his or her home</strong>。",
+              "动名词短语 exploring one's smartphone 作主语，more like 是固定搭配，意为\"更像\"。"
+            ]
+          },
+          {
+            "en": "A smartphone may contain an arrestee's reading history, financial history, medical history and comprehensive records of recent correspondence.",
+            "cn": "智能手机可能包含被捕者的阅读历史、财务历史、病史，以及近期通信的全面记录。",
+            "vocab": [
+              {"w": "contain", "ipa": "/kənˈteɪn/", "pos": "v.", "cn": "包含；容纳", "gk": true},
+              {"w": "financial", "ipa": "/faɪˈnænʃl/", "pos": "adj.", "cn": "财务的", "gk": true},
+              {"w": "medical", "ipa": "/ˈmedɪkl/", "pos": "adj.", "cn": "医疗的", "gk": true},
+              {"w": "comprehensive", "ipa": "/ˌkɑːmprɪˈhensɪv/", "pos": "adj.", "cn": "全面的；综合的", "gk": true},
+              {"w": "correspondence", "ipa": "/ˌkɔːrəˈspɑːndəns/", "pos": "n.", "cn": "通信；信件", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>A smartphone may contain an arrestee's reading history, financial history, medical history and comprehensive records</strong>。",
+              "四个并列宾语：reading history、financial history、medical history、comprehensive records of recent correspondence。"
+            ]
+          },
+          {
+            "en": "The development of \"cloud computing,\" meanwhile, has made that exploration so much the easier.",
+            "cn": "与此同时，“云计算”的发展使得这种查看变得更加容易。",
+            "vocab": [
+              {"w": "cloud computing", "ipa": "", "pos": "n.", "cn": "云计算", "gk": false},
+              {"w": "meanwhile", "ipa": "/ˈmiːnwaɪl/", "pos": "adv.", "cn": "与此同时", "gk": true},
+              {"w": "exploration", "ipa": "/ˌekspləˈreɪʃn/", "pos": "n.", "cn": "查看；探索", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The development of \"cloud computing\" has made that exploration so much the easier</strong>。",
+              "<strong>meanwhile</strong> 是插入语。make A the easier 是 make + 宾语 + 形容词比较级结构，意为\"使……更容易\"。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Americans should take steps to protect their digital privacy.",
+            "cn": "美国人应该采取措施保护他们的数字隐私。",
+            "vocab": [
+              {"w": "take steps", "ipa": "", "pos": "phr.", "cn": "采取措施", "gk": true},
+              {"w": "protect", "ipa": "/prəˈtekt/", "pos": "v.", "cn": "保护", "gk": true},
+              {"w": "privacy", "ipa": "/ˈpraɪvəsi/", "pos": "n.", "cn": "隐私", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Americans should take steps to protect their digital privacy</strong>。",
+              "to protect their digital privacy 是动词不定式作目的状语。"
+            ]
+          },
+          {
+            "en": "But keeping sensitive information on these devices is increasingly a requirement of normal life.",
+            "cn": "但将敏感信息保存在这些设备上正日益成为正常生活的一种需求。",
+            "vocab": [
+              {"w": "sensitive", "ipa": "/ˈsensətɪv/", "pos": "adj.", "cn": "敏感的", "gk": true},
+              {"w": "device", "ipa": "/dɪˈvaɪs/", "pos": "n.", "cn": "设备；装置", "gk": true},
+              {"w": "increasingly", "ipa": "/ɪnˈkriːsɪŋli/", "pos": "adv.", "cn": "日益；越来越", "gk": true},
+              {"w": "requirement", "ipa": "/rɪˈkwaɪərmənt/", "pos": "n.", "cn": "需求；要求", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>keeping sensitive information on these devices is increasingly a requirement of normal life</strong>。",
+              "动名词短语 keeping sensitive information on these devices 作主语。"
+            ]
+          },
+          {
+            "en": "Citizens still have a right to expect private documents to remain private and protected by the Constitution's prohibition on unreasonable searches.",
+            "cn": "公民仍然有权期望私人文件保持私密，并受到宪法禁止无理搜查条款的保护。",
+            "vocab": [
+              {"w": "citizen", "ipa": "/ˈsɪtɪzn/", "pos": "n.", "cn": "公民", "gk": true},
+              {"w": "expect", "ipa": "/ɪkˈspekt/", "pos": "v.", "cn": "期望；期待", "gk": true},
+              {"w": "remain", "ipa": "/rɪˈmeɪn/", "pos": "v.", "cn": "保持；仍然是", "gk": true},
+              {"w": "prohibition", "ipa": "/ˌproʊɪˈbɪʃn/", "pos": "n.", "cn": "禁止；禁令", "gk": true},
+              {"w": "unreasonable", "ipa": "/ʌnˈriːznəbl/", "pos": "adj.", "cn": "不合理的；无理的", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Citizens still have a right to expect private documents to remain private and protected</strong>。",
+              "<strong>to expect private documents to remain private and protected</strong> 是动词不定式短语作后置定语，修饰 a right。",
+              "<strong>by the Constitution's prohibition on unreasonable searches</strong> 是介词短语作方式状语。"
+            ]
+          },
+          {
+            "en": "As so often is the case, stating that principle doesn't ease the challenge of line-drawing.",
+            "cn": "正如通常的情况一样，陈述这一原则并不能缓解划界的挑战。",
+            "vocab": [
+              {"w": "as so often is the case", "ipa": "", "pos": "phr.", "cn": "正如通常的情况", "gk": false},
+              {"w": "state", "ipa": "/steɪt/", "pos": "v.", "cn": "陈述；声明", "gk": true},
+              {"w": "ease", "ipa": "/iːz/", "pos": "v.", "cn": "缓解；减轻", "gk": true},
+              {"w": "challenge", "ipa": "/ˈtʃælɪndʒ/", "pos": "n.", "cn": "挑战", "gk": true},
+              {"w": "line-drawing", "ipa": "", "pos": "n.", "cn": "划界；划清界限", "gk": false}
+            ],
+            "syntax": [
+              "<strong>As so often is the case</strong> 是 as 引导的非限制性定语从句，as 指代整个主句。",
+              "主干：<strong>stating that principle doesn't ease the challenge of line-drawing</strong>。",
+              "动名词短语 stating that principle 作主语。"
+            ]
+          },
+          {
+            "en": "In many cases, it would not be overly onerous for authorities to obtain a warrant to search through phone contents.",
+            "cn": "在许多情况下，当局获得搜查令来查看手机内容并不会过于繁琐。",
+            "vocab": [
+              {"w": "overly", "ipa": "/ˈoʊvərli/", "pos": "adv.", "cn": "过度地；过于", "gk": true},
+              {"w": "onerous", "ipa": "/ˈoʊnərəs/", "pos": "adj.", "cn": "繁重的；麻烦的", "gk": true},
+              {"w": "obtain", "ipa": "/əbˈteɪn/", "pos": "v.", "cn": "获得；获取", "gk": true},
+              {"w": "search through", "ipa": "", "pos": "phr.", "cn": "搜查；查看", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>it would not be overly onerous for authorities to obtain a warrant</strong>，it 是形式主语，真正的主语是 to obtain a warrant。",
+              "<strong>to search through phone contents</strong> 是动词不定式作目的状语。"
+            ]
+          },
+          {
+            "en": "They could still invalidate Fourth Amendment protections when facing severe, urgent circumstances, and they could take reasonable measures to ensure that phone data are not erased or altered while a warrant is pending.",
+            "cn": "在面临严重、紧急的情况时，他们仍然可以不受第四修正案的保护，并且可以采取合理措施，确保在搜查令待批期间手机数据不会被删除或篡改。",
+            "vocab": [
+              {"w": "invalidate", "ipa": "/ɪnˈvælɪdeɪt/", "pos": "v.", "cn": "使无效；使不受保护", "gk": true},
+              {"w": "severe", "ipa": "/sɪˈvɪr/", "pos": "adj.", "cn": "严重的；严峻的", "gk": true},
+              {"w": "urgent", "ipa": "/ˈɜːrdʒənt/", "pos": "adj.", "cn": "紧急的", "gk": true},
+              {"w": "circumstance", "ipa": "/ˈsɜːrkəmstæns/", "pos": "n.", "cn": "情况；情形", "gk": true},
+              {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "合理的", "gk": true},
+              {"w": "erase", "ipa": "/ɪˈreɪs/", "pos": "v.", "cn": "删除；抹去", "gk": true},
+              {"w": "alter", "ipa": "/ˈɔːltər/", "pos": "v.", "cn": "篡改；改变", "gk": true},
+              {"w": "pending", "ipa": "/ˈpendɪŋ/", "pos": "adj.", "cn": "待批的；未决的", "gk": true}
+            ],
+            "syntax": [
+              "本句由 and 连接两个并列分句。",
+              "第一分句：<strong>They could still invalidate Fourth Amendment protections when facing severe, urgent circumstances</strong>，when facing 是 when + 现在分词短语作时间状语。",
+              "第二分句：<strong>they could take reasonable measures to ensure that phone data are not erased or altered while a warrant is pending</strong>，to ensure that... 是目的状语，that 引导宾语从句，while 引导时间状语从句。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "The court, though, may want to allow room for police to cite situations where they are entitled to more freedom.",
+            "cn": "不过，法院可能希望给警察留出空间，让他们能够援引那些他们有权享有更多自由的情形。",
+            "vocab": [
+              {"w": "allow room for", "ipa": "", "pos": "phr.", "cn": "给……留出空间", "gk": false},
+              {"w": "cite", "ipa": "/saɪt/", "pos": "v.", "cn": "援引；引用", "gk": true},
+              {"w": "be entitled to", "ipa": "", "pos": "phr.", "cn": "有权享有", "gk": true},
+              {"w": "freedom", "ipa": "/ˈfriːdəm/", "pos": "n.", "cn": "自由", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The court may want to allow room for police</strong>。",
+              "<strong>to cite situations where they are entitled to more freedom</strong> 是动词不定式作后置定语，修饰 room，where 引导定语从句修饰 situations。",
+              "<strong>though</strong> 是插入语，表示转折。"
+            ]
+          },
+          {
+            "en": "But the justices should not swallow California's argument whole.",
+            "cn": "但法官们不应该全盘接受加州的论点。",
+            "vocab": [
+              {"w": "justice", "ipa": "/ˈdʒʌstɪs/", "pos": "n.", "cn": "法官", "gk": true},
+              {"w": "swallow", "ipa": "/ˈswɑːloʊ/", "pos": "v.", "cn": "全盘接受；吞下", "gk": true},
+              {"w": "whole", "ipa": "/hoʊl/", "pos": "adv.", "cn": "完全地", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>the justices should not swallow California's argument whole</strong>。",
+              "swallow...whole 意为\"全盘接受\"，whole 作副词修饰 swallow。"
+            ]
+          },
+          {
+            "en": "New, disruptive technology sometimes demands novel applications of the Constitution's protections.",
+            "cn": "新的、颠覆性的技术有时需要对宪法保护条款进行新的应用。",
+            "vocab": [
+              {"w": "disruptive", "ipa": "/dɪsˈrʌptɪv/", "pos": "adj.", "cn": "颠覆性的；破坏性的", "gk": true},
+              {"w": "demand", "ipa": "/dɪˈmænd/", "pos": "v.", "cn": "需要；要求", "gk": true},
+              {"w": "novel", "ipa": "/ˈnɑːvl/", "pos": "adj.", "cn": "新的；新颖的", "gk": true},
+              {"w": "application", "ipa": "/ˌæplɪˈkeɪʃn/", "pos": "n.", "cn": "应用；运用", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>New, disruptive technology sometimes demands novel applications of the Constitution's protections</strong>。",
+              "本句是全文的核心论点句，demand 意为\"需要\"。"
+            ]
+          },
+          {
+            "en": "Orin Kerr, a law professor, compares the explosion and accessibility of digital information in the 21st century with the establishment of automobile use as a virtual necessity of life in the 20th.",
+            "cn": "法学教授奥林·克尔将21世纪数字信息的爆炸式增长和普及性与20世纪汽车作为生活必需品的确立进行了比较。",
+            "vocab": [
+              {"w": "explosion", "ipa": "/ɪkˈsploʊʒn/", "pos": "n.", "cn": "爆炸式增长", "gk": true},
+              {"w": "accessibility", "ipa": "/əkˌsesəˈbɪləti/", "pos": "n.", "cn": "可获取性；普及性", "gk": true},
+              {"w": "establishment", "ipa": "/ɪˈstæblɪʃmənt/", "pos": "n.", "cn": "确立；建立", "gk": true},
+              {"w": "automobile", "ipa": "/ˈɔːtəməbiːl/", "pos": "n.", "cn": "汽车", "gk": true},
+              {"w": "virtual", "ipa": "/ˈvɜːrtʃuəl/", "pos": "adj.", "cn": "实际上的；事实上的", "gk": true},
+              {"w": "necessity", "ipa": "/nəˈsesəti/", "pos": "n.", "cn": "必需品；必要性", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Orin Kerr compares the explosion and accessibility of digital information with the establishment of automobile use</strong>，compare A with B 结构。",
+              "<strong>a law professor</strong> 是 Orin Kerr 的同位语。",
+              "<strong>as a virtual necessity of life in the 20th</strong> 是介词短语作后置定语，修饰 automobile use。"
+            ]
+          },
+          {
+            "en": "The justices had to specify novel rules for the new personal domain of the passenger car then; they must sort out how the Fourth Amendment applies to digital information now.",
+            "cn": "当时法官们必须为乘用车这一新的个人领域制定新规则；现在他们必须弄清楚第四修正案如何适用于数字信息。",
+            "vocab": [
+              {"w": "specify", "ipa": "/ˈspesɪfaɪ/", "pos": "v.", "cn": "明确规定；制定", "gk": true},
+              {"w": "domain", "ipa": "/doʊˈmeɪn/", "pos": "n.", "cn": "领域；范围", "gk": true},
+              {"w": "passenger car", "ipa": "", "pos": "n.", "cn": "乘用车；轿车", "gk": true},
+              {"w": "sort out", "ipa": "", "pos": "phr.", "cn": "弄清楚；解决", "gk": true},
+              {"w": "apply to", "ipa": "", "pos": "phr.", "cn": "适用于", "gk": true}
+            ],
+            "syntax": [
+              "本句由分号连接两个分句，形成 <strong>then vs. now</strong> 的对比结构。",
+              "第一分句：<strong>The justices had to specify novel rules for the new personal domain of the passenger car then</strong>，过去时。",
+              "第二分句：<strong>they must sort out how the Fourth Amendment applies to digital information now</strong>，现在时，how 引导宾语从句。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "accessibility", "ipa": "/əkˌsesəˈbɪləti/", "pos": "n.", "cn": "可获取性；普及性"},
+        {"w": "alter", "ipa": "/ˈɔːltər/", "pos": "v.", "cn": "篡改；改变"},
+        {"w": "application", "ipa": "/ˌæplɪˈkeɪʃn/", "pos": "n.", "cn": "应用；运用"},
+        {"w": "apply to", "ipa": "", "pos": "phr.", "cn": "适用于"},
+        {"w": "argue", "ipa": "/ˈɑːrɡjuː/", "pos": "v.", "cn": "辩称；主张"},
+        {"w": "arrest", "ipa": "/əˈrest/", "pos": "n.", "cn": "逮捕"},
+        {"w": "assess", "ipa": "/əˈses/", "pos": "v.", "cn": "评估；评价"},
+        {"w": "assumption", "ipa": "/əˈsʌmpʃn/", "pos": "n.", "cn": "假设；假定"},
+        {"w": "authorities", "ipa": "/əˈθɔːrətiz/", "pos": "n.", "cn": "当局；官方"},
+        {"w": "automobile", "ipa": "/ˈɔːtəməbiːl/", "pos": "n.", "cn": "汽车"},
+        {"w": "be entitled to", "ipa": "", "pos": "phr.", "cn": "有权享有"},
+        {"w": "be like", "ipa": "", "pos": "phr.", "cn": "像；类似于"},
+        {"w": "be similar to", "ipa": "", "pos": "phr.", "cn": "与……相似"},
+        {"w": "challenge", "ipa": "/ˈtʃælɪndʒ/", "pos": "n.", "cn": "挑战"},
+        {"w": "circumstance", "ipa": "/ˈsɜːrkəmstæns/", "pos": "n.", "cn": "情况；情形"},
+        {"w": "cite", "ipa": "/saɪt/", "pos": "v.", "cn": "援引；引用"},
+        {"w": "citizen", "ipa": "/ˈsɪtɪzn/", "pos": "n.", "cn": "公民"},
+        {"w": "comprehensive", "ipa": "/ˌkɑːmprɪˈhensɪv/", "pos": "adj.", "cn": "全面的；综合的"},
+        {"w": "consider", "ipa": "/kənˈsɪdər/", "pos": "v.", "cn": "考虑；审议"},
+        {"w": "Constitution", "ipa": "/ˌkɑːnstɪˈtuːʃn/", "pos": "n.", "cn": "宪法"},
+        {"w": "contain", "ipa": "/kənˈteɪn/", "pos": "v.", "cn": "包含；容纳"},
+        {"w": "contents", "ipa": "/ˈkɑːntents/", "pos": "n.", "cn": "内容"},
+        {"w": "correspondence", "ipa": "/ˌkɔːrəˈspɑːndəns/", "pos": "n.", "cn": "通信；信件"},
+        {"w": "data", "ipa": "/ˈdeɪtə/", "pos": "n.", "cn": "数据"},
+        {"w": "defendant", "ipa": "/dɪˈfendənt/", "pos": "n.", "cn": "被告"},
+        {"w": "demand", "ipa": "/dɪˈmænd/", "pos": "v.", "cn": "需要；要求"},
+        {"w": "device", "ipa": "/dɪˈvaɪs/", "pos": "n.", "cn": "设备；装置"},
+        {"w": "digital", "ipa": "/ˈdɪdʒɪtl/", "pos": "adj.", "cn": "数字的"},
+        {"w": "discard", "ipa": "/dɪsˈkɑːrd/", "pos": "v.", "cn": "抛弃；丢弃"},
+        {"w": "discernible", "ipa": "/dɪˈsɜːrnəbl/", "pos": "adj.", "cn": "可识别的；可辨别的"},
+        {"w": "disruptive", "ipa": "/dɪsˈrʌptɪv/", "pos": "adj.", "cn": "颠覆性的；破坏性的"},
+        {"w": "domain", "ipa": "/doʊˈmeɪn/", "pos": "n.", "cn": "领域；范围"},
+        {"w": "ease", "ipa": "/iːz/", "pos": "v.", "cn": "缓解；减轻"},
+        {"w": "erase", "ipa": "/ɪˈreɪs/", "pos": "v.", "cn": "删除；抹去"},
+        {"w": "establishment", "ipa": "/ɪˈstæblɪʃmənt/", "pos": "n.", "cn": "确立；建立"},
+        {"w": "expect", "ipa": "/ɪkˈspekt/", "pos": "v.", "cn": "期望；期待"},
+        {"w": "exploration", "ipa": "/ˌekspləˈreɪʃn/", "pos": "n.", "cn": "查看；探索"},
+        {"w": "explore", "ipa": "/ɪkˈsplɔːr/", "pos": "v.", "cn": "查看；探索"},
+        {"w": "explosion", "ipa": "/ɪkˈsploʊʒn/", "pos": "n.", "cn": "爆炸式增长"},
+        {"w": "financial", "ipa": "/faɪˈnænʃl/", "pos": "adj.", "cn": "财务的"},
+        {"w": "follow", "ipa": "/ˈfɑːloʊ/", "pos": "v.", "cn": "听从；遵循"},
+        {"w": "freedom", "ipa": "/ˈfriːdəm/", "pos": "n.", "cn": "自由"},
+        {"w": "guideline", "ipa": "/ˈɡaɪdlaɪn/", "pos": "n.", "cn": "指导方针"},
+        {"w": "implication", "ipa": "/ˌɪmplɪˈkeɪʃn/", "pos": "n.", "cn": "影响；潜在后果"},
+        {"w": "increasingly", "ipa": "/ɪnˈkriːsɪŋli/", "pos": "adv.", "cn": "日益；越来越"},
+        {"w": "invalidate", "ipa": "/ɪnˈvælɪdeɪt/", "pos": "v.", "cn": "使无效；使不受保护"},
+        {"w": "justice", "ipa": "/ˈdʒʌstɪs/", "pos": "n.", "cn": "法官；大法官"},
+        {"w": "lame", "ipa": "/leɪm/", "pos": "adj.", "cn": "站不住脚的；无说服力的"},
+        {"w": "medical", "ipa": "/ˈmedɪkl/", "pos": "adj.", "cn": "医疗的"},
+        {"w": "meanwhile", "ipa": "/ˈmiːnwaɪl/", "pos": "adv.", "cn": "与此同时"},
+        {"w": "modest", "ipa": "/ˈmɑːdɪst/", "pos": "adj.", "cn": "谦逊的；保守的"},
+        {"w": "necessity", "ipa": "/nəˈsesəti/", "pos": "n.", "cn": "必需品；必要性"},
+        {"w": "novel", "ipa": "/ˈnɑːvl/", "pos": "adj.", "cn": "新的；新颖的"},
+        {"w": "obtain", "ipa": "/əbˈteɪn/", "pos": "v.", "cn": "获得；获取"},
+        {"w": "obvious", "ipa": "/ˈɑːbviəs/", "pos": "adj.", "cn": "明显的"},
+        {"w": "onerous", "ipa": "/ˈoʊnərəs/", "pos": "adj.", "cn": "繁重的；麻烦的"},
+        {"w": "overly", "ipa": "/ˈoʊvərli/", "pos": "adv.", "cn": "过度地；过于"},
+        {"w": "passenger car", "ipa": "", "pos": "n.", "cn": "乘用车；轿车"},
+        {"w": "pending", "ipa": "/ˈpendɪŋ/", "pos": "adj.", "cn": "待批的；未决的"},
+        {"w": "possessions", "ipa": "/pəˈzeʃnz/", "pos": "n.", "cn": "财物；财产"},
+        {"w": "privacy", "ipa": "/ˈpraɪvəsi/", "pos": "n.", "cn": "隐私"},
+        {"w": "prohibition", "ipa": "/ˌproʊɪˈbɪʃn/", "pos": "n.", "cn": "禁止；禁令"},
+        {"w": "protect", "ipa": "/prəˈtekt/", "pos": "v.", "cn": "保护"},
+        {"w": "provide", "ipa": "/prəˈvaɪd/", "pos": "v.", "cn": "提供"},
+        {"w": "purse", "ipa": "/pɜːrs/", "pos": "n.", "cn": "钱包"},
+        {"w": "rapidly", "ipa": "/ˈræpɪdli/", "pos": "adv.", "cn": "快速地"},
+        {"w": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "adj.", "cn": "合理的"},
+        {"w": "recklessly", "ipa": "/ˈrekləsli/", "pos": "adv.", "cn": "鲁莽地；不顾后果地"},
+        {"w": "refrain from", "ipa": "", "pos": "phr.", "cn": "避免；克制不做"},
+        {"w": "remain", "ipa": "/rɪˈmeɪn/", "pos": "v.", "cn": "保持；仍然是"},
+        {"w": "requirement", "ipa": "/rɪˈkwaɪərmənt/", "pos": "n.", "cn": "需求；要求"},
+        {"w": "residence", "ipa": "/ˈrezɪdəns/", "pos": "n.", "cn": "住宅；住所"},
+        {"w": "rule", "ipa": "/ruːl/", "pos": "v.", "cn": "裁定；裁决"},
+        {"w": "search through", "ipa": "", "pos": "phr.", "cn": "搜查；查看"},
+        {"w": "sensitive", "ipa": "/ˈsensətɪv/", "pos": "adj.", "cn": "敏感的"},
+        {"w": "severe", "ipa": "/sɪˈvɪr/", "pos": "adj.", "cn": "严重的；严峻的"},
+        {"w": "sort out", "ipa": "", "pos": "phr.", "cn": "弄清楚；解决"},
+        {"w": "specify", "ipa": "/ˈspesɪfaɪ/", "pos": "v.", "cn": "明确规定；制定"},
+        {"w": "state", "ipa": "/steɪt/", "pos": "v.", "cn": "陈述；声明"},
+        {"w": "storehouse", "ipa": "/ˈstɔːrhaʊs/", "pos": "n.", "cn": "宝库；仓库"},
+        {"w": "Supreme Court", "ipa": "", "pos": "n.", "cn": "最高法院"},
+        {"w": "swallow", "ipa": "/ˈswɑːloʊ/", "pos": "v.", "cn": "全盘接受；吞下"},
+        {"w": "sweeping", "ipa": "/ˈswiːpɪŋ/", "pos": "adj.", "cn": "影响广泛的；全面的"},
+        {"w": "take steps", "ipa": "", "pos": "phr.", "cn": "采取措施"},
+        {"w": "unreasonable", "ipa": "/ʌnˈriːznəbl/", "pos": "adj.", "cn": "不合理的；无理的"},
+        {"w": "updated", "ipa": "/ˌʌpˈdeɪtɪd/", "pos": "adj.", "cn": "更新的"},
+        {"w": "upset", "ipa": "/ʌpˈset/", "pos": "v.", "cn": "推翻；颠覆"},
+        {"w": "urgent", "ipa": "/ˈɜːrdʒənt/", "pos": "adj.", "cn": "紧急的"},
+        {"w": "violate", "ipa": "/ˈvaɪəleɪt/", "pos": "v.", "cn": "违反；侵犯"},
+        {"w": "virtual", "ipa": "/ˈvɜːrtʃuəl/", "pos": "adj.", "cn": "实际上的；事实上的"},
+        {"w": "warrant", "ipa": "/ˈwɔːrənt/", "pos": "n.", "cn": "搜查令；授权令"},
+        {"w": "whole", "ipa": "/hoʊl/", "pos": "adv.", "cn": "完全地"}
+      ]
+    }
+  ]
+}

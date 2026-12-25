@@ -1,0 +1,458 @@
+{
+  "articles": [
+    {
+      "id": "2021-text1",
+      "category": "exam",
+      "year": "2021",
+      "paper": "英语一 Text 1",
+      "lectureStatus": "ready",
+      "vol": "考研英语一 · 2021年 Text 1",
+      "date": "2021年真题",
+      "readMin": "16",
+      "tagline": "Society · Transport · Policy · 2021",
+      "mastheadSub": ["Passengers won't put up with ever-rising rail fares forever", "英国铁路票价：年年上涨，服务却越来越糟"],
+      "eyebrow": "考研英语一 · 阅读理解 Text 1",
+      "headline": "Ever-Rising Rail Fares:",
+      "headlineEm": "Why Passengers Won't Put Up with It Forever.",
+      "deck": "How can the train operators possibly justify yet another increase to rail passenger fares? It has become a grimly reliable annual ritual: every January the cost of travelling by train rises, imposing a significant extra burden on those who have no option but to use the rail network to get to work or otherwise.",
+      "byline": "2021年全国硕士研究生入学统一考试英语试题 · Text 1",
+      "stamp": "真题精读",
+      "footer": "Society · Transport · Policy · Argumentation",
+      "pageNum": "— Text 1 —",
+      "pullQuotes": {
+        "after": 2,
+        "quote": "It is all very well train operators trumpeting the improvements they are making to the network, but passengers should be able to expect a basic level of service for the substantial sums they are now paying to travel.",
+        "cite": "— On the mismatch between fares and service"
+      },
+      "quiz": {
+        "type": "考研英语一 · 阅读",
+        "sub": "5 道题 · 细节 / 例证 / 细节 / 细节 / 主旨",
+        "intro": "2021年英语一 Text 1 原题。核心陷阱在于第21题的转折信号与第24题的隐喻解读。选一个选项后立即判分；错题会记录到「错因画像」，可跨篇生成变异强化题。",
+        "questions": [
+          {
+            "tag": "细节题",
+            "stem": "The author holds that this year's increase in rail passengers fares ______.",
+            "options": [
+              "will ease train operation's burden",
+              "has kept pace with inflation",
+              "is a big surprise to commuters",
+              "remains an unreasonable measure"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换 + 转折定位）：</strong>定位 Para.1 末句：\"This year's rise, an average of 2.7 per cent, may be a fraction lower than last year's, <strong>but it is still well above the official Consumer Price Index (CPI) measure of inflation</strong>.\" 转折词 <strong>but</strong> 之后才是作者的真实态度——票价涨幅仍<strong>远高于</strong>通胀水平，即涨价<strong>不合理</strong>。正确项 D 的 <strong>remains an unreasonable measure</strong> 是对 still well above the CPI measure of inflation 的准确概括。<br><br><strong>干扰项 A（反向干扰）：</strong>\"缓解铁路运营负担\"与原文\"增加乘客负担\"相反——原文说的是 imposing a significant extra burden on those。<br><strong>干扰项 B（反向干扰·强干扰）：</strong>\"与通胀保持同步\"与原文 well above the CPI 直接矛盾。命题人利用 CPI 和 inflation 这两个原词制造干扰，但原文明确说票价涨幅<strong>高于</strong>通胀，而非同步。<br><strong>干扰项 C（无中生有）：</strong>\"对通勤者是个大惊喜\"在原文中完全未被提及——原文称之为 a grimly reliable annual ritual（严峻可靠的年度惯例），显然不是\"惊喜\"。",
+            "gene": "细节定位·转折信号遗漏",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "例证题",
+            "stem": "The stockbroker in Paragraph 2 is used to stand for ______.",
+            "options": [
+              "car drivers",
+              "rail travellers",
+              "local investors",
+              "ordinary taxpayers"
+            ],
+            "correct": 1,
+            "explanation": "<strong>正确项 B（论据→论点 + 同义替换）：</strong>定位 Para.2：\"Why, the argument goes, should a car-driving pensioner from Lincolnshire have to <strong>subsidise the daily commute of a stockbroker from Surrey</strong>?\" 关键线索在上一句：\"Successive governments have permitted such increases on the grounds that the cost of investing in and running the rail network should be <strong>borne by those who use it</strong>, rather than the general taxpayer.\" 政府主张的逻辑是：铁路成本应由<strong>使用者</strong>承担，而非普通纳税人。stockbroker 正是\"铁路使用者\"的具体代表——正确项 B 的 <strong>rail travellers</strong> 是对 those who use it 的同义替换。<br><br><strong>干扰项 A（张冠李戴）：</strong>car drivers 对应的是 car-driving pensioner（开车的养老金领取者），是<strong>普通纳税人</strong>的代表，而非 stockbroker 的代表。<br><strong>干扰项 C（无中生有）：</strong>\"本地投资者\"在原文中完全未被提及。<br><strong>干扰项 D（张冠李戴）：</strong>ordinary taxpayers 对应的是 car-driving pensioner，不是 stockbroker。命题人利用两个对比形象制造混淆。",
+            "gene": "例证题·对比形象的功能混淆",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "tag": "细节题",
+            "stem": "It is indicated in Paragraph 3 that train operators ______.",
+            "options": [
+              "have offered compensation to commuters",
+              "have been involved in the recent strikes",
+              "have failed to provide an adequate service",
+              "have suffered huge losses in recent years"
+            ],
+            "correct": 2,
+            "explanation": "<strong>正确项 C（同义替换 + 推理）：</strong>定位 Para.3：\"It is all very well train operators trumpeting the improvements they are making to the network, <strong>but passengers should be able to expect a basic level of service for the substantial sums they are now paying to travel</strong>.\" but 之后才是作者的真实态度——乘客支付了<strong>高昂费用</strong>，理应获得<strong>基本水平的服务</strong>，言下之意是运营商<strong>未能提供基本服务</strong>。正确项 C 的 <strong>have failed to provide an adequate service</strong> 是对这一言下之意的准确推理——adequate 对应 a basic level of，failed 对应 but 转折暗含的\"未能做到\"。<br><br><strong>干扰项 A（张冠李戴）：</strong>原文说\"那些受罢工影响最严重的人<strong>应该</strong>获得补偿\"（there is a strong case that those... should receive compensation），这是作者的<strong>主张</strong>，而非运营商<strong>已经</strong>提供的。<br><strong>干扰项 B（张冠李戴）：</strong>罢工的责任在工会（The responsibility for the latest wave of strikes rests on the unions），而非运营商。<br><strong>干扰项 D（无中生有）：</strong>\"近年来遭受巨额亏损\"在原文中完全未被提及。",
+            "gene": "细节定位·主张与事实混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "细节题",
+            "stem": "If unable to calm down passengers, the railways may have to face ______.",
+            "options": [
+              "the contraction of railway lines",
+              "the worsening of the rail services",
+              "the sustained low efficiency",
+              "a change of ownership"
+            ],
+            "correct": 3,
+            "explanation": "<strong>正确项 D（同义替换 + 隐喻解读）：</strong>定位 Para.4 末句：\"The threat of <strong>nationalisation</strong> may have been seen off for now, but <strong>it will return with a vengeance if the justified anger of passengers is not addressed in short order</strong>.\" nationalisation 意为\"国有化\"，即铁路所有权从私有转为国有。正确项 D 的 <strong>a change of ownership</strong> 是对 nationalisation 的准确同义替换——所有权变更。<br><br><strong>干扰项 A（无中生有）：</strong>\"铁路线路收缩\"在原文中完全未被提及。<br><strong>干扰项 B（偷换概念）：</strong>\"铁路服务恶化\"是<strong>当前已存在的问题</strong>（cramped, unreliable services），而非\"无法平息乘客\"后<strong>将要面临的后果</strong>。<br><strong>干扰项 C（偷换概念）：</strong>\"持续的低效率\"同样是当前的问题，而非未来的后果。命题人利用当前问题与未来后果的混淆制造干扰。",
+            "gene": "细节定位·当前问题与未来后果混淆",
+            "skill": "细节理解"
+          },
+          {
+            "tag": "主旨题",
+            "stem": "Which of the following would be the best title for the text?",
+            "options": [
+              "Ever-Rising Fares Aren't Sustainable",
+              "Rail Operators' Financial Burden",
+              "The Collapse of British Rail Service",
+              "The Case for Nationalising the Railways"
+            ],
+            "correct": 0,
+            "explanation": "<strong>正确项 A（概括提炼）：</strong>全文论证主线：① Para.1 以反问句开篇——\"铁路运营商如何为票价再次上涨辩护？\"——直接定调；② Para.2 阐述政府允许涨价的理由，但暗示这些理由站不住脚；③ Para.3 指出票价上涨而服务水平低下；④ Para.4 警告若不解决乘客的合理愤怒，国有化将以\"报复性\"方式回归。全文的核心主题是<strong>票价持续上涨的不可持续性</strong>。正确项 A 的 <strong>Ever-Rising Fares Aren't Sustainable</strong> 精准概括了这一主旨——与原文出处标题 *Passengers won't put up with ever-rising rail fares forever* 高度一致。<br><br><strong>干扰项 B（偷换概念）：</strong>\"铁路运营商的财务负担\"将文章焦点从\"乘客承受的负担\"偷换为\"运营商的负担\"，方向错误。<br><strong>干扰项 C（过度推断）：</strong>\"英国铁路服务的崩溃\"过于极端——原文讨论的是服务\"令人不满\"（cramped, unreliable），而非\"崩溃\"。<br><strong>干扰项 D（以偏概全）：</strong>\"国有化的理由\"只覆盖末段的一个论据，未能概括全文对票价问题的完整讨论。",
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "lecture": {
+        "structure": "问题引入—理由剖析—现状批判—后果警告式结构：①Para.1 以反问句开篇，直接质疑票价上涨的合理性，指出今年 2.7% 的涨幅虽略低于去年，但仍远高于通胀水平；②Para.2 阐述历届政府允许涨价的理由——铁路成本应由使用者而非普通纳税人承担，同时指出东南部通勤者的困境受到过多关注，而中部和北部的基础设施问题被忽视；③Para.3 批判现状——过去一年经历了多年来最严重的铁路罢工，乘客支付高昂费用却得不到基本服务，罢工责任在工会，但受影响的乘客应获补偿；④Para.4 警告后果——政府已承诺立法引入最低服务要求，但若乘客的合理愤怒得不到迅速解决，国有化的威胁将以报复性方式回归。",
+        "mainline": "作者的核心立场是：英国铁路票价年年上涨已变得不可持续。尽管政府以\"使用者付费\"为由为涨价辩护，但乘客支付了高昂费用却只能忍受拥挤、不可靠的服务，加上频繁的罢工，这种矛盾已积累到临界点。如果政府和运营商不能迅速回应乘客的合理愤怒，国有化的威胁将以更强烈的形式回归。全文的态度是\"批评涨价、同情乘客、警告后果\"。",
+        "recap": "本篇是考研英语一\"细节题 + 例证题 + 主旨题\"的时评类经典范本。把握三点即可通吃：①抓住 Para.1 末句的 but it is still well above the CPI——这是第21题的核心定位，转折后的\"仍远高于通胀\"就是作者态度；②识别 Para.2 的 stockbroker vs. car-driving pensioner 对比——这是第22题的关键，stockbroker 代表铁路使用者（rail travellers），pensioner 代表普通纳税人（ordinary taxpayers）；③留意 Para.3 的 but passengers should be able to expect a basic level of service——这是第23题的核心定位，but 之后暗含\"运营商未能提供基本服务\"。全文主旨的落点在末句：国有化将以报复性方式回归。文章原出处标题为 *Passengers won't put up with ever-rising rail fares forever*。",
+        "questions": [
+          {
+            "qIdx": 21,
+            "type": "细节题",
+            "answer": "D",
+            "locate": { "para": 0, "sent": 4 },
+            "quote": "This year's rise, an average of 2.7 per cent, may be a fraction lower than last year's, but it is still well above the official Consumer Price Index (CPI) measure of inflation.",
+            "path": "定位第一段末句；转折词 but 之后才是作者的真实态度——票价涨幅仍远高于通胀水平，即涨价不合理。注意干扰项 B 利用 CPI 和 inflation 原词制造干扰，但原文明确说\"高于\"而非\"同步\"。",
+            "distractors": [
+              { "opt": "A", "trap": "反向干扰", "why": "原文说增加乘客负担，而非缓解运营商负担。" },
+              { "opt": "B", "trap": "反向干扰", "why": "原文说 well above（远高于），选项说 kept pace with（同步）。" },
+              { "opt": "C", "trap": "无中生有", "why": "原文称其为 grimly reliable annual ritual，不是\"惊喜\"。" }
+            ],
+            "gene": "细节定位·转折信号遗漏",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 22,
+            "type": "例证题",
+            "answer": "B",
+            "locate": { "para": 1, "sent": 4 },
+            "quote": "Why, the argument goes, should a car-driving pensioner from Lincolnshire have to subsidise the daily commute of a stockbroker from Surrey?",
+            "path": "定位第二段；上一句说成本应 borne by those who use it，stockbroker 正是\"铁路使用者\"的具体代表。car-driving pensioner 对应普通纳税人（ordinary taxpayers）。",
+            "distractors": [
+              { "opt": "A", "trap": "张冠李戴", "why": "car drivers 对应 car-driving pensioner，是普通纳税人的代表。" },
+              { "opt": "C", "trap": "无中生有", "why": "\"本地投资者\"未被提及。" },
+              { "opt": "D", "trap": "张冠李戴", "why": "ordinary taxpayers 对应 car-driving pensioner，不是 stockbroker。" }
+            ],
+            "gene": "例证题·对比形象的功能混淆",
+            "skill": "例证题·论据论证"
+          },
+          {
+            "qIdx": 23,
+            "type": "细节题",
+            "answer": "C",
+            "locate": { "para": 2, "sent": 2 },
+            "quote": "It is all very well train operators trumpeting the improvements they are making to the network, but passengers should be able to expect a basic level of service for the substantial sums they are now paying to travel.",
+            "path": "定位第三段；but 之后暗含\"运营商未能提供基本服务\"。乘客支付高昂费用，理应获得基本服务，言下之意是运营商未能做到。",
+            "distractors": [
+              { "opt": "A", "trap": "张冠李戴", "why": "补偿是作者的\"主张\"，而非运营商\"已经\"提供的。" },
+              { "opt": "B", "trap": "张冠李戴", "why": "罢工责任在工会，而非运营商。" },
+              { "opt": "D", "trap": "无中生有", "why": "\"遭受巨额亏损\"未被提及。" }
+            ],
+            "gene": "细节定位·主张与事实混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 24,
+            "type": "细节题",
+            "answer": "D",
+            "locate": { "para": 3, "sent": 4 },
+            "quote": "The threat of nationalisation may have been seen off for now, but it will return with a vengeance if the justified anger of passengers is not addressed in short order.",
+            "path": "定位第四段末句；nationalisation（国有化）即所有权变更。a change of ownership 是对 nationalisation 的同义替换。注意干扰项 B 和 C 都是\"当前已存在的问题\"，而非\"将要面临的后果\"。",
+            "distractors": [
+              { "opt": "A", "trap": "无中生有", "why": "\"铁路线路收缩\"未被提及。" },
+              { "opt": "B", "trap": "偷换概念", "why": "\"服务恶化\"是当前问题，而非未来后果。" },
+              { "opt": "C", "trap": "偷换概念", "why": "\"低效率\"是当前问题，而非未来后果。" }
+            ],
+            "gene": "细节定位·当前问题与未来后果混淆",
+            "skill": "细节理解"
+          },
+          {
+            "qIdx": 25,
+            "type": "主旨题",
+            "answer": "A",
+            "locate": { "para": 0, "sent": 0 },
+            "quote": "How can the train operators possibly justify yet another increase to rail passenger fares?",
+            "path": "主旨题需综合全文：Para.1 反问句定调；Para.2 理由剖析；Para.3 现状批判；Para.4 后果警告。核心主题是票价持续上涨的不可持续性。正确项 A 与原文出处标题高度一致。",
+            "distractors": [
+              { "opt": "B", "trap": "偷换概念", "why": "将\"乘客的负担\"偷换为\"运营商的负担\"。" },
+              { "opt": "C", "trap": "过度推断", "why": "原文说服务\"令人不满\"，而非\"崩溃\"。" },
+              { "opt": "D", "trap": "以偏概全", "why": "国有化只覆盖末段的一个论据。" }
+            ],
+            "gene": "主旨归纳·标题概括范围失当",
+            "skill": "主旨要义"
+          }
+        ]
+      },
+      "paragraphs": [
+        [
+          {
+            "en": "How can the train operators possibly justify yet another increase to rail passenger fares?",
+            "cn": "铁路运营商怎么还能为铁路客运票价又一次上涨找到正当理由呢？",
+            "vocab": [
+              {"w": "operator", "ipa": "/ˈɑːpəreɪtər/", "pos": "n.", "cn": "运营商；经营者", "gk": true},
+              {"w": "justify", "ipa": "/ˈdʒʌstɪfaɪ/", "pos": "v.", "cn": "证明……有理；为……辩护", "gk": true},
+              {"w": "rail passenger fare", "ipa": "", "pos": "n.", "cn": "铁路客运票价", "gk": true}
+            ],
+            "syntax": [
+              "<strong>How can the train operators possibly justify yet another increase to rail passenger fares?</strong> 是反问句，以 How can...possibly... 开篇，表达强烈的质疑语气。",
+              "yet another 意为\"又一次（令人不快的重复）\"，暗含作者对涨价的<strong>不满态度</strong>。本句是全文的定调句。"
+            ]
+          },
+          {
+            "en": "It has become a grimly reliable annual ritual: every January the cost of travelling by train rises, imposing a significant extra burden on those who have no option but to use the rail network to get to work or otherwise.",
+            "cn": "这已经成为一种严峻而可靠的年度惯例：每年一月，乘坐火车出行的费用都会上涨，给那些除了使用铁路网上班或做其他事情之外别无选择的人带来巨大的额外负担。",
+            "vocab": [
+              {"w": "grimly", "ipa": "/ˈɡrɪmli/", "pos": "adv.", "cn": "严峻地；冷酷地", "gk": true},
+              {"w": "ritual", "ipa": "/ˈrɪtʃuəl/", "pos": "n.", "cn": "惯例；仪式", "gk": true},
+              {"w": "impose...on...", "ipa": "", "pos": "phr.", "cn": "将……强加于……", "gk": true},
+              {"w": "have no option but to", "ipa": "", "pos": "phr.", "cn": "别无选择只能……", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>It has become a grimly reliable annual ritual</strong>。",
+              "冒号后 <strong>every January the cost of travelling by train rises, imposing a significant extra burden on those</strong> 是同位语从句，解释 ritual 的具体内容。",
+              "<strong>imposing a significant extra burden on those</strong> 是现在分词短语作结果状语。<strong>who have no option but to use the rail network</strong> 是 who 引导的定语从句，修饰 those。"
+            ]
+          },
+          {
+            "en": "This year's rise, an average of 2.7 per cent, may be a fraction lower than last year's, but it is still well above the official Consumer Price Index (CPI) measure of inflation.",
+            "cn": "今年的涨幅平均为 2.7%，可能比去年略低一点，但仍远高于官方的消费者价格指数（CPI）通胀衡量标准。",
+            "vocab": [
+              {"w": "a fraction", "ipa": "", "pos": "phr.", "cn": "一点点；略微", "gk": true},
+              {"w": "well above", "ipa": "", "pos": "phr.", "cn": "远高于", "gk": true},
+              {"w": "Consumer Price Index", "ipa": "", "pos": "n.", "cn": "消费者价格指数", "gk": true},
+              {"w": "inflation", "ipa": "/ɪnˈfleɪʃn/", "pos": "n.", "cn": "通货膨胀", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>This year's rise may be a fraction lower than last year's, but it is still well above the CPI measure of inflation</strong>，but 连接转折并列句。",
+              "<strong>an average of 2.7 per cent</strong> 是插入语，补充说明涨幅。",
+              "转折词 but 之后才是作者的真实态度——<strong>涨幅仍远高于通胀</strong>，即涨价不合理。"
+            ]
+          },
+          {
+            "en": "Successive governments have permitted such increases on the grounds that the cost of investing in and running the rail network should be borne by those who use it, rather than the general taxpayer.",
+            "cn": "历届政府都允许这种涨价，理由是投资和运营铁路网的成本应由使用者承担，而不是由普通纳税人承担。",
+            "vocab": [
+              {"w": "successive", "ipa": "/səkˈsesɪv/", "pos": "adj.", "cn": "连续的；历届的", "gk": true},
+              {"w": "on the grounds that", "ipa": "", "pos": "phr.", "cn": "以……为理由", "gk": true},
+              {"w": "bear", "ipa": "/ber/", "pos": "v.", "cn": "承担；承受", "gk": true},
+              {"w": "taxpayer", "ipa": "/ˈtækspeɪər/", "pos": "n.", "cn": "纳税人", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>Successive governments have permitted such increases</strong>。",
+              "<strong>on the grounds that the cost of investing in and running the rail network should be borne by those who use it</strong> 是 on the grounds that 引导的原因状语从句。",
+              "<strong>rather than the general taxpayer</strong> 是与 those who use it 的对比结构。"
+            ]
+          },
+          {
+            "en": "Why, the argument goes, should a car-driving pensioner from Lincolnshire have to subsidise the daily commute of a stockbroker from Surrey?",
+            "cn": "这种观点认为，为什么一个来自林肯郡的开车的养老金领取者必须补贴一个来自萨里的股票经纪人的日常通勤呢？",
+            "vocab": [
+              {"w": "the argument goes", "ipa": "", "pos": "phr.", "cn": "这种观点认为", "gk": false},
+              {"w": "pensioner", "ipa": "/ˈpenʃənər/", "pos": "n.", "cn": "养老金领取者", "gk": true},
+              {"w": "subsidise", "ipa": "/ˈsʌbsɪdaɪz/", "pos": "v.", "cn": "补贴；资助", "gk": true},
+              {"w": "commute", "ipa": "/kəˈmjuːt/", "pos": "n.", "cn": "通勤", "gk": true},
+              {"w": "stockbroker", "ipa": "/ˈstɑːkbroʊkər/", "pos": "n.", "cn": "股票经纪人", "gk": true}
+            ],
+            "syntax": [
+              "<strong>Why, the argument goes, should a car-driving pensioner from Lincolnshire have to subsidise the daily commute of a stockbroker from Surrey?</strong> 是反问句。",
+              "<strong>the argument goes</strong> 是插入语，标明这是政府的论点。",
+              "car-driving pensioner 代表<strong>普通纳税人</strong>，stockbroker 代表<strong>铁路使用者</strong>，两者形成对比。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Equally, there is a sense that the travails of commuters in the South East, many of whom will face among the biggest rises, have received too much attention compared to those who must endure the relatively poor infrastructure of the Midlands and the North.",
+            "cn": "同样，人们感到，与那些不得不忍受中部和北部相对落后基础设施的人相比，东南部通勤者的艰辛——其中许多人将面临最大的票价涨幅——受到了过多关注。",
+            "vocab": [
+              {"w": "travail", "ipa": "/ˈtræveɪl/", "pos": "n.", "cn": "艰辛；艰难处境", "gk": false},
+              {"w": "infrastructure", "ipa": "/ˈɪnfrəstrʌktʃər/", "pos": "n.", "cn": "基础设施", "gk": true},
+              {"w": "endure", "ipa": "/ɪnˈdʊr/", "pos": "v.", "cn": "忍受；忍耐", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>there is a sense that...</strong>，that 引导同位语从句。",
+              "同位语从句：<strong>the travails of commuters in the South East have received too much attention</strong>。",
+              "<strong>many of whom will face among the biggest rises</strong> 是\"代词 + of whom\"引导的非限制性定语从句，修饰 commuters。",
+              "<strong>compared to those who must endure the relatively poor infrastructure of the Midlands and the North</strong> 是过去分词短语作比较状语。"
+            ]
+          },
+          {
+            "en": "However, over the past 12 months, those commuters have also experienced some of the worst rail strikes in years.",
+            "cn": "然而，在过去 12 个月里，这些通勤者也经历了多年来最严重的铁路罢工。",
+            "vocab": [
+              {"w": "rail strike", "ipa": "", "pos": "n.", "cn": "铁路罢工", "gk": false},
+              {"w": "in years", "ipa": "", "pos": "phr.", "cn": "多年来", "gk": true}
+            ],
+            "syntax": [
+              "<strong>However</strong> 是转折词，将论述从\"涨价理由\"转向\"服务现状\"。",
+              "主干：<strong>those commuters have also experienced some of the worst rail strikes in years</strong>。"
+            ]
+          },
+          {
+            "en": "It is all very well train operators trumpeting the improvements they are making to the network, but passengers should be able to expect a basic level of service for the substantial sums they are now paying to travel.",
+            "cn": "铁路运营商当然尽可以吹嘘自己如何改善了铁路网，但乘客既然支付了高昂的乘车费用，就理应可以要求基本水平的服务。",
+            "vocab": [
+              {"w": "trumpet", "ipa": "/ˈtrʌmpɪt/", "pos": "v.", "cn": "吹嘘；大肆宣扬", "gk": true},
+              {"w": "substantial", "ipa": "/səbˈstænʃl/", "pos": "adj.", "cn": "大量的；可观的", "gk": true},
+              {"w": "a basic level of", "ipa": "", "pos": "phr.", "cn": "基本水平的", "gk": true}
+            ],
+            "syntax": [
+              "本句由 but 连接两个转折分句。",
+              "第一分句：<strong>It is all very well train operators trumpeting the improvements</strong>，It is all very well... 意为\"……当然可以，但是……\"，暗示后文才是重点。",
+              "<strong>they are making to the network</strong> 是省略关系代词的定语从句，修饰 improvements。",
+              "第二分句：<strong>passengers should be able to expect a basic level of service for the substantial sums they are now paying to travel</strong>，but 之后暗含<strong>运营商未能提供基本服务</strong>。"
+            ]
+          },
+          {
+            "en": "The responsibility for the latest wave of strikes rests on the unions.",
+            "cn": "最近一波罢工的责任在于工会。",
+            "vocab": [
+              {"w": "responsibility", "ipa": "/rɪˌspɑːnsəˈbɪləti/", "pos": "n.", "cn": "责任", "gk": true},
+              {"w": "rest on", "ipa": "", "pos": "phr.", "cn": "在于；取决于", "gk": true},
+              {"w": "union", "ipa": "/ˈjuːniən/", "pos": "n.", "cn": "工会", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The responsibility for the latest wave of strikes rests on the unions</strong>。",
+              "rest on 意为\"在于\"，表示责任归属。"
+            ]
+          },
+          {
+            "en": "However, there is a strong case that those who have been worst affected by industrial action should receive compensation for the disruption they have suffered.",
+            "cn": "然而，有充分理由认为，那些受罢工影响最严重的人应该为他们所遭受的中断获得赔偿。",
+            "vocab": [
+              {"w": "a strong case", "ipa": "", "pos": "phr.", "cn": "充分的理由", "gk": false},
+              {"w": "industrial action", "ipa": "", "pos": "n.", "cn": "罢工；工业行动", "gk": false},
+              {"w": "compensation", "ipa": "/ˌkɑːmpenˈseɪʃn/", "pos": "n.", "cn": "补偿；赔偿", "gk": true},
+              {"w": "disruption", "ipa": "/dɪsˈrʌpʃn/", "pos": "n.", "cn": "中断；扰乱", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>there is a strong case that...</strong>，that 引导同位语从句。",
+              "同位语从句：<strong>those should receive compensation for the disruption</strong>。",
+              "<strong>who have been worst affected by industrial action</strong> 是 who 引导的定语从句，修饰 those。",
+              "<strong>they have suffered</strong> 是省略关系代词的定语从句，修饰 the disruption。"
+            ]
+          },
+          {
+            "en": "The Government has pledged to change the law to introduce a minimum service requirement so that, even when strikes occur, services can continue to operate.",
+            "cn": "政府已承诺修改法律，引入最低服务要求，以便即使发生罢工，服务也能继续运营。",
+            "vocab": [
+              {"w": "pledge", "ipa": "/pledʒ/", "pos": "v.", "cn": "承诺；保证", "gk": true},
+              {"w": "minimum service requirement", "ipa": "", "pos": "n.", "cn": "最低服务要求", "gk": false},
+              {"w": "occur", "ipa": "/əˈkɜːr/", "pos": "v.", "cn": "发生", "gk": true}
+            ],
+            "syntax": [
+              "主干：<strong>The Government has pledged to change the law to introduce a minimum service requirement</strong>。",
+              "<strong>so that, even when strikes occur, services can continue to operate</strong> 是 so that 引导的目的状语从句，含 even when 引导的让步状语从句。"
+            ]
+          },
+          {
+            "en": "This should form part of a wider package of measures to address the long-running problems on Britain's railways.",
+            "cn": "这应成为解决英国铁路长期存在问题的一揽子措施的一部分。",
+            "vocab": [
+              {"w": "a package of measures", "ipa": "", "pos": "n.", "cn": "一揽子措施", "gk": false},
+              {"w": "address", "ipa": "/əˈdres/", "pos": "v.", "cn": "解决；应对", "gk": true},
+              {"w": "long-running", "ipa": "", "pos": "adj.", "cn": "长期的；持续很久的", "gk": false}
+            ],
+            "syntax": [
+              "主干：<strong>This should form part of a wider package of measures</strong>。",
+              "<strong>to address the long-running problems on Britain's railways</strong> 是动词不定式作目的状语。"
+            ]
+          }
+        ],
+        [
+          {
+            "en": "Yes, more investment is needed, but passengers will not be willing to pay more indefinitely if they must also endure cramped, unreliable services, punctuated by regular chaos when timetables are changed, or planned maintenance is managed incompetently.",
+            "cn": "是的，需要更多投资，但如果乘客还必须忍受拥挤、不可靠的服务，并经常因时刻表变更或计划性维护管理不善而陷入混乱，他们就不会愿意无限期地支付更多费用。",
+            "vocab": [
+              {"w": "indefinitely", "ipa": "/ɪnˈdefɪnətli/", "pos": "adv.", "cn": "无限期地", "gk": true},
+              {"w": "cramped", "ipa": "/kræmpt/", "pos": "adj.", "cn": "拥挤的；狭窄的", "gk": true},
+              {"w": "punctuate", "ipa": "/ˈpʌŋktʃueɪt/", "pos": "v.", "cn": "不时打断；点缀", "gk": true},
+              {"w": "chaos", "ipa": "/ˈkeɪɑːs/", "pos": "n.", "cn": "混乱", "gk": true},
+              {"w": "timetable", "ipa": "/ˈtaɪmteɪbl/", "pos": "n.", "cn": "时刻表", "gk": true},
+              {"w": "maintenance", "ipa": "/ˈmeɪntənəns/", "pos": "n.", "cn": "维护；保养", "gk": true},
+              {"w": "incompetently", "ipa": "/ɪnˈkɑːmpɪtəntli/", "pos": "adv.", "cn": "不称职地；无能地", "gk": true}
+            ],
+            "syntax": [
+              "本句由 but 连接两个转折分句。",
+              "第一分句：<strong>Yes, more investment is needed</strong>，让步。",
+              "第二分句：<strong>passengers will not be willing to pay more indefinitely if they must also endure cramped, unreliable services</strong>，含 if 引导的条件状语从句。",
+              "<strong>punctuated by regular chaos when timetables are changed, or planned maintenance is managed incompetently</strong> 是过去分词短语作后置定语，修饰 services，含 when 引导的定语从句修饰 chaos。"
+            ]
+          },
+          {
+            "en": "The threat of nationalisation may have been seen off for now, but it will return with a vengeance if the justified anger of passengers is not addressed in short order.",
+            "cn": "国有化的威胁目前可能已被暂时击退，但如果乘客的合理愤怒得不到迅速解决，它将报复性地卷土重来。",
+            "vocab": [
+              {"w": "nationalisation", "ipa": "/ˌnæʃnələˈzeɪʃn/", "pos": "n.", "cn": "国有化", "gk": true},
+              {"w": "see off", "ipa": "", "pos": "phr.", "cn": "击退；赶走", "gk": true},
+              {"w": "with a vengeance", "ipa": "", "pos": "phr.", "cn": "报复性地；猛烈地", "gk": false},
+              {"w": "justified", "ipa": "/ˈdʒʌstɪfaɪd/", "pos": "adj.", "cn": "合理的；正当的", "gk": true},
+              {"w": "in short order", "ipa": "", "pos": "phr.", "cn": "迅速地；立即", "gk": false}
+            ],
+            "syntax": [
+              "本句由 but 连接两个转折分句。",
+              "第一分句：<strong>The threat of nationalisation may have been seen off for now</strong>，may have been 表示对过去可能性的推测。",
+              "第二分句：<strong>it will return with a vengeance if the justified anger of passengers is not addressed in short order</strong>，含 if 引导的条件状语从句。",
+              "<strong>with a vengeance</strong> 意为\"报复性地、猛烈地\"，暗示国有化将以更强烈的形式回归。"
+            ]
+          }
+        ]
+      ],
+      "syllabusWords": [
+        {"w": "a basic level of", "ipa": "", "pos": "phr.", "cn": "基本水平的"},
+        {"w": "a fraction", "ipa": "", "pos": "phr.", "cn": "一点点；略微"},
+        {"w": "a package of measures", "ipa": "", "pos": "n.", "cn": "一揽子措施"},
+        {"w": "a strong case", "ipa": "", "pos": "phr.", "cn": "充分的理由"},
+        {"w": "address", "ipa": "/əˈdres/", "pos": "v.", "cn": "解决；应对"},
+        {"w": "bear", "ipa": "/ber/", "pos": "v.", "cn": "承担；承受"},
+        {"w": "chaos", "ipa": "/ˈkeɪɑːs/", "pos": "n.", "cn": "混乱"},
+        {"w": "commute", "ipa": "/kəˈmjuːt/", "pos": "n.", "cn": "通勤"},
+        {"w": "compensation", "ipa": "/ˌkɑːmpenˈseɪʃn/", "pos": "n.", "cn": "补偿；赔偿"},
+        {"w": "Consumer Price Index", "ipa": "", "pos": "n.", "cn": "消费者价格指数"},
+        {"w": "cramped", "ipa": "/kræmpt/", "pos": "adj.", "cn": "拥挤的；狭窄的"},
+        {"w": "disruption", "ipa": "/dɪsˈrʌpʃn/", "pos": "n.", "cn": "中断；扰乱"},
+        {"w": "endure", "ipa": "/ɪnˈdʊr/", "pos": "v.", "cn": "忍受；忍耐"},
+        {"w": "grimly", "ipa": "/ˈɡrɪmli/", "pos": "adv.", "cn": "严峻地；冷酷地"},
+        {"w": "have no option but to", "ipa": "", "pos": "phr.", "cn": "别无选择只能……"},
+        {"w": "impose...on...", "ipa": "", "pos": "phr.", "cn": "将……强加于……"},
+        {"w": "in short order", "ipa": "", "pos": "phr.", "cn": "迅速地；立即"},
+        {"w": "in years", "ipa": "", "pos": "phr.", "cn": "多年来"},
+        {"w": "incompetently", "ipa": "/ɪnˈkɑːmpɪtəntli/", "pos": "adv.", "cn": "不称职地；无能地"},
+        {"w": "indefinitely", "ipa": "/ɪnˈdefɪnətli/", "pos": "adv.", "cn": "无限期地"},
+        {"w": "industrial action", "ipa": "", "pos": "n.", "cn": "罢工；工业行动"},
+        {"w": "inflation", "ipa": "/ɪnˈfleɪʃn/", "pos": "n.", "cn": "通货膨胀"},
+        {"w": "infrastructure", "ipa": "/ˈɪnfrəstrʌktʃər/", "pos": "n.", "cn": "基础设施"},
+        {"w": "justified", "ipa": "/ˈdʒʌstɪfaɪd/", "pos": "adj.", "cn": "合理的；正当的"},
+        {"w": "justify", "ipa": "/ˈdʒʌstɪfaɪ/", "pos": "v.", "cn": "证明……有理；为……辩护"},
+        {"w": "long-running", "ipa": "", "pos": "adj.", "cn": "长期的；持续很久的"},
+        {"w": "maintenance", "ipa": "/ˈmeɪntənəns/", "pos": "n.", "cn": "维护；保养"},
+        {"w": "minimum service requirement", "ipa": "", "pos": "n.", "cn": "最低服务要求"},
+        {"w": "nationalisation", "ipa": "/ˌnæʃnələˈzeɪʃn/", "pos": "n.", "cn": "国有化"},
+        {"w": "occur", "ipa": "/əˈkɜːr/", "pos": "v.", "cn": "发生"},
+        {"w": "on the grounds that", "ipa": "", "pos": "phr.", "cn": "以……为理由"},
+        {"w": "operator", "ipa": "/ˈɑːpəreɪtər/", "pos": "n.", "cn": "运营商；经营者"},
+        {"w": "pensioner", "ipa": "/ˈpenʃənər/", "pos": "n.", "cn": "养老金领取者"},
+        {"w": "pledge", "ipa": "/pledʒ/", "pos": "v.", "cn": "承诺；保证"},
+        {"w": "punctuate", "ipa": "/ˈpʌŋktʃueɪt/", "pos": "v.", "cn": "不时打断；点缀"},
+        {"w": "rail passenger fare", "ipa": "", "pos": "n.", "cn": "铁路客运票价"},
+        {"w": "rail strike", "ipa": "", "pos": "n.", "cn": "铁路罢工"},
+        {"w": "responsibility", "ipa": "/rɪˌspɑːnsəˈbɪləti/", "pos": "n.", "cn": "责任"},
+        {"w": "rest on", "ipa": "", "pos": "phr.", "cn": "在于；取决于"},
+        {"w": "ritual", "ipa": "/ˈrɪtʃuəl/", "pos": "n.", "cn": "惯例；仪式"},
+        {"w": "see off", "ipa": "", "pos": "phr.", "cn": "击退；赶走"},
+        {"w": "stockbroker", "ipa": "/ˈstɑːkbroʊkər/", "pos": "n.", "cn": "股票经纪人"},
+        {"w": "substantial", "ipa": "/səbˈstænʃl/", "pos": "adj.", "cn": "大量的；可观的"},
+        {"w": "subsidise", "ipa": "/ˈsʌbsɪdaɪz/", "pos": "v.", "cn": "补贴；资助"},
+        {"w": "successive", "ipa": "/səkˈsesɪv/", "pos": "adj.", "cn": "连续的；历届的"},
+        {"w": "taxpayer", "ipa": "/ˈtækspeɪər/", "pos": "n.", "cn": "纳税人"},
+        {"w": "the argument goes", "ipa": "", "pos": "phr.", "cn": "这种观点认为"},
+        {"w": "timetable", "ipa": "/ˈtaɪmteɪbl/", "pos": "n.", "cn": "时刻表"},
+        {"w": "travail", "ipa": "/ˈtræveɪl/", "pos": "n.", "cn": "艰辛；艰难处境"},
+        {"w": "trumpet", "ipa": "/ˈtrʌmpɪt/", "pos": "v.", "cn": "吹嘘；大肆宣扬"},
+        {"w": "union", "ipa": "/ˈjuːniən/", "pos": "n.", "cn": "工会"},
+        {"w": "well above", "ipa": "", "pos": "phr.", "cn": "远高于"},
+        {"w": "with a vengeance", "ipa": "", "pos": "phr.", "cn": "报复性地；猛烈地"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ky.skillpack/v1/listening.json",
+  "title": "听力出题 / 组卷结果",
+  "description": "六级及以上难度的听力生成结果。单篇与整卷共用；整卷 25 题（A 8 / B 7 / C 10），单篇按 section 内题号连续编号。答案只允许 A-D 单字母，evidence 必须能指认到原文一句。",
+  "type": "object",
+  "required": ["subject", "mode", "paper", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "subject": { "const": "listening" },
+    "mode": {
+      "enum": ["listen-drill", "listen-paper", "listen-lecture", "listen-academic"],
+      "description": "listen-drill 单篇练习；listen-paper 整卷 25 题；listen-lecture 讲座单篇（Section C）；listen-academic 含 Q&A 的学术问答篇。"
+    },
+    "paper": {
+      "type": "object",
+      "required": ["title", "level", "wpm", "totalCount", "minutes"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 2 },
+        "level": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "wpm": { "type": "integer", "minimum": 100, "maximum": 190 },
+        "scene": { "type": "string" },
+        "totalScore": { "type": "number", "exclusiveMinimum": 0, "maximum": 248.5 },
+        "totalCount": { "type": "integer", "minimum": 1, "maximum": 25 },
+        "minutes": { "type": "integer", "minimum": 3, "maximum": 40 },
+        "audio": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "voice": { "type": "string" },
+            "rate": { "type": "string", "pattern": "^[+-]\\d{1,2}%$" },
+            "durationSec": { "type": "integer", "minimum": 30 },
+            "subtitles": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "questions"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "enum": ["A", "B", "C"] },
+          "type": { "enum": ["conversation", "passage", "lecture", "qa"] },
+          "topic": { "type": "string" },
+          "wordCount": { "type": "integer", "minimum": 120, "maximum": 700 },
+          "seconds": { "type": "integer", "minimum": 60, "maximum": 300 },
+          "questions": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 4,
+            "items": { "type": "integer", "minimum": 1, "maximum": 25 }
+          }
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 25,
+      "items": { "$ref": "#/definitions/item" }
+    },
+    "transcript": {
+      "type": "array",
+      "description": "可选：带说话人与时间轴的原文，L2 标注直接复用。",
+      "items": {
+        "type": "object",
+        "required": ["speaker", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "speaker": { "type": "string", "minLength": 1 },
+          "text": { "type": "string", "minLength": 2 },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "answerFor": { "type": "integer", "minimum": 1, "maximum": 25 }
+        }
+      }
+    },
+    "coach": { "type": "string", "minLength": 2 }
+  },
+  "definitions": {
+    "item": {
+      "type": "object",
+      "required": ["no", "type", "stem", "options", "answer", "evidence", "distractors"],
+      "additionalProperties": false,
+      "properties": {
+        "no": { "type": "integer", "minimum": 1, "maximum": 25 },
+        "type": {
+          "enum": ["gist", "detail", "purpose", "attitude", "function", "stance", "organization", "inference", "numeric"],
+          "description": "gist 主旨 / detail 细节 / purpose 目的 / attitude 态度 / function 功能 / stance 立场 / organization 组织 / inference 推论 / numeric 数字"
+        },
+        "stem": { "type": "string", "minLength": 8 },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["key", "text"],
+            "additionalProperties": false,
+            "properties": {
+              "key": { "enum": ["A", "B", "C", "D"] },
+              "text": { "type": "string", "minLength": 3 }
+            }
+          }
+        },
+        "answer": { "enum": ["A", "B", "C", "D"] },
+        "evidence": {
+          "type": "object",
+          "required": ["sentence"],
+          "additionalProperties": false,
+          "properties": {
+            "sentence": { "type": "string", "minLength": 8, "description": "原文答案句，逐字引用" },
+            "signal": { "enum": ["contrast", "cause", "example", "hedge", "correction", "conclusion", "none"] },
+            "seconds": { "type": "number", "minimum": 0 }
+          }
+        },
+        "distractors": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["key", "trap"],
+            "additionalProperties": false,
+            "properties": {
+              "key": { "enum": ["A", "B", "C", "D"] },
+              "trap": {
+                "enum": ["verbatim", "scope", "opposite", "fabricated", "mismatch"],
+                "description": "verbatim 原词搬运 / scope 范围伸缩 / opposite 语义相反 / fabricated 无中生有 / mismatch 张冠李戴"
+              }
+            }
+          }
+        },
+        "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "numeric" } } },
+          "then": { "required": ["evidence"], "properties": { "evidence": { "required": ["seconds"] } } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "function" } } },
+          "then": { "properties": { "evidence": { "properties": { "signal": { "enum": ["example", "correction", "hedge", "contrast"] } } } } }
+        }
+      ]
+    }
+  }
+}

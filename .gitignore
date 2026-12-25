@@ -1,0 +1,22 @@
+node_modules/
+dist/
+android-shell/work/
+__pycache__/
+*.pyc
+*.local
+
+# 构建产物 APK 与本地签名密钥（保留在磁盘，不进版本库）
+android-shell/out/
+*.jks
+
+# 大体积离线 TTS 声库权重（保留在磁盘，不进版本库）
+public/tts/voices/*.onnx
+
+# 个人旧数据备份（含历史配置与密钥，不进版本库）
+docs/backup/
+
+# Local signing credentials
+.env
+.env.*
+*.keystore
+key.properties

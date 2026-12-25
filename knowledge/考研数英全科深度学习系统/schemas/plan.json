@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ky.skillpack/v1/plan.json",
+  "title": "复习规划",
+  "description": "三轮复习规划（基础 → 强化 → 冲刺），可被课表层 KY_WV32 读取成待办。",
+  "type": "object",
+  "required": ["subject", "rounds", "daily"],
+  "additionalProperties": false,
+  "properties": {
+    "subject": { "enum": ["eng1", "math1", "math2", "math3", "all"] },
+    "startDate": { "type": "string", "format": "date" },
+    "examDate": { "type": "string", "format": "date" },
+    "totalWeeks": { "type": "integer", "minimum": 1, "maximum": 104 },
+    "weeklyHours": { "type": "number", "minimum": 1, "maximum": 80 },
+    "targetScore": { "type": "number", "minimum": 0, "maximum": 500 },
+    "weeks": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 104,
+      "items": {
+        "type": "object",
+        "required": ["week", "focus"],
+        "additionalProperties": false,
+        "properties": {
+          "week": { "type": "integer", "minimum": 1 },
+          "focus": { "type": "string", "minLength": 2 },
+          "tasks": { "type": "array", "items": { "type": "string", "minLength": 2 } }
+        }
+      }
+    },
+    "diagnosis": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline": { "type": "string" },
+        "weakPoints": { "type": "array", "items": { "type": "string" } },
+        "targetScore": { "type": "number", "minimum": 0, "maximum": 150 }
+      }
+    },
+    "rounds": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["no", "name", "weeks", "goals"],
+        "additionalProperties": false,
+        "properties": {
+          "no": { "enum": [1, 2, 3] },
+          "name": { "enum": ["基础", "强化", "冲刺"] },
+          "weeks": { "type": "integer", "minimum": 1 },
+          "goals": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 2 } },
+          "materials": { "type": "array", "items": { "type": "string" } },
+          "milestones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["week", "check"],
+              "additionalProperties": false,
+              "properties": {
+                "week": { "type": "integer", "minimum": 1 },
+                "check": { "type": "string", "minLength": 2 },
+                "target": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "daily": {
+      "type": "object",
+      "required": ["minutes"],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": { "type": "integer", "minimum": 20, "maximum": 900 },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "minutes"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "type": "string", "minLength": 2 },
+              "minutes": { "type": "integer", "minimum": 5 },
+              "task": { "type": "string" },
+              "review": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["risk", "fallback"],
+        "additionalProperties": false,
+        "properties": {
+          "risk": { "type": "string" },
+          "fallback": { "type": "string" }
+        }
+      }
+    },
+    "coach": { "type": "string" }
+  }
+}

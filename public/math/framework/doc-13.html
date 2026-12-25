@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>同济版目录与错题模板 · 数学框架</title>
+<script>
+window.MathJax = {
+  startup: { typeset: false },
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="../vendor/mathjax/tex-svg.js"></script>
+<style>
+  :root { --ink:#2b2419; --soft:#6f6759; --line:rgba(90,70,40,.22); --bg:#faf7f0; --card:#fffdf8; --accent:#b45f06; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 22px 16px 90px; }
+  .bar { position: sticky; top:0; z-index:5; display:flex; align-items:center; gap:10px;
+    padding:10px 4px; margin:-22px -16px 14px; background:rgba(250,247,240,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar a { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:.2em 0 .6em; }
+  h2 { font-size:1.22rem; margin:1.6em 0 .5em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.06rem; margin:1.3em 0 .4em; }
+  h4 { font-size:1rem; margin:1.1em 0 .35em; color:var(--soft); }
+  p, li { color:var(--ink); }
+  a { color:var(--accent); }
+  code { background:rgba(180,95,6,.09); padding:.1em .35em; border-radius:4px; font-size:.92em; }
+  pre { background:#2b2419; color:#f4ecd8; padding:12px 14px; border-radius:10px; overflow:auto; }
+  pre code { background:none; color:inherit; padding:0; }
+  blockquote { margin:1em 0; padding:.4em 1em; border-left:3px solid var(--accent);
+    background:rgba(180,95,6,.05); color:var(--soft); }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { background:rgba(180,95,6,.08); }
+  hr { border:0; border-top:1px solid var(--line); margin:1.6em 0; }
+  mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; }
+</style>
+</head>
+<body data-ky-doc="doc-13">
+<div class="wrap">
+  <div class="bar"><a href="./index.html">← 框架·速记目录</a> <span style="color:var(--soft);font-size:13px">同济版目录与错题模板</span></div>
+<h1 id="_1">考研数学一·同济版知识目录与错题模板</h1>
+<blockquote>
+<p>说明：高等数学、线性代数按同济第7版主线整理；概率论部分按考研数学一常用复习主线整理，后续你发具体教材目录，我可以再一键映射。</p>
+</blockquote>
+<h2 id="_2">一、复习优先级</h2>
+<ul>
+<li><strong>高数高频</strong>：函数极限连续、导数与微分、中值定理与导数应用、定积分、多元函数微分、重积分、曲线/曲面积分、级数</li>
+<li><strong>线代高频</strong>：行列式、矩阵、线性方程组、向量组、特征值与特征向量、二次型</li>
+<li><strong>概率高频</strong>：随机变量、二维随机变量、数字特征、大数定律与中心极限定理、参数估计、假设检验</li>
+<li><strong>线代第6章</strong>：线性空间与线性变换，先按拓展处理，复习时看你的老师/真题要求</li>
+</ul>
+<h2 id="_3">二、高等数学（同济第七版）</h2>
+<h3 id="_4">上册</h3>
+<h4 id="1">第1章 函数与极限</h4>
+<ul>
+<li>1.1 映射与函数</li>
+<li>1.2 数列的极限</li>
+<li>1.3 函数的极限</li>
+<li>1.4 无穷小与无穷大</li>
+<li>1.5 极限运算法则</li>
+<li>1.6 极限存在准则与两个重要极限</li>
+<li>1.7 无穷小的比较</li>
+<li>1.8 函数的连续性与间断点</li>
+<li>1.9 连续函数的运算与初等函数的连续性</li>
+<li>1.10 闭区间上连续函数的性质</li>
+</ul>
+<h4 id="2">第2章 导数与微分</h4>
+<ul>
+<li>2.1 导数概念</li>
+<li>2.2 函数的求导法则</li>
+<li>2.3 高阶导数</li>
+<li>2.4 隐函数及参数方程所确定的函数的导数、相关变化率</li>
+<li>2.5 函数的微分</li>
+</ul>
+<h4 id="3">第3章 微分中值定理与导数的应用</h4>
+<ul>
+<li>3.1 微分中值定理</li>
+<li>3.2 洛必达法则</li>
+<li>3.3 泰勒公式</li>
+<li>3.4 函数的单调性与曲线的凹凸性</li>
+<li>3.5 函数的极值与最大值最小值</li>
+<li>3.6 函数图形的描绘</li>
+<li>3.7 曲率</li>
+<li>3.8 方程的近似解</li>
+</ul>
+<h4 id="4">第4章 不定积分</h4>
+<ul>
+<li>4.1 不定积分的概念与性质</li>
+<li>4.2 换元积分法</li>
+<li>4.3 分部积分法</li>
+<li>4.4 有理函数的积分</li>
+<li>4.5 积分表的使用</li>
+</ul>
+<h4 id="5">第5章 定积分</h4>
+<ul>
+<li>5.1 定积分的概念与性质</li>
+<li>5.2 微积分基本公式</li>
+<li>5.3 定积分的换元法和分部积分法</li>
+<li>5.4 反常积分</li>
+<li>5.5 反常积分的审敛法、Γ函数</li>
+</ul>
+<h4 id="6">第6章 定积分的应用</h4>
+<ul>
+<li>6.1 定积分的元素法</li>
+<li>6.2 定积分在几何学上的应用：面积、体积、弧长</li>
+<li>6.3 定积分在物理学上的应用：功、水压力、引力</li>
+</ul>
+<h4 id="7">第7章 微分方程</h4>
+<ul>
+<li>7.1 微分方程的基本概念</li>
+<li>7.2 可分离变量的微分方程</li>
+<li>7.3 齐次方程与可化为齐次的方程</li>
+<li>7.4 一阶线性微分方程、伯努利方程</li>
+<li>7.5 可降阶的高阶微分方程</li>
+<li>7.6 高阶线性微分方程</li>
+<li>7.7 常系数齐次线性微分方程</li>
+<li>7.8 常系数非齐次线性微分方程</li>
+<li>7.9 欧拉方程</li>
+<li>7.10 常系数线性微分方程组解法举例</li>
+</ul>
+<h3 id="_5">下册</h3>
+<h4 id="8">第8章 向量代数与空间解析几何</h4>
+<ul>
+<li>8.1 向量及其线性运算</li>
+<li>8.2 数量积、向量积、混合积</li>
+<li>8.3 平面及其方程</li>
+<li>8.4 空间直线及其方程</li>
+<li>8.5 曲面及其方程</li>
+<li>8.6 空间曲线及其方程</li>
+</ul>
+<h4 id="9">第9章 多元函数微分法及其应用</h4>
+<ul>
+<li>9.1 多元函数的基本概念</li>
+<li>9.2 偏导数</li>
+<li>9.3 全微分</li>
+<li>9.4 多元复合函数的求导法则</li>
+<li>9.5 隐函数的求导公式</li>
+<li>9.6 多元函数微分学的几何应用</li>
+<li>9.7 方向导数与梯度</li>
+<li>9.8 多元函数的极值及其求法</li>
+<li>9.9 二元函数的泰勒公式</li>
+<li>9.10 最小二乘法</li>
+</ul>
+<h4 id="10">第10章 重积分</h4>
+<ul>
+<li>10.1 二重积分的概念与性质</li>
+<li>10.2 二重积分的计算法</li>
+<li>10.3 三重积分</li>
+<li>10.4 重积分的应用</li>
+<li>10.5 含参变量的积分</li>
+</ul>
+<h4 id="11">第11章 曲线积分与曲面积分</h4>
+<ul>
+<li>11.1 对弧长的曲线积分</li>
+<li>11.2 对坐标的曲线积分</li>
+<li>11.3 格林公式及其应用</li>
+<li>11.4 对面积的曲面积分</li>
+<li>11.5 对坐标的曲面积分</li>
+<li>11.6 高斯公式、通量与散度</li>
+<li>11.7 斯托克斯公式、环流量与旋度</li>
+</ul>
+<h4 id="12">第12章 无穷级数</h4>
+<ul>
+<li>12.1 常数项级数的概念和性质</li>
+<li>12.2 常数项级数的审敛法</li>
+<li>12.3 幂级数</li>
+<li>12.4 函数展开成幂级数</li>
+<li>12.5 函数的幂级数展开式的应用</li>
+<li>12.6 函数项级数的一致收敛性及一致收敛级数的基本性质</li>
+<li>12.7 傅里叶级数</li>
+<li>12.8 一般周期函数的傅里叶级数</li>
+</ul>
+<h2 id="_6">三、线性代数（同济第七版）</h2>
+<h4 id="1_1">第1章 行列式</h4>
+<ul>
+<li>二阶与三阶行列式</li>
+<li>n阶行列式的定义</li>
+<li>行列式的性质</li>
+<li>行列式按行（列）展开</li>
+<li>克拉默法则</li>
+</ul>
+<h4 id="2_1">第2章 矩阵及其运算</h4>
+<ul>
+<li>矩阵</li>
+<li>矩阵的运算</li>
+<li>逆矩阵</li>
+<li>矩阵分块法</li>
+</ul>
+<h4 id="3_1">第3章 矩阵的初等变换与线性方程组</h4>
+<ul>
+<li>矩阵的初等变换</li>
+<li>矩阵的秩</li>
+<li>线性方程组的解</li>
+</ul>
+<h4 id="4_1">第4章 向量组的线性相关性</h4>
+<ul>
+<li>向量组及其线性组合</li>
+<li>向量组的线性相关性</li>
+<li>向量组的秩</li>
+<li>线性方程组的解的结构</li>
+<li>向量空间</li>
+</ul>
+<h4 id="5_1">第5章 相似矩阵及二次型</h4>
+<ul>
+<li>向量的内积、长度及正交性</li>
+<li>方阵的特征值与特征向量</li>
+<li>相似矩阵</li>
+<li>对称矩阵的对角化</li>
+<li>二次型及其标准形</li>
+<li>用配方法化二次型成标准形</li>
+<li>正定二次型</li>
+</ul>
+<h4 id="6_1">第6章 线性空间与线性变换【拓展】</h4>
+<ul>
+<li>线性空间的定义与性质</li>
+<li>维数、基与坐标</li>
+<li>基变换与坐标变换</li>
+<li>线性变换</li>
+<li>线性变换的矩阵表示式</li>
+</ul>
+<h2 id="_7">四、概率论与数理统计（考研数学一主线）</h2>
+<h4 id="1_2">第1章 随机事件与概率</h4>
+<ul>
+<li>随机事件及其运算</li>
+<li>概率的定义与确定方法</li>
+<li>概率的性质</li>
+<li>条件概率</li>
+<li>独立性</li>
+</ul>
+<h4 id="2_2">第2章 随机变量及其分布</h4>
+<ul>
+<li>随机变量与分布函数</li>
+<li>离散型随机变量</li>
+<li>连续型随机变量</li>
+<li>常见分布：0-1、二项、泊松、均匀、指数、正态</li>
+<li>随机变量函数的分布</li>
+</ul>
+<h4 id="3_2">第3章 多维随机变量</h4>
+<ul>
+<li>二维/多维随机变量及联合分布</li>
+<li>边缘分布</li>
+<li>条件分布</li>
+<li>独立性</li>
+<li>和、差、积、商的分布</li>
+<li>卷积</li>
+</ul>
+<h4 id="4_2">第4章 随机变量的数字特征</h4>
+<ul>
+<li>数学期望</li>
+<li>方差与标准差</li>
+<li>协方差与相关系数</li>
+<li>矩、协方差矩阵</li>
+</ul>
+<h4 id="5_2">第5章 大数定律与中心极限定理</h4>
+<ul>
+<li>切比雪夫不等式</li>
+<li>大数定律</li>
+<li>中心极限定理</li>
+<li>二项分布的正态近似</li>
+</ul>
+<h4 id="6_2">第6章 数理统计的基本概念</h4>
+<ul>
+<li>总体与样本</li>
+<li>统计量与抽样分布</li>
+<li>样本均值、样本方差</li>
+<li>次序统计量</li>
+<li>三大抽样分布：χ²、t、F</li>
+</ul>
+<h4 id="7_1">第7章 参数估计</h4>
+<ul>
+<li>点估计</li>
+<li>矩估计</li>
+<li>极大似然估计</li>
+<li>无偏估计与有效估计</li>
+<li>区间估计</li>
+</ul>
+<h4 id="8_1">第8章 假设检验</h4>
+<ul>
+<li>假设检验的基本思想</li>
+<li>单个参数的检验</li>
+<li>两个参数的检验</li>
+<li>拟合优度检验</li>
+</ul>
+<h2 id="_8">五、知识点整理模板</h2>
+<h3 id="1_3">1. 知识点卡片</h3>
+<pre><code class="language-md">- 章节：
+- 小节：
+- 知识点标题：
+- 核心结论：
+- 适用条件：
+- 常用公式：
+- 典型题型：
+- 易错点：
+- 1分钟复述：
+- 熟练度：未掌握 / 认识 / 会做 / 熟练
+</code></pre>
+<h3 id="2_3">2. 错题卡片</h3>
+<pre><code class="language-md">- 来源：教材 / 习题 / 真题 / 模考
+- 日期：
+- 章节：
+- 题型：
+- 我的错误：
+- 错因归类：概念 / 计算 / 变形 / 审题 / 方法选择
+- 正确思路：
+- 关键一步：
+- 相关知识点：
+- 复做结果：
+- 下次复习提醒：
+</code></pre>
+<h3 id="3_3">3. 每章收尾模板</h3>
+<pre><code class="language-md">- 本章核心公式：
+- 本章三类常考题：
+- 本章最容易错的点：
+- 本章一页总结：
+- 待补题目：
+</code></pre>
+<h2 id="_9">六、后续使用方式</h2>
+<ul>
+<li>你发一页题、一个章节名、或者一组错题，我会直接按这个目录帮你归类</li>
+<li>我也可以把每章继续整理成“公式清单 + 题型清单 + 易错点清单”</li>
+<li>如果你希望，我下一步就从 <strong>第1章函数与极限</strong> 开始给你做“考研版速记卡”</li>
+</ul>
+</div>
+<script>
+/* 分块渐进排版（KY-Toolkit）*/
+(function(){
+  var CHUNK = 30;
+  function groups(){
+    var root=document.querySelector(".wrap")||document.body;
+    var kids=[],all=root.children,i,t;
+    for(i=0;i<all.length;i++){var tg=all[i].tagName;if(tg!=="SCRIPT"&&tg!=="STYLE")kids.push(all[i]);}
+    var out=[],cur=[],cnt=0,d2=0,br=0;
+    function flush(){if(cur.length){out.push(cur);cur=[];cnt=0;d2=0;br=0;}}
+    for(i=0;i<kids.length;i++){
+      t=kids[i].textContent||"";
+      cur.push(kids[i]);
+      cnt+=t.split("$").length-1;
+      d2+=(t.split("$$").length-1)%2;
+      br+=(t.split("\\[").length-1)-(t.split("\\]").length-1);
+      if(cnt>=CHUNK&&d2%2===0&&br===0)flush();
+    }
+    flush();return out;
+  }
+  function run(){
+    var gs=groups(),i=0;
+    function step(){
+      if(i>=gs.length)return;
+      var batch=gs[i++],p=null;
+      try{p=MathJax.typesetPromise(batch);}catch(e){p=null;}
+      if(p&&p.then)p.then(function(){setTimeout(step,0);},function(){setTimeout(step,30);});
+      else setTimeout(step,30);
+    }
+    step();
+  }
+  function boot(){
+    try{
+      if(window.MathJax&&window.MathJax.startup&&window.MathJax.startup.promise){window.MathJax.startup.promise.then(run,run);return;}
+    }catch(e){}
+    setTimeout(boot,150);
+  }
+  boot();
+})();
+</script>
+
+<script>
+/* offline guard: 拦截外链跳转，保持在本 App 内 */
+(function(){document.addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(/^https?:/i.test(h)){e.preventDefault();}},true);})();
+/* mathjax watchdog: 页面没有公式就不提示；有公式且 15s 仍未就绪才提示 */
+(function(){setTimeout(function(){try{var w=document.querySelector(".wrap");var t=(w?w.textContent:(document.body?document.body.innerText:""))||"";if(t.indexOf("$")<0)return;if(window.MathJax&&window.MathJax.typesetPromise)return;var d=document.createElement("div");d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#fff4e0;color:#7a5200;border-top:1px solid #e0b463;font:12.5px/1.5 -apple-system,PingFang SC,sans-serif;padding:8px 12px;";d.textContent="⚠ 公式渲染组件（MathJax）未加载，公式暂以源码显示。请重启 App 后重试。";(document.body||document.documentElement).appendChild(d);}catch(e){}},15000);})();
+</script>
+
+<script src="ky-fbridge.js"></script>
+</body>
+</html>
