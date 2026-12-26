@@ -4,18 +4,26 @@ import { clear, downloadJson, el, showToast } from '../../core/dom'
 import { button, confirmAction, openPanel } from '../../core/ui'
 import {
   applyReview,
+  batchMarkMastered,
   computeStats,
   exportVocab,
   isWrong,
+  markWordWrong,
   loadSentRecords,
   loadVocabData,
+  loadVocabPlan,
+  markWordMastered,
   memoryCurve,
   mergeImport,
   parseImport,
+  planProgress,
+  previewReviewIntervals,
   recordSentResult,
   recordStatus,
+  restoreWordSnapshot,
   reviewHistory,
   saveVocabData,
+  saveVocabPlan,
   seedSample,
   selectWords,
   sentenceHash,
@@ -23,17 +31,33 @@ import {
   todayQueue,
   todayStr,
   totalReviews,
+  unmarkWordMastered,
   WORD_MAP
 } from './model'
-import type { FilterKey, SentMap } from './model'
+import type { FilterKey, SentMap, SrsRecord, VocabPlan, VocabMixMode, VocabPlanOrder } from './model'
 import { loadArticles } from '../../core/store'
+import { loadVocabSyncInfo, mcpSyncVocab, scheduleVocabSync } from '../../core/mcp'
 import type { Article } from '../reader/model'
 import { WORDS } from './data/words'
+import { STOPWORDS } from './data/stopwords'
 import { SIM_GROUPS, SYN_GROUPS } from './data/relations'
 import type { SimGroup, SynGroup } from './data/relations'
+import { matchesArticleVocabSurface } from './matcher'
 
 const PAGE_SIZE = 80
 const HIDE_MEANING_KEY = 'kynext_vocab_hidecn_v1'
+
+function formatSyncTime(iso: string): string {
+  const date = new Date(iso)
+  if (Number.isNaN(date.getTime())) return iso
+  return date.toLocaleString('zh-CN', {
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false
+  })
+}
 
 /* 释义默认可见；开启后列表与记忆卡先藏中文，避免一眼看到答案 */
 function loadHideMeaning(): boolean {
@@ -65,10 +89,204 @@ const FILTERS: Array<{ key: FilterKey; label: string }> = [
 
 const STATUS_LABEL = { new: '未学', learning: '学习中', mastered: '已掌握' } as const
 
+/** 离线浏览器语音朗读；不支持时静默降级。 */
+const AUTO_SPEAK_KEY = 'kynext_vocab_autospeak_v1'
+
+function loadAutoSpeak(): boolean {
+  try {
+    return localStorage.getItem(AUTO_SPEAK_KEY) !== '0'
+  } catch {
+    return true
+  }
+}
+
+function saveAutoSpeak(value: boolean): void {
+  try {
+    if (value) localStorage.setItem(AUTO_SPEAK_KEY, '1')
+    else localStorage.setItem(AUTO_SPEAK_KEY, '0')
+  } catch {
+    /* 无痕模式忽略 */
+  }
+}
+
+function ipaForWord(word: string): string {
+  const lower = word.toLowerCase()
+  for (const group of SIM_GROUPS) {
+    const hit = group.g.find((item) => item.w.toLowerCase() === lower)
+    if (hit?.ipa) return hit.ipa
+  }
+  return ''
+}
+
+function speakWord(word: string): void {
+  try {
+    if (typeof speechSynthesis === 'undefined' || !window.SpeechSynthesisUtterance) return
+    speechSynthesis.cancel()
+    const utterance = new SpeechSynthesisUtterance(word)
+    utterance.lang = 'en-US'
+    speechSynthesis.speak(utterance)
+  } catch {
+    /* 离线或无语音引擎时静默 */
+  }
+}
+
+function formatPosMeaning(cn: string): DocumentFragment {
+  const fragment = document.createDocumentFragment()
+  const re = /(^|[\s；;])(n\.|v\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|phr\.|num\.|art\.|int\.)/gi
+  let last = 0
+  let found = false
+  for (const match of cn.matchAll(re)) {
+    found = true
+    const index = match.index ?? 0
+    const sep = match[1] === ';' ? '；' : match[1]
+    const prefix = cn.slice(last, index) + sep
+    if (prefix) fragment.append(document.createTextNode(prefix))
+    fragment.append(el('span', { class: 'vocab-pos-tag', text: match[2] }))
+    last = index + match[0].length
+  }
+  if (!found) {
+    fragment.append(document.createTextNode(cn))
+  } else if (last < cn.length) {
+    fragment.append(document.createTextNode(cn.slice(last)))
+  }
+  return fragment
+}
+
+function svgIcon(paths: string[], size = 16): SVGSVGElement {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg')
+  svg.setAttribute('viewBox', '0 0 24 24')
+  svg.setAttribute('width', String(size))
+  svg.setAttribute('height', String(size))
+  svg.setAttribute('fill', 'none')
+  svg.setAttribute('stroke', 'currentColor')
+  svg.setAttribute('stroke-width', '1.75')
+  svg.setAttribute('stroke-linecap', 'round')
+  svg.setAttribute('stroke-linejoin', 'round')
+  svg.setAttribute('aria-hidden', 'true')
+  for (const d of paths) {
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path')
+    path.setAttribute('d', d)
+    svg.append(path)
+  }
+  return svg
+}
+
+function checkIcon(checked: boolean): SVGSVGElement {
+  return checked
+    ? svgIcon(['M5 12.5l4.2 4.2L19 7'])
+    : svgIcon(['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z'])
+}
+
+function modeIcon(name: string): SVGSVGElement {
+  if (name === '自测与拼写') return svgIcon(['M4 20h4L19 9l-4-4L4 16v4z', 'M13.5 6.5l4 4'])
+  if (name === '形近词') return svgIcon(['M4 5h6v14H4z', 'M14 5h6v14h-6z'])
+  if (name === '近义词') return svgIcon(['M4 8h14', 'M14 4l4 4-4 4', 'M20 16H6', 'M10 12l-4 4 4 4'])
+  return svgIcon(['M5 5h6a3 3 0 0 1 3 3v11a2 2 0 0 0-2-2H5z', 'M19 5h-3a3 3 0 0 0-3 3v11a2 2 0 0 1 2-2h4z'])
+}
+
+type ExampleSentence = { en: string; cn: string; title: string; id: string }
+
+let exampleIndex: { signature: string; entries: Array<{ word: string; item: ExampleSentence }> } | null = null
+
+/** 懒加载本地精读文章索引，零外网依赖；文章库变化时按签名自动重建。 */
+function findExampleSentences(word: string, max = 2): ExampleSentence[] {
+  const articles = loadArticles()
+  const signature = articles.map((article) => article.id).join('|')
+  if (!exampleIndex || exampleIndex.signature !== signature) {
+    const entries: Array<{ word: string; item: ExampleSentence }> = []
+    const segmenter = new Intl.Segmenter('en', { granularity: 'word' })
+    for (const article of articles) {
+      const title = article.headlineEm ? `${article.headline} ${article.headlineEm}` : article.headline
+      for (const paragraph of article.paragraphs) {
+        for (const sent of paragraph) {
+          const tokens = segmenter.segment(sent.en)
+          for (const token of tokens) {
+            if (!token.isWordLike) continue
+            entries.push({
+              word: token.segment.toLowerCase(),
+              item: { en: sent.en, cn: sent.cn, title, id: article.id }
+            })
+          }
+        }
+      }
+    }
+    exampleIndex = { signature, entries }
+  }
+  const out: ExampleSentence[] = []
+  const seen = new Set<string>()
+  for (const entry of exampleIndex.entries) {
+    if (out.length >= max) break
+    if (!matchesArticleVocabSurface(entry.word, word)) continue
+    if (seen.has(entry.item.en)) continue
+    seen.add(entry.item.en)
+    out.push(entry.item)
+  }
+  return out
+}
+
+function renderHighlightedSentence(en: string, targetWord: string): DocumentFragment {
+  const fragment = document.createDocumentFragment()
+  const segmenter = new Intl.Segmenter('en', { granularity: 'word' })
+  let cursor = 0
+  for (const seg of segmenter.segment(en)) {
+    if (!seg.isWordLike || !matchesArticleVocabSurface(seg.segment, targetWord)) continue
+    if (seg.index > cursor) fragment.append(document.createTextNode(en.slice(cursor, seg.index)))
+    fragment.append(el('mark', { class: 'vocab-example-hl', text: seg.segment }))
+    cursor = seg.index + seg.segment.length
+  }
+  if (cursor < en.length) fragment.append(document.createTextNode(en.slice(cursor)))
+  return fragment
+}
+
+function renderExamples(word: string, examples: ExampleSentence[]): HTMLElement | null {
+  if (!examples.length) return null
+  const list = el('div', { class: 'vocab-examples' }, el('h4', { text: '真题语境' }))
+  for (const item of examples) {
+    const source = button(item.title, {
+      variant: 'quiet',
+      size: 's',
+      className: 'vocab-example-source',
+      title: '打开对应精读文章',
+      onclick: () => {
+        location.hash = `#/read/${encodeURIComponent(item.id)}`
+      }
+    })
+    list.append(
+      el(
+        'div',
+        { class: 'vocab-example' },
+        el('p', { class: 'vocab-example-en' }, renderHighlightedSentence(item.en, word)),
+        item.cn ? el('p', { class: 'vocab-example-cn', text: item.cn }) : null,
+        source
+      )
+    )
+  }
+  return list
+}
+
+type UndoEntry = {
+  word: string
+  prevRec: SrsRecord | undefined
+  prevFav: boolean
+  prevNewToday: boolean
+  prevRevToday: number
+  prevPos: number
+  prevWords: string[]
+  prevRequeued: Record<string, number>
+  prevMasteredCount: number
+  prevCorrectCount: number
+  prevWrongWords: string[]
+}
+
 type Session = {
   words: string[]
   pos: number
   rated: number
+  undoStack: UndoEntry[]
+  requeued: Record<string, number>
+  masteredCount: number
+  correctCount: number
+  wrongReviewWords: string[]
 }
 
 type TestMode = 'en2cn' | 'cn2en' | 'mix'
@@ -171,15 +389,6 @@ function syncChoices(row: HTMLElement, values: Array<string | number>, active: s
   })
 }
 
-function stat(label: string, value: number): HTMLElement {
-  return el(
-    'div',
-    { class: 'vocab-stat' },
-    el('strong', { text: String(value) }),
-    el('span', { text: label })
-  )
-}
-
 export const mount: ModuleMount = (root, ctx) => {
   let data = loadVocabData()
   let filter: FilterKey = 'all'
@@ -189,6 +398,11 @@ export const mount: ModuleMount = (root, ctx) => {
   let test: TestSession | null = null
   let sent: SentSession | null = null
   let hideMeaning = loadHideMeaning()
+  let plan: VocabPlan = loadVocabPlan()
+  let autoSpeak = loadAutoSpeak()
+  let viewMode: 'card' | 'compact' = 'card'
+  let lastSpokenWord = ''
+  let revealCurrent: (() => void) | null = null
   let managing = false
   const selected = new Set<string>()
   const sentRecords: SentMap = loadSentRecords()
@@ -219,42 +433,470 @@ export const mount: ModuleMount = (root, ctx) => {
   /* 管理条计数同步：renderList 构建时把计数/删除按钮引用存到这里，勾选与搜索只同步此处不断整页 */
   let manageCountEl: HTMLElement | null = null
   let manageDeleteBtn: HTMLButtonElement | null = null
+  let manageMasterBtn: HTMLButtonElement | null = null
 
   function syncManageBar(): void {
-    if (manageCountEl) manageCountEl.textContent = String(selected.size)
+    const count = selected.size
+    if (manageCountEl) manageCountEl.textContent = String(count)
+    if (manageMasterBtn) {
+      manageMasterBtn.disabled = !count
+      manageMasterBtn.textContent = `✓ 标为已掌握${count ? `（${count}）` : ''}`
+    }
     if (manageDeleteBtn) {
-      manageDeleteBtn.disabled = !selected.size
-      manageDeleteBtn.textContent = `清除所选记录${selected.size ? `（${selected.size}）` : ''}`
+      const hasStudyRecord = Array.from(selected).some((word) => Boolean(data.srs[word] || data.fav[word]))
+      manageDeleteBtn.disabled = !count || !hasStudyRecord
+      manageDeleteBtn.textContent = `清除所选记录${count ? `（${count}）` : ''}`
     }
   }
 
+  const fileInput = el('input', {
+    type: 'file',
+    accept: '.json,application/json',
+    class: 'hidden-input'
+  })
+  fileInput.addEventListener('change', () => {
+    const file = fileInput.files?.[0]
+    if (file) void importFile(file)
+    fileInput.value = ''
+  })
+
+  function updatePlan(next: VocabPlan, onChange?: () => void): void {
+    if (!saveVocabPlan(next)) {
+      showToast('保存计划失败：本机存储可能已满')
+      return
+    }
+    plan = next
+    render()
+    onChange?.()
+  }
+
+  function masterWord(word: string): void {
+    if (!markWordMastered(word)) return
+    data = loadVocabData()
+    showToast(`已标为已掌握：${word}${session ? ' · Z 撤销' : ''}`)
+    render()
+  }
+
+  function toggleMastered(word: string): void {
+    if (data.srs[word]?.s === 2) {
+      if (!unmarkWordMastered(word)) return
+      showToast(`已恢复学习：${word}`)
+    } else {
+      masterWord(word)
+      return
+    }
+    data = loadVocabData()
+    render()
+  }
+
+  function undoLast(): void {
+    if (!session?.undoStack.length) return
+    const entry = session.undoStack.pop()
+    if (!entry) return
+    data = loadVocabData()
+    restoreWordSnapshot(entry.word, entry.prevRec, entry.prevFav)
+    const today = todayStr()
+    const curNew = data.newLog[today] ?? {}
+    if (entry.prevNewToday) data.newLog[today] = { ...curNew, [entry.word]: 1 }
+    else {
+      delete curNew[entry.word]
+      if (!Object.keys(curNew).length) delete data.newLog[today]
+    }
+    if (entry.prevRevToday) data.revLog[today] = entry.prevRevToday
+    else delete data.revLog[today]
+    persist()
+    data = loadVocabData()
+    session.pos = entry.prevPos
+    session.rated = Math.max(0, session.rated - 1)
+    session.words = [...entry.prevWords]
+    session.requeued = { ...entry.prevRequeued }
+    session.masteredCount = entry.prevMasteredCount
+    session.correctCount = entry.prevCorrectCount
+    session.wrongReviewWords = [...entry.prevWrongWords]
+    showToast(`已撤销：${entry.word}`)
+    render()
+  }
+
+  function openPlanPanel(): void {
+    let close: () => void = () => undefined
+    const panelEl = el('div', { class: 'vocab-plan-panel' })
+    const draw = (): void => {
+      clear(panelEl)
+      const presetRow = (values: number[], current: number, onPick: (n: number) => void) =>
+        el(
+          'div',
+          { class: 'vocab-plan-presets' },
+          ...values.map((value) =>
+            button(value === 0 ? '不限' : String(value), {
+              size: 's',
+              variant: current === value ? 'primary' : 'quiet',
+              onclick: () => onPick(value)
+            })
+          )
+        )
+      const numberInput = (min: number, max: number, value: number, onSet: (n: number) => void) => {
+        const input = el('input', {
+          type: 'number',
+          class: 'vocab-plan-number',
+          min: String(min),
+          max: String(max),
+          'aria-label': '自定义数量'
+        })
+        input.value = String(value)
+        input.addEventListener('change', () => {
+          const n = Math.max(min, Math.min(max, Math.round(Number(input.value) || value)))
+          onSet(n)
+        })
+        return input
+      }
+      const targetInput = el('input', {
+        type: 'date',
+        class: 'vocab-plan-date',
+        'aria-label': '考研目标日期'
+      })
+      targetInput.value = plan.targetDate
+      targetInput.addEventListener('change', () => {
+        updatePlan({ ...plan, targetDate: targetInput.value }, draw)
+      })
+      const advice = el('p', { class: 'vocab-plan-advice' })
+      const renderAdvice = (): void => {
+        const target = targetInput.value
+        if (!target) {
+          advice.textContent = '填写目标日期后可自动测算每日建议新词量。'
+          return
+        }
+        const days = Math.max(1, Math.ceil((new Date(target).getTime() - Date.now()) / 86_400_000))
+        const unmastered = WORDS.filter(([word]) => data.srs[word]?.s !== 2 && !STOPWORDS.has(word.toLowerCase())).length
+        const suggested = Math.min(200, Math.max(5, Math.ceil(unmastered / days)))
+        advice.textContent = `距离目标还有 ${days} 天，剩余未掌握 ${unmastered} 词，建议每日新词 ≥ ${suggested} 词。`
+        advice.append(
+          button(`套用 ${suggested} 词/天`, {
+            size: 's',
+            variant: 'quiet',
+            onclick: () =>
+              updatePlan({ ...plan, dailyNew: suggested, targetDate: target }, draw)
+          })
+        )
+      }
+      renderAdvice()
+      panelEl.append(
+        el('h4', { text: '每日新词目标' }),
+        el(
+          'div',
+          { class: 'vocab-plan-row' },
+          presetRow([10, 20, 30, 50, 80], plan.dailyNew, (n) =>
+            updatePlan({ ...plan, dailyNew: n }, draw)
+          ),
+          numberInput(5, 200, plan.dailyNew, (n) => updatePlan({ ...plan, dailyNew: n }, draw))
+        ),
+        el('h4', { text: '每日复习上限' }),
+        el(
+          'div',
+          { class: 'vocab-plan-row' },
+          presetRow([50, 80, 120, 200, 0], plan.dailyReview, (n) =>
+            updatePlan({ ...plan, dailyReview: n }, draw)
+          ),
+          numberInput(0, 500, plan.dailyReview, (n) => updatePlan({ ...plan, dailyReview: n }, draw))
+        ),
+        el('h4', { text: '新词出词顺序' }),
+        el(
+          'div',
+          { class: 'vocab-plan-presets' },
+          ...([
+            ['freq_core', '考频核心'],
+            ['freq_desc', '考频降序'],
+            ['random', '日期乱序'],
+            ['alpha', '字母序']
+          ] as Array<[VocabPlanOrder, string]>).map(([value, label]) =>
+            button(label, {
+              size: 's',
+              variant: plan.order === value ? 'primary' : 'quiet',
+              onclick: () => updatePlan({ ...plan, order: value }, draw)
+            })
+          )
+        ),
+        el('h4', { text: '新旧词混合' }),
+        el(
+          'div',
+          { class: 'vocab-plan-presets' },
+          ...([
+            ['review_first', '先复习'],
+            ['interleave', '穿插混合'],
+            ['new_first', '先新词']
+          ] as Array<[VocabMixMode, string]>).map(([value, label]) =>
+            button(label, {
+              size: 's',
+              variant: plan.mixMode === value ? 'primary' : 'quiet',
+              onclick: () => updatePlan({ ...plan, mixMode: value }, draw)
+            })
+          )
+        ),
+        el(
+          'label',
+          { class: 'vocab-plan-toggle' },
+          (() => {
+            const box = el('input', { type: 'checkbox' })
+            box.checked = plan.skipStopwords
+            box.addEventListener('change', () =>
+              updatePlan({ ...plan, skipStopwords: box.checked }, draw)
+            )
+            return box
+          })(),
+          `自动跳过 ${STOPWORDS.size} 个基础功能词（the / be / of / and…）`
+        ),
+        el('h4', { text: '考研目标日期' }),
+        targetInput,
+        advice,
+        el(
+          'div',
+          { class: 'vocab-plan-quick' },
+          button(`一键斩掉 ${STOPWORDS.size} 个基础功能词`, {
+            variant: 'solid',
+            size: 's',
+            onclick: () =>
+              confirmAction({
+                title: '一键斩掉基础功能词',
+                subtitle: `${STOPWORDS.size} 词`,
+                message: `将 ${STOPWORDS.size} 个 the / be / of / and 等基础功能词标为已掌握，不再进入新词队列与统计。`,
+                confirmLabel: '确认斩词',
+                onConfirm: () => {
+                  const count = batchMarkMastered([...STOPWORDS])
+                  data = loadVocabData()
+                  scheduleVocabSync()
+                  showToast(`已斩掉 ${count} 个基础功能词`)
+                  close()
+                  render()
+                }
+              })
+          })
+        )
+      )
+    }
+    draw()
+    close = openPanel({ title: '计划设置', subtitle: '自定义每日新词与复习节奏', body: panelEl })
+  }
+
+  function openMoreMenu(): void {
+    let close: () => void = () => undefined
+    const items = [
+      button('导入旧版数据', { variant: 'quiet', onclick: () => { close(); fileInput.click() } }),
+      button('导出 JSON', { variant: 'quiet', onclick: () => { close(); exportJson() } }),
+      button('同步词库到 VC', {
+        variant: 'quiet',
+        onclick: () => {
+          close()
+          void mcpSyncVocab({ forceDict: true }).then(() => showToast('已同步词库到 VC')).catch(() => showToast('VC 未启动或同步失败'))
+        }
+      }),
+      button('载入示例进度', { variant: 'quiet', onclick: () => { close(); loadSample() } })
+    ]
+    close = openPanel({
+      title: '数据与同步',
+      subtitle: '导入、导出、VC 联动与示例',
+      body: el('div', { class: 'vocab-more-menu' }, ...items)
+    })
+  }
+
   function render(): void {
+    revealCurrent = null
     clear(view)
     view.append(
       test ? renderTest() : sent ? renderSent() : session ? renderStudy() : renderList()
     )
   }
 
+  function renderTopBar(): HTMLElement {
+    return el(
+      'div',
+      { class: 'vocab-top' },
+      button('‹ 首页', { variant: 'ghost', size: 's', onclick: ctx.home }),
+      el(
+        'div',
+        { class: 'vocab-top-main' },
+        el('h1', { class: 'vocab-title', text: '词库记忆' }),
+        el('p', { class: 'vocab-sub', text: `考研 ${WORDS.length} 词 · 连续坚持 ${studyStreak(data)} 天` })
+      ),
+      el(
+        'div',
+        { class: 'vocab-top-links' },
+        button('计划设置', { size: 's', onclick: openPlanPanel }),
+        button('数据与曲线', { size: 's', variant: 'quiet', onclick: openDataPanel }),
+        button('更多 ⋯', { size: 's', variant: 'quiet', onclick: openMoreMenu })
+      )
+    )
+  }
+
+  function renderHeroBento(): HTMLElement {
+    const today = todayStr()
+    const stats = computeStats(data, today)
+    const progress = planProgress(data, today, plan)
+    const reviewGoal = Math.min(plan.dailyReview || Infinity, progress.reviewedToday + progress.dueCount)
+    const reviewPercent = reviewGoal > 0 ? Math.min(100, Math.round((progress.reviewedToday / reviewGoal) * 100)) : 100
+    const queueTotal = progress.remainingNew + Math.min(progress.dueCount, progress.remainingReview)
+    const daysLeft = plan.targetDate
+      ? Math.max(0, Math.ceil((new Date(plan.targetDate).getTime() - Date.now()) / 86_400_000))
+      : 0
+    const eyebrow = daysLeft ? `TODAY'S FOCUS · 距离考研还有 ${daysLeft} 天` : "TODAY'S FOCUS · 每日计划"
+    const bar = (value: number, total: number, kind: string): HTMLElement =>
+      el(
+        'div',
+        { class: `vocab-progress ${kind}` },
+        el('div', {
+          class: 'vocab-progress-fill',
+          style: `width:${total > 0 ? Math.min(100, Math.round((value / total) * 100)) : 100}%`
+        })
+      )
+
+    const primary = el(
+      'div',
+      { class: 'vocab-hero-primary' },
+      el('span', { class: 'vocab-hero-eyebrow', text: eyebrow }),
+      el(
+        'div',
+        { class: 'vocab-hero-metrics' },
+        el(
+          'div',
+          { class: 'vocab-hero-metric' },
+          el('span', { class: 'vocab-hero-label', text: '今日新词' }),
+          el(
+            'div',
+            { class: 'vocab-hero-num' },
+            el('strong', { text: String(progress.learnedNewToday) }),
+            el('span', { text: `/ ${plan.dailyNew}` })
+          ),
+          bar(progress.learnedNewToday, plan.dailyNew, 'new')
+        ),
+        el(
+          'div',
+          { class: 'vocab-hero-metric' },
+          el('span', { class: 'vocab-hero-label', text: `已复习 ${progress.reviewedToday} · 剩 ${progress.dueCount} 词` }),
+          el(
+            'div',
+            { class: 'vocab-hero-num' },
+            el('strong', { text: String(progress.dueCount) }),
+            el('span', { text: plan.dailyReview ? `今日上限 ${plan.dailyReview}` : '不限上限' })
+          ),
+          el(
+            'div',
+            { class: `vocab-progress review${reviewPercent >= 100 ? ' is-done' : ''}` },
+            el('div', { class: 'vocab-progress-fill', style: `width:${reviewPercent}%` })
+          )
+        )
+      ),
+      el(
+        'div',
+        { class: 'vocab-hero-actions' },
+        queueTotal > 0
+          ? button(`开始今日记忆（${queueTotal} 词） →`, {
+              variant: 'primary',
+              className: 'vocab-hero-start',
+              onclick: () => startToday()
+            })
+          : el(
+              'div',
+              { class: 'vocab-hero-done-wrap' },
+              el('span', { class: 'vocab-hero-done', text: '今日计划已完成 ✓' }),
+              button('+10 词加练', {
+                size: 's',
+                variant: 'quiet',
+                onclick: () => startToday({ extraNew: 10 })
+              })
+            ),
+        el(
+          'div',
+          { class: 'vocab-pill-toggle' },
+          button('遮挡释义', {
+            size: 's',
+            variant: hideMeaning ? 'primary' : 'quiet',
+            onclick: () => { hideMeaning = true; saveHideMeaning(true); render() }
+          }),
+          button('显示释义', {
+            size: 's',
+            variant: !hideMeaning ? 'primary' : 'quiet',
+            onclick: () => { hideMeaning = false; saveHideMeaning(false); render() }
+          })
+        )
+      )
+    )
+
+    const side = el(
+      'div',
+      { class: 'vocab-hero-side' },
+      el(
+        'div',
+        { class: 'vocab-mastery' },
+        el('span', { class: 'vocab-hero-eyebrow', text: '全库掌握进度' }),
+        el(
+          'div',
+          { class: 'vocab-mastery-bar' },
+          el('div', { class: 'seg mastered', style: `width:${(stats.mastered / stats.total) * 100}%` }),
+          el('div', { class: 'seg learning', style: `width:${(stats.learning / stats.total) * 100}%` }),
+          el('div', { class: 'seg unlearned' })
+        ),
+        el(
+          'div',
+          { class: 'vocab-mastery-metrics' },
+          button(`已掌握 ${stats.mastered}`, {
+            size: 's',
+            variant: 'quiet',
+            onclick: () => { filter = 'mastered'; render() }
+          }),
+          button(`学习中 ${stats.learning}`, {
+            size: 's',
+            variant: 'quiet',
+            onclick: () => { filter = 'learning'; render() }
+          }),
+          button(`错词 ${stats.wrong}`, {
+            size: 's',
+            variant: 'quiet',
+            onclick: () => { filter = 'wrong'; render() }
+          })
+        )
+      ),
+      renderModes()
+    )
+    return el('div', { class: 'vocab-hero-bento' }, primary, side)
+  }
+
   function renderList(): HTMLElement {
     const today = todayStr()
     const stats = computeStats(data, today)
-    const hasRecords = Object.keys(data.srs).length > 0 || Object.keys(data.fav).length > 0
+    const newCount = WORDS.filter(([word]) => {
+      const rec = data.srs[word]
+      return !rec || rec.s === 0
+    }).length
+    const filterCounts: Record<FilterKey, number> = {
+      due: stats.due,
+      all: WORDS.length,
+      new: newCount,
+      learning: stats.learning,
+      mastered: stats.mastered,
+      wrong: stats.wrong,
+      fav: Object.keys(data.fav).length
+    }
 
     const filters = el('div', { class: 'vocab-filters' })
     for (const item of FILTERS) {
-      filters.append(
-        button(item.label, {
-          size: 's',
-          className: `vocab-chip${item.key === filter ? ' on' : ''}`,
-          onclick: () => {
-            if (filter === item.key) return
-            filter = item.key
-            limit = PAGE_SIZE
-            if (managing) selected.clear()
-            render()
-          }
+      const count = filterCounts[item.key]
+      const btn = button('', {
+        size: 's',
+        className: `vocab-chip${item.key === filter ? ' on' : ''}`,
+        onclick: () => {
+          if (filter === item.key) return
+          filter = item.key
+          limit = PAGE_SIZE
+          if (managing) selected.clear()
+          render()
+        }
+      })
+      btn.append(
+        document.createTextNode(item.label),
+        el('span', {
+          class: `vocab-chip-count${count === 0 ? ' is-zero' : ''}${(item.key === 'wrong' || item.key === 'due') && count > 0 ? ' is-hot' : ''}`,
+          text: String(count)
         })
       )
+      filters.append(btn)
     }
 
     const search = el('input', {
@@ -273,47 +915,6 @@ export const mount: ModuleMount = (root, ctx) => {
       if (managing) syncManageBar()
     })
 
-    const fileInput = el('input', {
-      type: 'file',
-      accept: '.json,application/json',
-      class: 'hidden-input'
-    })
-    fileInput.addEventListener('change', () => {
-      const file = fileInput.files?.[0]
-      if (file) void importFile(file)
-      fileInput.value = ''
-    })
-
-    const actions = el(
-      'div',
-      { class: 'vocab-actions' },
-      button('开始记忆', { variant: 'primary', onclick: startToday }),
-      button(hideMeaning ? '显示释义' : '隐藏释义', {
-        className: 'vocab-hide-toggle',
-        title: hideMeaning ? '在列表和记忆卡里显示中文释义' : '在列表和记忆卡里隐藏中文释义',
-        onclick: () => {
-          hideMeaning = !hideMeaning
-          saveHideMeaning(hideMeaning)
-          render()
-        }
-      }),
-      button('导入旧版数据', { variant: 'solid', onclick: () => fileInput.click() }),
-      button('导出 JSON', { onclick: exportJson }),
-      hasRecords
-        ? button(managing ? '完成' : '管理', {
-            variant: managing ? 'primary' : 'ghost',
-            className: 'vocab-manage-toggle',
-            onclick: () => {
-              managing = !managing
-              selected.clear()
-              render()
-            }
-          })
-        : null,
-      fileInput
-    )
-
-    const modes = renderModes()
     const body = el('div', { class: 'vocab-body' })
 
     function renderBody(): void {
@@ -332,7 +933,7 @@ export const mount: ModuleMount = (root, ctx) => {
       }
 
       const shown = words.slice(0, limit)
-      const grid = el('div', { class: 'vocab-list' })
+      const grid = el('div', { class: `vocab-list ${viewMode === 'compact' ? 'is-compact' : ''}` })
       for (const word of shown) grid.append(renderRow(word))
       body.append(grid)
 
@@ -375,6 +976,20 @@ export const mount: ModuleMount = (root, ctx) => {
     function renderManageBar(): HTMLElement {
       const visible = selectWords(data, filter, query, today)
       manageCountEl = el('b', { text: String(selected.size) })
+      manageMasterBtn = button(`✓ 标为已掌握${selected.size ? `（${selected.size}）` : ''}`, {
+        variant: 'primary',
+        size: 's',
+        disabled: !selected.size,
+        onclick: () => {
+          if (!selected.size) return
+          const count = batchMarkMastered(Array.from(selected))
+          data = loadVocabData()
+          selected.clear()
+          managing = false
+          showToast(`已标为已掌握 ${count} 词`)
+          render()
+        }
+      })
       manageDeleteBtn = button(`清除所选记录${selected.size ? `（${selected.size}）` : ''}`, {
         variant: 'solid',
         size: 's',
@@ -411,6 +1026,7 @@ export const mount: ModuleMount = (root, ctx) => {
             render()
           }
         }),
+        manageMasterBtn,
         manageDeleteBtn
       )
     }
@@ -418,31 +1034,38 @@ export const mount: ModuleMount = (root, ctx) => {
     const section = el(
       'section',
       { class: 'vocab' },
+      renderTopBar(),
+      renderHeroBento(),
+      managing ? renderManageBar() : null,
+      emptyBanner,
       el(
         'div',
-        { class: 'vocab-top' },
-        button('‹ 首页', { variant: 'ghost', size: 's', onclick: ctx.home }),
+        { class: 'vocab-toolbar' },
+        filters,
         el(
           'div',
-          { class: 'vocab-top-main' },
-          el('h1', { class: 'vocab-title', text: '词库记忆' }),
-          el('p', { class: 'vocab-sub', text: `内置词库 ${stats.total} 词 · SRS 间隔复习` })
+          { class: 'vocab-toolbar-right' },
+          search,
+          button(viewMode === 'card' ? '紧凑视图' : '卡片视图', {
+            size: 's',
+            variant: 'quiet',
+            title: '切换词表视图',
+            onclick: () => {
+              viewMode = viewMode === 'card' ? 'compact' : 'card'
+              render()
+            }
+          }),
+          button(managing ? '完成' : '批量管理', {
+            size: 's',
+            variant: managing ? 'primary' : 'quiet',
+            onclick: () => {
+              managing = !managing
+              selected.clear()
+              render()
+            }
+          })
         )
       ),
-      el(
-        'div',
-        { class: 'vocab-stats' },
-        stat('词库总数', stats.total),
-        stat('学习中', stats.learning),
-        stat('已掌握', stats.mastered),
-        stat('今日待复习', stats.due),
-        stat('错词数', stats.wrong)
-      ),
-      actions,
-      managing ? renderManageBar() : null,
-      modes,
-      emptyBanner,
-      el('div', { class: 'vocab-toolbar' }, filters, search),
       body
     )
 
@@ -455,27 +1078,39 @@ export const mount: ModuleMount = (root, ctx) => {
     const rec = data.srs[word]
     const status = recordStatus(rec)
     const liked = !!data.fav[word]
+    const wrong = isWrong(rec)
 
+    const cnNode = el('span', {
+      class: `vocab-cn${hideMeaning ? ' is-hidden' : ''}`,
+      text: hideMeaning ? '轻点偷看释义' : info?.cn || '—'
+    })
     const main = el(
       'button',
       { class: 'vocab-main', type: 'button' },
       el('span', { class: 'vocab-word', text: word }),
-      el('span', {
-        class: `vocab-cn${hideMeaning ? ' is-hidden' : ''}`,
-        text: hideMeaning ? '释义已隐藏' : info?.cn || '—'
-      }),
+      cnNode,
       el(
         'span',
         { class: 'vocab-tags' },
-        el('span', { class: `vocab-badge ${status}`, text: STATUS_LABEL[status] }),
-        isWrong(rec) ? el('span', { class: 'vocab-badge wrong', text: '错词' }) : null
+        status !== 'new' ? el('span', { class: `vocab-badge ${status}`, text: STATUS_LABEL[status] }) : null,
+        wrong ? el('span', { class: 'vocab-badge wrong', text: '错词' }) : null
       )
     )
+    if (hideMeaning) {
+      let peeked = false
+      cnNode.addEventListener('click', (event) => {
+        event.stopPropagation()
+        peeked = !peeked
+        cnNode.textContent = peeked ? info?.cn || '—' : '轻点偷看释义'
+        cnNode.classList.toggle('is-hidden', !peeked)
+      })
+    }
+    const itemClass = `vocab-item${status === 'mastered' ? ' is-mastered' : ''}${wrong ? ' is-wrong' : ''}${status === 'learning' ? ' is-learning' : ''}`
     if (managing) {
       const box = el('input', { type: 'checkbox', class: 'manage-check', 'aria-label': `选择 ${word}` })
       const chosen = selected.has(word)
       box.checked = chosen
-      const row = el('div', { class: `vocab-item manage${chosen ? ' on' : ''}` }, box, main)
+      const row = el('div', { class: `${itemClass} manage${chosen ? ' on' : ''}` }, box, main)
       const toggle = (): void => {
         if (selected.has(word)) selected.delete(word)
         else selected.add(word)
@@ -489,8 +1124,23 @@ export const mount: ModuleMount = (root, ctx) => {
       return row
     }
 
-    main.addEventListener('click', () => startFrom(word))
+    main.addEventListener('click', () => openWordDetail(word))
 
+    const check = button('', {
+      size: 's',
+      className: `vocab-check${status === 'mastered' ? ' on' : ''}`,
+      title: status === 'mastered' ? '恢复学习' : '斩词（标为已掌握）',
+      onclick: () => toggleMastered(word)
+    })
+    check.append(checkIcon(status === 'mastered'))
+    check.setAttribute('aria-label', status === 'mastered' ? '恢复学习' : '标为已掌握')
+    const speak = button('♪', {
+      size: 's',
+      variant: 'quiet',
+      className: 'vocab-row-speak',
+      title: '朗读',
+      onclick: () => speakWord(word)
+    })
     const star = button(liked ? '★' : '☆', {
       size: 's',
       className: `vocab-star${liked ? ' on' : ''}`,
@@ -498,7 +1148,7 @@ export const mount: ModuleMount = (root, ctx) => {
       onclick: (e) => toggleFav(word, e.currentTarget as HTMLButtonElement)
     })
 
-    return el('div', { class: 'vocab-item' }, main, star)
+    return el('div', { class: itemClass }, main, el('div', { class: 'vocab-row-actions' }, speak, check, star))
   }
 
   function renderModes(): HTMLElement {
@@ -526,11 +1176,6 @@ export const mount: ModuleMount = (root, ctx) => {
         name: '句子翻译',
         desc: '文章长难句翻译练习',
         open: openSentSetup
-      },
-      {
-        name: '学习数据与曲线',
-        desc: '近 14 天复习量 · 记忆阶段分布',
-        open: openDataPanel
       }
     ]
     const grid = el('div', { class: 'vocab-modes' })
@@ -541,7 +1186,9 @@ export const mount: ModuleMount = (root, ctx) => {
         el(
           'div',
           { class: 'vocab-mode-top' },
-          el('strong', { text: def.name })
+          el('span', { class: 'vocab-mode-icon' }, modeIcon(def.name)),
+          el('strong', { text: def.name }),
+          el('span', { class: 'vocab-mode-arrow', text: '↗' })
         ),
         el('p', { class: 'vocab-mode-desc', text: def.desc })
       )
@@ -569,12 +1216,12 @@ export const mount: ModuleMount = (root, ctx) => {
     )
   }
 
-  function relationChips(kind: RelationKind, word: string): HTMLElement[] {
+  function relationChips(kind: RelationKind, word: string, hideEmpty = false): HTMLElement[] {
     const index = kind === 'sim' ? SIM_INDEX : SYN_INDEX
     const groups = index.get(word) ?? []
     const label = kind === 'sim' ? '形近词' : '近义词'
     if (!groups.length) {
-      return [el('span', { class: 'vocab-slot-chip', text: `${label} · 未收录` })]
+      return hideEmpty ? [] : [el('span', { class: 'vocab-slot-chip', text: `${label} · 未收录` })]
     }
     return groups.map((groupIndex) => {
       const members =
@@ -606,8 +1253,13 @@ export const mount: ModuleMount = (root, ctx) => {
       el(
         'div',
         { class: 'vocab-detail-head' },
-        el('h2', { class: 'vocab-detail-word', text: word }),
-        el('p', { class: 'vocab-detail-cn', text: info?.cn || '—' }),
+        el(
+          'div',
+          { class: 'vocab-detail-word-row' },
+          el('h2', { class: 'vocab-detail-word', text: word }),
+          button('♪', { size: 's', variant: 'quiet', title: '朗读单词', onclick: () => speakWord(word) })
+        ),
+        el('p', { class: 'vocab-detail-cn' }, formatPosMeaning(info?.cn || '—')),
         el(
           'div',
           { class: 'vocab-detail-badges' },
@@ -618,21 +1270,48 @@ export const mount: ModuleMount = (root, ctx) => {
       ),
       el(
         'div',
-        { class: 'vocab-detail-grid' },
-        kv('词频', info ? String(info.freq) : '—'),
-        kv('间隔', rec ? `${rec.i} 天` : '—'),
-        kv('易度', rec ? rec.e.toFixed(2) : '—'),
-        kv('到期', rec?.due || '—'),
-        kv('遗忘次数', rec ? String(rec.lapses) : '0'),
-        kv('连续答对', rec ? String(rec.r) : '0'),
-        kv('最近复习', rec?.last || '—'),
-        kv('收藏', liked ? '是' : '否')
+        { class: 'vocab-detail-actions' },
+        button(status === 'mastered' ? '↺ 恢复学习' : '✓ 标为已掌握', {
+          size: 's',
+          variant: status === 'mastered' ? 'quiet' : 'primary',
+          onclick: () => { toggleMastered(word); close() }
+        }),
+        button('✗ 标为错词', {
+          size: 's',
+          variant: 'quiet',
+          onclick: () => {
+            markWordWrong(word)
+            data = loadVocabData()
+            showToast(`已标为错词：${word}`)
+            close()
+          }
+        }),
+        button(liked ? '★ 取消收藏' : '★ 收藏', {
+          size: 's',
+          variant: 'quiet',
+          onclick: () => { toggleFav(word); render() }
+        }),
+        button('开始复习此词', { size: 's', variant: 'quiet', onclick: () => { startFrom(word); close() } })
       ),
+      renderExamples(word, findExampleSentences(word)),
       el(
         'div',
         { class: 'vocab-slot-chips' },
         ...relationChips('sim', word),
         ...relationChips('syn', word)
+      ),
+      el(
+        'details',
+        { class: 'vocab-archive' },
+        el('summary', { text: '记忆档案' }),
+        el(
+          'div',
+          { class: 'vocab-detail-grid' },
+          kv('阶段', STATUS_LABEL[status]),
+          kv('下次复习', rec?.due || '—'),
+          kv('遗忘/连对', `${rec?.lapses ?? 0} / ${rec?.r ?? 0}`),
+          kv('词频', info ? String(info.freq) : '—')
+        )
       )
     )
 
@@ -815,6 +1494,41 @@ export const mount: ModuleMount = (root, ctx) => {
       )
     }
 
+    const syncInfo = loadVocabSyncInfo()
+    const syncStatus = el('p', {
+      class: 'vocab-sync-status',
+      text: syncInfo
+        ? `上次同步：${formatSyncTime(syncInfo.syncedAt)} · 已同步 ${syncInfo.trackedCount} 词`
+        : '尚未同步到 VC；保持 KY 与 VC 同时在线，或点击下方按钮立即推送。'
+    })
+    const syncBtn = button('立即同步词库到 VC', {
+      variant: 'quiet',
+      size: 's',
+      onclick: () => {
+        syncBtn.disabled = true
+        syncBtn.textContent = '同步中…'
+        void mcpSyncVocab()
+          .then((info) => {
+            syncStatus.textContent = `上次同步：${formatSyncTime(info.syncedAt)} · 已同步 ${info.trackedCount} 词${info.sentDict ? ' · 已上传词典' : ''}`
+            showToast('词库已同步到 VC')
+          })
+          .catch((error: unknown) => {
+            showToast(`词库同步失败：${error instanceof Error ? error.message : String(error)}`)
+          })
+          .finally(() => {
+            syncBtn.disabled = false
+            syncBtn.textContent = '立即同步词库到 VC'
+          })
+      }
+    })
+    const syncBox = el(
+      'section',
+      { class: 'vocab-sync-box' },
+      el('h4', { class: 'vocab-data-title', text: 'VC 词库同步' }),
+      syncStatus,
+      syncBtn
+    )
+
     const body = el(
       'div',
       { class: 'vocab-data-panel' },
@@ -824,7 +1538,8 @@ export const mount: ModuleMount = (root, ctx) => {
       el('h4', { class: 'vocab-data-title', text: '记忆阶段分布（按下次复习间隔）' }),
       curveTotal
         ? curveBox
-        : el('div', { class: 'vocab-empty' }, el('p', { text: '还没有学习中的单词。' }))
+        : el('div', { class: 'vocab-empty' }, el('p', { text: '还没有学习中的单词。' })),
+      syncBox
     )
 
     const close = openPanel({
@@ -1315,8 +2030,9 @@ export const mount: ModuleMount = (root, ctx) => {
         if (isWrong(rec)) out.push(word)
         continue
       }
-      const due = !!rec && rec.s > 0 && !!rec.due && rec.due <= today
-      const fresh = !rec || rec.s === 0
+      const due = !!rec && rec.s === 1 && !!rec.due && rec.due <= today
+      const fresh =
+        (!rec || rec.s === 0) && (!plan.skipStopwords || !STOPWORDS.has(word.toLowerCase()))
       if (due || fresh) out.push(word)
     }
     return out
@@ -1638,73 +2354,135 @@ export const mount: ModuleMount = (root, ctx) => {
     const total = session ? session.words.length : 0
     const pos = session ? session.pos : 0
     const reviewedToday = data.revLog[today] || 0
+    const remaining = session ? session.words.slice(pos) : []
+    const remainingNew = remaining.filter((word) => (data.srs[word]?.s ?? 0) === 0).length
+    const remainingReview = remaining.length - remainingNew
 
     const head = el(
       'div',
-      { class: 'vocab-top' },
-      button('‹ 返回词库', { variant: 'ghost', size: 's', onclick: endSession }),
+      { class: 'vocab-top vocab-study-top' },
+      button('‹ 退出', { variant: 'ghost', size: 's', onclick: endSession }),
+      el('span', {
+        class: 'vocab-study-count',
+        text: `本轮 ${total ? Math.min(pos + 1, total) : 0} / ${total} · 剩 ${remainingNew} 新词 · ${remainingReview} 复习`
+      }),
       el(
         'div',
-        { class: 'vocab-top-main' },
-        el('h1', { class: 'vocab-title', text: '词库记忆' }),
-        el('p', {
-          class: 'vocab-sub',
-          text: `今日已复习 ${reviewedToday} 词 · 本轮 ${total ? Math.min(pos + 1, total) : 0} / ${total}`
+        { class: 'vocab-study-tools' },
+        button(autoSpeak ? '🔊 自动发音' : '🔇 自动发音', {
+          size: 's',
+          variant: autoSpeak ? 'primary' : 'quiet',
+          title: '切到新词自动朗读英文',
+          onclick: () => {
+            autoSpeak = !autoSpeak
+            saveAutoSpeak(autoSpeak)
+            render()
+          }
+        }),
+        button('↶ 撤销', {
+          size: 's',
+          variant: 'quiet',
+          disabled: !session?.undoStack.length,
+          onclick: undoLast
         })
       )
     )
 
     if (!session || pos >= total) {
+      const rated = session?.rated || 0
+      const accuracy = rated ? Math.round(((session?.correctCount || 0) / rated) * 100) : 0
+      const wrongWords = session?.wrongReviewWords ?? []
       const done = el(
         'div',
         { class: 'vocab-done' },
         el('strong', { text: '本轮记忆完成' }),
-        el('p', {
-          text: `本轮已记忆 ${session?.rated || 0} 张 · 今日累计 ${reviewedToday} 词`
-        }),
+        el('p', { text: `今日累计已复习 ${reviewedToday} 词` }),
+        el(
+          'div',
+          { class: 'vocab-done-stats' },
+          el('div', {}, el('b', { text: String(rated) }), el('span', { text: '本轮记忆' })),
+          el('div', {}, el('b', { text: `${accuracy}%` }), el('span', { text: '认识率' })),
+          el('div', {}, el('b', { text: String(session?.masteredCount || 0) }), el('span', { text: '本轮斩词' }))
+        ),
+        wrongWords.length
+          ? el(
+              'div',
+              { class: 'vocab-done-wrong' },
+              el('h4', { text: `本轮薄弱词（${wrongWords.length}）` }),
+              ...wrongWords.map((word) =>
+                el(
+                  'div',
+                  { class: 'vocab-done-wrong-row' },
+                  el('b', { text: word }),
+                  el('span', { text: WORD_MAP.get(word)?.cn || '—' })
+                )
+              )
+            )
+          : null,
         el(
           'div',
           { class: 'vocab-done-actions' },
-          button('返回词库', { variant: 'primary', onclick: endSession }),
-          button('继续今日任务', {
-            onclick: () => startToday()
-          })
+          wrongWords.length
+            ? button(`仅重背这 ${wrongWords.length} 个错词`, {
+                variant: 'primary',
+                onclick: () => {
+                  session = createSession([...wrongWords])
+                  render()
+                }
+              })
+            : null,
+          button('返回词库', { variant: wrongWords.length ? 'quiet' : 'primary', onclick: endSession }),
+          button('+10 词加练', { variant: 'quiet', onclick: () => startToday({ extraNew: 10 }) })
         )
       )
-      return el('section', { class: 'vocab' }, head, done)
+      return el('section', { class: 'vocab vocab-study-view' }, head, done)
     }
 
     const word = session.words[pos]
     const info = WORD_MAP.get(word)
     const rec = data.srs[word]
     const liked = !!data.fav[word]
-
-    const meta: string[] = []
-    if (rec && rec.s > 0) {
-      meta.push(`间隔 ${rec.i} 天`)
-      if (rec.due) meta.push(rec.due <= today ? '今日应复习' : `下次 ${rec.due}`)
-    } else {
-      meta.push('未学')
-    }
-    if (info) meta.push(`词频 ${info.freq}`)
-    if (isWrong(rec)) meta.push('错词')
-
+    const wrong = isWrong(rec)
+    const requeued = (session.requeued[word] || 0) > 0
+    const preview = previewReviewIntervals(rec)
+    const ipa = ipaForWord(word)
     let revealed = !hideMeaning
-    const cnNode = el('p', {
-      class: `vocab-card-cn${revealed ? '' : ' is-hidden'}`,
-      text: revealed ? info?.cn || '—' : '先回想，再显示释义'
-    })
-    const revealBtn = button('显示释义', {
-      variant: 'quiet',
-      size: 's',
-      className: 'vocab-card-reveal'
-    })
-    revealBtn.addEventListener('click', () => {
-      revealed = true
-      cnNode.textContent = info?.cn || '—'
-      cnNode.classList.remove('is-hidden')
-      revealBtn.remove()
-    })
+
+    const progress = el(
+      'div',
+      { class: 'vocab-study-progress' },
+      el('div', {
+        class: 'vocab-study-progress-fill',
+        style: `width:${total ? Math.round((pos / total) * 100) : 0}%`
+      })
+    )
+
+    const tag = requeued
+      ? '本轮巩固'
+      : wrong
+        ? '错词回炉'
+        : rec && rec.s > 0
+          ? `复习 · 第 ${rec.r} 次`
+          : '新词'
+    const freqLabel = !info ? '' : info.freq >= 500 ? '高频核心' : info.freq >= 80 ? '考研进阶' : '低频难词'
+
+    const revealContent = el(
+      'div',
+      { class: 'vocab-card-reveal-content' },
+      el('div', { class: 'vocab-card-cn' }, formatPosMeaning(info?.cn || '—')),
+      renderExamples(word, findExampleSentences(word, 2)),
+      ...relationChips('sim', word, true).slice(0, 1),
+      ...relationChips('syn', word, true).slice(0, 1)
+    )
+    const recallBox = el(
+      'div',
+      { class: `vocab-recall-box${revealed ? ' hidden' : ''}` },
+      el('span', { text: '点击卡片空白处或按 Space 查看释义' })
+    )
+    const revealBody = el('div', { class: 'vocab-card-reveal-body' })
+    if (revealed) {
+      revealBody.append(revealContent)
+    }
 
     const card = el(
       'div',
@@ -1712,62 +2490,162 @@ export const mount: ModuleMount = (root, ctx) => {
       el(
         'div',
         { class: 'vocab-card-top' },
-        el('span', { class: 'vocab-card-index', text: `第 ${pos + 1} / ${total} 张` }),
+        el('span', { class: 'vocab-card-identity', text: tag }),
         el(
           'div',
           { class: 'vocab-card-tools' },
-          button('详情', { size: 's', onclick: () => openWordDetail(word) }),
-          button(liked ? '★ 已收藏' : '☆ 收藏', {
+          button('ⓘ', { size: 's', variant: 'quiet', title: '详情', onclick: () => openWordDetail(word) }),
+          button(liked ? '★' : '☆', {
             size: 's',
+            variant: 'quiet',
             className: `vocab-star${liked ? ' on' : ''}`,
             title: liked ? '取消收藏' : '收藏',
             onclick: () => toggleFav(word)
+          }),
+          button('✓', {
+            size: 's',
+            variant: 'quiet',
+            className: 'vocab-card-master',
+            title: '斩词（K）',
+            onclick: () => masterAndAdvance(word)
           })
         )
       ),
       el('h2', { class: 'vocab-card-word', text: word }),
-      cnNode,
-      revealed ? null : revealBtn,
-      el('p', { class: 'vocab-card-meta', text: meta.join(' · ') })
+      el(
+        'div',
+        { class: 'vocab-card-meta' },
+        freqLabel ? el('span', { text: freqLabel }) : null,
+        ipa ? el('span', { class: 'vocab-card-ipa', text: ipa }) : null,
+        button('♪', { size: 's', variant: 'quiet', title: '朗读（R）', onclick: () => speakWord(word) })
+      ),
+      recallBox,
+      revealBody
     )
+    const reveal = (): void => {
+      if (revealed) return
+      revealed = true
+      recallBox.remove()
+      revealBody.replaceChildren(revealContent)
+      revealBody.classList.add('is-revealed')
+      dock.replaceChildren(renderRateDock())
+      revealCurrent = null
+    }
+    card.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement | null
+      if (target?.closest('button, a, summary, details')) return
+      reveal()
+    })
+    revealCurrent = revealed ? null : reveal
 
-    const rateRow = el(
-      'div',
-      { class: 'vocab-rate' },
-      button('不认识', { variant: 'solid', onclick: () => rate(0) }),
-      button('有点模糊', { onclick: () => rate(1) }),
-      button('认识', { variant: 'primary', onclick: () => rate(2) })
-    )
+    if (autoSpeak && lastSpokenWord !== word) {
+      lastSpokenWord = word
+      window.setTimeout(() => speakWord(word), 80)
+    }
+
+    function renderRateDock(): HTMLElement {
+      if (!revealed) {
+        return el(
+          'div',
+          { class: 'vocab-rate-dock pre-reveal' },
+          button('显示释义 [Space]', { variant: 'primary', className: 'vocab-dock-reveal', onclick: reveal }),
+          button('太简单 · 直接斩词 [K]', { variant: 'quiet', onclick: () => masterAndAdvance(word) })
+        )
+      }
+      const keys: Array<{ label: string; preview: string; key: string; cls: string; fn: () => void }> = [
+        { label: '不认识', preview: preview['0'], key: '1', cls: 'wrong', fn: () => rate(0) },
+        { label: '模糊', preview: preview['1'], key: '2', cls: 'fuzzy', fn: () => rate(1) },
+        { label: '认识', preview: preview['2'], key: '3', cls: 'good', fn: () => rate(2) },
+        { label: '斩词', preview: preview.K, key: 'K', cls: 'master', fn: () => masterAndAdvance(word) }
+      ]
+      return el(
+        'div',
+        { class: 'vocab-rate-dock' },
+        ...keys.map((item) => {
+          const btn = button('', { className: `vocab-rate-key ${item.cls}`, onclick: item.fn })
+          btn.append(
+            el('strong', { text: item.label }),
+            el('small', { text: item.preview }),
+            el('kbd', { text: item.key })
+          )
+          return btn
+        })
+      )
+    }
+    const dock = el('div', { class: 'vocab-dock-wrap' }, renderRateDock())
 
     return el(
       'section',
-      { class: 'vocab' },
+      { class: 'vocab vocab-study-view' },
       head,
+      progress,
       el(
         'div',
         { class: 'vocab-study' },
         card,
-        rateRow,
-        el('p', { class: 'vocab-hint', text: '键盘 1 / 2 / 3 也可以评级，Esc 返回列表。' })
+        dock,
+        el('p', {
+          class: 'vocab-shortcut-hint',
+          text: 'Space 翻面 · 1 不认识 · 2 模糊 · 3 认识 · K 斩词 · R 朗读 · Z 撤销 · Esc 退出'
+        })
       )
     )
   }
 
+  function pushUndo(word: string): void {
+    if (!session) return
+    const today = todayStr()
+    session.undoStack.push({
+      word,
+      prevRec: data.srs[word] ? { ...data.srs[word] } : undefined,
+      prevFav: Boolean(data.fav[word]),
+      prevNewToday: Boolean(data.newLog[today]?.[word]),
+      prevRevToday: data.revLog[today] || 0,
+      prevPos: session.pos,
+      prevWords: [...session.words],
+      prevRequeued: { ...session.requeued },
+      prevMasteredCount: session.masteredCount,
+      prevCorrectCount: session.correctCount,
+      prevWrongWords: [...session.wrongReviewWords]
+    })
+    if (session.undoStack.length > 20) session.undoStack.shift()
+  }
+
+  function createSession(words: string[]): Session {
+    return {
+      words,
+      pos: 0,
+      rated: 0,
+      undoStack: [],
+      requeued: {},
+      masteredCount: 0,
+      correctCount: 0,
+      wrongReviewWords: []
+    }
+  }
+
   function startFrom(word: string): void {
     const words = selectWords(data, filter, query, todayStr())
-    let index = words.indexOf(word)
-    if (index < 0) index = 0
-    session = { words: words.slice(index), pos: 0, rated: 0 }
+    const index = words.indexOf(word)
+    session = createSession(index >= 0 ? words.slice(index) : [word, ...words])
     render()
   }
 
-  function startToday(): void {
-    const words = todayQueue(data, todayStr())
+  function startToday(options: { extraNew?: number } = {}): void {
+    const today = todayStr()
+    let words = todayQueue(data, today, plan)
+    if (options.extraNew) {
+      const extra = WORDS
+        .filter(([w]) => !data.srs[w] && (!plan.skipStopwords || !STOPWORDS.has(w.toLowerCase())))
+        .slice(0, options.extraNew)
+        .map(([w]) => w)
+      words = words.concat(extra.filter((w) => !words.includes(w)))
+    }
     if (!words.length) {
       showToast('今天没有待复习的单词')
       return
     }
-    session = { words, pos: 0, rated: 0 }
+    session = createSession(words)
     render()
   }
 
@@ -1776,15 +2654,40 @@ export const mount: ModuleMount = (root, ctx) => {
     render()
   }
 
+  function advance(): void {
+    if (!session) return
+    session.pos += 1
+    session.rated += 1
+    render()
+  }
+
+  function masterAndAdvance(word: string): void {
+    if (!session) return
+    pushUndo(word)
+    markWordMastered(word)
+    data = loadVocabData()
+    session.masteredCount += 1
+    showToast(`已标为已掌握 · ${word} · Z 撤销`)
+    advance()
+  }
+
   function rate(quality: 0 | 1 | 2): void {
     if (!session) return
     const word = session.words[session.pos]
     if (!word) return
+    pushUndo(word)
     applyReview(data, word, quality)
     persist()
-    session.pos += 1
-    session.rated += 1
-    render()
+    data = loadVocabData()
+    if (quality === 2) session.correctCount += 1
+    if (quality === 0 && !session.wrongReviewWords.includes(word)) {
+      session.wrongReviewWords.push(word)
+    }
+    if (quality === 0 && (session.requeued[word] || 0) < 2) {
+      session.requeued[word] = (session.requeued[word] || 0) + 1
+      session.words.splice(session.pos + 4, 0, word)
+    }
+    advance()
   }
 
   function toggleFav(word: string, star?: HTMLButtonElement): void {
@@ -1882,9 +2785,22 @@ export const mount: ModuleMount = (root, ctx) => {
     if (!session) return
     const target = event.target
     if (target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement) return
+    const currentWord = session.words[session.pos]
     if (event.key === 'Escape') {
       event.preventDefault()
       endSession()
+    } else if (event.key === ' ' || event.code === 'Space') {
+      event.preventDefault()
+      revealCurrent?.()
+    } else if ((event.key === 'k' || event.key === 'K' || event.key === '4') && currentWord) {
+      event.preventDefault()
+      masterAndAdvance(currentWord)
+    } else if ((event.key === 'r' || event.key === 'R') && currentWord) {
+      event.preventDefault()
+      speakWord(currentWord)
+    } else if ((event.key === 'z' || event.key === 'Z') && !event.ctrlKey && !event.metaKey) {
+      event.preventDefault()
+      undoLast()
     } else if (event.key === '1') {
       event.preventDefault()
       rate(0)

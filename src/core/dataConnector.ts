@@ -225,6 +225,7 @@ export const IMPORT_SPECS: ConnectorSpec[] = [
       'kynext_vocab_revlog_v1',
       'kynext_vocab_fav_v1',
       'kynext_vocab_newlog_v1',
+      'kynext_vocab_plan_v1',
       'gr_srs_v1',
       'srs'
     ],
@@ -249,6 +250,7 @@ export const IMPORT_SPECS: ConnectorSpec[] = [
       'kynext_vocab_revlog_v1',
       'kynext_vocab_fav_v1',
       'kynext_vocab_newlog_v1',
+      'kynext_vocab_plan_v1',
       'kynext_vocab_sent_v1'
     ],
     targetInVoiceChat: 'flashcards（SRS 状态映射到 FSRS）'

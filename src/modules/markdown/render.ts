@@ -12,9 +12,9 @@ function escapeHtml(text: string): string {
     .replace(/"/g, '&quot;')
 }
 
-function safeUrl(raw: string): string {
+export function safeUrl(raw: string): string {
   const url = raw.trim()
-  if (!url) return ''
+  if (!url || url.startsWith('//')) return ''
   if (/^(https?:|mailto:)/i.test(url)) return url
   if (/^(\/|\.\/|\.\.\/|#)/.test(url)) return url
   return ''

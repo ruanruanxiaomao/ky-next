@@ -15,14 +15,47 @@ type ConnectorMessage = {
   content: string
 }
 
+function isLoopbackHttpUrl(value: string): boolean {
+  try {
+    const url = new URL(value)
+    return (
+      (url.protocol === 'http:' || url.protocol === 'https:') &&
+      (url.hostname === '127.0.0.1' ||
+        url.hostname === 'localhost' ||
+        url.hostname === '[::1]')
+    )
+  } catch {
+    return false
+  }
+}
+
 export function connectorBase(): string {
   try {
     const value = localStorage.getItem(BASE_KEY)
-    if (value && value.trim()) return value.trim().replace(/\/+$/, '')
-  } catch {
-    /* 无痕模式 */
+    if (value && value.trim()) {
+      const base = value.trim().replace(/\/+$/, '')
+      if (!isLoopbackHttpUrl(base)) {
+        throw new Error('VC 地址只允许本机回环地址（127.0.0.1 / localhost）')
+      }
+      return base
+    }
+  } catch (error) {
+    if (error instanceof Error && error.message.startsWith('VC 地址')) throw error
+    /* 无痕模式 localStorage 不可用时回退默认地址 */
   }
   return CONNECTOR_DEFAULT
+}
+
+/** 从原生桥取 VC 本次进程随机 Token（桥仅在 18344 主页面存在）；无桥或失败时返回空头由服务端 401 明确报错。 */
+export function vcAuthHeaders(): Record<string, string> {
+  try {
+    const bridge = (window as unknown as { KYNative?: { getVcToken?: () => string } }).KYNative
+    const token = bridge?.getVcToken ? bridge.getVcToken() : ''
+    return token ? { Authorization: `Bearer ${token}` } : {}
+  } catch (error) {
+    console.warn('[connector] 获取 VC 访问令牌失败', error)
+    return {}
+  }
 }
 
 async function fetchWithTimeout(
@@ -49,7 +82,7 @@ export async function probeConnector(timeout = 2500): Promise<ConnectorHealth> {
   try {
     const response = await fetchWithTimeout(
       `${connectorBase()}/health`,
-      { cache: 'no-store', method: 'GET' },
+      { cache: 'no-store', method: 'GET', headers: vcAuthHeaders() },
       timeout
     )
     if (!response.ok) throw new Error(`连接器返回 ${response.status}`)
@@ -75,7 +108,7 @@ export async function connectorChat(
       `${connectorBase()}/v1/chat/completions`,
       {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        headers: { 'Content-Type': 'application/json; charset=utf-8', ...vcAuthHeaders() },
         body: JSON.stringify({
           model: 'ky-connector',
           messages,

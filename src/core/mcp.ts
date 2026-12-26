@@ -3,7 +3,16 @@
  * 端点与模型代理同源：{connectorBase}/mcp，仅允许回环地址，无状态、服务端不下发 session id。
  * VC 未启动时连接被拒即抛错——调用方提示用户先打开 VC-assistant，不做无限重试。
  */
-import { connectorBase } from './connector'
+import { connectorBase, probeConnector, vcAuthHeaders } from './connector'
+import { djb2 } from './hash'
+import { WORDS } from '../modules/vocab/data/words'
+import { INFLECTION_TO_LEMMA, DUAL_ROLE_INFLECTIONS } from '../modules/vocab/data/inflections'
+import { SPELLING_VARIANTS } from '../modules/vocab/data/variants'
+import { DERIVATION_TO_LEMMA } from '../modules/vocab/data/derivations'
+import { PHRASES } from '../modules/vocab/data/phrases'
+import { STOPWORDS } from '../modules/vocab/data/stopwords'
+import { SIM_GROUPS, SYN_GROUPS } from '../modules/vocab/data/relations'
+import { loadVocabData, setVocabSyncHook } from '../modules/vocab/model'
 
 const PROTOCOL_VERSION = '2025-03-26'
 const LOOPBACK_HOSTS = new Set(['127.0.0.1', 'localhost', '::1', '[::1]'])
@@ -66,7 +75,8 @@ async function fetchRpc(url: string, body: unknown, timeout: number): Promise<{ 
       headers: {
         /* 必须带 charset=utf-8：VC 服务端按 Content-Type 的 charset 解码请求体，否则中文乱码 */
         'Content-Type': 'application/json; charset=utf-8',
-        Accept: 'application/json, text/event-stream'
+        Accept: 'application/json, text/event-stream',
+        ...vcAuthHeaders()
       },
       body: JSON.stringify(body),
       signal: controller.signal
@@ -212,6 +222,159 @@ export function mcpQuote(args: {
   return run
 }
 
+/* ── 词库快照静动分离同步：静态词典按 dictVersion 协商传一次，动态 SRS 状态每次增量推送 ── */
+
+type DictSnapshot = { version: string; json: string }
+type StateSnapshot = { json: string; trackedCount: number }
+type KyVocabSyncResponse = {
+  ok?: boolean
+  needDict?: boolean
+  dictVersion?: string
+  trackedCount?: number
+}
+
+export type KyVocabSyncInfo = {
+  syncedAt: string
+  dictVersion: string
+  trackedCount: number
+}
+
+const VOCAB_SYNC_KEY = 'kynext_vocab_vc_sync_v1'
+let dictSnapshotCache: DictSnapshot | null = null
+
+function dictSnapshot(): DictSnapshot {
+  if (dictSnapshotCache) return dictSnapshotCache
+  const json = JSON.stringify({
+    words: WORDS,
+    inflections: INFLECTION_TO_LEMMA,
+    stopwords: [...STOPWORDS],
+    simGroups: SIM_GROUPS,
+    synGroups: SYN_GROUPS,
+    variants: SPELLING_VARIANTS,
+    derivations: DERIVATION_TO_LEMMA,
+    dualRole: DUAL_ROLE_INFLECTIONS,
+    phrases: PHRASES
+  })
+  dictSnapshotCache = { version: `ky-vocab-v2-${WORDS.length}-${djb2(json)}`, json }
+  return dictSnapshotCache
+}
+
+function stateSnapshot(): StateSnapshot {
+  const data = loadVocabData()
+  const srs: Record<string, { s: number; due: string; lapses: number }> = {}
+  for (const [word, rec] of Object.entries(data.srs)) {
+    srs[word.toLowerCase()] = { s: rec.s, due: rec.due, lapses: rec.lapses }
+  }
+  const fav = Object.keys(data.fav)
+    .filter((word) => data.fav[word])
+    .map((word) => word.toLowerCase())
+  return {
+    json: JSON.stringify({ syncedAt: new Date().toISOString(), srs, fav }),
+    trackedCount: Object.keys(srs).length
+  }
+}
+
+export function loadVocabSyncInfo(): KyVocabSyncInfo | null {
+  try {
+    const raw = localStorage.getItem(VOCAB_SYNC_KEY)
+    if (!raw) return null
+    const parsed = JSON.parse(raw) as Partial<KyVocabSyncInfo>
+    if (typeof parsed.syncedAt !== 'string' || typeof parsed.dictVersion !== 'string') return null
+    return {
+      syncedAt: parsed.syncedAt,
+      dictVersion: parsed.dictVersion,
+      trackedCount: typeof parsed.trackedCount === 'number' ? parsed.trackedCount : 0
+    }
+  } catch {
+    return null
+  }
+}
+
+function saveVocabSyncInfo(info: KyVocabSyncInfo): void {
+  try {
+    localStorage.setItem(VOCAB_SYNC_KEY, JSON.stringify(info))
+  } catch {
+    /* 同步元信息仅用于面板展示，存储失败不阻断词库同步 */
+  }
+}
+
+async function callSyncVocab(
+  dict: DictSnapshot,
+  state: StateSnapshot,
+  withDict: boolean
+): Promise<KyVocabSyncResponse> {
+  const text = await mcpCallTool(
+    'ky_sync_vocab',
+    {
+      dictVersion: dict.version,
+      stateJson: state.json,
+      ...(withDict ? { dictJson: dict.json } : {})
+    },
+    30_000
+  )
+  let parsed: KyVocabSyncResponse
+  try {
+    parsed = JSON.parse(text) as KyVocabSyncResponse
+  } catch {
+    throw new Error('VC 词库同步返回的不是合法 JSON')
+  }
+  if (parsed.ok !== true) throw new Error('VC 未确认词库同步成功')
+  return parsed
+}
+
+/** 静动分离同步：先只发状态探测 needDict，命中后再补发词典包；手动按钮直接走此函数。 */
+export async function mcpSyncVocab(
+  options: { forceDict?: boolean } = {}
+): Promise<KyVocabSyncInfo & { sentDict: boolean }> {
+  const dict = dictSnapshot()
+  const state = stateSnapshot()
+  let sentDict = Boolean(options.forceDict)
+  let response = await callSyncVocab(dict, state, sentDict)
+  if (!sentDict && response.needDict) {
+    sentDict = true
+    response = await callSyncVocab(dict, state, true)
+  }
+  if (response.needDict) throw new Error('VC 词库版本协商失败，服务端仍要求上传词典包')
+  const info: KyVocabSyncInfo = {
+    syncedAt: new Date().toISOString(),
+    dictVersion: response.dictVersion || dict.version,
+    trackedCount:
+      typeof response.trackedCount === 'number' ? response.trackedCount : state.trackedCount
+  }
+  saveVocabSyncInfo(info)
+  return { ...info, sentDict }
+}
+
+let vocabSyncTimer = 0
+
+/** 防抖 3 秒同步：连续背词 / 标注只推送最后一份状态；自动同步失败静默。 */
+export function scheduleVocabSync(delay = 3_000): void {
+  window.clearTimeout(vocabSyncTimer)
+  vocabSyncTimer = window.setTimeout(() => {
+    vocabSyncTimer = 0
+    void mcpSyncVocab().catch(() => {
+      /* 自动同步失败不打扰背词或精读；手动同步入口会显示错误 */
+    })
+  }, delay)
+}
+
+let autoSyncStarted = false
+
+/** 启动后延迟 1.5 秒探测 VC 是否在线；在线则静默推一次词库快照。 */
+export function startVocabAutoSync(): void {
+  if (autoSyncStarted) return
+  autoSyncStarted = true
+  window.setTimeout(() => {
+    void probeConnector(1_500)
+      .then((health) => (health.reachable ? mcpSyncVocab() : null))
+      .catch(() => {
+        /* VC 未启动或同步失败：不阻塞首屏 */
+      })
+  }, 1_500)
+}
+
+setVocabSyncHook(() => scheduleVocabSync())
+
 export async function mcpInboxList(): Promise<unknown> {
   const text = await mcpCallTool('inbox_list', {}, 15_000)
   if (!text.trim()) throw new Error('VC 收件箱返回为空')
@@ -279,7 +442,7 @@ export function connectVcEventStream(onInboxUpdated: () => void): () => void {
     try {
       const response = await fetch(mcpUrl(), {
         method: 'GET',
-        headers: { Accept: 'text/event-stream' },
+        headers: { Accept: 'text/event-stream', ...vcAuthHeaders() },
         signal: controller.signal
       })
       if (!response.ok || !response.body) {
@@ -287,7 +450,7 @@ export function connectVcEventStream(onInboxUpdated: () => void): () => void {
       }
       const base = new URL(mcpUrl()).origin
       const pingVc = () => {
-        fetch(`${base}/ky/ping`).catch(() => {})
+        fetch(`${base}/ky/ping`, { headers: vcAuthHeaders() }).catch(() => {})
       }
       pingVc()
       const pingTimer = window.setInterval(pingVc, 3_000)

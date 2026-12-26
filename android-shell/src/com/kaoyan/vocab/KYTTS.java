@@ -3,7 +3,7 @@ package com.kaoyan.vocab;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.util.Log;
-import android.webkit.JavascriptInterface;
+
 
 import java.util.Locale;
 
@@ -91,7 +91,6 @@ public class KYTTS implements TextToSpeech.OnInitListener {
         this.tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "ky-" + this.utteranceSeed);
     }
 
-    @JavascriptInterface
     public void speak(String text, float rate) {
         if (text == null || text.trim().isEmpty()) {
             this.speaking = false;
@@ -107,7 +106,6 @@ public class KYTTS implements TextToSpeech.OnInitListener {
         speakNow(text, rate);
     }
 
-    @JavascriptInterface
     public void stop() {
         this.pendingText = null;
         this.speaking = false;

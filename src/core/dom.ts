@@ -92,7 +92,13 @@ let toastTimer = 0
 export function showToast(message: string): void {
   let box = document.getElementById('kyToast')
   if (!box) {
-    box = el('div', { id: 'kyToast', class: 'toast' })
+    box = el('div', {
+      id: 'kyToast',
+      class: 'toast',
+      role: 'status',
+      'aria-live': 'polite',
+      'aria-atomic': 'true'
+    })
     document.body.append(box)
   }
   box.textContent = message

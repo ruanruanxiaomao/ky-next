@@ -1,0 +1,447 @@
+import { el, showToast } from '../../core/dom'
+import { button } from '../../core/ui'
+import {
+  addWordToVocab,
+  loadVocabData,
+  markWordMastered,
+  markWordWrong,
+  RELATION_WORD_MAP,
+  toggleWordFav,
+  WORD_MAP
+} from '../vocab/model'
+import {
+  getVocabDetail,
+  MATCH_KIND_LABEL,
+  VOCAB_TIER_LABEL,
+  type ArticleVocab,
+  type MatchKind,
+  type RelatedTrackedHint,
+  type TextMatchSpan,
+  type VocabDetail
+} from '../vocab/matcher'
+
+export type VocabPopoverContext = {
+  matchKind?: MatchKind
+  altLemmas?: string[]
+  relatedTracked?: RelatedTrackedHint[]
+  articleVocab?: ArticleVocab
+}
+
+const trackableWord = (lemma: string): boolean =>
+  WORD_MAP.has(lemma) || WORD_MAP.has(lemma.toLowerCase()) || RELATION_WORD_MAP.has(lemma.toLowerCase())
+
+export function buildHighlightedSentence(text: string, spans: TextMatchSpan[]): DocumentFragment {
+  const fragment = document.createDocumentFragment()
+  let cursor = 0
+  for (const span of spans) {
+    if (span.start < cursor || span.end > text.length) continue
+    if (span.start > cursor) fragment.append(document.createTextNode(text.slice(cursor, span.start)))
+    const attrs: Record<string, string> = {
+      class: 'ky-w',
+      'data-lemma': span.lemma,
+      'data-tier': span.tier,
+      'data-first': String(span.isFirst),
+      'data-kind': span.matchKind,
+      'data-start': String(span.start),
+      'data-end': String(span.end)
+    }
+    if (span.relatedTracked?.length) attrs['data-related'] = 'true'
+    if (span.altLemmas?.length) attrs['data-alt'] = span.altLemmas.join('|')
+    fragment.append(el('mark', attrs, span.surface))
+    cursor = span.end
+  }
+  if (cursor < text.length) fragment.append(document.createTextNode(text.slice(cursor)))
+  return fragment
+}
+
+function statusText(detail: VocabDetail): string {
+  if (detail.tier === 'wrong') {
+    return detail.lapses > 0
+      ? `错词 · 遗忘 ${detail.lapses} 次`
+      : VOCAB_TIER_LABEL.wrong
+  }
+  return VOCAB_TIER_LABEL[detail.tier]
+}
+
+function actionFeedback(message: string): void {
+  showToast(message)
+}
+
+function runWordAction(action: () => void, fallback: string): void {
+  try {
+    action()
+  } catch (error) {
+    actionFeedback(error instanceof Error ? error.message : fallback)
+  }
+}
+
+function renderRelationRows(words: Array<{ w: string; ipa?: string; pos: string; cn: string }>, current: string) {
+  const list = el('ul', { class: 'vocab-rel-list' })
+  for (const item of words) {
+    const isCurrent = item.w.toLowerCase() === current.toLowerCase()
+    list.append(
+      el(
+        'li',
+        { class: isCurrent ? 'vocab-rel-row current' : 'vocab-rel-row' },
+        el('b', { text: item.w }),
+        item.ipa ? el('span', { class: 'ipa', text: item.ipa }) : null,
+        el('span', { class: 'pos', text: item.pos }),
+        el('span', { class: 'vocab-rel-cn', text: item.cn })
+      )
+    )
+  }
+  return list
+}
+
+function buildRelations(detail: VocabDetail): HTMLElement[] {
+  const nodes: HTMLElement[] = []
+  if (detail.sim) {
+    nodes.push(
+      el(
+        'section',
+        { class: 'vocab-pop-section' },
+        el('h4', { text: '形近词对比' }),
+        renderRelationRows(detail.sim.words, detail.lemma),
+        el('p', { class: 'vocab-pop-tip', text: detail.sim.tip })
+      )
+    )
+  }
+  if (detail.syn) {
+    nodes.push(
+      el(
+        'section',
+        { class: 'vocab-pop-section' },
+        el('h4', { text: '近义辨析' }),
+        renderRelationRows(detail.syn.words, detail.lemma),
+        el('p', { class: 'vocab-pop-tip', text: detail.syn.diff }),
+        detail.syn.ex ? el('p', { class: 'vocab-pop-ex', text: detail.syn.ex }) : null
+      )
+    )
+  }
+  return nodes
+}
+
+function buildRelatedBanner(related: RelatedTrackedHint[]): HTMLElement | null {
+  if (!related.length) return null
+  const text = related
+    .slice(0, 4)
+    .map((item) => `${item.lemma}（${item.kind === 'syn' ? '近义' : '形近'}·${VOCAB_TIER_LABEL[item.tier]}）`)
+    .join('、')
+  return el('div', { class: 'vocab-pop-related', text: `🔗 关联你的错词/收藏：${text}` })
+}
+
+function buildAltSwitcher(
+  originLemma: string,
+  alts: string[],
+  lemmaRef: { value: string },
+  onSwitch: () => void
+): HTMLElement | null {
+  const list = [...new Set([originLemma, ...alts])].filter(
+    (item) => item.toLowerCase() !== lemmaRef.value.toLowerCase()
+  )
+  if (!list.length) return null
+  const row = el('div', { class: 'vocab-pop-alts' }, el('span', { class: 'vocab-pop-alts-label', text: '也可指：' }))
+  for (const alt of list) {
+    const detail = getVocabDetail(alt, loadVocabData())
+    const desc = detail ? `${detail.pos || ''} ${detail.cn}`.trim() : ''
+    row.append(
+      button(`${alt}${desc ? `（${desc.slice(0, 24)}）` : ''}`, {
+        variant: 'quiet',
+        size: 's',
+        className: 'vocab-pop-alt',
+        onclick: () => {
+          lemmaRef.value = alt
+          onSwitch()
+        }
+      })
+    )
+  }
+  return row
+}
+
+function buildPopoverActions(
+  detail: VocabDetail,
+  lemma: string,
+  onChanged: (lemma: string) => void,
+  rerender: () => void
+): HTMLElement | null {
+  if (!trackableWord(lemma)) return null
+  const addLabel = detail.inVocab ? '标为不认识' : '+ 加入复习'
+  const reviewBtn = button(addLabel, {
+    variant: 'primary',
+    size: 's',
+    onclick: () =>
+      runWordAction(() => {
+        if (detail.inVocab) {
+          markWordWrong(lemma)
+          actionFeedback(`已标为不认识：${detail.lemma}`)
+        } else {
+          const result = addWordToVocab(lemma)
+          actionFeedback(
+            result === 'added'
+              ? `已加入复习：${detail.lemma}`
+              : result === 'exists'
+                ? `已在词库：${detail.lemma}`
+                : '词库暂未收录这个词'
+          )
+        }
+        onChanged(lemma)
+        rerender()
+      }, '操作失败')
+  })
+  const favBtn = button(detail.fav ? '★ 已收藏' : '★ 收藏', {
+    variant: 'quiet',
+    size: 's',
+    onclick: () =>
+      runWordAction(() => {
+        const liked = toggleWordFav(lemma)
+        actionFeedback(liked ? `已收藏：${detail.lemma}` : `已取消收藏：${detail.lemma}`)
+        onChanged(lemma)
+        rerender()
+      }, '收藏失败')
+  })
+  const masteredBtn = button('✓ 已掌握', {
+    variant: 'quiet',
+    size: 's',
+    onclick: () =>
+      runWordAction(() => {
+        markWordMastered(lemma)
+        actionFeedback(`已标为掌握：${detail.lemma}`)
+        onChanged(lemma)
+        rerender()
+      }, '标记失败')
+  })
+  return el('div', { class: 'vocab-pop-actions' }, reviewBtn, favBtn, masteredBtn)
+}
+
+function buildPopoverBody(
+  lemma: string,
+  surface: string,
+  originLemma: string,
+  ctx: VocabPopoverContext,
+  onChanged: (lemma: string) => void,
+  rerender: () => void,
+  lemmaRef: { value: string }
+): HTMLElement {
+  const detail = getVocabDetail(lemma, loadVocabData())
+  const article = ctx.articleVocab
+  if (!detail) {
+    return el(
+      'div',
+      { class: 'vocab-pop-body' },
+      el(
+        'div',
+        { class: 'vocab-pop-word' },
+        el('strong', { text: surface }),
+        el('span', { class: 'vocab-pop-badge', text: '本文精读词' })
+      ),
+      article?.pos ? el('span', { class: 'pos', text: article.pos }) : null,
+      article?.ipa ? el('span', { class: 'ipa', text: article.ipa }) : null,
+      article?.cn ? el('p', { class: 'vocab-pop-cn', text: article.cn }) : null,
+      el('p', { class: 'vocab-pop-tip', text: '该词来自本文精读词汇，尚未收录进 KY 词库。' })
+    )
+  }
+  const same = surface.toLowerCase() === detail.lemma.toLowerCase()
+  const kind = ctx.matchKind ?? 'exact'
+  const kindBadge = el('span', { class: 'vocab-pop-badge', text: MATCH_KIND_LABEL[kind] })
+  const freq = detail.freq > 0 ? el('span', { class: 'vocab-pop-badge', text: `考频 ${detail.freq}` }) : null
+  const status = el('span', {
+    class: 'vocab-pop-badge',
+    'data-tier': detail.tier,
+    text: statusText(detail)
+  })
+  return el(
+    'div',
+    { class: 'vocab-pop-body' },
+    el(
+      'div',
+      { class: 'vocab-pop-word' },
+      el('strong', { text: surface }),
+      same ? null : el('span', { class: 'vocab-pop-arrow', text: `→ ${detail.lemma}` })
+    ),
+    el('div', { class: 'vocab-pop-badges' }, kindBadge, freq, status),
+    article?.cn
+      ? el(
+          'div',
+          { class: 'vocab-pop-article-cn' },
+          el('h4', { text: '本文语境释义' }),
+          el('p', { class: 'vocab-pop-cn', text: article.cn }),
+          article.pos ? el('span', { class: 'pos', text: article.pos }) : null,
+          article.ipa ? el('span', { class: 'ipa', text: article.ipa }) : null
+        )
+      : null,
+    article?.cn
+      ? el('div', { class: 'vocab-pop-dict-cn' }, el('h4', { text: 'KY 词库释义' }), el('p', { class: 'vocab-pop-cn', text: detail.cn }))
+      : el('p', { class: 'vocab-pop-cn', text: detail.cn }),
+    buildRelatedBanner(ctx.relatedTracked ?? []),
+    buildAltSwitcher(
+      originLemma,
+      [...(ctx.altLemmas ?? []), ...(detail.altLemmas ?? [])],
+      lemmaRef,
+      rerender
+    ),
+    ...buildRelations(detail),
+    buildPopoverActions(detail, detail.lemma, onChanged, rerender)
+  )
+}
+
+let closeCurrentPopover: (() => void) | null = null
+
+export function closeVocabPopover(): void {
+  closeCurrentPopover?.()
+}
+
+export function openVocabPopover(
+  anchor: HTMLElement,
+  lemma: string,
+  surface: string,
+  onChanged: (lemma: string) => void,
+  ctx: VocabPopoverContext = {}
+): void {
+  closeVocabPopover()
+  let closed = false
+  const narrow = window.matchMedia('(max-width: 980px)').matches
+  const pop = el('div', {
+    class: narrow ? 'vocab-pop vocab-sheet' : 'vocab-pop',
+    role: 'dialog',
+    'aria-label': `词库详情：${lemma}`
+  })
+  const backdrop = narrow ? el('div', { class: 'vocab-sheet-backdrop' }) : null
+  const lemmaRef = { value: lemma }
+
+  const cleanup = (): void => {
+    if (closed) return
+    closed = true
+    pop.remove()
+    backdrop?.remove()
+    document.removeEventListener('keydown', onKey)
+    document.removeEventListener('click', onOutside, true)
+    window.removeEventListener('resize', closeVocabPopover)
+    if (closeCurrentPopover === cleanup) closeCurrentPopover = null
+  }
+  closeCurrentPopover = cleanup
+
+  const bodyWrap = el('div', { class: 'vocab-pop-wrap' })
+  const rerender = (): void => {
+    bodyWrap.replaceChildren(
+      buildPopoverBody(lemmaRef.value, surface, lemma, ctx, onChanged, rerender, lemmaRef)
+    )
+    pop.setAttribute('aria-label', `词库详情：${lemmaRef.value}`)
+    if (!narrow) positionPopover(pop, anchor)
+  }
+
+  const onKey = (event: KeyboardEvent): void => {
+    if (event.key === 'Escape') cleanup()
+  }
+  const onOutside = (event: MouseEvent): void => {
+    const target = event.target
+    if (target instanceof Node && !pop.contains(target) && !anchor.contains(target)) cleanup()
+  }
+  const closeBtn = button('×', {
+    variant: 'ghost',
+    size: 's',
+    className: 'vocab-pop-close',
+    title: '关闭词库详情',
+    onclick: cleanup
+  })
+  pop.append(el('div', { class: 'vocab-pop-head' }, closeBtn), bodyWrap)
+  rerender()
+  backdrop?.addEventListener('click', cleanup)
+  document.body.append(...(backdrop ? [backdrop, pop] : [pop]))
+  if (narrow) {
+    pop.style.left = ''
+    pop.style.top = ''
+  } else {
+    positionPopover(pop, anchor)
+  }
+  document.addEventListener('keydown', onKey)
+  document.addEventListener('click', onOutside, true)
+  window.addEventListener('resize', closeVocabPopover)
+}
+
+function positionPopover(pop: HTMLElement, anchor: HTMLElement): void {
+  const rect = anchor.getBoundingClientRect()
+  const width = pop.offsetWidth
+  const height = pop.offsetHeight
+  const margin = 12
+  const left = Math.max(margin, Math.min(window.innerWidth - width - margin, rect.left + rect.width / 2 - width / 2))
+  const below = rect.bottom + 8
+  const top = below + height <= window.innerHeight - margin ? below : Math.max(margin, rect.top - height - 8)
+  pop.style.left = `${Math.round(left)}px`
+  pop.style.top = `${Math.round(top)}px`
+}
+
+export function buildSentenceVocabSection(
+  spans: TextMatchSpan[],
+  existingWords: string[],
+  onChanged: (lemma: string) => void
+): HTMLElement | null {
+  const seen = new Set(existingWords.map((word) => word.toLowerCase()))
+  const details: VocabDetail[] = []
+  for (const span of spans) {
+    const lower = span.lemma.toLowerCase()
+    if (seen.has(lower)) continue
+    seen.add(lower)
+    const detail = getVocabDetail(span.lemma, loadVocabData())
+    if (detail) details.push(detail)
+  }
+  if (!details.length) return null
+  const list = el('ul', { class: 'reader-vocab-list' })
+  for (const detail of details) {
+    const actionBtn = button(detail.inVocab ? '标为不认识' : '+ 词库', {
+      variant: 'quiet',
+      size: 's',
+      className: 'reader-vocab-add',
+      onclick: () =>
+        runWordAction(() => {
+          if (detail.inVocab) {
+            markWordWrong(detail.lemma)
+            actionFeedback(`已标为不认识：${detail.lemma}`)
+          } else {
+            const result = addWordToVocab(detail.lemma)
+            actionFeedback(
+              result === 'added'
+                ? `已加入词库：${detail.lemma}`
+                : result === 'exists'
+                  ? `词库已在复习：${detail.lemma}`
+                  : '词库暂未收录这个词'
+            )
+          }
+          onChanged(detail.lemma)
+        }, '加入词库失败')
+    })
+    const favBtn = button(detail.fav ? '★ 已收藏' : '★ 收藏', {
+      variant: 'quiet',
+      size: 's',
+      className: 'reader-vocab-add',
+      onclick: () =>
+        runWordAction(() => {
+          const liked = toggleWordFav(detail.lemma)
+          actionFeedback(liked ? `已收藏：${detail.lemma}` : `已取消收藏：${detail.lemma}`)
+          onChanged(detail.lemma)
+        }, '收藏失败')
+    })
+    list.append(
+      el(
+        'li',
+        { class: 'reader-vocab-item' },
+        el(
+          'div',
+          { class: 'reader-vocab-head' },
+          el(
+            'div',
+            { class: 'reader-vocab-main' },
+            el('b', { text: detail.lemma }),
+            el('span', { class: 'gk', text: statusText(detail) }),
+            el('span', { class: 'pos', text: detail.freq > 0 ? `考频 ${detail.freq}` : '辨析词' })
+          ),
+          trackableWord(detail.lemma)
+            ? el('div', { class: 'reader-vocab-actions' }, actionBtn, favBtn)
+            : null
+        ),
+        el('div', { class: 'reader-vocab-cn', text: detail.cn })
+      )
+    )
+  }
+  return el('div', { class: 'reader-vocab-inner' }, el('h4', { text: '本句命中内置词库' }), list)
+}

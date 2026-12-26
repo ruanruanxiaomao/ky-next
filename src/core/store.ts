@@ -4,6 +4,7 @@ import {
   extractArticles,
   normalizeArticle
 } from '../modules/reader/model'
+import type { VocabFilterMode } from '../modules/vocab/matcher'
 import examArticles from '../modules/reader/data/exam-articles.json'
 import { showToast } from './dom'
 
@@ -20,7 +21,10 @@ const BUILTIN_ARTICLES: Article[] = (examArticles as unknown[])
 export type Prefs = {
   lastArticleId: string
   lastSentence: number
+  readerVocabHighlight: VocabFilterMode
 }
+
+const READER_VOCAB_MODES: VocabFilterMode[] = ['smart', 'weak', 'unmastered', 'all', 'off']
 
 export function readJson(key: string): unknown {
   let raw: string | null
@@ -133,9 +137,14 @@ export function saveArticles(list: Article[]): boolean {
 
 export function loadPrefs(): Prefs {
   const raw = readJson(PREFS_KEY) as Partial<Prefs> | null
+  const highlight = raw?.readerVocabHighlight
   return {
     lastArticleId: typeof raw?.lastArticleId === 'string' ? raw.lastArticleId : '',
-    lastSentence: typeof raw?.lastSentence === 'number' ? raw.lastSentence : 0
+    lastSentence: typeof raw?.lastSentence === 'number' ? raw.lastSentence : 0,
+    readerVocabHighlight:
+      typeof highlight === 'string' && READER_VOCAB_MODES.includes(highlight as VocabFilterMode)
+        ? (highlight as VocabFilterMode)
+        : 'smart'
   }
 }
 

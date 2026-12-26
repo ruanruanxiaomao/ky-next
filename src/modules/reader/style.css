@@ -69,10 +69,387 @@
   color: var(--on-ink);
 }
 
+/* 右栏底部渐隐提示：仅模块内覆盖，暗示下方还有句子/注释内容可滚动 */
+.rail-panel {
+  position: relative;
+}
+
+.rail-panel::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 24px;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--card-solid) 0%, transparent),
+    var(--card-solid) 92%
+  );
+}
+
 @media (max-width: 980px) {
+  .btn.reader-vocab-filter {
+    min-height: 40px;
+  }
   .reader-side,
   .rail-panel {
     max-height: 45vh;
     max-height: 45dvh;
+  }
+}
+
+/* ── 内置词库标注：筛选胶囊、分级下划线、词卡浮层 ── */
+
+.reader-vocab-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn.reader-vocab-filter {
+  min-height: 36px;
+  padding: 4px 10px;
+  border-color: var(--line);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn.reader-vocab-filter.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+
+.reader-paper .ky-w {
+  background: transparent;
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  text-decoration-line: underline;
+  text-decoration-skip-ink: auto;
+  text-underline-offset: 3px;
+  transition: background-color 0.16s ease, text-decoration-color 0.16s ease;
+}
+
+.reader-paper .ky-w[data-tier='wrong'] {
+  text-decoration-color: color-mix(in srgb, var(--danger, #d94b3d) 78%, transparent);
+  text-decoration-thickness: 1.8px;
+  background: color-mix(in srgb, var(--danger, #d94b3d) 10%, transparent);
+}
+
+.reader-paper .ky-w[data-tier='fav'] {
+  text-decoration-color: color-mix(in srgb, var(--warn, #c98a1c) 76%, transparent);
+  text-decoration-thickness: 1.6px;
+  background: color-mix(in srgb, var(--warn, #c98a1c) 11%, transparent);
+}
+
+.reader-paper .ky-w[data-tier='due'],
+.reader-paper .ky-w[data-tier='learning'] {
+  text-decoration-color: color-mix(in srgb, var(--accent) 72%, transparent);
+  text-decoration-thickness: 1.5px;
+}
+
+.reader-paper .ky-w[data-tier='new'] {
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in srgb, var(--ink) 42%, transparent);
+  text-decoration-thickness: 1.3px;
+}
+
+.reader-paper .ky-w[data-tier='mastered'] {
+  opacity: 0.58;
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in srgb, var(--ink) 30%, transparent);
+}
+
+.reader-paper .ky-w[data-tier='article'] {
+  text-decoration-style: dashed;
+  text-decoration-color: color-mix(in srgb, var(--accent) 52%, transparent);
+  text-decoration-thickness: 1.4px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+
+.reader-paper .ky-w[data-related='true']:not([data-tier='wrong']):not([data-tier='fav']):not([data-tier='due']) {
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in srgb, var(--warn, #c98a1c) 60%, transparent);
+  text-decoration-thickness: 1.2px;
+}
+
+.reader-paper .ky-w[data-first='false']:not(:hover) {
+  background: transparent;
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in srgb, currentColor 24%, transparent);
+}
+
+/* 纯 CSS 筛选显隐：零重排切换；隐藏项不拦截点击，回落为普通点句 */
+.reader-paper[data-vocab-filter='off'] .ky-w,
+.reader-paper[data-vocab-filter='smart'] .ky-w[data-tier='mastered'],
+.reader-paper[data-vocab-filter='weak'] .ky-w:not([data-tier='wrong']):not([data-tier='fav']):not([data-tier='due']):not([data-related='true']) {
+  background: transparent;
+  text-decoration: none;
+  cursor: inherit;
+  pointer-events: none;
+}
+
+.reader-vocab-inner {
+  margin-bottom: 14px;
+}
+
+.reader-vocab-inner h4 {
+  margin-top: 14px;
+}
+
+.reader-vocab-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.reader-vocab-inner .gk {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 11px;
+}
+
+.vocab-pop {
+  position: fixed;
+  z-index: 90;
+  width: 340px;
+  max-width: calc(100vw - 24px);
+  max-height: min(70vh, 520px);
+  overflow: auto;
+  padding: 14px 14px 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card-solid);
+  color: var(--ink);
+  box-shadow: var(--shadow-lift);
+}
+
+.vocab-pop-head {
+  display: flex;
+  justify-content: flex-end;
+  margin: -6px -6px -4px 0;
+}
+
+.btn.vocab-pop-close {
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0 8px;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.vocab-pop-word {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--serif);
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.vocab-pop-arrow {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--sub);
+}
+
+.vocab-pop-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.vocab-pop-badge {
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--sub);
+  background: var(--surface-muted);
+}
+
+.vocab-pop-badge[data-tier='wrong'] {
+  border-color: color-mix(in srgb, var(--danger, #d94b3d) 45%, transparent);
+  color: var(--danger, #d94b3d);
+}
+
+.vocab-pop-badge[data-tier='fav'] {
+  border-color: color-mix(in srgb, var(--warn, #c98a1c) 45%, transparent);
+  color: var(--warn, #c98a1c);
+}
+
+.vocab-pop-cn {
+  margin: 6px 0 10px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.vocab-pop-section {
+  margin: 10px 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.vocab-pop-section h4 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+}
+
+.vocab-rel-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 5px;
+}
+
+.vocab-rel-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  background: var(--surface-muted);
+}
+
+.vocab-rel-row.current {
+  outline: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  background: var(--accent-soft);
+}
+
+.vocab-rel-row .ipa,
+.vocab-rel-row .pos {
+  color: var(--sub);
+  font-size: 11px;
+}
+
+.vocab-rel-cn {
+  flex-basis: 100%;
+  color: var(--ink-soft);
+}
+
+.vocab-pop-tip,
+.vocab-pop-ex {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--sub);
+}
+
+.vocab-pop-ex {
+  font-style: italic;
+}
+
+.vocab-pop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.vocab-pop-actions .btn {
+  min-height: 36px;
+}
+
+.vocab-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 89;
+  background: var(--scrim);
+}
+
+.vocab-pop.vocab-sheet {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: auto;
+  width: auto;
+  max-width: none;
+  max-height: 72vh;
+  max-height: 72dvh;
+  border-radius: 18px 18px 0 0;
+  border-bottom: 0;
+  padding-bottom: calc(14px + env(safe-area-inset-bottom));
+  box-shadow: 0 -14px 44px color-mix(in srgb, var(--ink) 18%, transparent);
+}
+
+.vocab-pop-article-cn {
+  margin: 8px 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 8%, var(--card, transparent));
+}
+
+.vocab-pop-article-cn h4 {
+  margin: 0 0 4px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+}
+
+.vocab-pop-article-cn p {
+  margin: 0;
+}
+
+.vocab-pop-dict-cn {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+}
+
+.vocab-pop-dict-cn h4 {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+}
+
+.vocab-pop-dict-cn .vocab-pop-cn {
+  margin-bottom: 0;
+}
+
+.vocab-pop-related {
+  margin: 8px 0;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--warn, #c98a1c) 12%, transparent);
+}
+
+.vocab-pop-alts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.vocab-pop-alts-label {
+  font-size: 12px;
+  color: var(--sub);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reader-paper .ky-w {
+    transition: none;
   }
 }

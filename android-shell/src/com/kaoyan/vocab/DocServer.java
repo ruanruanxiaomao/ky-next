@@ -16,6 +16,11 @@ import java.net.ServerSocket;
 import java.net.Socket;
 import java.nio.charset.StandardCharsets;
 import java.util.Locale;
+import java.util.concurrent.ArrayBlockingQueue;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
 /**
  * KY 查看器 · 交互 HTML 的独立源服务（127.0.0.1:18345）。
@@ -34,20 +39,17 @@ class DocServer {
     static final int PORT = 18345;
 
     /**
-     * 页面里删掉原生桥，避免用户 HTML 调用 KY 的写入/网络能力（尽力而为的纵深防御）。
-     * 同时关闭 backdrop-filter：Android WebView 在跨源 iframe 里遇到模糊会整块不绘制，
-     * 表现就是卡片和文字「消失」；关掉后布局与文字正常，卡片仍有半透明底与描边。
+     * 兼容样式：Android WebView 在跨源 iframe 里遇到 backdrop-filter 模糊会整块不绘制，
+     * 关掉后布局与文字正常。原生桥已不注入 WebView，安全隔离不再依赖页面内脚本。
      */
     private static final String COMPAT =
             "<style id=\"ky-compat\">*,*::before,*::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}</style>";
 
-    private static final String GUARD =
-            "<script>(function(){try{['KYNative','KYTts']"
-                    + ".forEach(function(k){try{delete window[k]}catch(e){}}) }catch(e){}})()</script>";
-
     private static final int MAX_FILE = 4 * 1024 * 1024;
 
     private final File root;
+    private final ExecutorService pool = new ThreadPoolExecutor(
+            2, 8, 30, TimeUnit.SECONDS, new ArrayBlockingQueue<>(64), new ThreadPoolExecutor.AbortPolicy());
     private ServerSocket ss;
 
     DocServer(File root) {
@@ -82,6 +84,7 @@ class DocServer {
             if (ss != null) ss.close();
         } catch (Throwable ignored) {
         }
+        pool.shutdownNow();
         ss = null;
     }
 
@@ -91,13 +94,25 @@ class DocServer {
         if (safe.isEmpty() || html == null || html.isEmpty()) {
             return "";
         }
+        byte[] bytes = html.getBytes(StandardCharsets.UTF_8);
+        if (bytes.length > MAX_FILE) {
+            Log.w(TAG, "publish rejected: " + bytes.length + " bytes exceeds " + MAX_FILE);
+            return "";
+        }
         try {
             File file = new File(root, safe + ".html");
-            FileOutputStream fos = new FileOutputStream(file);
+            File tmp = new File(root, safe + ".html.tmp");
+            FileOutputStream fos = new FileOutputStream(tmp);
             try {
-                fos.write(html.getBytes(StandardCharsets.UTF_8));
+                fos.write(bytes);
+                fos.getFD().sync();
             } finally {
                 fos.close();
+            }
+            if (!tmp.renameTo(file)) {
+                //noinspection ResultOfMethodCallIgnored
+                tmp.delete();
+                throw new IOException("atomic rename failed");
             }
             return baseUrl() + "/d/" + safe + ".html";
         } catch (Throwable e) {
@@ -142,21 +157,28 @@ class DocServer {
                 if (ss != null && !ss.isClosed()) Log.w(TAG, "accept failed: " + e);
                 continue;
             }
-            /* 每连接一线程：大文件慢读不再阻塞后续请求 */
-            new Thread(new Runnable() {
-                public void run() {
-                    try {
-                        handle(c);
-                    } catch (Throwable e) {
-                        if (ss != null && !ss.isClosed()) Log.w(TAG, "request failed: " + e);
-                    } finally {
+            /* 有界线程池处理慢连接，队列满时拒绝并关闭，避免连接洪峰耗尽内存与线程 */
+            try {
+                pool.execute(new Runnable() {
+                    public void run() {
                         try {
-                            c.close();
-                        } catch (Throwable ignored) {
+                            handle(c);
+                        } catch (Throwable e) {
+                            if (ss != null && !ss.isClosed()) Log.w(TAG, "request failed: " + e);
+                        } finally {
+                            try {
+                                c.close();
+                            } catch (Throwable ignored) {
+                            }
                         }
                     }
+                });
+            } catch (RejectedExecutionException rejected) {
+                try {
+                    c.close();
+                } catch (Throwable ignored) {
                 }
-            }).start();
+            }
         }
     }
 
@@ -218,7 +240,7 @@ class DocServer {
         boolean html = mime.startsWith("text/html");
         if (html) {
             String body = new String(data, StandardCharsets.UTF_8);
-            body = injectGuard(body);
+            body = ShellBridge.injectAfterHead(body, COMPAT);
             data = body.getBytes(StandardCharsets.UTF_8);
         }
         byte[] head = ("HTTP/1.1 200 OK\r\n"
@@ -231,25 +253,6 @@ class DocServer {
         out.write(head);
         if (!"HEAD".equals(method)) out.write(data);
         out.flush();
-    }
-
-    private static String injectGuard(String html) {
-        String inject = COMPAT + GUARD;
-        int head = html.toLowerCase(Locale.ROOT).indexOf("<head");
-        if (head >= 0) {
-            int end = html.indexOf('>', head);
-            if (end > 0) {
-                return html.substring(0, end + 1) + inject + html.substring(end + 1);
-            }
-        }
-        int body = html.toLowerCase(Locale.ROOT).indexOf("<body");
-        if (body >= 0) {
-            int end = html.indexOf('>', body);
-            if (end > 0) {
-                return html.substring(0, end + 1) + inject + html.substring(end + 1);
-            }
-        }
-        return inject + html;
     }
 
     private static byte[] readFile(File file) {

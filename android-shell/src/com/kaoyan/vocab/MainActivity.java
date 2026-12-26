@@ -71,6 +71,7 @@ public class MainActivity extends Activity {
 
     // 平板端原生英文朗读（window.KYTts）
     private KYTTS ttsBridge;
+    private NativeBridge nativeBridge;
 
     private LocalServer wwwServer;
     /** KY 查看器：交互 HTML 的独立源服务（127.0.0.1:18345） */
@@ -161,7 +162,9 @@ public class MainActivity extends Activity {
         if (this.wwwServer != null && !this.wwwServer.baseUrl().isEmpty()) {
             this.webView.loadUrl(this.wwwServer.baseUrl() + "/");
         } else {
-            this.webView.loadUrl("file://" + home.getAbsolutePath());
+            this.webView.loadDataWithBaseURL(null,
+                    "<!DOCTYPE html><meta charset='utf-8'><body style='font:16px/1.7 system-ui;padding:2rem;background:#f6f4ef;color:#1b1a18'><h2>本地服务启动失败</h2><p>请重启应用以恢复 18344 本地页面服务。</p></body>",
+                    "text/html", "utf-8", null);
         }
     }
 
@@ -375,17 +378,11 @@ public class MainActivity extends Activity {
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
         settings.setDatabaseEnabled(true);
-        /* 主界面自己就是 file:// 加载的，这一项必须留 true；但同源/跨源两个开关要显式关掉：
-       webview 在 API<=29 默认允许「file:// 页面读任意文件/跨源请求」，配合注入的 JS 就是任意读。 */
-    settings.setAllowFileAccess(true);
-    try {
-      settings.setAllowFileAccessFromFileURLs(false);
-      /* v3.22.0：AI 连接器在 127.0.0.1:18343 上，file:// 页面需要跨源请求能力才能访问；
-         文件读取开关仍保持 false，这里只放开网络跨源。 */
-      settings.setAllowUniversalAccessFromFileURLs(true);
-    } catch (Throwable ignored) {
-      Log.w(TAG, "file access settings failed", ignored);
-    }
+        /* 主界面固定从 http://127.0.0.1:18344/ 加载，不再使用 file://：
+           关闭文件访问与 file 跨源，阻断 file:// 读取本地文件或跨域外发。 */
+        settings.setAllowFileAccess(false);
+        settings.setAllowFileAccessFromFileURLs(false);
+        settings.setAllowUniversalAccessFromFileURLs(false);
         settings.setAllowContentAccess(false);
         settings.setLoadWithOverviewMode(false);
         settings.setUseWideViewPort(false);
@@ -394,7 +391,7 @@ public class MainActivity extends Activity {
         settings.setDisplayZoomControls(false);
         settings.setTextZoom(100);
         settings.setMediaPlaybackRequiresUserGesture(false);
-        settings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+        settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
 
         // [V3.0-NEW] 换页/重载时把上一页的原生请求全部掐断，避免回调写进新页面
@@ -466,13 +463,21 @@ public class MainActivity extends Activity {
                 }
                 return true;
             }
+
+            @Override
+            public boolean onJsPrompt(WebView view, String url, String message,
+                                      String defaultValue, android.webkit.JsPromptResult result) {
+                if (message != null && message.startsWith(ShellBridge.PROMPT_PREFIX)) {
+                    return MainActivity.this.handleShellBridgePrompt(url, message, result);
+                }
+                return super.onJsPrompt(view, url, message, defaultValue, result);
+            }
         });
 
-        // [V8-NEW] ① JS 桥：页面可调用 KYNative.saveBase64 / publishHtml / docUrl（引用已改走 MCP）
-        this.webView.addJavascriptInterface(new NativeBridge(this), "KYNative");
-        // 平板端原生英文朗读：WebView 没有 speechSynthesis，用系统 TTS 补上
+        /* 桥 shim 由 LocalServer 只注入 18344 主页 HTML；原生侧按调用帧 URL 再验一次来源。
+           不再调用 addJavascriptInterface，避免跨源 iframe / srcdoc 子帧继承原生桥。 */
+        this.nativeBridge = new NativeBridge(this);
         this.ttsBridge = new KYTTS(this);
-        this.webView.addJavascriptInterface(this.ttsBridge, "KYTts");
         // [V8-NEW] ② DownloadListener：捕获 <a download>、blob:、data:、http(s) 等下载
         this.webView.setDownloadListener(new DownloadBridge(this));
 
@@ -498,11 +503,9 @@ public class MainActivity extends Activity {
         this.webView.setLongClickable(false);
         this.webView.setHapticFeedbackEnabled(false);
 
-        /* 调试开关：只有 debuggable 包或插入了 /sdcard/ky_debug 才开（真机排查时 adb shell touch 一下） */
-    boolean kyDbg = (getApplicationInfo().flags
-        & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0
-        || new java.io.File("/sdcard/ky_debug").exists();
-    WebView.setWebContentsDebuggingEnabled(kyDbg);
+        // 仅 debuggable 构建开启 WebView 远程调试，不再接受共享存储里的 /sdcard/ky_debug 开关
+        WebView.setWebContentsDebuggingEnabled(
+                (getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0);
     }
 
     // [V2.14-NEW] 递归解包 assets/www/ 下的全部文件（支持 math/ 等子目录树）。
@@ -707,7 +710,7 @@ public class MainActivity extends Activity {
             this.ttsBridge.shutdown();
             this.ttsBridge = null;
         }
-        // 必须停掉 www 服务：否则 Activity 重建后新实例绑不上 18344、页面回退 file:// 与原数据 origin 隔离
+        // 必须停掉 www 服务：否则 Activity 重建后新实例绑不上 18344，主页面无法从预期 origin 加载
         if (this.wwwServer != null) {
             try {
                 this.wwwServer.stop();
@@ -773,7 +776,7 @@ public class MainActivity extends Activity {
         return s;
     }
 
-    /** 原生桥来源校验：仅 KY 自己的页面（18344 主站与 file:// 的 www 兜底）可调用带副作用的桥方法 */
+    /** 顶层页面来源校验：仅 KY 自己的 18344 主站页面可信（file:// 兜底已移除） */
     boolean isTrustedPage() {
         String url = this.currentPageUrl;
         if ((url == null || url.isEmpty()) && this.webView != null) {
@@ -783,9 +786,71 @@ public class MainActivity extends Activity {
                 return false;
             }
         }
-        if (url == null) return false;
-        return url.startsWith("http://127.0.0.1:18344/")
-                || url.startsWith("file://" + getFilesDir().getAbsolutePath() + "/www/");
+        return ShellBridge.isTrustedBridgeUrl(url);
+    }
+
+    /** prompt 桥入口：url 为发起 prompt 的帧 URL，必须属于 18344；18345 及其子帧直接拒绝且不触达业务方法。 */
+    private boolean handleShellBridgePrompt(String url, String message, android.webkit.JsPromptResult result) {
+        if (!ShellBridge.isTrustedBridgeUrl(url) || !isTrustedPage()) {
+            Log.w(TAG, "[bridge] rejected bridge prompt from untrusted frame: " + url);
+            result.confirm("null");
+            return true;
+        }
+        try {
+            JSONObject req = new JSONObject(message.substring(ShellBridge.PROMPT_PREFIX.length()));
+            String method = req.optString("m", "");
+            JSONArray args = req.optJSONArray("a");
+            result.confirm(dispatchShellBridge(method, args == null ? new JSONArray() : args));
+        } catch (Exception e) {
+            Log.w(TAG, "[bridge] malformed bridge request: " + e.getMessage());
+            result.confirm("null");
+        }
+        return true;
+    }
+
+    private String dispatchShellBridge(String method, JSONArray args) {
+        switch (method) {
+            case "publishHtml":
+                return JSONObject.quote(publishHtml(args.optString(0, ""), args.optString(1, "")));
+            case "docUrl":
+                return JSONObject.quote(docUrl(args.optString(0, "")));
+            case "getVcToken":
+                return JSONObject.quote(getVcBridgeToken());
+            case "saveBase64":
+                final String name = args.optString(0, "");
+                final String mime = args.optString(1, "");
+                final String b64 = args.optString(2, "");
+                new Thread(new Runnable() {
+                    @Override
+                    public void run() {
+                        if (nativeBridge != null) nativeBridge.saveBase64(name, mime, b64);
+                    }
+                }, "ky-save-bridge").start();
+                return JSONObject.quote("ok");
+            case "ttsSpeak":
+                if (ttsBridge != null) ttsBridge.speak(args.optString(0, ""), (float) args.optDouble(1, 1.0));
+                return JSONObject.quote("ok");
+            case "ttsStop":
+                if (ttsBridge != null) ttsBridge.stop();
+                return JSONObject.quote("ok");
+            default:
+                Log.w(TAG, "[bridge] unknown bridge method: " + method);
+                return "null";
+        }
+    }
+
+    /** 通过 VC 的 ContentProvider 获取本次进程随机 Token；仅 com.kaoyan.vocab 包名会被系统放行。 */
+    private String getVcBridgeToken() {
+        try {
+            android.os.Bundle res = getContentResolver().call(
+                    Uri.parse("content://com.vcassistant.bridgeauth"), "getToken", null, null);
+            String token = res == null ? "" : res.getString("token", "");
+            if (token.isEmpty()) Log.w(TAG, "[bridge] VC bridge token is empty");
+            return token;
+        } catch (Exception e) {
+            Log.w(TAG, "[bridge] failed to obtain VC token: " + e.getMessage());
+            return "";
+        }
     }
 
     /** 弹出系统「保存到…」对话框（SAF CREATE_DOCUMENT），用户选定位置后写入。 */

@@ -1,9 +1,26 @@
-import { savePrefs } from '../../core/store'
+import { loadPrefs, savePrefs } from '../../core/store'
 import { el, showToast } from '../../core/dom'
 import { button, closePanel } from '../../core/ui'
 import { setQuoteDoc } from '../../core/quoteDoc'
-import { addWordToVocab } from '../vocab/model'
+import { addWordToVocab, loadVocabData } from '../vocab/model'
+import {
+  getVocabDetail,
+  matchArticleVocab,
+  matchesArticleVocabSurface,
+  type ArticleVocab,
+  type MatchKind,
+  type RelatedTrackedHint,
+  type TextMatchSpan,
+  type VocabFilterMode,
+  type VocabTier
+} from '../vocab/matcher'
 import { Article, Sentence } from './model'
+import {
+  buildHighlightedSentence,
+  buildSentenceVocabSection,
+  closeVocabPopover,
+  openVocabPopover
+} from './vocabUi'
 import { createTTS, loadTTSSettings, openTtsSettingsPanel, ttsSupported } from './tts'
 import { leaveFocusMode, onFocusChange, toggleFocusMode } from '../../core/focus'
 import { mcpQuote } from '../../core/mcp'
@@ -14,24 +31,120 @@ export type ReaderHandlers = {
   open: (id: string) => void
 }
 
-type FlatSentence = { p: number; s: number; sent: Sentence; node: HTMLElement }
+type FlatSentence = {
+  p: number
+  s: number
+  sent: Sentence
+  node: HTMLElement
+  spans: TextMatchSpan[]
+}
 
-function richText(target: HTMLElement, html: string): void {
-  target.innerHTML = html
-  for (const bad of Array.from(target.querySelectorAll('script,style,iframe,object,embed'))) {
-    bad.remove()
-  }
-  for (const node of Array.from(target.querySelectorAll('*'))) {
-    for (const attr of Array.from(node.attributes)) {
-      if (/^on/i.test(attr.name)) node.removeAttribute(attr.name)
+const VOCAB_MODES: Array<{ mode: VocabFilterMode; label: string }> = [
+  { mode: 'smart', label: '重点词' },
+  { mode: 'weak', label: '薄弱/收藏' },
+  { mode: 'all', label: '全部词库' },
+  { mode: 'off', label: '关' }
+]
+
+const ARTICLE_SEGMENTER = new Intl.Segmenter('en', { granularity: 'word' })
+
+/** 将文章自带 sent.vocab 与内置词库命中合并，消除右侧有词、左侧无高亮的割裂。 */
+export function mergeSentenceArticleVocab(
+  sentText: string,
+  builtinSpans: TextMatchSpan[],
+  sentVocab: Array<{ w: string; ipa?: string; pos?: string; cn?: string }>
+): TextMatchSpan[] {
+  const spans: TextMatchSpan[] = builtinSpans.map((span) => ({ ...span }))
+  const tokens = [...ARTICLE_SEGMENTER.segment(sentText)].filter((seg) => seg.isWordLike)
+  const seenArticle = new Set<string>()
+  for (const v of sentVocab) {
+    if (!v.w) continue
+    const info: ArticleVocab = {
+      ...(v.ipa ? { ipa: v.ipa } : {}),
+      ...(v.pos ? { pos: v.pos } : {}),
+      ...(v.cn ? { cn: v.cn } : {})
+    }
+    for (const seg of tokens) {
+      const surface = seg.segment
+      if (!matchesArticleVocabSurface(surface, v.w)) continue
+      const start = seg.index
+      const end = seg.index + surface.length
+      const overlap = spans.find((span) => start < span.end && end > span.start)
+      if (overlap) {
+        overlap.articleVocab = { ...info, ...overlap.articleVocab }
+        continue
+      }
+      const key = v.w.toLowerCase()
+      const isFirst = !seenArticle.has(key)
+      seenArticle.add(key)
+      spans.push({
+        start,
+        end,
+        surface,
+        lemma: v.w,
+        tier: 'article',
+        matchKind: 'article',
+        isFirst,
+        articleVocab: info
+      })
     }
   }
+  return spans.sort((a, b) => a.start - b.start || a.end - b.end)
+}
+
+function tierVisible(mode: VocabFilterMode, tier: string, hasRelated = false): boolean {
+  if (mode === 'off') return false
+  if (tier === 'article') return mode !== 'weak'
+  if (mode === 'weak') return tier === 'wrong' || tier === 'fav' || tier === 'due' || hasRelated
+  if (mode === 'all') return true
+  return tier !== 'mastered'
+}
+
+const RICH_ALLOWED_TAGS = new Set([
+  'b', 'i', 'em', 'strong', 'u', 's', 'code', 'mark', 'span', 'br', 'sub', 'sup'
+])
+const RICH_DROP_WITH_CONTENT = new Set([
+  'script', 'style', 'iframe', 'object', 'embed', 'link', 'meta', 'form', 'svg', 'math', 'template'
+])
+
+function appendSanitized(target: HTMLElement | DocumentFragment, source: Node, depth: number): void {
+  if (depth > 12) {
+    if (source.textContent) target.append(document.createTextNode(source.textContent))
+    return
+  }
+  for (const node of Array.from(source.childNodes)) {
+    if (node.nodeType === Node.TEXT_NODE) {
+      target.append(document.createTextNode(node.textContent || ''))
+      continue
+    }
+    if (node.nodeType !== Node.ELEMENT_NODE || !(node instanceof Element)) continue
+    const tag = node.tagName.toLowerCase()
+    if (RICH_DROP_WITH_CONTENT.has(tag)) continue
+    if (!RICH_ALLOWED_TAGS.has(tag)) {
+      appendSanitized(target, node, depth + 1)
+      continue
+    }
+    const clean = document.createElement(tag)
+    const cls = node.getAttribute('class') || ''
+    if (/^[a-zA-Z0-9 _-]{1,80}$/.test(cls)) clean.setAttribute('class', cls)
+    appendSanitized(clean, node, depth + 1)
+    target.append(clean)
+  }
+}
+
+/** 白名单重建 DOM：先用禁脚本的 DOMParser 解析，再只克隆安全行内标签与纯文本，杜绝 javascript: 与事件属性。 */
+function richText(target: HTMLElement, html: string): void {
+  const parsed = new DOMParser().parseFromString(html, 'text/html')
+  const fragment = document.createDocumentFragment()
+  appendSanitized(fragment, parsed.body, 0)
+  target.replaceChildren(fragment)
 }
 
 function renderSentence(
   indexEl: HTMLElement,
   body: HTMLElement,
-  item: FlatSentence | null
+  item: FlatSentence | null,
+  onVocabChanged: (lemma: string) => void
 ): void {
   body.replaceChildren()
   if (!item) {
@@ -101,6 +214,13 @@ function renderSentence(
     }
     body.append(el('h4', { text: '词汇' }), list)
   }
+
+  const builtin = buildSentenceVocabSection(
+    item.spans,
+    sent.vocab.map((v) => v.w),
+    onVocabChanged
+  )
+  if (builtin) body.append(builtin)
 
   if (sent.syntax.length) {
     const list = el('ul', { class: 'syntax-list' })
@@ -180,6 +300,10 @@ export function renderReader(
   const flat: FlatSentence[] = []
   const paper = el('article', { class: 'reader-paper' })
   const hasQuiz = !!article.quiz
+  let vocabData = loadVocabData()
+  let vocabMode: VocabFilterMode = loadPrefs().readerVocabHighlight
+  paper.dataset.vocabFilter = vocabMode
+  const articleMatch = matchArticleVocab(article.paragraphs, vocabData, 'all')
 
   /* 引用到 AI 时附带整篇文章；标题单独给出 */
   const quoteTitle = article.headlineEm ? `${article.headline} ${article.headlineEm}` : article.headline
@@ -273,8 +397,14 @@ export function renderReader(
   article.paragraphs.forEach((group, p) => {
     const para = el('p', { class: 'para' })
     group.forEach((sent, s) => {
-      const node = el('button', { class: 'sentence', type: 'button' }, sent.en)
-      const item: FlatSentence = { p, s, sent, node }
+      const spans = mergeSentenceArticleVocab(
+        sent.en,
+        articleMatch.sentences[p]?.[s] ?? [],
+        sent.vocab
+      )
+      const node = el('button', { class: 'sentence', type: 'button' })
+      node.append(buildHighlightedSentence(sent.en, spans))
+      const item: FlatSentence = { p, s, sent, node, spans }
       flat.push(item)
       node.addEventListener('click', () => select(flat.indexOf(item), true))
       para.append(node, ' ')
@@ -458,6 +588,65 @@ export function renderReader(
     focusBtn.setAttribute('aria-pressed', String(on))
   })
 
+  const filterBtns = new Map<VocabFilterMode, HTMLButtonElement>()
+  const vocabBar = el('div', {
+    class: 'reader-vocab-filters',
+    role: 'group',
+    'aria-label': '内置词库标注筛选'
+  })
+  for (const def of VOCAB_MODES) {
+    const btn = button(def.label, {
+      variant: 'quiet',
+      size: 's',
+      className: 'reader-vocab-filter',
+      onclick: () => setVocabMode(def.mode)
+    })
+    btn.dataset.mode = def.mode
+    btn.setAttribute('aria-pressed', String(def.mode === vocabMode))
+    btn.classList.toggle('on', def.mode === vocabMode)
+    filterBtns.set(def.mode, btn)
+    vocabBar.append(btn)
+  }
+
+  function refreshVocabCounts(): void {
+    const tiers = new Map<string, VocabTier>()
+    for (const mark of paper.querySelectorAll<HTMLElement>('mark.ky-w')) {
+      const lemma = mark.dataset.lemma
+      if (!lemma) continue
+      tiers.set(lemma.toLowerCase(), (mark.dataset.tier as VocabTier) || 'new')
+    }
+    let smart = 0
+    let weak = 0
+    let all = 0
+    for (const tier of tiers.values()) {
+      all += 1
+      if (tier !== 'mastered') smart += 1
+      if (tier === 'wrong' || tier === 'fav' || tier === 'due') weak += 1
+    }
+    const labels: Record<VocabFilterMode, string> = {
+      smart: `重点词 (${smart})`,
+      weak: `薄弱/收藏 (${weak})`,
+      all: `全部词库 (${all})`,
+      unmastered: `重点词 (${smart})`,
+      off: '关'
+    }
+    for (const [mode, btn] of filterBtns) btn.textContent = labels[mode]
+  }
+
+  function setVocabMode(next: VocabFilterMode): void {
+    vocabMode = next
+    paper.dataset.vocabFilter = next
+    for (const [mode, btn] of filterBtns) {
+      const active = mode === next
+      btn.classList.toggle('on', active)
+      btn.setAttribute('aria-pressed', String(active))
+    }
+    closeVocabPopover()
+    savePrefs({ readerVocabHighlight: next })
+  }
+
+  refreshVocabCounts()
+
   const top = el(
     'div',
     { class: 'reader-top' },
@@ -466,6 +655,7 @@ export function renderReader(
       class: 'reader-meta',
       text: `${article.wordTotal} 词 · 约 ${article.readMin || Math.max(1, Math.round(article.wordTotal / 200))} 分钟`
     }),
+    vocabBar,
     el('span', { class: 'reader-top-sp' }),
     readBtn,
     ttsBtn,
@@ -526,20 +716,58 @@ export function renderReader(
     side.classList.remove('side-open')
   }
 
-  function select(i: number, scroll: boolean): void {
+  function select(i: number, scroll: boolean, openSide = true): void {
     if (!flat.length) return
     const idx = Math.max(0, Math.min(flat.length - 1, i))
     flat[current]?.node.classList.remove('on')
     current = idx
     const item = flat[idx]
     item.node.classList.add('on')
-    renderSentence(sentenceIndex, sentenceBody, item)
-    openRail('sentence')
+    renderSentence(sentenceIndex, sentenceBody, item, handleVocabChanged)
+    if (openSide) openRail('sentence')
     savePrefs({ lastArticleId: article.id, lastSentence: idx })
     thumbPrev.disabled = idx <= 0
     thumbNext.disabled = idx >= flat.length - 1
     if (scroll) item.node.scrollIntoView({ block: 'center', behavior: 'smooth' })
   }
+
+  function handleVocabChanged(lemma: string): void {
+    vocabData = loadVocabData()
+    const detail = getVocabDetail(lemma, vocabData)
+    if (!detail) return
+    for (const mark of paper.querySelectorAll<HTMLElement>('mark.ky-w')) {
+      if ((mark.dataset.lemma || '').toLowerCase() === lemma.toLowerCase()) {
+        mark.dataset.tier = detail.tier
+      }
+    }
+    refreshVocabCounts()
+    if (current >= 0) renderSentence(sentenceIndex, sentenceBody, flat[current], handleVocabChanged)
+  }
+
+  function onPaperClick(event: MouseEvent): void {
+    if (!(event.target instanceof Element)) return
+    const mark = event.target.closest<HTMLElement>('mark.ky-w')
+    if (!mark) return
+    const sentence = mark.closest<HTMLElement>('.sentence')
+    const idx = flat.findIndex((item) => item.node === sentence)
+    const start = Number(mark.dataset.start)
+    const end = Number(mark.dataset.end)
+    const span = idx >= 0 ? flat[idx].spans.find((s) => s.start === start && s.end === end) : undefined
+    const hasRelated = Boolean(span?.relatedTracked?.length)
+    if (idx < 0 || !tierVisible(vocabMode, mark.dataset.tier || 'new', hasRelated)) return
+    event.preventDefault()
+    event.stopPropagation()
+    select(idx, false, false)
+    const surface = mark.textContent || ''
+    const altLemmas = mark.dataset.alt ? mark.dataset.alt.split('|') : undefined
+    openVocabPopover(mark, mark.dataset.lemma || surface, surface, handleVocabChanged, {
+      ...(span?.matchKind ? { matchKind: span.matchKind as MatchKind } : {}),
+      ...(altLemmas ? { altLemmas } : {}),
+      ...(span?.relatedTracked ? { relatedTracked: span.relatedTracked as RelatedTrackedHint[] } : {}),
+      ...(span?.articleVocab ? { articleVocab: span.articleVocab } : {})
+    })
+  }
+  paper.addEventListener('click', onPaperClick, true)
 
   tabSentence.addEventListener('click', () => openRail('sentence'))
   tabQuiz?.addEventListener('click', () => openRail('quiz'))
@@ -576,6 +804,8 @@ export function renderReader(
 
   return () => {
     document.removeEventListener('keydown', onKey)
+    paper.removeEventListener('click', onPaperClick, true)
+    closeVocabPopover()
     offFocus()
     leaveFocusMode()
     closePanel()

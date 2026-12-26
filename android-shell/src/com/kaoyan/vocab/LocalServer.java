@@ -17,6 +17,11 @@ import java.nio.charset.StandardCharsets;
 import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
+import java.util.concurrent.ArrayBlockingQueue;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
 /**
  * 只监听 127.0.0.1 的迷你 HTTP 服务：把 assets/www 的静态产物以固定端口服务给 KY 主页面。
@@ -34,6 +39,8 @@ class LocalServer {
   private ServerSocket ss;
   private int port;
   private volatile boolean running = true;
+  private final ExecutorService pool = new ThreadPoolExecutor(
+          4, 8, 30, TimeUnit.SECONDS, new ArrayBlockingQueue<>(128), new ThreadPoolExecutor.AbortPolicy());
 
   private final int fixedPort;
 
@@ -67,7 +74,8 @@ class LocalServer {
 
   void stop() {
     running = false;
-    try { ss.close(); } catch (Throwable ignored) {}
+    try { if (ss != null) ss.close(); } catch (Throwable ignored) {}
+    pool.shutdownNow();
   }
 
   private void loop() {
@@ -79,23 +87,27 @@ class LocalServer {
         if (running) Log.w(TAG, "accept failed: " + e);
         continue;
       }
-      /* 每连接一线程：一个慢请求不再阻塞其余资源加载 */
-      new Thread(new Runnable() {
-        public void run() {
-          try {
-            handle(c);
-          } catch (Throwable e) {
-            if (running) Log.w(TAG, "request failed: " + e);
-          } finally {
-            try { c.close(); } catch (Throwable ignored) {}
+      /* 有界线程池 + 20s 超时：静态资源请求不应占用长连接与无限线程 */
+      try {
+        pool.execute(new Runnable() {
+          public void run() {
+            try {
+              handle(c);
+            } catch (Throwable e) {
+              if (running) Log.w(TAG, "request failed: " + e);
+            } finally {
+              try { c.close(); } catch (Throwable ignored) {}
+            }
           }
-        }
-      }).start();
+        });
+      } catch (RejectedExecutionException rejected) {
+        try { c.close(); } catch (Throwable ignored) {}
+      }
     }
   }
 
   private void handle(Socket c) throws IOException {
-    c.setSoTimeout(120000);
+    c.setSoTimeout(20000);
     InputStream in = new BufferedInputStream(c.getInputStream());
     OutputStream out = c.getOutputStream();
     String line = HttpUtil.readLine(in);
@@ -111,6 +123,7 @@ class LocalServer {
       int i = h.indexOf(':');
       if (i > 0) hdr.put(h.substring(0, i).trim().toLowerCase(Locale.ROOT), h.substring(i + 1).trim());
     }
+    if (!isLoopbackHostHeader(hdr.get("host"))) { writeText(out, 403, "forbidden host"); return; }
     int len;
     try {
       len = Integer.parseInt(hdr.containsKey("content-length") ? hdr.get("content-length") : "0");
@@ -139,6 +152,14 @@ class LocalServer {
     serveStatic(out, path);
   }
 
+  static boolean isLoopbackHostHeader(String host) {
+    if (host == null) return false;
+    String value = host.trim().toLowerCase(Locale.ROOT);
+    int colon = value.indexOf(':');
+    String name = colon >= 0 ? value.substring(0, colon) : value;
+    return "127.0.0.1".equals(name) || "localhost".equals(name);
+  }
+
   private void serveStatic(OutputStream out, String rawPath) throws IOException {
     String p;
     try { p = URLDecoder.decode(rawPath, "UTF-8"); } catch (Throwable t) { p = rawPath; }
@@ -154,11 +175,17 @@ class LocalServer {
       writeText(out, 404, "not found: " + p);
       return;
     }
+    String mime = HttpUtil.mime(p);
+    if (mime.startsWith("text/html")) {
+      /* 仅 18344 主站静态 HTML 注入桥 shim；18345 用户文档不经 LocalServer，永远没有 window.KYNative */
+      String html = ShellBridge.injectAfterHead(new String(data, StandardCharsets.UTF_8), ShellBridge.shimScriptTag());
+      data = html.getBytes(StandardCharsets.UTF_8);
+    }
     byte[] head = ("HTTP/1.1 200 OK\r\n"
-        + "Content-Type: " + HttpUtil.mime(p) + "\r\n"
+        + "Content-Type: " + mime + "\r\n"
         + "Content-Length: " + data.length + "\r\n"
         + "Cache-Control: no-cache\r\n"
-        + "Access-Control-Allow-Origin: *\r\n"
+        + "X-Content-Type-Options: nosniff\r\n"
         + "Connection: close\r\n\r\n").getBytes(StandardCharsets.UTF_8);
     out.write(head);
     out.write(data);
@@ -182,7 +209,7 @@ class LocalServer {
     byte[] head = ("HTTP/1.1 " + code + " X\r\n"
         + "Content-Type: text/plain; charset=utf-8\r\n"
         + "Content-Length: " + b.length + "\r\n"
-        + "Access-Control-Allow-Origin: *\r\n"
+        + "X-Content-Type-Options: nosniff\r\n"
         + "Connection: close\r\n\r\n").getBytes(StandardCharsets.UTF_8);
     out.write(head);
     out.write(b);

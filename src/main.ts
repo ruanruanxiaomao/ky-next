@@ -7,7 +7,7 @@ import { initFocusMode } from './core/focus'
 import { exportConnectorBundle } from './core/dataConnector'
 import { initQuoteLayer } from './core/quote'
 import { initVcInboxBridge, syncVcInbox } from './core/shareInbox'
-import { mcpImportBundle } from './core/mcp'
+import { mcpImportBundle, startVocabAutoSync } from './core/mcp'
 import {
   exportArticles,
   importFromText,
@@ -456,6 +456,7 @@ initFocusMode()
 initNativeDownload()
 void syncVcInbox()
 initVcInboxBridge()
+startVocabAutoSync()
 
 document.addEventListener('keydown', (event) => {
   if (!(event.ctrlKey || event.metaKey) || event.altKey || event.key.toLowerCase() !== 'k') return

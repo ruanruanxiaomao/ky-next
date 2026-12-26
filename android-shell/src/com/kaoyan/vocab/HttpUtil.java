@@ -12,11 +12,16 @@ final class HttpUtil {
     private HttpUtil() {
     }
 
+    private static final int MAX_LINE_BYTES = 8192;
+
     static String readLine(InputStream in) throws IOException {
         ByteArrayOutputStream b = new ByteArrayOutputStream();
         int ch;
+        int read = 0;
         while ((ch = in.read()) != -1) {
             if (ch == '\n') break;
+            /* 含 CR 在内的原始字节一并计数，防止纯 CR 流绕过长度上限 */
+            if (++read > MAX_LINE_BYTES) throw new IOException("line exceeds 8KB limit");
             if (ch != '\r') b.write(ch);
         }
         if (ch == -1 && b.size() == 0) return null;

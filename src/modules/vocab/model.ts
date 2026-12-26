@@ -1,4 +1,6 @@
 import { WORDS } from './data/words'
+import { STOPWORDS } from './data/stopwords'
+import { SIM_GROUPS, SYN_GROUPS } from './data/relations'
 import { djb2 } from '../../core/hash'
 import { addDaysYmd, todayStr } from '../../core/date'
 
@@ -35,12 +37,82 @@ export const KEYS = {
   srs: 'kynext_vocab_srs_v1',
   revLog: 'kynext_vocab_revlog_v1',
   fav: 'kynext_vocab_fav_v1',
-  newLog: 'kynext_vocab_newlog_v1'
+  newLog: 'kynext_vocab_newlog_v1',
+  plan: 'kynext_vocab_plan_v1'
 } as const
+
+export type VocabPlanOrder = 'freq_core' | 'freq_desc' | 'random' | 'alpha'
+export type VocabMixMode = 'review_first' | 'interleave' | 'new_first'
+
+export type VocabPlan = {
+  dailyNew: number
+  dailyReview: number
+  order: VocabPlanOrder
+  mixMode: VocabMixMode
+  skipStopwords: boolean
+  targetDate: string
+}
+
+export const DEFAULT_PLAN: VocabPlan = {
+  dailyNew: 20,
+  dailyReview: 80,
+  order: 'freq_core',
+  mixMode: 'review_first',
+  skipStopwords: true,
+  targetDate: ''
+}
+
+const PLAN_ORDERS: VocabPlanOrder[] = ['freq_core', 'freq_desc', 'random', 'alpha']
+const PLAN_MODES: VocabMixMode[] = ['review_first', 'interleave', 'new_first']
+
+function normalizePlan(raw: unknown): VocabPlan {
+  const obj = asObject(raw)
+  if (!obj) return { ...DEFAULT_PLAN }
+  return {
+    dailyNew: intField(obj.dailyNew, DEFAULT_PLAN.dailyNew, 5, 200),
+    dailyReview: intField(obj.dailyReview, DEFAULT_PLAN.dailyReview, 0, 500),
+    order: PLAN_ORDERS.includes(obj.order as VocabPlanOrder) ? (obj.order as VocabPlanOrder) : DEFAULT_PLAN.order,
+    mixMode: PLAN_MODES.includes(obj.mixMode as VocabMixMode) ? (obj.mixMode as VocabMixMode) : DEFAULT_PLAN.mixMode,
+    skipStopwords: typeof obj.skipStopwords === 'boolean' ? obj.skipStopwords : DEFAULT_PLAN.skipStopwords,
+    targetDate: isDate(obj.targetDate) ? obj.targetDate : ''
+  }
+}
+
+export function loadVocabPlan(): VocabPlan {
+  return normalizePlan(readRaw(KEYS.plan))
+}
+
+export function saveVocabPlan(plan: VocabPlan): boolean {
+  try {
+    localStorage.setItem(KEYS.plan, JSON.stringify(plan))
+    return true
+  } catch {
+    return false
+  }
+}
 
 export const WORD_MAP = new Map<string, WordInfo>(
   WORDS.map(([w, cn, freq]) => [w, { cn, freq }] as [string, WordInfo])
 )
+
+/** relations.ts 独有的形近/近义辨析词：可命中、可加入 SRS，但不混入 WORDS 主表统计。 */
+export const RELATION_WORD_MAP = new Map<string, WordInfo>()
+for (const group of SIM_GROUPS) {
+  for (const item of group.g) {
+    const key = item.w.toLowerCase()
+    if (!WORD_MAP.has(key) && !RELATION_WORD_MAP.has(key)) {
+      RELATION_WORD_MAP.set(key, { cn: item.cn, freq: 0 })
+    }
+  }
+}
+for (const group of SYN_GROUPS) {
+  for (const item of group.s) {
+    const key = item.w.toLowerCase()
+    if (!WORD_MAP.has(key) && !RELATION_WORD_MAP.has(key)) {
+      RELATION_WORD_MAP.set(key, { cn: item.cn, freq: 0 })
+    }
+  }
+}
 
 const EB_STEPS = [1, 2, 4, 7, 15]
 
@@ -102,7 +174,10 @@ function readSrs(value: unknown): SrsMap {
   if (!obj) return out
   for (const [word, raw] of Object.entries(obj)) {
     const rec = normalizeRecord(raw)
-    if (rec) out[word] = rec
+    if (rec) {
+      if (rec.s === 2) rec.due = ''
+      out[word] = rec
+    }
   }
   return out
 }
@@ -164,16 +239,27 @@ function readRaw(key: string): unknown {
 
 type AddWordResult = 'added' | 'exists' | 'unknown'
 
-/** 划词加入词库：只接受内置词表里的词，直接创建/保留学习记录并排入今日复习。 */
-export function addWordToVocab(raw: string): AddWordResult {
+let vocabSyncHook: (() => void) | null = null
+
+/** 保存成功后触发防抖同步钩子（由 mcp.ts 注入，避免 model 反向依赖网络层）。 */
+export function setVocabSyncHook(hook: (() => void) | null): void {
+  vocabSyncHook = hook
+}
+
+/** 将展示词形规范成 KY 内置词条名（含 relations.ts 辨析词）；不在词表中返回 null。 */
+export function resolveVocabWord(raw: string): string | null {
   const clean = raw.trim().replace(/^[^A-Za-z]+|[^A-Za-z'-]+$/g, '')
-  if (!clean) return 'unknown'
+  if (!clean) return null
   const lower = clean.toLowerCase()
-  const word = WORD_MAP.has(clean)
-    ? clean
-    : WORD_MAP.has(lower)
-      ? lower
-      : WORDS.find(([entry]) => entry.toLowerCase() === lower)?.[0]
+  if (WORD_MAP.has(clean)) return clean
+  if (WORD_MAP.has(lower)) return lower
+  if (RELATION_WORD_MAP.has(lower)) return lower
+  return WORDS.find(([entry]) => entry.toLowerCase() === lower)?.[0] ?? null
+}
+
+/** 划词加入词库：接受内置词表与辨析词表中的词，直接创建/保留学习记录并排入今日复习。 */
+export function addWordToVocab(raw: string): AddWordResult {
+  const word = resolveVocabWord(raw)
   if (!word) return 'unknown'
   const data = loadVocabData()
   const existing = data.srs[word]
@@ -192,6 +278,120 @@ export function addWordToVocab(raw: string): AddWordResult {
   return 'added'
 }
 
+/** 切换收藏；返回切换后的收藏状态，词不在词表返回 null。 */
+export function toggleWordFav(raw: string): boolean | null {
+  const word = resolveVocabWord(raw)
+  if (!word) return null
+  const data = loadVocabData()
+  if (data.fav[word]) delete data.fav[word]
+  else data.fav[word] = 1
+  if (!saveVocabData(data)) throw new Error('保存失败：本机存储已满')
+  return Boolean(data.fav[word])
+}
+
+/** 标为不认识：按 quality=0 记一次遗忘并重新排入今日复习。 */
+export function markWordWrong(raw: string): boolean {
+  const word = resolveVocabWord(raw)
+  if (!word) return false
+  const data = loadVocabData()
+  applyReview(data, word, 0)
+  if (!saveVocabData(data)) throw new Error('保存失败：本机存储已满')
+  return true
+}
+
+/** 标为已掌握（斩词）：s=2 且清空 due，永不再回到待复习队列。 */
+export function markWordMastered(raw: string): boolean {
+  const word = resolveVocabWord(raw)
+  if (!word) return false
+  const data = loadVocabData()
+  const today = todayStr()
+  const rec: SrsRecord = data.srs[word] ?? {
+    s: 2,
+    r: 0,
+    i: 15,
+    e: 2.5,
+    due: '',
+    lapses: 0,
+    last: today,
+    g: 0
+  }
+  rec.s = 2
+  rec.lapses = 0
+  rec.i = Math.max(rec.i, 15)
+  rec.due = ''
+  rec.last = today
+  data.srs[word] = rec
+  if (!saveVocabData(data)) throw new Error('保存失败：本机存储已满')
+  return true
+}
+
+/** 从已掌握恢复为学习中并排入今日复习。 */
+export function unmarkWordMastered(raw: string): boolean {
+  const word = resolveVocabWord(raw)
+  if (!word) return false
+  const data = loadVocabData()
+  const today = todayStr()
+  const rec: SrsRecord = data.srs[word] ?? {
+    s: 1, r: 0, i: 1, e: 2.5, due: today, lapses: 0, last: today, g: 0
+  }
+  rec.s = 1
+  rec.due = today
+  data.srs[word] = rec
+  if (!saveVocabData(data)) throw new Error('保存失败：本机存储已满')
+  return true
+}
+
+/** 批量斩词：一次落盘并触发一次防抖同步。 */
+export function batchMarkMastered(words: string[]): number {
+  const data = loadVocabData()
+  const today = todayStr()
+  let count = 0
+  for (const raw of words) {
+    const word = resolveVocabWord(raw)
+    if (!word) continue
+    const rec: SrsRecord = data.srs[word] ?? {
+      s: 2, r: 0, i: 15, e: 2.5, due: '', lapses: 0, last: today, g: 0
+    }
+    rec.s = 2
+    rec.lapses = 0
+    rec.i = Math.max(rec.i, 15)
+    rec.due = ''
+    rec.last = today
+    data.srs[word] = rec
+    count += 1
+  }
+  if (count && !saveVocabData(data)) throw new Error('保存失败：本机存储已满')
+  return count
+}
+
+/** 单步撤销：完整还原某词的状态与收藏。 */
+export function restoreWordSnapshot(
+  word: string,
+  prevRec: SrsRecord | undefined,
+  prevFav: boolean
+): void {
+  const data = loadVocabData()
+  if (prevRec) data.srs[word] = prevRec
+  else delete data.srs[word]
+  if (prevFav) data.fav[word] = 1
+  else delete data.fav[word]
+  if (!saveVocabData(data)) throw new Error('保存失败：本机存储已满')
+}
+
+/** 评分按钮的下次间隔预览文案。 */
+export function previewReviewIntervals(rec: SrsRecord | undefined): Record<'0' | '1' | '2' | 'K', string> {
+  if (rec?.s === 2) return { '0': '本轮重现', '1': '1 天后', '2': '已掌握', K: '已掌握' }
+  const next = (quality: 1 | 2): string => {
+    const r = (rec?.r ?? 0) + 1
+    const e = rec?.e ?? 2.5
+    let step = EB_STEPS[Math.min(r - 1, EB_STEPS.length - 1)]
+    if (quality === 1) step = Math.max(1, Math.floor(step / 2))
+    step = Math.max(1, Math.round(step * (e / 2.5)))
+    return r >= 5 && step >= 15 ? '→ 已掌握' : `${step} 天后`
+  }
+  return { '0': '本轮重现', '1': next(1), '2': next(2), K: '斩词 · 不再复习' }
+}
+
 export function saveVocabData(data: VocabData): boolean {
   /* 四键先备好字符串，写到一半失败则把已写键回滚到旧值，避免新旧快照混写 */
   const entries: Array<[string, string]> = [
@@ -208,6 +408,7 @@ export function saveVocabData(data: VocabData): boolean {
       localStorage.setItem(key, value)
       written.push(key)
     }
+    vocabSyncHook?.()
     return true
   } catch {
     for (const key of written) {
@@ -258,7 +459,7 @@ export function applyReview(data: VocabData, word: string, quality: 0 | 1 | 2): 
   }
 
   rec.last = today
-  rec.due = addDays(today, rec.i)
+  rec.due = rec.s === 2 ? '' : addDays(today, rec.i)
   data.srs[word] = rec
   data.revLog[today] = (data.revLog[today] || 0) + 1
   if (wasNew) {
@@ -295,7 +496,7 @@ export function computeStats(data: VocabData, today: string): Stats {
   for (const rec of Object.values(data.srs)) {
     if (rec.s === 1) learning += 1
     else if (rec.s === 2) mastered += 1
-    if (rec.s > 0 && rec.due && rec.due <= today) due += 1
+    if (rec.s === 1 && rec.due && rec.due <= today) due += 1
     if (isWrong(rec)) wrong += 1
   }
   return { total: WORDS.length, learning, mastered, due, wrong }
@@ -359,7 +560,7 @@ export function selectWords(data: VocabData, filter: FilterKey, query: string, t
   for (const [word, cn] of WORDS) {
     if (q && !word.toLowerCase().includes(q) && !cn.toLowerCase().includes(q)) continue
     const rec = data.srs[word]
-    if (filter === 'due' && !(rec && rec.s > 0 && rec.due && rec.due <= today)) continue
+    if (filter === 'due' && !(rec && rec.s === 1 && rec.due && rec.due <= today)) continue
     if (filter === 'new' && rec && rec.s !== 0) continue
     if (filter === 'learning' && !(rec && rec.s === 1)) continue
     if (filter === 'mastered' && !(rec && rec.s === 2)) continue
@@ -376,19 +577,72 @@ export function selectWords(data: VocabData, filter: FilterKey, query: string, t
 }
 
 /** 今日队列：到期复习（按到期日）+ 新词配额 */
-export function todayQueue(data: VocabData, today: string, newLimit = 20): string[] {
+export type PlanProgress = {
+  learnedNewToday: number
+  reviewedToday: number
+  dueCount: number
+  remainingNew: number
+  remainingReview: number
+}
+
+export function planProgress(data: VocabData, today: string, plan: VocabPlan = loadVocabPlan()): PlanProgress {
+  const learnedNewToday = Object.keys(data.newLog[today] ?? {}).length
+  const reviewedToday = Math.max(0, (data.revLog[today] || 0) - learnedNewToday)
+  const dueCount = Object.values(data.srs).filter(
+    (rec) => rec.s === 1 && !!rec.due && rec.due <= today
+  ).length
+  return {
+    learnedNewToday,
+    reviewedToday,
+    dueCount,
+    remainingNew: Math.max(0, plan.dailyNew - learnedNewToday),
+    remainingReview: plan.dailyReview > 0 ? Math.max(0, plan.dailyReview - reviewedToday) : Infinity
+  }
+}
+
+export function todayQueue(
+  data: VocabData,
+  today: string,
+  plan: VocabPlan = loadVocabPlan()
+): string[] {
+  const progress = planProgress(data, today, plan)
   const review = Object.keys(data.srs)
     .filter((word) => {
       const rec = data.srs[word]
-      return rec.s > 0 && !!rec.due && rec.due <= today
+      return rec.s === 1 && !!rec.due && rec.due <= today
     })
-    .sort((a, b) => (data.srs[a]?.due || '').localeCompare(data.srs[b]?.due || ''))
+    .sort((a, b) => {
+      const ra = data.srs[a]
+      const rb = data.srs[b]
+      return Number(rb.lapses > 0) - Number(ra.lapses > 0) ||
+        (ra.due || '').localeCompare(rb.due || '')
+    })
+    .slice(0, progress.remainingReview === Infinity ? undefined : progress.remainingReview)
 
-  const fresh: string[] = []
-  for (const [word] of WORDS) {
-    if (fresh.length >= newLimit) break
-    const rec = data.srs[word]
-    if (!rec || rec.s === 0) fresh.push(word)
+  let candidates = WORDS.map(([word, , freq]) => ({ word, freq }))
+    .filter(({ word }) => {
+      const rec = data.srs[word]
+      return (!rec || rec.s === 0) && (!plan.skipStopwords || !STOPWORDS.has(word.toLowerCase()))
+    })
+  if (plan.order === 'freq_core' || plan.order === 'freq_desc') {
+    candidates = candidates.sort((a, b) => b.freq - a.freq)
+  } else if (plan.order === 'alpha') {
+    candidates = candidates.sort((a, b) => a.word.localeCompare(b.word))
+  } else {
+    candidates = candidates.sort((a, b) => djb2(a.word + today).localeCompare(djb2(b.word + today)))
+  }
+  const fresh = candidates.slice(0, progress.remainingNew).map((item) => item.word)
+
+  if (plan.mixMode === 'new_first') return fresh.concat(review)
+  if (plan.mixMode === 'interleave') {
+    const out: string[] = []
+    let ri = 0
+    let fi = 0
+    while (ri < review.length || fi < fresh.length) {
+      for (let k = 0; k < 3 && ri < review.length; k += 1) out.push(review[ri++])
+      if (fi < fresh.length) out.push(fresh[fi++])
+    }
+    return out
   }
   return review.concat(fresh)
 }
@@ -437,6 +691,7 @@ export type ImportBundle = {
   revLog: RevLog
   fav: FavMap
   newLog: NewLog
+  plan?: VocabPlan
 }
 
 /** 兼容旧版整包 {gr_srs_v1:{...}, ...}（值可能是 JSON 字符串）、新键整包或直接 SRS 对象 */
@@ -454,6 +709,8 @@ export function parseImport(text: string): ImportBundle {
   const revLog = readRevLog(pick(['gr_revlog_v1', KEYS.revLog, 'revlog']))
   const fav = readFav(pick(['gr_fav_v1', KEYS.fav, 'fav']))
   const newLog = readNewLog(pick(['gr_newlog_v1', KEYS.newLog, 'newlog']))
+  const rawPlan = pick([KEYS.plan, 'plan'])
+  const plan = rawPlan ? normalizePlan(rawPlan) : undefined
 
   if (!Object.keys(srs).length) srs = readSrs(root)
 
@@ -461,11 +718,12 @@ export function parseImport(text: string): ImportBundle {
     !Object.keys(srs).length &&
     !Object.keys(revLog).length &&
     !Object.keys(fav).length &&
-    !Object.keys(newLog).length
+    !Object.keys(newLog).length &&
+    !plan
   ) {
     throw new Error('没识别到词库数据：需要 SRS 记录')
   }
-  return { srs, revLog, fav, newLog }
+  return { srs, revLog, fav, newLog, ...(plan ? { plan } : {}) }
 }
 
 function isNewer(candidate: SrsRecord, current: SrsRecord): boolean {
@@ -511,11 +769,12 @@ export function mergeImport(current: VocabData, incoming: ImportBundle): MergeRe
     if (!current.newLog[date]) current.newLog[date] = {}
     for (const word of Object.keys(words)) current.newLog[date][word] = 1
   }
+  if (incoming.plan) saveVocabPlan(incoming.plan)
 
   return { added, updated, favAdded }
 }
 
-export function exportVocab(data: VocabData): string {
+export function exportVocab(data: VocabData, plan: VocabPlan = loadVocabPlan()): string {
   return JSON.stringify(
     {
       app: 'ky-next',
@@ -523,7 +782,8 @@ export function exportVocab(data: VocabData): string {
       [KEYS.srs]: data.srs,
       [KEYS.revLog]: data.revLog,
       [KEYS.fav]: data.fav,
-      [KEYS.newLog]: data.newLog
+      [KEYS.newLog]: data.newLog,
+      [KEYS.plan]: plan
     },
     null,
     2

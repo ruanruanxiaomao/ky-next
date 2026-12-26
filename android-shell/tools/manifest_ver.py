@@ -109,6 +109,21 @@ def patch_cleartext(man):
     return bytes(man), 'usesCleartextTraffic 不存在（未改）'
 
 
+def patch_debuggable(man, enabled=False):
+    """把 <application android:debuggable> 改为指定布尔值；默认 False 产出非调试发布包。"""
+    man = bytearray(man)
+    _typ, hsize, _tsize, pool = _parse_header(man)
+    strings = pool['strings']
+    for el_name, _off, _csize, attrs in _elements(man, strings, hsize + pool['csize']):
+        if el_name != 'application':
+            continue
+        for nm, _raw, doff, a_data in attrs:
+            if nm == 'debuggable':
+                struct.pack_into('<I', man, doff, 0xFFFFFFFF if enabled else 0)
+                return bytes(man), 'debuggable %s -> %s' % ('true' if a_data else 'false', bool(enabled))
+    return bytes(man), 'debuggable 不存在（未改）'
+
+
 ANDROID_NS = 'http://schemas.android.com/apk/res/android'
 TTS_ACTION = 'android.intent.action.TTS_SERVICE'
 
@@ -138,11 +153,15 @@ def _axml_end(name_idx):
             + struct.pack('<II', 0xFFFFFFFF, name_idx))
 
 
-def patch_tts_queries(man):
-    """在 <manifest> 下插入 <queries><intent><action TTS_SERVICE/></intent></queries>。
+VC_PACKAGE = 'com.vcassistant'
 
-    targetSdk 30+ 如果不在清单里声明 TTS_SERVICE，系统不允许应用发现语音引擎，
-    TextToSpeech 会初始化失败。基座清单没有这段，这里补上。
+
+def patch_tts_queries(man):
+    """在 <manifest> 下插入 <queries>，声明 TTS_SERVICE 与 com.vcassistant 包可见性。
+
+    targetSdk 30+ 如果不在清单里声明 TTS_SERVICE，系统不允许应用发现语音引擎；
+    同理不声明 com.vcassistant 包可见性时，系统会隐藏其 BridgeAuthProvider
+    （getContentResolver().call 报 Unknown authority）。基座清单没有 <queries>，这里补上。
     """
     man = bytearray(man)
     _typ, hsize, _tsize, pool = _parse_header(man)
@@ -165,8 +184,10 @@ def patch_tts_queries(man):
     queries_idx = _axml_string_index(new_strings, 'queries')
     intent_idx = _axml_string_index(new_strings, 'intent')
     action_idx = _axml_string_index(new_strings, 'action')
+    package_idx = _axml_string_index(new_strings, 'package')
     name_idx = _axml_string_index(new_strings, 'name')
     tts_idx = _axml_string_index(new_strings, TTS_ACTION)
+    vc_idx = _axml_string_index(new_strings, VC_PACKAGE)
 
     chunks = (
         _axml_start(queries_idx, [])
@@ -174,13 +195,15 @@ def patch_tts_queries(man):
         + _axml_start(action_idx, [(ns_idx, name_idx, tts_idx, 0x03, tts_idx)])
         + _axml_end(action_idx)
         + _axml_end(intent_idx)
+        + _axml_start(package_idx, [(ns_idx, name_idx, vc_idx, 0x03, vc_idx)])
+        + _axml_end(package_idx)
         + _axml_end(queries_idx)
     )
 
     rest = bytes(man[pool_end:])
     rel = insert_at - pool_end
     new_rest = rest[:rel] + chunks + rest[rel:]
-    return _rebuild(man, hsize, pool, new_strings, new_rest), 'queries: ' + TTS_ACTION
+    return _rebuild(man, hsize, pool, new_strings, new_rest), 'queries: ' + TTS_ACTION + ' + ' + VC_PACKAGE
 
 
 MD_MIMES = ['text/markdown', 'text/x-markdown']

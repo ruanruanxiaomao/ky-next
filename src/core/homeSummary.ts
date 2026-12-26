@@ -4,7 +4,7 @@
  */
 import { todayStr } from './date'
 import { readJson } from './store'
-import { computeStats, loadVocabData } from '../modules/vocab/model'
+import { computeStats, loadVocabData, loadVocabPlan, planProgress } from '../modules/vocab/model'
 import { loadBank, loadState } from '../modules/math/store'
 import { loadEssays } from '../modules/essay/store'
 import { loadStore as loadWrongbook } from '../modules/wrongbook/store'
@@ -22,6 +22,8 @@ export type HomeSummary = {
   vocabDue: number
   vocabReviewed: number
   vocabTotal: number
+  vocabNewToday: number
+  vocabDailyNew: number
   wrongPending: number
   wrongDue: number
   scheduleWeek: number
@@ -45,6 +47,8 @@ export function loadHomeSummary(now: Date = new Date()): HomeSummary {
   const today = todayStr()
   const vocab = loadVocabData()
   const vocabStats = computeStats(vocab, today)
+  const vocabPlan = loadVocabPlan()
+  const vocabProgress = planProgress(vocab, today, vocabPlan)
 
   const wrongItems = Object.values(loadWrongbook().items)
   const wrongActive = wrongItems.filter((item) => !item.mastered)
@@ -81,6 +85,8 @@ export function loadHomeSummary(now: Date = new Date()): HomeSummary {
     vocabDue: vocabStats.due,
     vocabReviewed: vocab.revLog[today] || 0,
     vocabTotal: vocabStats.total,
+    vocabNewToday: vocabProgress.learnedNewToday,
+    vocabDailyNew: vocabPlan.dailyNew,
     wrongPending: wrongActive.length,
     wrongDue,
     scheduleWeek,

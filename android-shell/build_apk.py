@@ -21,26 +21,54 @@ DIST = os.path.join(PROJECT, "dist")
 TMP = os.path.join(KIT, "work")
 BASE_APK = os.path.join(KIT, "base", "基座_平板端.apk")
 OUT_APK = os.path.join(KIT, "out", "KY-next-tablet.apk")
-JAVA_HOME = r"C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot"
-SDK = os.environ.get("ANDROID_HOME") or r"C:\Users\OYC\AppData\Local\Android\Sdk"
+_JAVA_FALLBACK = r"C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot"
+JAVA_HOME = os.environ.get("JAVA_HOME") or (
+    _JAVA_FALLBACK if os.path.isdir(_JAVA_FALLBACK) else ""
+)
+SDK = (
+    os.environ.get("ANDROID_HOME")
+    or os.environ.get("ANDROID_SDK_ROOT")
+    or os.path.join(os.environ.get("LOCALAPPDATA", ""), "Android", "Sdk")
+)
 ANDROID_JAR = os.path.join(SDK, "platforms", "android-36", "android.jar")
 R8_JAR = os.path.join(KIT, "tools", "r8-8.3.37.jar")
 APKSIG_JAR = os.path.join(KIT, "tools", "apksig-8.7.3.jar")
 KEYSTORE = os.path.join(KIT, "sign", "kaoyan_v6.jks")
 SIGN_SRC = os.path.join(KIT, "sign", "SignApk.java")
+LOCAL_SIGN_FILE = os.path.join(KIT, "sign", "ky-signing.local")
 SRC = os.path.join(KIT, "src")
-KS_PASS = os.environ.get("KY_KEYSTORE_PASSWORD")
+
+
+def _load_local_sign():
+    if not os.path.isfile(LOCAL_SIGN_FILE):
+        return {}
+    values = {}
+    with open(LOCAL_SIGN_FILE, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            values[k.strip()] = v.strip().strip("\"'")
+    return values
+
+
+_LOCAL_SIGN = _load_local_sign()
+KS_PASS = os.environ.get("KY_KEYSTORE_PASSWORD") or _LOCAL_SIGN.get("KY_KEYSTORE_PASSWORD")
 ALIAS = "kaoyan"
-KEY_PASS = os.environ.get("KY_KEY_PASSWORD") or KS_PASS
+KEY_PASS = (
+    os.environ.get("KY_KEY_PASSWORD")
+    or _LOCAL_SIGN.get("KY_KEY_PASSWORD")
+    or KS_PASS
+)
 APP_NAME = "KY 学习台"
 APP_VER = "4.0.0"
 APP_VERCODE = 200
 
 
-def run(cmd):
-    shown = ["***" if a in (KS_PASS, KEY_PASS) else a for a in cmd]
-    print(">", " ".join(shown))
-    subprocess.run(cmd, check=True)
+def run(cmd, stdin_text=None):
+    print(">", " ".join(cmd))
+    subprocess.run(cmd, check=True, input=stdin_text, text=True, encoding="utf-8")
 
 
 def reset_dir(path):
@@ -170,6 +198,10 @@ def main():
         )
     if not os.path.isdir(DIST):
         raise SystemExit("缺少 dist/，请先运行 pnpm build")
+    if not JAVA_HOME or not os.path.isdir(JAVA_HOME):
+        raise SystemExit("未找到 JDK 21：请设置 JAVA_HOME 环境变量指向 JDK 安装目录")
+    if not os.path.isfile(ANDROID_JAR):
+        raise SystemExit(f"未找到 android.jar（{ANDROID_JAR}）：请设置 ANDROID_HOME 指向 Android SDK")
     os.makedirs(TMP, exist_ok=True)
     os.makedirs(os.path.dirname(OUT_APK), exist_ok=True)
 
@@ -188,7 +220,9 @@ def main():
     new_axml, cc = manifest_ver.patch_cleartext(new_axml)
     new_axml, tq = manifest_ver.patch_tts_queries(new_axml)
     new_axml, md = manifest_ver.patch_markdown_intent(new_axml)
-    print("label:", old_name, "->", APP_NAME, "version:", changed, "cleartext:", cc, "tts:", tq, "doc:", md)
+    # 默认产出非 debuggable 发布包；真机调试桥时显式 KY_DEBUGGABLE=1 构建。
+    new_axml, dbg = manifest_ver.patch_debuggable(new_axml, os.environ.get("KY_DEBUGGABLE") == "1")
+    print("label:", old_name, "->", APP_NAME, "version:", changed, "cleartext:", cc, "tts:", tq, "doc:", md, "dbg:", dbg)
 
     extras = collect_dist()
     unsigned = os.path.join(TMP, "KY-next-tablet.unsigned.apk")
@@ -204,7 +238,7 @@ def main():
         os.remove(OUT_APK)
     cp = APKSIG_JAR + os.pathsep + signcp
     run([jdk("java"), "-cp", cp, "SignApk",
-         KEYSTORE, KS_PASS, ALIAS, KEY_PASS, unsigned, OUT_APK])
+         KEYSTORE, ALIAS, unsigned, OUT_APK], stdin_text=KS_PASS + "\n" + KEY_PASS + "\n")
     print("OUT", OUT_APK, os.path.getsize(OUT_APK))
 
 

@@ -152,7 +152,13 @@ export function renderHome(
   const statusBar = el(
     'section',
     { class: 'home-status', 'aria-label': '今日学习状态' },
-    statusItem('词库待复习', String(summary.vocabDue), '词', `今日已复习 ${summary.vocabReviewed} 次`, handlers.openVocab),
+    statusItem(
+      '词库待复习',
+      String(summary.vocabDue),
+      '词',
+      `新词 ${summary.vocabNewToday}/${summary.vocabDailyNew} · 已复习 ${summary.vocabReviewed} 次`,
+      handlers.openVocab
+    ),
     statusItem(
       '错题待巩固',
       String(summary.wrongPending),

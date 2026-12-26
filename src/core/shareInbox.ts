@@ -9,6 +9,7 @@ import { button } from './ui'
 import { djb2 } from './hash'
 import { openDocFile } from './openers'
 import { connectVcEventStream, mcpInboxAck, mcpInboxList, type KyInboxReceipt } from './mcp'
+import { vcAuthHeaders } from './connector'
 import { IMPORT_SPECS } from './dataConnector'
 import {
   importFromText as importArticles,
@@ -117,7 +118,7 @@ async function downloadVcFile(url: string, binary: boolean): Promise<ArrayBuffer
   const controller = new AbortController()
   const timer = window.setTimeout(() => controller.abort(), 10_000)
   try {
-    const response = await fetch(url, { signal: controller.signal })
+    const response = await fetch(url, { signal: controller.signal, headers: vcAuthHeaders() })
     if (!response.ok) throw new Error(VC_FILE_EXPIRED_MSG)
     return binary ? await response.arrayBuffer() : await response.text()
   } catch {

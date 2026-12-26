@@ -71,13 +71,27 @@ export function confirmAction(options: ConfirmOptions): void {
   })
 }
 
+let panelSeq = 0
+
 export function openPanel(options: PanelOptions): () => void {
   closePanel()
   const previousOverflow = document.body.style.overflow
   const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null
-  const overlay = el('div', { class: 'overlay', role: 'dialog', 'aria-modal': 'true' })
+  const titleId = `panel-title-${++panelSeq}`
+  const overlay = el('div', {
+    class: 'overlay',
+    role: 'dialog',
+    'aria-modal': 'true',
+    'aria-labelledby': titleId
+  })
   const extra = options.size === 'l' ? ' l' : options.size === 'full' ? ' full' : ''
-  const panel = el('div', { class: `panel${extra}` })
+  const panel = el('div', { class: `panel${extra}`, tabindex: '-1' })
+  const focusables = (): HTMLElement[] =>
+    Array.from(
+      panel.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), [href], input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )
+    ).filter((node) => node.getClientRects().length > 0)
   let finished = false
   let closing = false
   let closeTimer = 0
@@ -119,7 +133,27 @@ export function openPanel(options: PanelOptions): () => void {
     closeTimer = window.setTimeout(finish, 150)
   }
   const onKey = (event: KeyboardEvent): void => {
-    if (event.key === 'Escape') close()
+    if (event.key === 'Escape') {
+      close()
+      return
+    }
+    if (event.key !== 'Tab') return
+    const items = focusables()
+    if (items.length === 0) {
+      event.preventDefault()
+      panel.focus({ preventScroll: true })
+      return
+    }
+    const first = items[0]
+    const last = items[items.length - 1]
+    const active = document.activeElement as HTMLElement | null
+    if (event.shiftKey && (active === first || !panel.contains(active))) {
+      event.preventDefault()
+      last.focus()
+    } else if (!event.shiftKey && (active === last || !panel.contains(active))) {
+      event.preventDefault()
+      first.focus()
+    }
   }
 
   const head = el(
@@ -128,7 +162,7 @@ export function openPanel(options: PanelOptions): () => void {
     el(
       'div',
       {},
-      el('h3', { class: 'panel-title', text: options.title }),
+      el('h3', { id: titleId, class: 'panel-title', text: options.title }),
       options.subtitle ? el('p', { class: 'panel-sub', text: options.subtitle }) : null
     ),
     el('button', {
@@ -158,5 +192,7 @@ export function openPanel(options: PanelOptions): () => void {
   document.body.append(overlay)
   document.body.style.overflow = 'hidden'
   currentPanel = handle
+  const initialFocus = focusables()[0] ?? panel
+  initialFocus.focus({ preventScroll: true })
   return close
 }
