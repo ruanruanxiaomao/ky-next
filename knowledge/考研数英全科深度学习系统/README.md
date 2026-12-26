@@ -1,8 +1,8 @@
 **考研数英全科深度学习系统 · Skill Pack v1.2**
 
-本目录是 KY-Toolkit 安卓 App「考研引擎」的知识库源文件，也是可直接导入 App 的技能包。覆盖考研英语一、考研数学一/二/三（英语二暂不做）与英语听力生成（六级及以上难度，题型含六级三型与学术问答）：常驻层负责路由、铁律与输出契约，按需层（`knowledge/`）按查询检索注入具体方法论。
+本目录是 KY-Toolkit 安卓 App「考研引擎」的知识库源文件，也是可直接导入 App 的技能包。覆盖考研英语一、英语二（部分题型支持，以英语一为主）、考研数学一/二/三与英语听力生成（六级及以上难度，题型含六级三型与学术问答）：常驻层负责路由、铁律与输出契约，按需层（`knowledge/`）按查询检索注入具体方法论。
 
-**v1.2 起本目录同时是一份 VC 通用技能**：根目录的 `SKILL.md` 以 `name: kaoyan-study-engine` 声明，可直接安装到 VC 的 `skills/kaoyan-study-engine/`。VC 侧不受 KY 技能包的 6000 字常驻层 / 1200 字切块约束；`SKILL.md` 只放决策规则，详细资料通过 `read_file` 按需读取同目录 `core/`、`knowledge/` 文件。`manifest.json`、`INDEX.md` 与字数是 KY 包的历史产物，VC 导入不需要它们参与。
+**v1.2 起本目录同时是一份 VC 通用技能**：根目录的 `SKILL.md` 以 `name: kaoyan-study-engine` 声明，可直接安装到 VC 的 `skills/kaoyan-study-engine/`。VC 侧不受 KY 技能包常驻层字数 / 1200 字切块约束；`SKILL.md` 只放决策规则，详细资料通过 `read_file` 按需读取同目录 `core/`、`knowledge/` 文件。`manifest.json`、`INDEX.md` 与字数是 KY 包的历史产物，VC 导入不需要它们参与。
 
 ## 目录树
 
@@ -19,13 +19,13 @@
 │   ├── math1/               数一专属（1 篇）
 │   ├── math2/               数二专属（1 篇）
 │   ├── math3/               数三专属（3 篇）
-│   └── shared/              跨科产物与输出护栏（2 篇）
+│   └── shared/              跨科产物、输出护栏与教练手册（3 篇）
 ├── persona/
-│   ├── coach.md             常驻人格层（拼装后进 system prompt）
+│   ├── coach.md             常驻人格层（精简版，拼装后进 system prompt）
 │   └── _src/                原始人格素材，仅编辑参考，不参与打包
 ├── schemas/                 六份输出契约：question / explain / essay-review / plan / listening / doc
 ├── tools/dev/
-│   └── pack_skill.py        兼容入口（转发到唯一实现 壳层源码_v8/tools/dev/pack_skill.py）
+│   └── pack_skill.py        自包含打包与校验脚本（--manifest / --check）
 ├── manifest.json            生成物：文件清单 + sha1 + 字数 + 预算
 ├── INDEX.md                 生成物：全部篇目索引（人读 + AI 检索用）
 └── README.md                本文件，不参与打包
@@ -33,7 +33,7 @@
 
 ## 常驻层
 
-`core/` 三篇合计硬上限 **6000 字**，当前 **5,990 字**。改动前先想清楚是否值得占常驻预算；能放 `knowledge/` 的别放这里。
+`core/` 三篇合计软警告线 **7,000 字**、硬上限 **8,500 字**，当前 **6,123 字**。改动前先想清楚是否值得占常驻预算；能放 `knowledge/` 的别放这里。
 
 | 文件 | 职责 |
 |---|---|
@@ -41,7 +41,7 @@
 | `core/10-rules.md` | 出题/解析/批改/规划/听力各自必须有哪些段落、按什么顺序、哪些话不许说 |
 | `core/20-contract.md` | 什么时候吐 JSON、首层字段叫什么、解析失败怎么退、查不到怎么声明 |
 
-`persona/coach.md` 同为 `mode: constant`，打包时与 core 三篇一起进 system prompt。它不算在 core 的 6000 字里，但同样消耗上下文，改动时一并核算。
+`persona/coach.md` 同为 `mode: constant`，打包时与 core 三篇一起进 system prompt。已精简为 891 字（建议 ≤2000 字），详细情绪应对表、心智模型与话术规范下沉到 `knowledge/shared/coach-playbooks.md` 按需读取；改动时一并核算上下文。
 
 ## 知识篇（一篇一句话）
 
@@ -120,14 +120,15 @@
 | `math3/problem-bank.md` | 2017-2025 真题考点分布矩阵 |
 | `math3/economics-applications.md` | 经济应用模型：弹性、边际、差分方程 |
 
-**shared（跨科共用，2 篇）**
+**shared（跨科共用，3 篇）**
 
 | 文件 | 职责 |
 |---|---|
 | `artifact-specs.md` | AI 生成产物的文件头、命名、各类型必填骨架、自检清单与 VC→KY→VC 引用链路 |
 | `output-guardrails.md` | 事实边界、难度与干扰项门禁、延迟反馈、语言反味、十项输出自检与参考做法 |
+| `coach-playbooks.md` | 教练话术与情绪应对手册：情绪触发器、三段弧形、五个心智模型、口头禅与每日一句 |
 
-卷种差异（数二不考概率与傅里叶、数三不含假设检验等）见 `core/00-route.md`，不在各篇里重复。
+卷种差异（数二不考概率与傅里叶、数三假设检验仅考基本概念等）见 `core/00-route.md`，不在各篇里重复。
 
 `persona/_src/` 是人格原始素材（传记、教学风格、语录、故事、示例对话、旧版存档），仅供编辑者查阅；打包时跳过。
 
@@ -154,7 +155,7 @@
 6. **正文分级**：从 `##` 起步，不用一级标题（标题由 front matter 的 `title` 承担），不跳级。
 7. **切块规则**：按 `##` 切主块（首个 `##` 前的引言自成一块）；超 1200 字的主块按 `###` 细分，仍超的按行贪心切分；单块硬上限 1200 字，`pack_skill.py --check` 会拒绝超限文件。
 8. **tags** 直接参与检索命中，改内容顺手更新。
-9. **新增篇目**：放到对应 subject 目录，id 跟着路径走，并在上表补一行职责说明；改完跑 `python -X utf8 tools/dev/pack_skill.py --manifest` 重算 `manifest.json` 与 `INDEX.md`，`--check` 只校验不写入。`tools/dev/pack_skill.py` 只是转发入口，实现只有一份：`壳层源码_v8/tools/dev/pack_skill.py`（构建链路 `build_skill.py` 直接 import 它）。若该权威实现暂时缺失，必须按同一字段口径手工重算 manifest 的 sha1/size/chars/chunks/stats 与 INDEX 头部，不能只改正文。
+9. **新增篇目**：放到对应 subject 目录，id 跟着路径走，并在上表补一行职责说明；改完跑 `python -X utf8 tools/dev/pack_skill.py --manifest` 重算 `manifest.json` 与 `INDEX.md`，`--check` 只校验不写入。`tools/dev/pack_skill.py` 为自包含实现（仅用 Python 标准库），支持 `--manifest` 与 `--check`（校验 manifest 完整性、sha1/size/chars/chunks、core/persona 预算、front matter 与跨文件 Markdown 引用死链），不依赖已移除的 `壳层源码_v8`。
 10. **编码**：UTF-8 无 BOM，LF 换行。
 
 ## 怎么导入 App

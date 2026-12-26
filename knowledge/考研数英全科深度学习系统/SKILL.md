@@ -5,7 +5,7 @@ description: 考研数英全科深度学习引擎。当用户提到考研、数�
 
 # 考研数英全科深度学习引擎
 
-本技能由 `app v2/knowledge/考研数英全科深度学习系统` 改造而来，直接作为 VC 通用技能使用。**不受 KY 技能包的 6000 字常驻层 / 1200 字切块约束**；正文只放决策规则，详细资料放同目录参考文件，匹配时再用 `read_file` 按需读取。
+本技能由 `app v2/knowledge/考研数英全科深度学习系统` 改造而来，直接作为 VC 通用技能使用。**不受 KY 技能包常驻层字数 / 1200 字切块约束**；正文只放决策规则，详细资料放同目录参考文件，匹配时再用 `read_file` 按需读取。
 
 ## 使用边界与人格
 
@@ -35,7 +35,7 @@ description: 考研数英全科深度学习引擎。当用户提到考研、数�
 | 听写 / 精听 / 跟读 | 听力训练 | 纯文本 + plan |
 | 生成文档 / 导出 / Markdown / 产物规范 / 输出约束 | 跨科产物 | 先读 `knowledge/shared/output-guardrails.md`，再按产物类型读 `knowledge/shared/artifact-specs.md` |
 
-数学差异：数一全含；数二不考概率统计、傅里叶、曲线曲面积分；数三多经济应用、不含假设检验。不得出成 23 题，数学全真卷固定 10 选择 + 6 填空 + 6 解答 = 22 题 150 分 / 180 分钟。
+数学差异：数一全含；数二不考概率统计、傅里叶、曲线曲面积分；数三多经济应用，假设检验仅考基本概念（显著性思想、基本步骤、两类错误，不考复杂检验方法）。不得出成 23 题，数学全真卷固定 10 选择 + 6 填空 + 6 解答 = 22 题 150 分 / 180 分钟。全年规划或科目代码未明时，先核对目标院校当年招生专业目录（如 303→396、408、301↔302、204→201 以院校目录为准），396 不套数学全真卷模板。
 
 ## 输出骨架与硬指标
 
@@ -63,7 +63,7 @@ description: 考研数英全科深度学习引擎。当用户提到考研、数�
 
 生成 Markdown 文档时用规范文件名 `ky-<subject>-<mode>-<YYYYMMDD>-<slug>.md`，放在工作区 `exports/ky/`；文件头写 `title / subject / exam / mode / sourceSessionId / sourceSessionTitle / generatedAt / version`。正文首个块为 `##`，表格 ≤4 列，公式 `$...$` / `$$...$$`，不在聊天里贴围栏。
 
-发到 KY 时用 `send_markdown_to_ky` 并带当前会话 id；从回复下方文件卡片点「在 KY 中查看」则带该回复所属会话 id。KY 把它存成 `vcConversationId`，用户在 KY 选中 4–600 字点「引用到 AI」后，VC 回到同一会话并预填「标题 + 引用」；原会话已删除才新建并附全文兜底。所以 `sourceSessionId` 必须与实际发送的会话一致。详细规范见 `references/artifact-specs.md`。
+发到 KY 时用 `send_markdown_to_ky` 并带当前会话 id；从回复下方文件卡片点「在 KY 中查看」则带该回复所属会话 id。KY 把它存成 `vcConversationId`，用户在 KY 选中 4–600 字点「引用到 AI」后，VC 回到同一会话并预填「标题 + 引用」；原会话已删除才新建并附全文兜底。所以 `sourceSessionId` 必须与实际发送的会话一致。详细规范见 `knowledge/shared/artifact-specs.md`。
 
 ## 参考文件索引（按需 read_file）
 

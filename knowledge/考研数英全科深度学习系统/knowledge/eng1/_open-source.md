@@ -23,7 +23,7 @@ updated: 2026-10-24
 
 | 资源 | 地址 | 内容 | 用途 |
 |------|------|------|------|
-| exam-data/NETEMVocabulary（已在 L3） | https://github.com/exam-data/NETEMVocabulary | 5530 大纲词按真题词频排序，v7.1（2026-06 更新，新增 category 分类字段） | 词频分析；前 2444 词为真正高频 |
+| exam-data/NETEMVocabulary（已在 L3） | https://github.com/exam-data/NETEMVocabulary | 5530 大纲词按真题词频排序，v7.1（2026-06 更新，新增 category 分类字段）；2027 官方大纲词汇表口径为约 5,500 词（实数 5,529 词） | 词频分析；前 2444 词为真正高频 |
 | YSMull/words-statistics | https://github.com/YSMull/words-statistics | 历年真题词汇统计分析：每年新出现词、从未出现的词、每年必现词 | 出题时规避超纲词；分级文章生成的词汇难度控制 |
 
 ## 3. 阅读题源（分级文章生成引擎）
@@ -44,6 +44,6 @@ updated: 2026-10-24
 ## 加载规则
 
 1. 常驻：不抓取任何外部数据，本文件仅作索引。
-2. 用户要求「近年真题/2025-2026 风格」→ 抓取 kaoyanzhenti 对应年份。
+2. 用户要求「近年真题/2026-2027 风格」→ 抓取 kaoyanzhenti 对应年份；2027 考后回忆题材见 `exam-overview.md` 与 `topic-taxonomy.md`。
 3. 用户要求「分级文章」→ 按 CSM/Economist 题源风格生成，词汇难度参照 words-statistics 的年度新词边界。
 4. 用户要求「作文素材扩展」→ 参考写作模板库的话题分类（大作文按社会热点/品质哲理/科技文化三分）。

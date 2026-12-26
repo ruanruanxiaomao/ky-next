@@ -2,7 +2,7 @@
   "format": "ky-skill-pack/1",
   "id": "ky.kaoyan",
   "version": "1.2.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-26",
   "subjects": [
     "eng1",
     "listening",
@@ -37,11 +37,11 @@
       "subject": "core",
       "mode": "constant",
       "weight": 1.0,
-      "sha1": "c0fc9aca655acc8e5ac2c9cee71b8014a0936cb3",
-      "size": 5139,
-      "chars": 2246,
+      "sha1": "99d677c8b6d5330cd327eea8513da6c9c5960a2d",
+      "size": 5475,
+      "chars": 2380,
       "chunks": 6,
-      "chunkMax": 625
+      "chunkMax": 736
     },
     {
       "path": "core/10-rules.md",
@@ -50,11 +50,11 @@
       "subject": "core",
       "mode": "constant",
       "weight": 1.0,
-      "sha1": "322f9f21dfdb6a0400e0a9ac29af0e747c68c7c2",
-      "size": 5261,
-      "chars": 2211,
+      "sha1": "c3888f74f932ee0cf16e40488cc0a3712b1c88c8",
+      "size": 5278,
+      "chars": 2210,
       "chunks": 11,
-      "chunkMax": 332
+      "chunkMax": 330
     },
     {
       "path": "core/20-contract.md",
@@ -76,9 +76,9 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.3,
-      "sha1": "ac776e0ea3174f15696f8e7532eb320717da3265",
-      "size": 3434,
-      "chars": 1901,
+      "sha1": "e080d12b720372b2939276feb0abe4c8a4e211fe",
+      "size": 3579,
+      "chars": 1992,
       "chunks": 6,
       "chunkMax": 470
     },
@@ -115,11 +115,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "61c88630a1c641272e29280c6eead22f14d06a9a",
-      "size": 5593,
-      "chars": 2938,
-      "chunks": 9,
-      "chunkMax": 818
+      "sha1": "4335ddae9d98f78fbfbfd6897861a428ecfb51a2",
+      "size": 7941,
+      "chars": 4018,
+      "chunks": 10,
+      "chunkMax": 975
     },
     {
       "path": "knowledge/eng1/learning-science.md",
@@ -141,11 +141,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "a39c182c27dac1ab7dfe790bb7a234bba7da5d2b",
-      "size": 36988,
-      "chars": 25260,
-      "chunks": 24,
-      "chunkMax": 3997
+      "sha1": "b90e5687bd4083a5a5f72d6ffe3a12b399c3574a",
+      "size": 37023,
+      "chars": 25275,
+      "chunks": 32,
+      "chunkMax": 1200
     },
     {
       "path": "knowledge/eng1/mastery-variants.md",
@@ -167,11 +167,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "c635ef995856393a305535710e2cd805c9241f0f",
-      "size": 11159,
-      "chars": 6071,
+      "sha1": "6ce4b954fc148d7f50ee2e9ed62808743bc4655b",
+      "size": 12728,
+      "chars": 6764,
       "chunks": 16,
-      "chunkMax": 721
+      "chunkMax": 923
     },
     {
       "path": "knowledge/eng1/mode-doc-processing.md",
@@ -180,11 +180,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "e58260aa9ab6dc41baf894b250f46dc0ef72f4a5",
-      "size": 11458,
-      "chars": 5866,
+      "sha1": "cd9d578fe8e6df840d3effce640729dc9ccc401f",
+      "size": 11415,
+      "chars": 5839,
       "chunks": 14,
-      "chunkMax": 1155
+      "chunkMax": 1128
     },
     {
       "path": "knowledge/eng1/mode-essay-review.md",
@@ -193,11 +193,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "21ea2b8ed0a05cd822ad2104439989953effda9e",
-      "size": 12366,
-      "chars": 6327,
-      "chunks": 24,
-      "chunkMax": 1055
+      "sha1": "50c37e90e43382b1b8a06e1b3f266977eb0cf440",
+      "size": 13280,
+      "chars": 6687,
+      "chunks": 30,
+      "chunkMax": 653
     },
     {
       "path": "knowledge/eng1/mode-method-coach.md",
@@ -232,11 +232,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "472a352476ea507fe74d8e98f29de63cd782d714",
-      "size": 15281,
-      "chars": 7904,
-      "chunks": 21,
-      "chunkMax": 1269
+      "sha1": "d58ad63863c67edc145e0a33a023f7e9e8961d89",
+      "size": 15450,
+      "chars": 7965,
+      "chunks": 22,
+      "chunkMax": 1155
     },
     {
       "path": "knowledge/eng1/reading-structure.md",
@@ -261,8 +261,8 @@
       "sha1": "d773c529ff88cb3ba24c4bb256d624ee629bec76",
       "size": 14766,
       "chars": 6658,
-      "chunks": 14,
-      "chunkMax": 1276
+      "chunks": 15,
+      "chunkMax": 1186
     },
     {
       "path": "knowledge/eng1/sentence-patterns.md",
@@ -284,11 +284,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "eb40e17e6f4f7be138eb760f838c80390ca1d3a6",
-      "size": 8852,
-      "chars": 4633,
+      "sha1": "cfa001319546a9be3ecd120943c9d95b5d211b82",
+      "size": 9277,
+      "chars": 4796,
       "chunks": 11,
-      "chunkMax": 825
+      "chunkMax": 974
     },
     {
       "path": "knowledge/eng1/topic-taxonomy.md",
@@ -297,11 +297,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "1cddd52240d6dd53942b9db46c348a7e6d57fd59",
-      "size": 7759,
-      "chars": 4348,
+      "sha1": "36cb3ca850a78f7367ca36a10aee00876dfd93fa",
+      "size": 8305,
+      "chars": 4558,
       "chunks": 9,
-      "chunkMax": 987
+      "chunkMax": 1030
     },
     {
       "path": "knowledge/listening/_exam-structure.md",
@@ -466,11 +466,11 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "3e22e4a69032545287f8dd8f4d1d4c2aa14b882a",
-      "size": 4908,
-      "chars": 2545,
+      "sha1": "09eb00b048e24990c7ada89727b14915741bdba6",
+      "size": 6104,
+      "chars": 3109,
       "chunks": 8,
-      "chunkMax": 628
+      "chunkMax": 998
     },
     {
       "path": "knowledge/math-shared/_open-source.md",
@@ -479,9 +479,9 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.3,
-      "sha1": "fdb1de190c6642d32c4a42e8b793737a29e51508",
-      "size": 3348,
-      "chars": 1779,
+      "sha1": "8300f830adef75345a0a78da4277b7fb79ba5f89",
+      "size": 3428,
+      "chars": 1809,
       "chunks": 6,
       "chunkMax": 651
     },
@@ -501,52 +501,52 @@
     {
       "path": "knowledge/math-shared/common-errors.md",
       "id": "kaoyan.math-shared.common-errors",
-      "title": "考研数学三 —— 高频易错点分类与避坑指南",
+      "title": "考研数学（数一/二/三通用）—— 高频易错点分类与避坑指南",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "f920adcb603b6904323b7ab49c6b902e08a75366",
-      "size": 9085,
-      "chars": 3999,
-      "chunks": 14,
-      "chunkMax": 985
+      "sha1": "f0f2f69415b3b3691cdd2979bae7973f45a38a0b",
+      "size": 10626,
+      "chars": 4634,
+      "chunks": 22,
+      "chunkMax": 987
     },
     {
       "path": "knowledge/math-shared/cross-chapter-mapping.md",
       "id": "kaoyan.math-shared.cross-chapter-mapping",
-      "title": "考研数学三 —— 全知识点交叉考查图谱",
+      "title": "考研数学（数一/二/三通用）—— 全知识点交叉考查图谱",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "fd15c609649f0c43c61d696403af49258df0c0eb",
-      "size": 12033,
-      "chars": 5341,
+      "sha1": "c532f0447c9d2394fdd59aa2c5ce55c63fcc3877",
+      "size": 12402,
+      "chars": 5484,
       "chunks": 15,
-      "chunkMax": 793
+      "chunkMax": 817
     },
     {
       "path": "knowledge/math-shared/distractor-analysis.md",
       "id": "kaoyan.math-shared.distractor-analysis",
-      "title": "考研数学三 —— 选择题干扰项设计逻辑全解",
+      "title": "考研数学（数一/二/三通用）—— 选择题干扰项设计逻辑全解",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "f01804edf0484642541642ffe208419bff91fcff",
-      "size": 7505,
-      "chars": 3674,
+      "sha1": "0bf42d6abafac5275f2122437d4d093cbf26f34d",
+      "size": 7596,
+      "chars": 3703,
       "chunks": 10,
       "chunkMax": 650
     },
     {
       "path": "knowledge/math-shared/distractor-error-mapping.md",
       "id": "kaoyan.math-shared.distractor-error-mapping",
-      "title": "考研数学三 —— 干扰项-易错点映射表",
+      "title": "考研数学（数一/二/三通用）—— 干扰项-易错点映射表",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.6,
-      "sha1": "be8275ea3ba2688e3e8df885adf40e115c351683",
-      "size": 5111,
-      "chars": 2612,
+      "sha1": "eff15e836541a033518a05345fabc46a7a37bc06",
+      "size": 5189,
+      "chars": 2634,
       "chunks": 6,
       "chunkMax": 728
     },
@@ -579,26 +579,26 @@
     {
       "path": "knowledge/math-shared/exam-psychology.md",
       "id": "kaoyan.math-shared.exam-psychology",
-      "title": "考研数学三 —— 考场心理脱敏 + 计算验算工具箱",
+      "title": "考研数学（数一/二/三通用）—— 考场心理脱敏 + 计算验算工具箱",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.6,
-      "sha1": "1d7b34a8a95ea2f1962961286bdb4081019d4315",
-      "size": 7966,
-      "chars": 3565,
+      "sha1": "c323bc8b7abb9f1a35a4f9b82133e78e2cfc5c10",
+      "size": 8044,
+      "chars": 3587,
       "chunks": 11,
       "chunkMax": 471
     },
     {
       "path": "knowledge/math-shared/exam-strategy.md",
       "id": "kaoyan.math-shared.exam-strategy",
-      "title": "考研数学三 —— 临场应试策略库",
+      "title": "考研数学（数一/二/三通用）—— 临场应试策略库",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.6,
-      "sha1": "21b189de14b4d846598c406788001749359d46bf",
-      "size": 7282,
-      "chars": 3679,
+      "sha1": "6c5f2155c3257d54cf9f61110057b2e34ce0c0d0",
+      "size": 7608,
+      "chars": 3785,
       "chunks": 9,
       "chunkMax": 851
     },
@@ -609,37 +609,37 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "9d3d0b62f37b4eb1a7dbe6a1ab9fcd8fa2cbdda8",
-      "size": 7313,
-      "chars": 3076,
+      "sha1": "5982f931a7416182ac3aaead6c5f179078cae089",
+      "size": 7328,
+      "chars": 3081,
       "chunks": 8,
-      "chunkMax": 734
+      "chunkMax": 739
     },
     {
       "path": "knowledge/math-shared/foundation-rescue.md",
       "id": "kaoyan.math-shared.foundation-rescue",
-      "title": "考研数学三 —— 零基础急救手册（工具库）",
+      "title": "考研数学（数一/二/三通用）—— 零基础急救手册（工具库）",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.6,
-      "sha1": "75faff3c0b0f458243f3db69a07532b129c5abb6",
-      "size": 6830,
-      "chars": 3941,
+      "sha1": "b0340a1c3570b926969f2ac05a5451e872a68aa8",
+      "size": 6902,
+      "chars": 3961,
       "chunks": 11,
-      "chunkMax": 639
+      "chunkMax": 651
     },
     {
       "path": "knowledge/math-shared/implicit-conditions.md",
       "id": "kaoyan.math-shared.implicit-conditions",
-      "title": "考研数学三 —— 隐含条件速查表",
+      "title": "考研数学（数一/二/三通用）—— 隐含条件速查表",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "be26090eba2158ed0152975265491a3bef52c992",
-      "size": 8033,
-      "chars": 5083,
+      "sha1": "0f78c3670b0597cfc847e8aa3cc40084c67c038e",
+      "size": 8145,
+      "chars": 5119,
       "chunks": 11,
-      "chunkMax": 812
+      "chunkMax": 815
     },
     {
       "path": "knowledge/math-shared/kp-navigation.md",
@@ -661,11 +661,11 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "b416771fde66e4c7ce67f4f0bdac359bf94a503c",
-      "size": 10335,
-      "chars": 4890,
+      "sha1": "7845f54c0078a41c10b1135ca4801d1b1f2ab4b6",
+      "size": 11195,
+      "chars": 5318,
       "chunks": 14,
-      "chunkMax": 822
+      "chunkMax": 852
     },
     {
       "path": "knowledge/math-shared/paper-norms.md",
@@ -674,7 +674,7 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.6,
-      "sha1": "7a7f554cfa7dfbb696123f7078cd986cde983cd1",
+      "sha1": "b0a60962d4eb8d8bac181df67907c699b2203ec0",
       "size": 6079,
       "chars": 2565,
       "chunks": 7,
@@ -687,24 +687,24 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "410b07f896b5ef9a64f914af6a6c14b4291abc25",
-      "size": 6887,
-      "chars": 3086,
-      "chunks": 7,
-      "chunkMax": 879
+      "sha1": "ae94122e935b11bd9f927689e52f1f905eaafc4a",
+      "size": 8192,
+      "chars": 3635,
+      "chunks": 8,
+      "chunkMax": 957
     },
     {
       "path": "knowledge/math-shared/score-efficiency.md",
       "id": "kaoyan.math-shared.score-efficiency",
-      "title": "考研数学三 —— 得分性价比排名",
+      "title": "考研数学（数一/二/三通用）—— 得分性价比排名",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.6,
-      "sha1": "ea28625586e45c8e9c0e0a490f23b4ecad6ec7e8",
-      "size": 8048,
-      "chars": 3868,
+      "sha1": "0cf0dfc33b6fa36666b932514223444834f97ba1",
+      "size": 9075,
+      "chars": 4369,
       "chunks": 12,
-      "chunkMax": 635
+      "chunkMax": 814
     },
     {
       "path": "knowledge/math-shared/score-estimation.md",
@@ -713,50 +713,50 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "40f180afec82b9b5c7b72be8a85214a996c5b4b6",
-      "size": 6956,
-      "chars": 3254,
+      "sha1": "b006d630778a1aa2751f07d44dceeefb1be0cc48",
+      "size": 7067,
+      "chars": 3315,
       "chunks": 10,
       "chunkMax": 628
     },
     {
       "path": "knowledge/math-shared/score-points.md",
       "id": "kaoyan.math-shared.score-points",
-      "title": "考研数学三 —— 踩分点速查表",
+      "title": "考研数学（数一/二/三通用）—— 踩分点速查表",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "3cc4b0deee649a976417f325fd79e1af55a56c37",
-      "size": 5934,
-      "chars": 2892,
+      "sha1": "386ad6a834fd82a913ddc125b76c16a600c590e1",
+      "size": 6058,
+      "chars": 2934,
       "chunks": 13,
       "chunkMax": 950
     },
     {
       "path": "knowledge/math-shared/solution-templates.md",
       "id": "kaoyan.math-shared.solution-templates",
-      "title": "考研数学三 —— 核心题型解题模板（方法库）",
+      "title": "考研数学（数一/二/三通用）—— 核心题型解题模板（方法库）",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "187a779a0c1c79aa4cc160ef87c11fddf389075a",
-      "size": 8784,
-      "chars": 4541,
-      "chunks": 12,
+      "sha1": "7b0a83bd26aa8b211e3f6a7660abceffd0d064ac",
+      "size": 10353,
+      "chars": 5220,
+      "chunks": 13,
       "chunkMax": 712
     },
     {
       "path": "knowledge/math-shared/thinking-toolbox.md",
       "id": "kaoyan.math-shared.thinking-toolbox",
-      "title": "考研数学三 —— 三层解题体系：工具库·方法库·思维库",
+      "title": "考研数学（数一/二/三通用）—— 三层解题体系：工具库·方法库·思维库",
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "01fe972f4ecb18c416eab56c2b1d5008a8848d74",
-      "size": 33001,
-      "chars": 16004,
-      "chunks": 33,
-      "chunkMax": 1512
+      "sha1": "09e28e6b47a70204df24cce8fe713cadf410074c",
+      "size": 33129,
+      "chars": 16042,
+      "chunks": 35,
+      "chunkMax": 1199
     },
     {
       "path": "knowledge/math-shared/trend-analysis.md",
@@ -765,10 +765,10 @@
       "subject": "math-shared",
       "mode": "retrieval",
       "weight": 0.6,
-      "sha1": "815e04b064dc3862f77056e51934d454ce5c01ee",
-      "size": 6732,
-      "chars": 2789,
-      "chunks": 9,
+      "sha1": "35815614613b94f401846825c360072f7bc19878",
+      "size": 7192,
+      "chars": 2965,
+      "chunks": 10,
       "chunkMax": 624
     },
     {
@@ -778,9 +778,9 @@
       "subject": "math1",
       "mode": "retrieval",
       "weight": 1.0,
-      "sha1": "69095744eeebbc90bdd473383e5e97d448a2c5bd",
-      "size": 24436,
-      "chars": 9637,
+      "sha1": "3935a9d6e75af0bac4667cd60c9f5b9a31ec29f7",
+      "size": 24505,
+      "chars": 9656,
       "chunks": 26,
       "chunkMax": 842
     },
@@ -791,9 +791,9 @@
       "subject": "math2",
       "mode": "retrieval",
       "weight": 1.0,
-      "sha1": "8377273995f51eeb60d52784b8a588ab1c666d65",
-      "size": 13807,
-      "chars": 5453,
+      "sha1": "a55cb39fe011978a93ca7fe42d4286814668030d",
+      "size": 13822,
+      "chars": 5404,
       "chunks": 15,
       "chunkMax": 819
     },
@@ -804,9 +804,9 @@
       "subject": "math3",
       "mode": "retrieval",
       "weight": 1.0,
-      "sha1": "95a634c240ffda381d830c785ed0ad5d1eadc893",
-      "size": 16843,
-      "chars": 6401,
+      "sha1": "d33b48e276b977e5bd9155a05a5712f750affe28",
+      "size": 16939,
+      "chars": 6445,
       "chunks": 24,
       "chunkMax": 645
     },
@@ -817,9 +817,9 @@
       "subject": "math3",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "491fe858c50801a2a4de37c91e67e96d2de27c18",
-      "size": 6194,
-      "chars": 3567,
+      "sha1": "d9e06d419f342d2f4a0d7ad42c118398eeffdc78",
+      "size": 6364,
+      "chars": 3633,
       "chunks": 6,
       "chunkMax": 991
     },
@@ -830,11 +830,11 @@
       "subject": "math3",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "a9021b960443855e3ac47ff8977f75a2b8b672c7",
-      "size": 10266,
-      "chars": 5005,
+      "sha1": "29d1f2ba5bdbcce974e67a6393dd6398c6c73c9b",
+      "size": 12073,
+      "chars": 5812,
       "chunks": 13,
-      "chunkMax": 757
+      "chunkMax": 1105
     },
     {
       "path": "knowledge/shared/artifact-specs.md",
@@ -843,11 +843,24 @@
       "subject": "shared",
       "mode": "retrieval",
       "weight": 0.95,
-      "sha1": "698a45f0f0ac55995835c6946b3e8f3bfdee85f2",
-      "size": 4906,
-      "chars": 2228,
+      "sha1": "4e66163a099be62745cb67f4270b8a67614a60a4",
+      "size": 4907,
+      "chars": 2223,
       "chunks": 6,
-      "chunkMax": 602
+      "chunkMax": 601
+    },
+    {
+      "path": "knowledge/shared/coach-playbooks.md",
+      "id": "kaoyan.shared.coach-playbooks",
+      "title": "教练话术与情绪应对手册",
+      "subject": "shared",
+      "mode": "retrieval",
+      "weight": 0.85,
+      "sha1": "8d4c401f9d6f90e02fd0b9c2cca4a473e90d10b8",
+      "size": 3937,
+      "chars": 1461,
+      "chunks": 5,
+      "chunkMax": 438
     },
     {
       "path": "knowledge/shared/output-guardrails.md",
@@ -856,9 +869,9 @@
       "subject": "shared",
       "mode": "retrieval",
       "weight": 0.96,
-      "sha1": "fc59786db6c488a7a4e5608a78056219f8f6c4c4",
-      "size": 5523,
-      "chars": 2304,
+      "sha1": "8fd6f5c29edda4aa32090cfc6edfa0ac6afada60",
+      "size": 5625,
+      "chars": 2338,
       "chunks": 8,
       "chunkMax": 606
     },
@@ -869,23 +882,25 @@
       "subject": "persona",
       "mode": "constant",
       "weight": 0.9,
-      "sha1": "d0e90db04e49433e937167a7c609c7ad1c15db0e",
-      "size": 8812,
-      "chars": 3236,
-      "chunks": 9,
-      "chunkMax": 529
+      "sha1": "7dff9bf08b892e4acec6636c68e126805d86547e",
+      "size": 2524,
+      "chars": 891,
+      "chunks": 4,
+      "chunkMax": 316
     }
   ],
   "limits": {
-    "coreChars": 6000,
+    "coreChars": 8500,
+    "coreWarnChars": 7000,
     "chunkChars": 1200,
-    "personaChars": 8000
+    "personaChars": 8000,
+    "personaWarnChars": 2500
   },
   "stats": {
-    "files": 65,
-    "chars": 283054,
-    "coreChars": 5990,
-    "personaChars": 3236,
-    "chunks": 734
+    "files": 66,
+    "chars": 289951,
+    "coreChars": 6123,
+    "personaChars": 891,
+    "chunks": 764
   }
 }

@@ -20,7 +20,7 @@ updated: 2026-12-08
 
 文件名：`ky-<subject>-<mode>-<YYYYMMDD>-<slug>.md`。工作区路径建议 `exports/ky/`。正文从 `##` 起，按 `## → ###` 分级，不跳级；表格 ≤4 列；公式用 `$...$` / `$$...$$`；除非产物本身就是代码，否则不使用围栏代码块。
 
-跨应用交付时，`sourceSessionId` 必须与发送 Intent 的 `ky_conversation_id` 完全一致，否则 KY 引用时无法回到原会话。
+跨应用交付时，`sourceSessionId` 必须与发送时携带的 `ky_conversation_id` 完全一致，否则 KY 引用时无法回到原会话。
 
 ## 产物类型与必填骨架
 

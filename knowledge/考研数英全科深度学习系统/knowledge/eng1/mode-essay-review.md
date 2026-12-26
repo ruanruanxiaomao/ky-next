@@ -63,8 +63,8 @@ updated: 2026-10-24
 
 | 版本 | 操作 | 示例（开篇句） |
 |------|------|--------------|
-| **原稿** | 用户原文照录，一字不改 | "I think technology is very good for education." |
-| **稿二：语法纠错版** | 只改语法/拼写/冠词，**不动词汇等级** | "I believe technology is beneficial for education." |
+| **原稿** | 用户原文照录，一字不改 | "I think technology are very good for education." |
+| **稿二：语法纠错版** | 只改语法/拼写/冠词，**不动词汇等级** | "I think technology is very good for education." |
 | **稿三：学术升格版** | 升级动词 + 合并简单句 + 增加逻辑连接词 | "It is widely acknowledged that technology has exerted a profoundly positive impact on modern pedagogy." |
 | **升格策略复盘** | 列出 3 个最大升级点 | "①think→acknowledged ②主动→形式主语 ③good→profoundly positive impact" |
 
@@ -95,7 +95,7 @@ updated: 2026-10-24
 ```
 S3 原句：With the development of society, more and more people think study abroad is good.
 诊断：[W] 万能词 good；[C] more and more 口语搭配；[S] 从句套从句但无信息量
-最小改动（稿二）：With the development of society, more and more people believe that studying abroad is beneficial.
+最小改动（稿二）：With the development of society, more and more people think studying abroad is good.
 升格（稿三）：Against the backdrop of globalization, studying abroad is increasingly regarded as a worthwhile investment.
 ```
 
@@ -135,7 +135,7 @@ S3 原句：With the development of society, more and more people think study ab
 ### 5.1 内容层
 
 - **跑题**：图画作文只描述画面、不提炼寓意；图表作文只报数字、不解释原因。
-- **要点遗漏**：应用文题目给的 3 个要点只写了 2 个——这是最冤的失分，属于"没看清题"而非"英语不好"。
+- **要点遗漏**：应用文题目给的要点只写了一部分——这是最冤的失分，属于"没看清题"而非"英语不好"；复合多任务题（推荐 + 安排 + 回应等）必须逐条核对。
 - **论证空转**：第二段连续举例三个，但没有一句"这说明什么"。
 - **套句错配**：背了环保的句子硬塞进教育话题，衔接词与论点打架。
 
@@ -166,9 +166,17 @@ S3 原句：With the development of society, more and more people think study ab
 | 卷种 | A 节（应用文） | B 节（短文） |
 |------|--------------|-------------|
 | 英语一 | 约 100 词 | 160-200 词 |
-| 英语二 | 约 100 词 | 150 词以上 |
+| 英语二 | 约 100 词 | 约 150 词 |
 
 字数严重不足按"致命"处理，直接落最低档；超出上限不扣分，但内容重复会拖累"语言丰富度"。
+
+### 5.6 2027 考后观察与批改补丁（回忆口径）
+
+以下为 2027 考后公开回忆/机构解析口径，只作训练补丁，不写成必考预测：
+
+- **小作文复合多任务**：逐条核查题面所有要点（如 2027 英一给 Paul 回信：推荐 1–2 家家乡工厂 + 参观安排 + 回应带 6 岁女儿是否方便；英二给 Jack：挽留/继续合作 + 后续建议），遗漏任一要点按内容层扣分。
+- **大作文双图表/多元数据对比**：英语一近年亦可能考图表/双图表（2027 回忆为双图表：话剧观众对引进剧 vs 本土原创剧的偏好及原因）；检查是否描述数据关系 + 原因分析，反对机械模板。
+- **新增题材观察**：AI 辅助医疗（辅助而非替代）、创造力行为特征、快递柜等本土现实商业场景，可用于仿写与素材补充。
 
 ---
 
