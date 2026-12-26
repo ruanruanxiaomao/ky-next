@@ -31,11 +31,12 @@
 
 ## 核心模块
 
-- **考研词汇 SRS**：艾宾浩斯/间隔重复词库、复习与打卡统计、导入导出。
+- **考研词汇 SRS**：艾宾浩斯/间隔重复词库、复习与打卡统计、导入导出；支持把完整词库快照同步给 VC-assistant（`ky_sync_vocab`），两端共享同一套词形变化 / 派生 / 短语匹配口径。
 - **文档精读**：PDF / EPUB 解析与逐句点读翻译（`pdfjs-dist`），支持本地或连接器 AI 精翻。
 - **Markdown 查看器与手写批注**（`#/md`）：AI 生成的笔记/报告导入后以 Markdown 阅读（KaTeX 公式渲染），支持 `perfect-freehand` 手写笔迹批注与交互 HTML；系统「打开方式 / 分享」支持 `text/markdown` 与 `text/html`。
 - **错题本**：按 `math` / `en` 学科管理与错因归类、阶段复习计划；直接接收 VC「OCR 拍题」投递的错题。
 - **数学题库 / 作文库 / 英语阅读文章库 / 课表**：模块化本地存储，支持标准 JSON 导入导出与一键导出给 VC。
+- **考研数英知识包**：仓库内置 `knowledge/考研数英全科深度学习系统/`（66 篇参考文件），已完成 2027 考情整改：数学一/二/三 22 题口径、英语一/二结构与写作批改、复合任务与双图表训练、考务与 6 周出分窗口规划，并可通过 `pack_skill.py` 打包校验 / 同步为 VC 内置技能。
 - **AI 连接器与离线朗读**：AI 请求默认走本机回环地址 `http://127.0.0.1:18343`（由 VC-assistant 提供 OpenAI 兼容代理，仅接受回环地址），本地 TTS 声库离线朗读。
 - **MCP 客户端与 VC 双向协同**（`src/core/mcp.ts`、`src/core/shareInbox.ts`、`src/core/quote.ts`）：
   - **自动拉取收件箱并逐条 ACK**：启动或切回前台自动调 `inbox_list`，每条成功写入本地库后调 `inbox_ack(ids)` 精确确认；失败条目保留重试，靠本地指纹防重复导入，绝不误删同期新到条目。
@@ -92,7 +93,7 @@ python android-shell/build_apk.py
 
 - **Four cohesive paper themes**: Warm Paper & Copper (`copper`, `#f4f0e7` / `#a8503f`), Mist Blue & Stone (`mist`, `#eef1f4` / `#3f6b8a`), Oat & Caramel (`oat`, `#f6f1e6` / `#8a5c2e`), and Low-Blue-Light Green (`eye`, `#e7efe0` / `#4f7a5a`). One shared CSS token system; switching `<html data-theme>` re-skins the entire desk.
 - **Editorial reading + freehand ink**: Serif headings, soft ambient glows and glass-highlight cards combine with KaTeX math, PDF/EPUB sentence-by-sentence reading, and `perfect-freehand` pressure-style ink annotations on the same page.
-- **Modules**: SRS vocabulary, PDF/EPUB close reading, Markdown/KaTeX viewer with ink & interactive HTML, mistake book (`math` / `en`), math & essay banks, reading library, and timetable.
+- **Modules**: SRS vocabulary with deterministic snapshot sync to VC, PDF/EPUB close reading, Markdown/KaTeX viewer with ink & interactive HTML, mistake book (`math` / `en`), math & essay banks, reading library, timetable, and the 2027-rectified kaoyan knowledge pack under `knowledge/` (66 reference files, packable via `pack_skill.py`).
 - **Sister project**: Pairs with [vc-assistant](https://github.com/ruanruanxiaomao/vc-assistant) over loopback MCP (`127.0.0.1:18343`) for ACK-confirmed inbox delivery and quote-to-AI jump-back into the original chat session.
 
 Quick start: Node.js 22+ & pnpm → `pnpm install` → `pnpm dev`. Production build: `pnpm build`. Android APK packaging: `python android-shell/build_apk.py` (requires Python 3, JDK 21, Android build-tools and your own keystore).
