@@ -1614,7 +1614,7 @@ export const mount: ModuleMount = (root, ctx) => {
     const today = todayStr()
     const stats = computeStats(data, today, plan.deck)
     const history = reviewHistory(data, 14)
-    const curve = memoryCurve(data)
+    const curve = memoryCurve(data, plan.deck)
     const reviews = totalReviews(data)
     const streak = studyStreak(data)
     const week = history.slice(-7).reduce((sum, day) => sum + day.count, 0)

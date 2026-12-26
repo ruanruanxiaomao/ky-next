@@ -600,7 +600,7 @@ export function computeStats(data: VocabData, today: string, deck: VocabDeck = '
 export type CurveBucket = { label: string; count: number }
 
 /** 记忆阶段分布：按当前复习间隔归到 1 / 2 / 4 / 7 / 15 天档 */
-export function memoryCurve(data: VocabData): CurveBucket[] {
+export function memoryCurve(data: VocabData, deck: VocabDeck = 'all'): CurveBucket[] {
   const buckets: CurveBucket[] = [
     { label: '1 天', count: 0 },
     { label: '2 天', count: 0 },
@@ -608,7 +608,9 @@ export function memoryCurve(data: VocabData): CurveBucket[] {
     { label: '7 天', count: 0 },
     { label: '15 天+', count: 0 }
   ]
-  for (const rec of Object.values(data.srs)) {
+  const scope = deck === 'all' ? null : new Set(deckWords(deck))
+  for (const [word, rec] of Object.entries(data.srs)) {
+    if (scope && !scope.has(word)) continue
     if (rec.s <= 0) continue
     const interval = rec.i
     if (interval <= 1) buckets[0].count += 1

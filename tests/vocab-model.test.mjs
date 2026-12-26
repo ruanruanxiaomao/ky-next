@@ -69,6 +69,15 @@ test('deck filtering, smart order and SRS lemma migration', () => {
   assert.equal(data.newLog[today].target, 1)
 })
 
+test('memoryCurve respects the active deck scope', () => {
+  reset()
+  const data = loadVocabData()
+  data.srs.section = { s: 1, r: 2, i: 4, e: 2.5, due: today, lapses: 0, last: today, g: 0 }
+  data.srs.technical = { s: 2, r: 5, i: 30, e: 2.6, due: '', lapses: 0, last: today, g: 2 }
+  assert.equal(model.memoryCurve(data, 'core').reduce((sum, b) => sum + b.count, 0), 1)
+  assert.equal(model.memoryCurve(data, 'all').reduce((sum, b) => sum + b.count, 0), 2)
+})
+
 test('selectWords due excludes mastered words and planProgress exposes reviewedToday', () => {
   reset()
   const data = loadVocabData()
