@@ -91,6 +91,14 @@ const addVariant = (surface, lemma, force = false) => {
 const us = readJson(arg('us'))
 const uk = readJson(arg('uk'))
 const diff = readJson(arg('diff'))
+const netemVariants = readJson(path.join(root, 'data-sources/netem/variants-raw.json'))
+for (const [surface, lemma] of Object.entries(netemVariants)) {
+  const a = String(surface).toLowerCase()
+  const b = String(lemma).toLowerCase()
+  if (!/^[a-z-]+$/.test(a) || !/^[a-z-]+$/.test(b)) continue
+  addVariant(a, b)
+  addVariant(b, a)
+}
 for (const dict of [us, uk]) {
   for (const [left, right] of Object.entries(dict)) {
     const a = left.toLowerCase()
@@ -133,7 +141,7 @@ for (const root of targetSet) {
 }
 const sortedVariants = Object.fromEntries([...variants.entries()].sort(([a], [b]) => a.localeCompare(b)))
 const variantsOut = `// 由 scripts/build-vocab-extras.mjs 生成；拼写词对源自 hyperreality/American-British-English-Translator (MIT)
-// 仅保留「一侧在 KY 词库/辨析词表、另一侧不在」的英美拼写映射。
+// 及 NETEMVocabulary「其他拼写」(CC BY-NC-SA 4.0)；仅保留一侧在 KY 词表、另一侧不在的映射。
 export const SPELLING_VARIANTS: Record<string, string> = ${JSON.stringify(sortedVariants)}
 `
 fs.writeFileSync(path.join(dataDir, 'variants.ts'), variantsOut, 'utf8')

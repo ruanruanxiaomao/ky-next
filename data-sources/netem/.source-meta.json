@@ -1,0 +1,12 @@
+{
+  "upstream": "https://github.com/exam-data/NETEMVocabulary",
+  "commit": "f6e3898",
+  "syncedAt": "2026-12-26T14:07:20.858Z",
+  "license": "CC BY-NC-SA 4.0",
+  "attribution": "NETEMVocabulary by exam-data (https://github.com/exam-data/NETEMVocabulary)",
+  "datasets": {
+    "full": 5532,
+    "core": 3050,
+    "beyond_ks3000": 2699
+  }
+}

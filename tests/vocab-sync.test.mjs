@@ -88,7 +88,7 @@ test('mcpSyncVocab negotiates dict once then pushes state-only incrementally', a
   assert.equal('dictJson' in firstCalls[0].params.arguments, false)
   assert.equal(typeof firstCalls[0].params.arguments.stateJson, 'string')
   const dict = JSON.parse(firstCalls[1].params.arguments.dictJson)
-  assert.equal(dict.words.length, 5530)
+  assert.equal(dict.words.length, 5532)
   assert.ok(Object.keys(dict.inflections).length > 5000)
   assert.ok(dict.stopwords.length >= 250 && dict.stopwords.length <= 280)
   assert.ok(dict.simGroups.length > 0)
@@ -100,7 +100,7 @@ test('mcpSyncVocab negotiates dict once then pushes state-only incrementally', a
   assert.equal(first.sentDict, true)
   assert.equal(first.trackedCount, 1)
   assert.equal(loadVocabSyncInfo()?.dictVersion, first.dictVersion)
-  assert.ok(first.dictVersion.startsWith('ky-vocab-v2-5530-'))
+  assert.ok(first.dictVersion.startsWith('ky-vocab-v2-5532-'))
 
   requests.length = 0
   const second = await mcpSyncVocab()

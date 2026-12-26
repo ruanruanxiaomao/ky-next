@@ -15,6 +15,9 @@ public/tts/voices/*.onnx
 # 个人旧数据备份（含历史配置与密钥，不进版本库）
 docs/backup/
 
+# 上游词库快照仅本地拉取；仓库只提交锁版本元数据与本地勘误补丁
+data-sources/netem/upstream/
+
 # Local signing credentials
 .env
 .env.*
