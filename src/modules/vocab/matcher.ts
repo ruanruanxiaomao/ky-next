@@ -1,5 +1,6 @@
 import { todayStr } from '../../core/date'
 import { WORDS } from './data/words'
+import { CEFR_LABELS, VOCAB_CATEGORIES } from './data/meta'
 import { INFLECTION_TO_LEMMA, DUAL_ROLE_INFLECTIONS } from './data/inflections'
 import { SPELLING_VARIANTS } from './data/variants'
 import { DERIVATION_TO_LEMMA, DERIVATION_BLOCKLIST } from './data/derivations'
@@ -77,6 +78,10 @@ export type VocabDetail = {
   lemma: string
   cn: string
   freq: number
+  ipa?: string
+  flags?: number
+  cefr?: string
+  category?: string
   pos?: string
   tier: VocabTier
   lapses: number
@@ -95,7 +100,16 @@ export type ArticleVocabMatch = {
   stats: VocabStats
 }
 
-type WordInfo = { word: string; cn: string; freq: number; ipa?: string; pos?: string }
+type WordInfo = {
+  word: string
+  cn: string
+  freq: number
+  ipa?: string
+  pos?: string
+  flags?: number
+  cefr?: string
+  category?: string
+}
 type PhraseInfo = { words: string[]; cn: string; type: PhraseEntry[2] }
 type Resolved = { lemma: string; matchKind: MatchKind; altLemmas?: string[] }
 
@@ -160,9 +174,19 @@ function buildRelationIndex<T extends SimGroup | SynGroup>(
 
 function buildLexicon(): Lexicon {
   const wordMap = new Map<string, WordInfo>()
-  for (const [word, cn, freq] of WORDS) {
+  for (const [word, cn, freq, ipa, flags, , cefr, catId] of WORDS) {
     const key = word.toLowerCase()
-    if (!wordMap.has(key)) wordMap.set(key, { word, cn, freq })
+    if (!wordMap.has(key)) {
+      wordMap.set(key, {
+        word,
+        cn,
+        freq,
+        ipa,
+        flags,
+        cefr: CEFR_LABELS[cefr] || '',
+        category: VOCAB_CATEGORIES[catId] || ''
+      })
+    }
   }
   const relationWordMap = new Map<string, WordInfo>()
   for (const group of SIM_GROUPS) {
@@ -872,6 +896,10 @@ export function getVocabDetail(lemma: string, vocabData: VocabData): VocabDetail
     lemma: info.word,
     cn: info.cn,
     freq: info.freq,
+    ...(info.ipa ? { ipa: info.ipa } : {}),
+    ...(info.flags ? { flags: info.flags } : {}),
+    ...(info.cefr ? { cefr: info.cefr } : {}),
+    ...(info.category ? { category: info.category } : {}),
     ...(info.pos ? { pos: info.pos } : {}),
     tier,
     lapses: rec?.lapses ?? 0,

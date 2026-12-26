@@ -6,6 +6,7 @@ import {
   applyReview,
   batchMarkMastered,
   computeStats,
+  deckWords,
   exportVocab,
   isWrong,
   markWordWrong,
@@ -753,7 +754,7 @@ export const mount: ModuleMount = (root, ctx) => {
 
   function renderHeroBento(): HTMLElement {
     const today = todayStr()
-    const stats = computeStats(data, today)
+    const stats = computeStats(data, today, plan.deck)
     const progress = planProgress(data, today, plan)
     const reviewGoal = Math.min(plan.dailyReview || Infinity, progress.reviewedToday + progress.dueCount)
     const reviewPercent = reviewGoal > 0 ? Math.min(100, Math.round((progress.reviewedToday / reviewGoal) * 100)) : 100
@@ -898,7 +899,7 @@ export const mount: ModuleMount = (root, ctx) => {
 
   function renderList(): HTMLElement {
     const today = todayStr()
-    const stats = computeStats(data, today)
+    const stats = computeStats(data, today, plan.deck)
     const newCount = WORDS.filter(([word]) => {
       const rec = data.srs[word]
       return !rec || rec.s === 0
@@ -957,7 +958,7 @@ export const mount: ModuleMount = (root, ctx) => {
 
     function renderBody(): void {
       clear(body)
-      const words = selectWords(data, filter, query, today)
+      const words = selectWords(data, filter, query, today, plan)
       if (filter === 'all' && !query.trim()) {
         const rank = (word: string): number => {
           const rec = data.srs[word]
@@ -1023,7 +1024,7 @@ export const mount: ModuleMount = (root, ctx) => {
         )
 
     function renderManageBar(): HTMLElement {
-      const visible = selectWords(data, filter, query, today)
+      const visible = selectWords(data, filter, query, today, plan)
       manageCountEl = el('b', { text: String(selected.size) })
       manageMasterBtn = button(`✓ 标为已掌握${selected.size ? `（${selected.size}）` : ''}`, {
         variant: 'primary',
@@ -1491,7 +1492,7 @@ export const mount: ModuleMount = (root, ctx) => {
 
   function openDataPanel(): void {
     const today = todayStr()
-    const stats = computeStats(data, today)
+    const stats = computeStats(data, today, plan.deck)
     const history = reviewHistory(data, 14)
     const curve = memoryCurve(data)
     const reviews = totalReviews(data)
@@ -2679,7 +2680,7 @@ export const mount: ModuleMount = (root, ctx) => {
   }
 
   function startFrom(word: string): void {
-    const words = selectWords(data, filter, query, todayStr())
+    const words = selectWords(data, filter, query, todayStr(), plan)
     const index = words.indexOf(word)
     session = createSession(index >= 0 ? words.slice(index) : [word, ...words])
     render()
@@ -2689,10 +2690,9 @@ export const mount: ModuleMount = (root, ctx) => {
     const today = todayStr()
     let words = todayQueue(data, today, plan)
     if (options.extraNew) {
-      const extra = WORDS
-        .filter(([w]) => !data.srs[w] && (!plan.skipStopwords || !STOPWORDS.has(w.toLowerCase())))
+      const extra = deckWords(plan.deck)
+        .filter((w) => !data.srs[w] && (!plan.skipStopwords || !STOPWORDS.has(w.toLowerCase())))
         .slice(0, options.extraNew)
-        .map(([w]) => w)
       words = words.concat(extra.filter((w) => !words.includes(w)))
     }
     if (!words.length) {

@@ -169,6 +169,12 @@ export function renderHome(
     statusItem('今日课程', String(summary.scheduleToday), '节', scheduleSummary(summary), handlers.openSchedule)
   )
 
+  const vocabDeckLabel =
+    summary.vocabDeck === 'core' ? '真题核心' : summary.vocabDeck === 'beyond_ks3000' ? '超高中课标' : '全库'
+  const vocabMasteryRate = summary.vocabTotal
+    ? Math.round((summary.vocabMastered / summary.vocabTotal) * 100)
+    : 0
+
   const coreModules: ModuleCardDef[] = [
     {
       name: '阅读精读',
@@ -180,7 +186,7 @@ export function renderHome(
     {
       name: '词库记忆',
       desc: '单词卡、SRS、复习队列与错词本。',
-      foot: `${summary.vocabTotal} 词 · 今日已复习 ${summary.vocabReviewed} 次`,
+      foot: `${vocabDeckLabel} · ${summary.vocabTotal} 词 · 已掌握 ${summary.vocabMastered}（${vocabMasteryRate}%）`,
       metric: { value: String(summary.vocabDue), label: '今日待复习' },
       action: handlers.openVocab
     },

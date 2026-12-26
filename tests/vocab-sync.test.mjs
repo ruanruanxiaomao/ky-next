@@ -100,7 +100,7 @@ test('mcpSyncVocab negotiates dict once then pushes state-only incrementally', a
   assert.equal(first.sentDict, true)
   assert.equal(first.trackedCount, 1)
   assert.equal(loadVocabSyncInfo()?.dictVersion, first.dictVersion)
-  assert.ok(first.dictVersion.startsWith('ky-vocab-v2-5532-'))
+  assert.ok(first.dictVersion.startsWith('ky-vocab-v3-5532-'))
 
   requests.length = 0
   const second = await mcpSyncVocab()

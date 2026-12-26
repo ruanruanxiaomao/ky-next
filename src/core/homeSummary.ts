@@ -22,6 +22,8 @@ export type HomeSummary = {
   vocabDue: number
   vocabReviewed: number
   vocabTotal: number
+  vocabMastered: number
+  vocabDeck: 'core' | 'beyond_ks3000' | 'all'
   vocabNewToday: number
   vocabDailyNew: number
   wrongPending: number
@@ -46,8 +48,8 @@ function readDocName(): string {
 export function loadHomeSummary(now: Date = new Date()): HomeSummary {
   const today = todayStr()
   const vocab = loadVocabData()
-  const vocabStats = computeStats(vocab, today)
   const vocabPlan = loadVocabPlan()
+  const vocabStats = computeStats(vocab, today, vocabPlan.deck)
   const vocabProgress = planProgress(vocab, today, vocabPlan)
 
   const wrongItems = Object.values(loadWrongbook().items)
@@ -85,6 +87,8 @@ export function loadHomeSummary(now: Date = new Date()): HomeSummary {
     vocabDue: vocabStats.due,
     vocabReviewed: vocab.revLog[today] || 0,
     vocabTotal: vocabStats.total,
+    vocabMastered: vocabStats.mastered,
+    vocabDeck: vocabPlan.deck,
     vocabNewToday: vocabProgress.learnedNewToday,
     vocabDailyNew: vocabPlan.dailyNew,
     wrongPending: wrongActive.length,

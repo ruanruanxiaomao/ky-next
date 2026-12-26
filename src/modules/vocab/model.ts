@@ -1,4 +1,5 @@
 import { WORDS } from './data/words'
+import { CEFR_LABELS, LEMMA_MIGRATION_MAP, VOCAB_CATEGORIES, VOCAB_FLAG } from './data/meta'
 import { STOPWORDS } from './data/stopwords'
 import { SIM_GROUPS, SYN_GROUPS } from './data/relations'
 import { djb2 } from '../../core/hash'
@@ -31,7 +32,15 @@ export type VocabData = {
 
 export type FilterKey = 'due' | 'all' | 'new' | 'learning' | 'mastered' | 'wrong' | 'fav'
 
-export type WordInfo = { cn: string; freq: number }
+export type WordInfo = {
+  cn: string
+  freq: number
+  ipa: string
+  flags: number
+  rerank: number
+  cefr: number
+  category: string
+}
 
 export const KEYS = {
   srs: 'kynext_vocab_srs_v1',
@@ -41,12 +50,14 @@ export const KEYS = {
   plan: 'kynext_vocab_plan_v1'
 } as const
 
-export type VocabPlanOrder = 'freq_core' | 'freq_desc' | 'random' | 'alpha'
+export type VocabDeck = 'core' | 'beyond_ks3000' | 'all'
+export type VocabPlanOrder = 'smart' | 'freq_core' | 'freq_desc' | 'random' | 'alpha'
 export type VocabMixMode = 'review_first' | 'interleave' | 'new_first'
 
 export type VocabPlan = {
   dailyNew: number
   dailyReview: number
+  deck: VocabDeck
   order: VocabPlanOrder
   mixMode: VocabMixMode
   skipStopwords: boolean
@@ -56,21 +67,24 @@ export type VocabPlan = {
 export const DEFAULT_PLAN: VocabPlan = {
   dailyNew: 20,
   dailyReview: 80,
-  order: 'freq_core',
+  deck: 'core',
+  order: 'smart',
   mixMode: 'review_first',
   skipStopwords: true,
   targetDate: ''
 }
 
-const PLAN_ORDERS: VocabPlanOrder[] = ['freq_core', 'freq_desc', 'random', 'alpha']
+const PLAN_ORDERS: VocabPlanOrder[] = ['smart', 'freq_core', 'freq_desc', 'random', 'alpha']
+const PLAN_DECKS: VocabDeck[] = ['core', 'beyond_ks3000', 'all']
 const PLAN_MODES: VocabMixMode[] = ['review_first', 'interleave', 'new_first']
 
-function normalizePlan(raw: unknown): VocabPlan {
+export function normalizePlan(raw: unknown): VocabPlan {
   const obj = asObject(raw)
   if (!obj) return { ...DEFAULT_PLAN }
   return {
     dailyNew: intField(obj.dailyNew, DEFAULT_PLAN.dailyNew, 5, 200),
     dailyReview: intField(obj.dailyReview, DEFAULT_PLAN.dailyReview, 0, 500),
+    deck: PLAN_DECKS.includes(obj.deck as VocabDeck) ? (obj.deck as VocabDeck) : DEFAULT_PLAN.deck,
     order: PLAN_ORDERS.includes(obj.order as VocabPlanOrder) ? (obj.order as VocabPlanOrder) : DEFAULT_PLAN.order,
     mixMode: PLAN_MODES.includes(obj.mixMode as VocabMixMode) ? (obj.mixMode as VocabMixMode) : DEFAULT_PLAN.mixMode,
     skipStopwords: typeof obj.skipStopwords === 'boolean' ? obj.skipStopwords : DEFAULT_PLAN.skipStopwords,
@@ -92,8 +106,29 @@ export function saveVocabPlan(plan: VocabPlan): boolean {
 }
 
 export const WORD_MAP = new Map<string, WordInfo>(
-  WORDS.map(([w, cn, freq]) => [w, { cn, freq }] as [string, WordInfo])
+  WORDS.map(([w, cn, freq, ipa, flags, rerank, cefr, catId]) => [
+    w,
+    {
+      cn,
+      freq,
+      ipa: ipa || '',
+      flags,
+      rerank,
+      cefr,
+      category: VOCAB_CATEGORIES[catId] || ''
+    }
+  ])
 )
+
+const relationInfo = (cn: string, ipa = ''): WordInfo => ({
+  cn,
+  freq: 0,
+  ipa,
+  flags: 0,
+  rerank: 0,
+  cefr: 0,
+  category: ''
+})
 
 /** relations.ts 独有的形近/近义辨析词：可命中、可加入 SRS，但不混入 WORDS 主表统计。 */
 export const RELATION_WORD_MAP = new Map<string, WordInfo>()
@@ -101,7 +136,7 @@ for (const group of SIM_GROUPS) {
   for (const item of group.g) {
     const key = item.w.toLowerCase()
     if (!WORD_MAP.has(key) && !RELATION_WORD_MAP.has(key)) {
-      RELATION_WORD_MAP.set(key, { cn: item.cn, freq: 0 })
+      RELATION_WORD_MAP.set(key, relationInfo(item.cn, item.ipa || ''))
     }
   }
 }
@@ -109,9 +144,16 @@ for (const group of SYN_GROUPS) {
   for (const item of group.s) {
     const key = item.w.toLowerCase()
     if (!WORD_MAP.has(key) && !RELATION_WORD_MAP.has(key)) {
-      RELATION_WORD_MAP.set(key, { cn: item.cn, freq: 0 })
+      RELATION_WORD_MAP.set(key, relationInfo(item.cn))
     }
   }
+}
+
+export const CEFR_LABEL = (code: number): string => CEFR_LABELS[code] || ''
+export function deckWords(deck: VocabDeck): string[] {
+  if (deck === 'all') return WORDS.map(([word]) => word)
+  const flag = deck === 'core' ? VOCAB_FLAG.CORE : VOCAB_FLAG.BEYOND_KS3000
+  return WORDS.filter(([, , , , flags]) => (flags & flag) !== 0).map(([word]) => word)
 }
 
 const EB_STEPS = [1, 2, 4, 7, 15]
@@ -219,13 +261,64 @@ function readNewLog(value: unknown): NewLog {
   return out
 }
 
+export function migrateLemmaKeys(
+  data: VocabData,
+  map: Readonly<Record<string, string>> = LEMMA_MIGRATION_MAP
+): boolean {
+  let changed = false
+  const rename = (oldKey: string): string => {
+    const target = map[oldKey] || map[oldKey.toLowerCase()]
+    return target && WORD_MAP.has(target) ? target : oldKey
+  }
+  for (const [oldKey, rec] of Object.entries({ ...data.srs })) {
+    const target = rename(oldKey)
+    if (target === oldKey) continue
+    const existing = data.srs[target]
+    if (!existing || isNewer(rec, existing)) data.srs[target] = rec
+    delete data.srs[oldKey]
+    changed = true
+  }
+  for (const oldKey of Object.keys({ ...data.fav })) {
+    const target = rename(oldKey)
+    if (target === oldKey) continue
+    data.fav[target] = 1
+    delete data.fav[oldKey]
+    changed = true
+  }
+  for (const day of Object.values(data.newLog)) {
+    for (const oldKey of Object.keys({ ...day })) {
+      const target = rename(oldKey)
+      if (target === oldKey) continue
+      day[target] = 1
+      delete day[oldKey]
+      changed = true
+    }
+  }
+  return changed
+}
+
 export function loadVocabData(): VocabData {
-  return {
+  const data: VocabData = {
     srs: readSrs(readRaw(KEYS.srs) ?? {}),
     revLog: readRevLog(readRaw(KEYS.revLog) ?? {}),
     fav: readFav(readRaw(KEYS.fav) ?? {}),
     newLog: readNewLog(readRaw(KEYS.newLog) ?? {})
   }
+  const migrated = readRaw('kynext_vocab_migrated_v2')
+  if (migrated !== '1') {
+    const changed = migrateLemmaKeys(data)
+    try {
+      if (changed) {
+        localStorage.setItem(KEYS.srs, JSON.stringify(data.srs))
+        localStorage.setItem(KEYS.fav, JSON.stringify(data.fav))
+        localStorage.setItem(KEYS.newLog, JSON.stringify(data.newLog))
+      }
+      localStorage.setItem('kynext_vocab_migrated_v2', '1')
+    } catch {
+      /* 本地存储不可用时下次启动再试 */
+    }
+  }
+  return data
 }
 
 function readRaw(key: string): unknown {
@@ -488,18 +581,20 @@ export type Stats = {
   wrong: number
 }
 
-export function computeStats(data: VocabData, today: string): Stats {
+export function computeStats(data: VocabData, today: string, deck: VocabDeck = 'all'): Stats {
+  const scope = deck === 'all' ? null : new Set(deckWords(deck))
   let learning = 0
   let mastered = 0
   let due = 0
   let wrong = 0
-  for (const rec of Object.values(data.srs)) {
+  for (const [word, rec] of Object.entries(data.srs)) {
+    if (scope && !scope.has(word)) continue
     if (rec.s === 1) learning += 1
     else if (rec.s === 2) mastered += 1
     if (rec.s === 1 && rec.due && rec.due <= today) due += 1
     if (isWrong(rec)) wrong += 1
   }
-  return { total: WORDS.length, learning, mastered, due, wrong }
+  return { total: deck === 'all' ? WORDS.length : deckWords(deck).length, learning, mastered, due, wrong }
 }
 
 export type CurveBucket = { label: string; count: number }
@@ -554,10 +649,18 @@ export function totalReviews(data: VocabData): number {
   return Object.values(data.revLog).reduce((sum, count) => sum + (count || 0), 0)
 }
 
-export function selectWords(data: VocabData, filter: FilterKey, query: string, today: string): string[] {
+export function selectWords(
+  data: VocabData,
+  filter: FilterKey,
+  query: string,
+  today: string,
+  plan: VocabPlan = loadVocabPlan()
+): string[] {
   const q = query.trim().toLowerCase()
+  const scope = plan.deck === 'all' ? null : new Set(deckWords(plan.deck))
   const out: string[] = []
   for (const [word, cn] of WORDS) {
+    if (scope && !scope.has(word)) continue
     if (q && !word.toLowerCase().includes(q) && !cn.toLowerCase().includes(q)) continue
     const rec = data.srs[word]
     if (filter === 'due' && !(rec && rec.s === 1 && rec.due && rec.due <= today)) continue
@@ -572,6 +675,8 @@ export function selectWords(data: VocabData, filter: FilterKey, query: string, t
     out.sort((a, b) => (data.srs[a]?.due || '').localeCompare(data.srs[b]?.due || ''))
   } else if (filter === 'wrong') {
     out.sort((a, b) => (data.srs[b]?.lapses || 0) - (data.srs[a]?.lapses || 0))
+  } else if (plan.order === 'smart') {
+    out.sort((a, b) => (WORD_MAP.get(a)?.rerank || 0) - (WORD_MAP.get(b)?.rerank || 0))
   }
   return out
 }
@@ -588,8 +693,10 @@ export type PlanProgress = {
 export function planProgress(data: VocabData, today: string, plan: VocabPlan = loadVocabPlan()): PlanProgress {
   const learnedNewToday = Object.keys(data.newLog[today] ?? {}).length
   const reviewedToday = Math.max(0, (data.revLog[today] || 0) - learnedNewToday)
-  const dueCount = Object.values(data.srs).filter(
-    (rec) => rec.s === 1 && !!rec.due && rec.due <= today
+  const scope = plan.deck === 'all' ? null : new Set(deckWords(plan.deck))
+  const dueCount = Object.entries(data.srs).filter(
+    ([word, rec]) =>
+      (!scope || scope.has(word)) && rec.s === 1 && !!rec.due && rec.due <= today
   ).length
   return {
     learnedNewToday,
@@ -606,10 +713,11 @@ export function todayQueue(
   plan: VocabPlan = loadVocabPlan()
 ): string[] {
   const progress = planProgress(data, today, plan)
+  const scope = plan.deck === 'all' ? null : new Set(deckWords(plan.deck))
   const review = Object.keys(data.srs)
     .filter((word) => {
       const rec = data.srs[word]
-      return rec.s === 1 && !!rec.due && rec.due <= today
+      return (!scope || scope.has(word)) && rec.s === 1 && !!rec.due && rec.due <= today
     })
     .sort((a, b) => {
       const ra = data.srs[a]
@@ -619,12 +727,16 @@ export function todayQueue(
     })
     .slice(0, progress.remainingReview === Infinity ? undefined : progress.remainingReview)
 
-  let candidates = WORDS.map(([word, , freq]) => ({ word, freq }))
+  let candidates = WORDS
+    .filter(([word, , , , flags]) => (scope ? scope.has(word) : (flags & (VOCAB_FLAG.CORE | VOCAB_FLAG.BEYOND_KS3000)) !== 0))
+    .map(([word, , freq, , , rerank]) => ({ word, freq, rerank }))
     .filter(({ word }) => {
       const rec = data.srs[word]
       return (!rec || rec.s === 0) && (!plan.skipStopwords || !STOPWORDS.has(word.toLowerCase()))
     })
-  if (plan.order === 'freq_core' || plan.order === 'freq_desc') {
+  if (plan.order === 'smart') {
+    candidates = candidates.sort((a, b) => a.rerank - b.rerank)
+  } else if (plan.order === 'freq_core' || plan.order === 'freq_desc') {
     candidates = candidates.sort((a, b) => b.freq - a.freq)
   } else if (plan.order === 'alpha') {
     candidates = candidates.sort((a, b) => a.word.localeCompare(b.word))

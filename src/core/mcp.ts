@@ -244,8 +244,9 @@ let dictSnapshotCache: DictSnapshot | null = null
 
 function dictSnapshot(): DictSnapshot {
   if (dictSnapshotCache) return dictSnapshotCache
+  const words = WORDS.map(([word, cn, freq, ipa, flags, , cefr]) => [word, cn, freq, ipa, flags, cefr])
   const json = JSON.stringify({
-    words: WORDS,
+    words,
     inflections: INFLECTION_TO_LEMMA,
     stopwords: [...STOPWORDS],
     simGroups: SIM_GROUPS,
@@ -255,7 +256,7 @@ function dictSnapshot(): DictSnapshot {
     dualRole: DUAL_ROLE_INFLECTIONS,
     phrases: PHRASES
   })
-  dictSnapshotCache = { version: `ky-vocab-v2-${WORDS.length}-${djb2(json)}`, json }
+  dictSnapshotCache = { version: `ky-vocab-v3-${WORDS.length}-${djb2(json)}`, json }
   return dictSnapshotCache
 }
 

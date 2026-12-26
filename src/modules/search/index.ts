@@ -2,6 +2,7 @@ import { el } from '../../core/dom'
 import { openPanel } from '../../core/ui'
 import type { Article } from '../reader/model'
 import { WORDS } from '../vocab/data/words'
+import { VOCAB_FLAG } from '../vocab/data/meta'
 import { loadBank } from '../math/store'
 import { subjectName } from '../math/model'
 import { loadEssays } from '../essay/store'
@@ -21,7 +22,14 @@ type Snapshot = {
 }
 
 /** 单词表小写并行索引，逐键搜索免重复 toLowerCase */
-const WORD_INDEX = WORDS.map(([word, cn]) => ({ word, cn, lowerWord: word.toLowerCase(), lowerCn: cn.toLowerCase() }))
+const WORD_INDEX = WORDS.map(([word, cn, , ipa, flags]) => ({
+  word,
+  cn,
+  ipa,
+  flags,
+  lowerWord: word.toLowerCase(),
+  lowerCn: cn.toLowerCase()
+}))
 
 type SearchHit = {
   title: string
@@ -77,7 +85,16 @@ function collectGroups(articles: Article[], snapshot: Snapshot, query: string): 
   for (const entry of WORD_INDEX) {
     if (wordHits.length >= GROUP_LIMIT) break
     if (entry.lowerWord.includes(query) || entry.lowerCn.includes(query)) {
-      wordHits.push({ title: entry.word, meta: `${entry.cn} · 词库`, path: 'vocab' })
+      const tags = [
+        entry.ipa,
+        entry.flags & VOCAB_FLAG.CORE ? '真题核心' : '',
+        entry.flags & VOCAB_FLAG.NAWL ? '学术' : ''
+      ].filter(Boolean)
+      wordHits.push({
+        title: entry.word,
+        meta: `${tags.length ? `${tags.join(' · ')} · ` : ''}${entry.cn}`,
+        path: 'vocab'
+      })
     }
   }
   if (wordHits.length) groups.push({ title: '单词', hits: wordHits })

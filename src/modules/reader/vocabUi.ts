@@ -11,6 +11,7 @@ import {
 } from '../vocab/model'
 import {
   getVocabDetail,
+  matchesArticleVocabSurface,
   MATCH_KIND_LABEL,
   VOCAB_TIER_LABEL,
   type ArticleVocab,
@@ -19,6 +20,7 @@ import {
   type TextMatchSpan,
   type VocabDetail
 } from '../vocab/matcher'
+import { loadWordExample } from '../vocab/data/exampleLoader'
 
 export type VocabPopoverContext = {
   matchKind?: MatchKind
@@ -214,6 +216,38 @@ function buildPopoverActions(
   return el('div', { class: 'vocab-pop-actions' }, reviewBtn, favBtn, masteredBtn)
 }
 
+function highlightExampleSentence(en: string, target: string): DocumentFragment {
+  const fragment = document.createDocumentFragment()
+  const segmenter = new Intl.Segmenter('en', { granularity: 'word' })
+  let cursor = 0
+  for (const seg of segmenter.segment(en)) {
+    if (!seg.isWordLike || !matchesArticleVocabSurface(seg.segment, target)) continue
+    if (seg.index > cursor) fragment.append(document.createTextNode(en.slice(cursor, seg.index)))
+    fragment.append(el('mark', { class: 'vocab-pop-ex-hl', text: seg.segment }))
+    cursor = seg.index + seg.segment.length
+  }
+  if (cursor < en.length) fragment.append(document.createTextNode(en.slice(cursor)))
+  return fragment
+}
+
+function buildPopoverExample(lemma: string): HTMLElement {
+  const box = el('div', { class: 'vocab-pop-example' }, el('div', { class: 'vocab-pop-example-skeleton' }))
+  void loadWordExample(lemma).then((example) => {
+    if (!box.isConnected) return
+    if (!example) {
+      box.remove()
+      return
+    }
+    box.replaceChildren(
+      el('h4', { text: '真题语境' }),
+      el('p', { class: 'vocab-pop-example-en' }, highlightExampleSentence(example.en, lemma)),
+      ...(example.zh ? [el('p', { class: 'vocab-pop-example-zh', text: `参考译文：${example.zh}` })] : []),
+      ...(example.src ? [el('p', { class: 'vocab-pop-example-src', text: example.src })] : [])
+    )
+  })
+  return box
+}
+
 function buildPopoverBody(
   lemma: string,
   surface: string,
@@ -244,6 +278,13 @@ function buildPopoverBody(
   const same = surface.toLowerCase() === detail.lemma.toLowerCase()
   const kind = ctx.matchKind ?? 'exact'
   const kindBadge = el('span', { class: 'vocab-pop-badge', text: MATCH_KIND_LABEL[kind] })
+  const ipaBadge = detail.ipa ? el('span', { class: 'vocab-pop-badge vocab-pop-ipa', text: detail.ipa }) : null
+  const coreBadge =
+    detail.flags && detail.flags & 1
+      ? el('span', { class: 'vocab-pop-badge vocab-pop-core', text: '真题核心' })
+      : detail.flags && detail.flags & 4
+        ? el('span', { class: 'vocab-pop-badge vocab-pop-core', text: '学术词汇' })
+        : null
   const freq = detail.freq > 0 ? el('span', { class: 'vocab-pop-badge', text: `考频 ${detail.freq}` }) : null
   const status = el('span', {
     class: 'vocab-pop-badge',
@@ -259,7 +300,7 @@ function buildPopoverBody(
       el('strong', { text: surface }),
       same ? null : el('span', { class: 'vocab-pop-arrow', text: `→ ${detail.lemma}` })
     ),
-    el('div', { class: 'vocab-pop-badges' }, kindBadge, freq, status),
+    el('div', { class: 'vocab-pop-badges' }, kindBadge, ipaBadge, coreBadge, freq, status),
     article?.cn
       ? el(
           'div',
@@ -274,6 +315,7 @@ function buildPopoverBody(
       ? el('div', { class: 'vocab-pop-dict-cn' }, el('h4', { text: 'KY 词库释义' }), el('p', { class: 'vocab-pop-cn', text: detail.cn }))
       : el('p', { class: 'vocab-pop-cn', text: detail.cn }),
     buildRelatedBanner(ctx.relatedTracked ?? []),
+    buildPopoverExample(detail.lemma),
     buildAltSwitcher(
       originLemma,
       [...(ctx.altLemmas ?? []), ...(detail.altLemmas ?? [])],

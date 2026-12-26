@@ -453,3 +453,79 @@
     transition: none;
   }
 }
+
+.vocab-pop-ipa {
+  font-family: var(--sans);
+  color: var(--sub);
+}
+
+.vocab-pop-core {
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  background: var(--accent-soft);
+  color: var(--accent-ink, var(--accent));
+}
+
+.vocab-pop-example {
+  margin: 10px 0;
+  padding: 10px 12px;
+  border-left: 2px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface-muted);
+}
+
+.vocab-pop-example h4 {
+  margin: 0 0 6px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+}
+
+.vocab-pop-example-en {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.vocab-pop-example-zh,
+.vocab-pop-example-src {
+  margin: 4px 0 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--sub);
+}
+
+.vocab-pop-example-src {
+  text-align: right;
+  opacity: 0.85;
+}
+
+.vocab-pop-ex-hl {
+  background: var(--accent-soft);
+  color: var(--accent-ink, var(--accent));
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.vocab-pop-example-skeleton {
+  height: 72px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--surface-muted), var(--card), var(--surface-muted));
+  background-size: 200% 100%;
+  animation: vocabSkeleton 1.2s ease infinite;
+}
+
+@keyframes vocabSkeleton {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vocab-pop-example-skeleton {
+    animation: none;
+  }
+}

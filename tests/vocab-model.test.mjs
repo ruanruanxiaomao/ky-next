@@ -42,6 +42,33 @@ function reset() {
   store.clear()
 }
 
+test('deck filtering, smart order and SRS lemma migration', () => {
+  reset()
+  const { deckWords, DEFAULT_PLAN, migrateLemmaKeys, selectWords, todayQueue, WORD_MAP } = model
+  assert.equal(deckWords('core').length, 3051)
+  assert.equal(deckWords('beyond_ks3000').length, 2699)
+  assert.equal(deckWords('all').length, 5532)
+  const plan = { ...DEFAULT_PLAN, dailyNew: 5, dailyReview: 50 }
+  const queue = todayQueue(loadVocabData(), today, plan)
+  assert.equal(queue.length, 5)
+  assert.equal(queue.some((w) => ['the', 'be', 'a', 'to', 'of', 'and'].includes(w)), false)
+  const reranks = queue.map((w) => WORD_MAP.get(w)?.rerank ?? 0)
+  assert.deepEqual(reranks, [...reranks].sort((a, b) => a - b))
+  const coreNew = selectWords(loadVocabData(), 'new', '', today, plan)
+  assert.ok(coreNew.length > 0 && coreNew.length <= 3051)
+  assert.ok(coreNew.every((w) => (WORD_MAP.get(w)?.flags ?? 0) & 1))
+  const data = loadVocabData()
+  data.srs.oldword = { s: 1, r: 2, i: 4, e: 2.5, due: today, lapses: 1, last: today, g: 1 }
+  data.srs.target = { s: 1, r: 5, i: 7, e: 2.5, due: today, lapses: 0, last: '2020-01-01', g: 4 }
+  data.fav.oldword = 1
+  data.newLog[today] = { oldword: 1 }
+  assert.equal(migrateLemmaKeys(data, { oldword: 'target' }), true)
+  assert.equal(data.srs.oldword, undefined)
+  assert.equal(data.srs.target.r, 2)
+  assert.equal(data.fav.target, 1)
+  assert.equal(data.newLog[today].target, 1)
+})
+
 test('selectWords due excludes mastered words and planProgress exposes reviewedToday', () => {
   reset()
   const data = loadVocabData()

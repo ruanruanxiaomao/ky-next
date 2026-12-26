@@ -20,14 +20,15 @@ export function getShardIndex(word: string): number {
 function loadShard(idx: number): Promise<ShardMap> {
   const hit = shardCache.get(idx)
   if (hit) return hit
+  const opts = { with: { type: 'json' as const } }
   const loader = (
     idx === 0
-      ? import('./examples/shard-0.json')
+      ? import('./examples/shard-0.json', opts)
       : idx === 1
-        ? import('./examples/shard-1.json')
+        ? import('./examples/shard-1.json', opts)
         : idx === 2
-          ? import('./examples/shard-2.json')
-          : import('./examples/shard-3.json')
+          ? import('./examples/shard-2.json', opts)
+          : import('./examples/shard-3.json', opts)
   ).then((mod) => mod.default as unknown as ShardMap)
   shardCache.set(idx, loader)
   return loader
