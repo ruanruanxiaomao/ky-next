@@ -726,6 +726,31 @@ export const mount: ModuleMount = (root, ctx) => {
     )
   }
 
+  function renderHideToggle(): HTMLElement {
+    return el(
+      'div',
+      { class: 'vocab-pill-toggle' },
+      button('遮挡释义', {
+        size: 's',
+        variant: hideMeaning ? 'primary' : 'quiet',
+        onclick: () => {
+          hideMeaning = true
+          saveHideMeaning(true)
+          render()
+        }
+      }),
+      button('显示释义', {
+        size: 's',
+        variant: !hideMeaning ? 'primary' : 'quiet',
+        onclick: () => {
+          hideMeaning = false
+          saveHideMeaning(false)
+          render()
+        }
+      })
+    )
+  }
+
   function renderHeroBento(): HTMLElement {
     const today = todayStr()
     const stats = computeStats(data, today)
@@ -769,12 +794,15 @@ export const mount: ModuleMount = (root, ctx) => {
         el(
           'div',
           { class: 'vocab-hero-metric' },
-          el('span', { class: 'vocab-hero-label', text: `已复习 ${progress.reviewedToday} · 剩 ${progress.dueCount} 词` }),
+          el('span', {
+            class: `vocab-hero-label${progress.dueCount > 0 ? ' is-hot' : ''}`,
+            text: `待复习 ${progress.dueCount} 词`
+          }),
           el(
             'div',
             { class: 'vocab-hero-num' },
-            el('strong', { text: String(progress.dueCount) }),
-            el('span', { text: plan.dailyReview ? `今日上限 ${plan.dailyReview}` : '不限上限' })
+            el('strong', { text: String(progress.reviewedToday) }),
+            el('span', { text: plan.dailyReview ? `/ ${plan.dailyReview}` : '次' })
           ),
           el(
             'div',
@@ -782,6 +810,12 @@ export const mount: ModuleMount = (root, ctx) => {
             el('div', { class: 'vocab-progress-fill', style: `width:${reviewPercent}%` })
           )
         )
+      ),
+      button(
+        `出词：${plan.order === 'freq_core' ? '考频核心' : plan.order === 'freq_desc' ? '考频降序' : plan.order === 'random' ? '日期乱序' : '字母序'} · ${
+          plan.mixMode === 'review_first' ? '先复习后新词' : plan.mixMode === 'interleave' ? '穿插混合' : '先新词后复习'
+        } · ${plan.skipStopwords ? `已跳过 ${STOPWORDS.size} 基础词` : '不跳过基础词'}`,
+        { size: 's', variant: 'quiet', className: 'vocab-hero-rhythm', onclick: openPlanPanel }
       ),
       el(
         'div',
@@ -798,26 +832,28 @@ export const mount: ModuleMount = (root, ctx) => {
               el('span', { class: 'vocab-hero-done', text: '今日计划已完成 ✓' }),
               button('+10 词加练', {
                 size: 's',
-                variant: 'quiet',
+                variant: 'primary',
+                className: 'vocab-hero-extra',
                 onclick: () => startToday({ extraNew: 10 })
+              }),
+              button('错词/自测巩固', {
+                size: 's',
+                variant: 'quiet',
+                onclick: openTestSetup
               })
-            ),
-        el(
-          'div',
-          { class: 'vocab-pill-toggle' },
-          button('遮挡释义', {
-            size: 's',
-            variant: hideMeaning ? 'primary' : 'quiet',
-            onclick: () => { hideMeaning = true; saveHideMeaning(true); render() }
-          }),
-          button('显示释义', {
-            size: 's',
-            variant: !hideMeaning ? 'primary' : 'quiet',
-            onclick: () => { hideMeaning = false; saveHideMeaning(false); render() }
-          })
-        )
+            )
       )
     )
+
+    const metricBtn = (cls: string, label: string, value: number, onPick: () => void): HTMLButtonElement => {
+      const btn = button('', { className: 'vocab-metric', onclick: onPick })
+      btn.append(
+        el('i', { class: `vocab-metric-dot ${cls}` }),
+        el('span', { text: label }),
+        el('b', { text: String(value) })
+      )
+      return btn
+    }
 
     const side = el(
       'div',
@@ -825,32 +861,34 @@ export const mount: ModuleMount = (root, ctx) => {
       el(
         'div',
         { class: 'vocab-mastery' },
-        el('span', { class: 'vocab-hero-eyebrow', text: '全库掌握进度' }),
+        el(
+          'div',
+          { class: 'vocab-mastery-head' },
+          el('span', { class: 'vocab-hero-eyebrow', text: '全库掌握进度' }),
+          el('span', {
+            class: 'vocab-mastery-readout',
+            text: `${((stats.mastered / stats.total) * 100).toFixed(1)}% · ${stats.mastered} / ${stats.total}`
+          })
+        ),
         el(
           'div',
           { class: 'vocab-mastery-bar' },
-          el('div', { class: 'seg mastered', style: `width:${(stats.mastered / stats.total) * 100}%` }),
-          el('div', { class: 'seg learning', style: `width:${(stats.learning / stats.total) * 100}%` }),
+          el('div', {
+            class: 'seg mastered',
+            style: `${stats.mastered ? 'min-width:6px;' : ''}width:${(stats.mastered / stats.total) * 100}%`
+          }),
+          el('div', {
+            class: 'seg learning',
+            style: `${stats.learning ? 'min-width:6px;' : ''}width:${(stats.learning / stats.total) * 100}%`
+          }),
           el('div', { class: 'seg unlearned' })
         ),
         el(
           'div',
           { class: 'vocab-mastery-metrics' },
-          button(`已掌握 ${stats.mastered}`, {
-            size: 's',
-            variant: 'quiet',
-            onclick: () => { filter = 'mastered'; render() }
-          }),
-          button(`学习中 ${stats.learning}`, {
-            size: 's',
-            variant: 'quiet',
-            onclick: () => { filter = 'learning'; render() }
-          }),
-          button(`错词 ${stats.wrong}`, {
-            size: 's',
-            variant: 'quiet',
-            onclick: () => { filter = 'wrong'; render() }
-          })
+          metricBtn('mastered', '已掌握', stats.mastered, () => { filter = 'mastered'; render() }),
+          metricBtn('learning', '学习中', stats.learning, () => { filter = 'learning'; render() }),
+          metricBtn('wrong', '错词', stats.wrong, () => { filter = 'wrong'; render() })
         )
       ),
       renderModes()
@@ -920,6 +958,17 @@ export const mount: ModuleMount = (root, ctx) => {
     function renderBody(): void {
       clear(body)
       const words = selectWords(data, filter, query, today)
+      if (filter === 'all' && !query.trim()) {
+        const rank = (word: string): number => {
+          const rec = data.srs[word]
+          if (isWrong(rec)) return 0
+          if (data.fav[word]) return 1
+          if (rec?.s === 1) return 2
+          if (!rec || rec.s === 0) return 3
+          return 4
+        }
+        words.sort((a, b) => rank(a) - rank(b))
+      }
       if (!words.length) {
         body.append(
           el(
@@ -1046,6 +1095,7 @@ export const mount: ModuleMount = (root, ctx) => {
           'div',
           { class: 'vocab-toolbar-right' },
           search,
+          renderHideToggle(),
           button(viewMode === 'card' ? '紧凑视图' : '卡片视图', {
             size: 's',
             variant: 'quiet',
@@ -1082,26 +1132,30 @@ export const mount: ModuleMount = (root, ctx) => {
 
     const cnNode = el('span', {
       class: `vocab-cn${hideMeaning ? ' is-hidden' : ''}`,
-      text: hideMeaning ? '轻点偷看释义' : info?.cn || '—'
+      text: hideMeaning ? '轻触查看释义' : info?.cn || '—'
     })
     const main = el(
       'button',
       { class: 'vocab-main', type: 'button' },
-      el('span', { class: 'vocab-word', text: word }),
-      cnNode,
       el(
         'span',
-        { class: 'vocab-tags' },
-        status !== 'new' ? el('span', { class: `vocab-badge ${status}`, text: STATUS_LABEL[status] }) : null,
-        wrong ? el('span', { class: 'vocab-badge wrong', text: '错词' }) : null
-      )
+        { class: 'vocab-main-top' },
+        el('span', { class: 'vocab-word', text: word }),
+        el(
+          'span',
+          { class: 'vocab-tags' },
+          status !== 'new' ? el('span', { class: `vocab-badge ${status}`, text: STATUS_LABEL[status] }) : null,
+          wrong ? el('span', { class: 'vocab-badge wrong', text: '错词' }) : null
+        )
+      ),
+      cnNode
     )
     if (hideMeaning) {
       let peeked = false
       cnNode.addEventListener('click', (event) => {
         event.stopPropagation()
         peeked = !peeked
-        cnNode.textContent = peeked ? info?.cn || '—' : '轻点偷看释义'
+        cnNode.textContent = peeked ? info?.cn || '—' : '轻触查看释义'
         cnNode.classList.toggle('is-hidden', !peeked)
       })
     }

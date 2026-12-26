@@ -68,9 +68,9 @@
 }
 
 .vocab-chip.btn.on {
-  border-color: var(--ink);
-  background: var(--ink);
-  color: var(--on-ink);
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
 }
 
 .vocab-search {
@@ -114,9 +114,9 @@
 }
 
 .vocab-badge.mastered {
-  border-color: var(--ink);
-  background: var(--ink);
-  color: var(--on-ink);
+  border-color: color-mix(in srgb, var(--success) 25%, transparent);
+  background: var(--success-soft);
+  color: var(--success);
 }
 
 .vocab-badge.wrong {
@@ -2027,5 +2027,300 @@ Bento 书桌 / 专注舞台 / 降噪词表：复用 base.css 主题变量 ──
   .vocab-rate-key.btn {
     animation: none;
     transition: none;
+  }
+}
+
+/* ── 第二轮视觉精修：平衡空间比例、消除原生控件痕迹、语义化卡片 ── */
+
+.vocab-hero-primary {
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+.vocab-hero-label.is-hot {
+  color: var(--accent-ink, var(--accent));
+}
+
+.vocab-hero-rhythm.btn {
+  align-self: flex-start;
+  min-height: 30px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-muted);
+  color: var(--sub);
+  font-size: 12px;
+  text-align: left;
+}
+
+.vocab-hero-rhythm.btn:hover {
+  border-color: var(--accent-line);
+  color: var(--accent-ink, var(--accent));
+}
+
+.vocab-hero-done-wrap {
+  flex-wrap: wrap;
+}
+
+.vocab-hero-extra.btn {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+  color: var(--accent-ink, var(--accent));
+}
+
+.vocab-mastery-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.vocab-mastery-readout {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--sub);
+}
+
+.vocab-mastery-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.vocab-metric.btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--surface-muted);
+  color: var(--ink);
+  font-size: 12px;
+  text-align: left;
+}
+
+.vocab-metric.btn:hover {
+  background: var(--accent-soft);
+}
+
+.vocab-metric.btn span {
+  color: var(--sub);
+}
+
+.vocab-metric.btn b {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.vocab-metric-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  flex: 0 0 auto;
+}
+
+.vocab-metric-dot.mastered {
+  background: var(--success);
+}
+
+.vocab-metric-dot.learning {
+  background: var(--accent);
+}
+
+.vocab-metric-dot.wrong {
+  background: color-mix(in srgb, var(--accent) 72%, var(--ink));
+}
+
+.vocab-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.vocab-toolbar > .vocab-filters {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+.vocab-toolbar-right {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.vocab-toolbar-right .vocab-search {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.vocab-chip.btn .vocab-chip-count {
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  color: var(--sub);
+}
+
+.vocab-chip.btn.on .vocab-chip-count {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  color: var(--accent-ink, var(--accent));
+}
+
+.vocab-list .vocab-item {
+  position: relative;
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  background: var(--card-solid);
+  box-shadow: var(--shadow-card);
+}
+
+.vocab-main {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.vocab-main-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 98px;
+  min-height: 28px;
+}
+
+.vocab-word {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.vocab-tags {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.vocab-row-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.vocab-row-actions .btn {
+  opacity: 0.45;
+  transition: opacity 0.16s var(--ease-out), background 0.16s ease, color 0.16s ease;
+}
+
+.vocab-row-actions .btn:hover,
+.vocab-row-actions .btn.on,
+.vocab-item:hover .vocab-row-actions .btn,
+.vocab-item:focus-within .vocab-row-actions .btn {
+  opacity: 1;
+}
+
+.vocab-item.is-mastered {
+  opacity: 0.78;
+}
+
+.vocab-item.is-mastered:hover,
+.vocab-item.is-mastered:focus-within {
+  opacity: 1;
+}
+
+.vocab-cn.is-hidden {
+  display: block;
+  -webkit-line-clamp: 1;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--surface-muted) 72%, var(--card-solid));
+  color: color-mix(in srgb, var(--sub) 72%, transparent);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.vocab-cn.is-hidden:hover {
+  background: var(--accent-soft);
+  color: var(--accent-ink, var(--accent));
+}
+
+.vocab-list.is-compact .vocab-item {
+  padding: 8px 12px;
+}
+
+.vocab-list.is-compact .vocab-main {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.vocab-list.is-compact .vocab-main-top {
+  padding-right: 98px;
+  flex: 0 0 auto;
+}
+
+.vocab-list.is-compact .vocab-cn {
+  flex: 1;
+  min-width: 0;
+}
+
+.vocab-list.is-compact .vocab-row-actions {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.vocab-study-top .vocab-study-tools {
+  flex-wrap: wrap;
+}
+
+.vocab-hero-side {
+  justify-content: space-between;
+}
+
+.vocab-modes-wrap {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.vocab-modes {
+  flex: 1;
+}
+
+@media (max-width: 820px) {
+  .vocab-hero-primary {
+    gap: 14px;
+  }
+
+  .vocab-mastery-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .vocab-toolbar-right .vocab-search {
+    flex: 1 1 100%;
+  }
+
+  .vocab-main-top {
+    padding-right: 88px;
   }
 }
