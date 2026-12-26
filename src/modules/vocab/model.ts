@@ -662,6 +662,9 @@ export function selectWords(
   for (const [word, cn] of WORDS) {
     if (scope && !scope.has(word)) continue
     if (q && !word.toLowerCase().includes(q) && !cn.toLowerCase().includes(q)) continue
+    if (plan.skipStopwords && !q && (filter === 'all' || filter === 'new') && STOPWORDS.has(word.toLowerCase())) {
+      continue
+    }
     const rec = data.srs[word]
     if (filter === 'due' && !(rec && rec.s === 1 && rec.due && rec.due <= today)) continue
     if (filter === 'new' && rec && rec.s !== 0) continue

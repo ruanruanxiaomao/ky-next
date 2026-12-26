@@ -2324,3 +2324,164 @@ Bento 书桌 / 专注舞台 / 降噪词表：复用 base.css 主题变量 ──
     padding-right: 88px;
   }
 }
+
+/* ── NETEM 词书 / 音标 / 3 层词卡 / 真题例句 ── */
+
+.vocab-deck-btn.btn {
+  margin-left: 2px;
+  border-radius: 999px;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+
+.vocab-deck-option.btn {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.vocab-main-top {
+  padding-right: 0;
+  flex-wrap: wrap;
+  min-height: 24px;
+}
+
+.vocab-word-ipa {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+
+.vocab-micro {
+  padding: 1px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--sub);
+  background: transparent;
+}
+
+.vocab-micro.academic {
+  border-color: color-mix(in srgb, var(--accent) 32%, transparent);
+  color: var(--accent-ink, var(--accent));
+}
+
+.vocab-micro.advanced {
+  border-color: color-mix(in srgb, var(--success) 32%, transparent);
+  color: var(--success);
+}
+
+.vocab-row-actions {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+.vocab-actions-left,
+.vocab-actions-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.vocab-row-actions .btn {
+  opacity: 0.62;
+}
+
+.vocab-row-actions .btn:hover,
+.vocab-row-actions .btn.on,
+.vocab-item:hover .vocab-row-actions .btn,
+.vocab-item:focus-within .vocab-row-actions .btn {
+  opacity: 1;
+}
+
+.vocab-list.is-compact .vocab-row-actions {
+  position: static;
+  transform: none;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  gap: 4px;
+}
+
+.vocab-list.is-compact .vocab-main-top {
+  padding-right: 0;
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+
+.vocab-detail-ipa {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--sub);
+}
+
+.vocab-detail-meta {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.vocab-netem-example {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border-left: 2.5px solid var(--accent);
+  border-radius: 10px;
+  background: var(--surface-muted);
+}
+
+.vocab-netem-example h4 {
+  margin: 0 0 6px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+}
+
+.vocab-netem-en {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.vocab-netem-trans {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.vocab-netem-trans summary {
+  cursor: pointer;
+}
+
+.vocab-netem-trans p {
+  margin: 4px 0 0;
+  line-height: 1.6;
+}
+
+.vocab-netem-src {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: var(--sub);
+  text-align: right;
+  opacity: 0.85;
+}
+
+.vocab-example-skeleton {
+  height: 72px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--surface-muted), var(--card), var(--surface-muted));
+  background-size: 200% 100%;
+  animation: vocabSkeleton 1.2s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vocab-example-skeleton {
+    animation: none;
+  }
+}
