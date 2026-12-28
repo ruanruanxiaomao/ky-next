@@ -2,7 +2,7 @@
   "format": "ky-skill-pack/1",
   "id": "ky.kaoyan",
   "version": "1.2.0",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "subjects": [
     "eng1",
     "listening",
@@ -167,11 +167,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "6ce4b954fc148d7f50ee2e9ed62808743bc4655b",
-      "size": 12728,
-      "chars": 6764,
+      "sha1": "b94bdca047b80f4e375d6cdc61a9b8666b4d18a1",
+      "size": 13774,
+      "chars": 7500,
       "chunks": 16,
-      "chunkMax": 923
+      "chunkMax": 1041
     },
     {
       "path": "knowledge/eng1/mode-doc-processing.md",
@@ -180,11 +180,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "cd9d578fe8e6df840d3effce640729dc9ccc401f",
-      "size": 11415,
-      "chars": 5839,
-      "chunks": 14,
-      "chunkMax": 1128
+      "sha1": "891628d960db8de6aa91df41862d78e941d64b1f",
+      "size": 13599,
+      "chars": 6885,
+      "chunks": 20,
+      "chunkMax": 1160
     },
     {
       "path": "knowledge/eng1/mode-essay-review.md",
@@ -193,11 +193,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "50c37e90e43382b1b8a06e1b3f266977eb0cf440",
-      "size": 13280,
-      "chars": 6687,
+      "sha1": "10f3b0f05c9396e883f8c58e9ad9f579cad56245",
+      "size": 13310,
+      "chars": 6689,
       "chunks": 30,
-      "chunkMax": 653
+      "chunkMax": 674
     },
     {
       "path": "knowledge/eng1/mode-method-coach.md",
@@ -219,11 +219,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "a45782150d16bdbd594efd85cef4f4d14c8664cd",
-      "size": 6480,
-      "chars": 3571,
+      "sha1": "6b6308c80aa76b521e37034361f8a90233dc3850",
+      "size": 6923,
+      "chars": 3710,
       "chunks": 12,
-      "chunkMax": 436
+      "chunkMax": 501
     },
     {
       "path": "knowledge/eng1/question-generation.md",
@@ -271,11 +271,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "2b6e781401c4ddbde6b73734a2f630c775c0e782",
-      "size": 13221,
-      "chars": 9433,
-      "chunks": 25,
-      "chunkMax": 1138
+      "sha1": "6f2bf3428d18883e94b0e745daa1d20053310940",
+      "size": 12454,
+      "chars": 8608,
+      "chunks": 21,
+      "chunkMax": 1160
     },
     {
       "path": "knowledge/eng1/topic-corpus.md",
@@ -898,9 +898,9 @@
   },
   "stats": {
     "files": 66,
-    "chars": 289951,
+    "chars": 291049,
     "coreChars": 6123,
     "personaChars": 891,
-    "chunks": 764
+    "chunks": 766
   }
 }

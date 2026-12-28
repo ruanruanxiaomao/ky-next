@@ -10,8 +10,8 @@ updated: 2026-10-24
 
 # 五大句式模板库 —— 含详细实例与语法拆解
 
-> **用途**：在 Step 3（句式重组）和第四板块（长难句解剖）中参考。
-> **原则**：每个句式在每个改写任务中必须至少出现 1 次。
+> **用途**：在 Step 3（衔接微缝合）和第四板块（长难句解剖）中参考。
+> **原则（与 `mode-article-gen.md` 唯一口径对齐）**：外刊精编时**优先保留原刊原有句式，严禁强行凑齐五大句式**；仅在原创文章生成或衔接微调时，按「句式滚动均衡律」自然融入 1–3 种，绝不生硬堆砌。
 
 ---
 
@@ -27,10 +27,10 @@ It + be + adj./n./done + that 从句 / to do 不定式
 
 | # | 例句 | 结构标注 |
 |---|------|---------|
-| 1 | **It is widely acknowledged that** the proliferation of digital platforms has fundamentally altered consumer behavior. | `It is widely acknowledged that` [主语从句：digital platforms → altered behavior] |
-| 2 | **It remains to be seen whether** the proposed intervention can yield sustainable outcomes beyond the trial period. | `It remains to be seen whether` [主语从句：intervention → yield outcomes] |
-| 3 | **It has been argued that** the perceived decline in attention span is not a neurological phenomenon, but rather a rational adaptation to information abundance. | `It has been argued that` [主语从句：decline → is not...but rather...] |
-| 4 | **It is imperative that** policymakers take into account the long-term ramifications of algorithmic decision-making. | `It is imperative that` [主语从句（虚拟语气，take 为原形）] |
+| 1 | **It is hardly surprising that** firms have begun to automate routine hiring checks. | `It is hardly surprising that` [主语从句：firms → automate checks] |
+| 2 | **It remains to be seen whether** the new licensing rules will curb speculative lending. | `It remains to be seen whether` [主语从句：rules → curb lending] |
+| 3 | **It is often assumed that** a shorter working week would reduce output; the evidence is less tidy. | `It is often assumed that` [主语从句：working week → reduce output] |
+| 4 | **It follows that** banks which relied on cheap funding face a sharper adjustment. | `It follows that` [形式主语推导：banks → face adjustment] |
 
 ### 考研命题偏好
 
@@ -40,7 +40,7 @@ It + be + adj./n./done + that 从句 / to do 不定式
 
 ### 注意事项
 
-- 不要滥用 `It is important that…` —— 这是考研写作模板腔，学术文章应替换为 `It is of paramount importance that…` 或干脆换一种句式
+- 不要滥用 `It is important that…` / `It is of paramount importance that…`：前者空洞，后者是 AI 模板腔；优先直接陈述具体后果，或换用 `It follows that…`
 - 形式主语句的 that 从句本身建议包含至少一层嵌套修饰，增加句子密度
 
 ---
@@ -59,15 +59,15 @@ It + be + adj./n./done + that 从句 / to do 不定式
 
 | # | 例句 | 结构标注 |
 |---|------|---------|
-| 1 | The algorithm prioritizes engagement metrics over information accuracy, **thereby amplifying sensational content at the expense of nuanced discourse**. | 主句 [algorithm prioritizes…] + `thereby amplifying` [结果状语：放大了煽情内容] |
-| 2 | Social media platforms harvest vast quantities of user data, **enabling advertisers to target individuals with unprecedented precision**. | 主句 [platforms harvest…] + `enabling` [结果状语：使精准投放成为可能] |
-| 3 | The researchers employed a longitudinal design spanning two decades, **yielding insights that cross-sectional studies could not have captured**. | 主句 [researchers employed…] + `yielding` [结果状语：产生了截面研究无法获得的洞见] |
+| 1 | The paper cut its staff by a fifth, **leaving several regional desks closed**. | 主句 [paper cut…] + `leaving` [结果状语：关闭了几个地方采编部] |
+| 2 | Councils raised local fees, **pushing small retailers to the wall**. | 主句 [councils raised…] + `pushing` [结果状语：把小零售商逼到困境] |
+| 3 | The study followed 4,000 patients for two decades, **showing that early treatment altered the long-term risk**. | 主句 [study followed…] + `showing` [结果状语：显示早期治疗改变了长期风险] |
 
 ### 考研命题偏好
 
 - `thereby/thus + doing`：强调直接因果（A导致B）
 - `doing sth, + 主句`：分词前置，强调伴随状态或先决条件
-- 分词短语内部常嵌套定语从句（如例 2 中的 `with unprecedented precision` 和例 3 中的 `that cross-sectional studies could not have captured`）
+- 分词短语内部常嵌套宾语从句（如例 3 中的 `showing that early treatment altered the long-term risk`）
 
 ### 注意事项
 
@@ -90,10 +90,10 @@ It + be + adj./n./done + that 从句 / to do 不定式
 
 | # | 例句 | 结构标注 |
 |---|------|---------|
-| 1 | The study introduces a novel framework **through which** the complex interplay between genetic predisposition and environmental triggers can be systematically analyzed. | `through which` [通过该框架，基因-环境交互可被分析] |
-| 2 | This phenomenon has given rise to what scholars term "echo chambers" — closed information ecosystems **from which** dissenting viewpoints are systematically excluded. | `from which` [从这些信息生态系统中，异议观点被排除] |
-| 3 | The researchers identified three confounding variables, **the most significant of which** had been overlooked in prior investigations. | `the most significant of which` [数量/最高级 + of which 结构] |
-| 4 | Governments have implemented regulatory frameworks **the efficacy of which** remains a subject of heated debate. | `the efficacy of which` [名词 + of which —— "其有效性"] |
+| 1 | The report sets out a simple test **by which** local budgets can be judged. | `by which` [据此判断地方预算] |
+| 2 | Critics point to closed booking systems **from which** independent producers are excluded. | `from which` [独立制作人被排除在外] |
+| 3 | The survey identified three confounding variables, **the most significant of which** was household debt. | `the most significant of which` [其中最重要的是家庭债务] |
+| 4 | The committee proposed new safeguards, **the cost of which** falls mainly on small banks. | `the cost of which` [其成本主要由小银行承担] |
 
 ### 考研命题偏好
 
@@ -193,24 +193,23 @@ It + be + adj./n./done + that 从句 / to do 不定式
 
 将多个句式组合在一个句子中，达到 30-50 词/句的密度。示例：
 
-> **It is widely acknowledged that** the rise of algorithmic curation, **through which** the vast majority of digital content is now filtered, has transformed the media landscape in ways **that** were scarcely imaginable a generation ago, **thereby raising** fundamental questions about the **notion that** individual choice remains the primary driver of information consumption.
+> The same rules **by which** lenders were licensed a decade ago still govern a market **that** has changed beyond recognition, **leaving** regulators to argue over **the claim that** consumer choice alone can keep fees down.
 
 **结构拆解**：
-1. 句式一：`It is widely acknowledged that…` [形式主语]
-2. 句式三：`through which…` [介词+which 定语从句]
-3. 定语从句：`ways that were…` [普通定语从句，非同位语]
-4. 句式二：`thereby raising…` [ing分词结果状语]
-5. 句式五：`notion that…` [同位语从句]
+1. 句式三：`by which…` [介词+which 定语从句]
+2. 定语从句：`that has changed…` [普通定语从句，非同位语]
+3. 句式二：`leaving…` [ing分词结果状语]
+4. 句式五：`the claim that…` [同位语从句]
 
-> 这是一个 **47 词**的句子，同时包含了 5 大句式中的 4 种，密度和结构与 2023 年英语一 Text 4 第 3 段核心句非常接近。
+> 这是一个 **39 词**的真题风格长句；外刊精编时优先保留此类原刊句骨，不为了凑齐 5 种句式另造句子。
 
 ### 难度递进指南
 
 | 难度 | 嵌套层数 | 每句平均词数 | 句式覆盖要求 |
 |------|---------|------------|------------|
-| 中等 | 1-2 层 | 20-28 词 | 5 大句式各 ≥ 1 次 |
-| 高难 | 2-3 层 | 28-38 词 | 至少 1 句含 ≥ 3 种句式组合 |
-| 极限 | 3-4 层 | 35-50 词 | 至少 2 句含 ≥ 3 种句式组合，且含分离式同位语 |
+| 中等 | 1-2 层 | 20-28 词 | 原刊优先，不强制覆盖 |
+| 高难 | 2-3 层 | 28-38 词 | 允许自然出现 1–2 种句式组合 |
+| 极限 | 3-4 层 | 35-50 词 | 长句后应接 6–12 词短句破节奏 |
 
 ---
 

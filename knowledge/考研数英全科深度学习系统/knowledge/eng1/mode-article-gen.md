@@ -103,11 +103,15 @@ updated: 2026-10-24
 | 关系 | 过渡句式 |
 |------|---------|
 | 深化 | "This pattern, however, is not uniform..." |
-| 转折 | "What this account overlooks is..." |
+| 转折 | "What this account overlooks is..." / "But the evidence is less tidy." |
 | 补充 | "A related concern involves..." |
 | 例证 | "Consider, for instance, the case of..." |
 | 递进 | "Beyond these immediate effects lies..." |
 | 收束 | "It remains to be seen whether..." |
+
+**反 AI 味黑名单（与 `mode-doc-processing.md` 共用）**：禁用 `It is widely acknowledged / undeniable that`、`It is of paramount importance / imperative that`、`..., thereby amplifying / fostering / underscoring ...`、`delve into / tapestry / multifaceted / nuanced discourse / complex interplay / unprecedented precision`、`a subject of heated debate / double-edged sword / pave the way for`。用词不必回避地道基础词 `make / have / do / good / small / very`。**长短句错落原则**：每篇含 2–3 处 6–12 词的精准短句破节奏（*The reality is less tidy.* / *That assumption now looks shaky.*），避免整篇均匀 25–30 词平长句；允许句首 `But / Yet`。
+
+> **分工**：若输入是真实英文外刊/论文，不走本模式原创生成，优先转 `mode-doc-processing.md` 的「保真精编」流水线（85% 原刊句骨 + 15% 外科裁剪）。
 
 ### 3.5 段落功能强制
 
@@ -230,7 +234,8 @@ updated: 2026-10-24
 ### 8.2 语言层
 
 - [ ] 五大句式按滚动均衡律自然分布（单篇 2–3 种，不强制固定必选清单）
-- [ ] 无禁用词残留（`make/get/have/do/big/small/good/bad/thing/very`）
+- [ ] 反 AI 味黑名单 0 命中；地道基础词（`make/have/do/good/small/very`）照常自然使用
+- [ ] 含 2–3 处 6–12 词短句破节奏，无整篇均匀平长句
 - [ ] 六项语言多样性检查全部通过，并已附自检标注
 - [ ] 相邻段落全部有"回应"关系，删掉任何一段都会断裂
 

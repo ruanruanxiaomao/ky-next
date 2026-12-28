@@ -101,7 +101,7 @@ export const IMPORT_SPECS: ConnectorSpec[] = [
       }
     },
     storageKeys: ['kynext_wrongbook_v1'],
-    targetInVoiceChat: 'flashcards（FSRS 卡片，causes → 标签）'
+    targetInVoiceChat: 'workspace/imports/ky-next/<日期>/*.md（供 VC 知识库检索；SRS 复习保留在 KY 本地）'
   },
   {
     id: 'math',
@@ -140,7 +140,7 @@ export const IMPORT_SPECS: ConnectorSpec[] = [
       ]
     },
     storageKeys: ['kynext_math_bank_v1', 'kynext_math_state_v1', 'kynext_math_notes_v1'],
-    targetInVoiceChat: 'flashcards + workspace/imports/ky-next/<日期>/math/*.md'
+    targetInVoiceChat: 'workspace/imports/ky-next/<日期>/math/*.md（供 VC 知识库检索；SRS 复习保留在 KY 本地）'
   },
   {
     id: 'essay',
@@ -253,7 +253,7 @@ export const IMPORT_SPECS: ConnectorSpec[] = [
       'kynext_vocab_plan_v1',
       'kynext_vocab_sent_v1'
     ],
-    targetInVoiceChat: 'flashcards（SRS 状态映射到 FSRS）'
+    targetInVoiceChat: 'workspace/imports/ky-next/<日期>/*.md（供 VC 知识库检索；SRS 复习保留在 KY 本地）'
   }
 ]
 
