@@ -5,6 +5,8 @@ import type { WrongItem, WrongSubject } from './model'
 import { CAUSES, dueOf, itemTitle, stageText, subjectName, subjectShort, todayStr } from './model'
 import { exportItems, importFromText, loadStore, mergeItems, saveStore } from './store'
 import { sampleWrongItems } from './sample'
+import { mathNode } from '../math/tex'
+import 'katex/dist/katex.min.css'
 import './style.css'
 
 type FilterKey = 'all' | WrongSubject | 'mastered'
@@ -299,7 +301,7 @@ export const mount: ModuleMount = (root, ctx) => {
         el('span', { class: 'wb-source', text: itemTitle(item) }),
         dueTag(item)
       ),
-      el('div', { class: 'wb-stem', text: item.snap.stem || '（题目快照缺失）' }),
+      mathNode(item.snap.stem || '（题目快照缺失）', 'wb-stem', { assumeMath: item.sub === 'math' }),
       el(
         'div',
         { class: 'wb-card-foot' },
@@ -455,12 +457,12 @@ export const mount: ModuleMount = (root, ctx) => {
     )
   }
 
-  function answerRow(label: string, value: string): HTMLElement {
+  function answerRow(label: string, value: string, subject: WrongSubject): HTMLElement {
     return el(
       'div',
       { class: 'wb-answer' },
       el('span', { class: 'wb-answer-label', text: label }),
-      el('span', { class: 'wb-answer-text', text: value })
+      mathNode(value, 'wb-answer-text', { assumeMath: subject === 'math' })
     )
   }
 
@@ -508,7 +510,11 @@ export const mount: ModuleMount = (root, ctx) => {
     )
 
     const question = el('section', { class: 'wb-section' }, el('h4', { text: '题目' }))
-    question.append(el('p', { class: 'wb-detail-stem', text: item.snap.stem || '（题目快照缺失）' }))
+    question.append(
+      mathNode(item.snap.stem || '（题目快照缺失）', 'wb-detail-stem', {
+        assumeMath: item.sub === 'math'
+      })
+    )
 
     if (item.snap.options.length) {
       const optionBox = el('div', { class: 'wb-options' })
@@ -525,22 +531,22 @@ export const mount: ModuleMount = (root, ctx) => {
             'div',
             { class: classes.join(' ') },
             el('b', { class: 'wb-option-letter', text: letter }),
-            el('span', { class: 'wb-option-text', text })
+            mathNode(text, 'wb-option-text', { assumeMath: item.sub === 'math' })
           )
         )
       })
       question.append(optionBox)
     }
 
-    question.append(answerRow('我的答案', item.my || '—'))
-    question.append(answerRow('正确答案', item.right || '—'))
+    question.append(answerRow('我的答案', item.my || '—', item.sub))
+    question.append(answerRow('正确答案', item.right || '—', item.sub))
     if (item.snap.explain) {
       question.append(
         el(
           'div',
           { class: 'wb-explain' },
           el('span', { class: 'wb-answer-label', text: '解析' }),
-          el('p', { text: item.snap.explain })
+          el('p', {}, mathNode(item.snap.explain, undefined, { assumeMath: item.sub === 'math' }))
         )
       )
     }

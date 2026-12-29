@@ -345,12 +345,38 @@
 }
 
 .wb-detail-stem {
+  display: block;
   margin: 0;
   font-size: 15.5px;
   line-height: 1.85;
   color: var(--ink);
   white-space: pre-wrap;
   word-break: break-word;
+}
+
+/* 错题本内嵌 KaTeX 公式：禁止父级断词规则穿透公式内部（同数学页防竖排修复） */
+.wb-page .katex {
+  white-space: nowrap;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.wb-page .math-tex-block {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.wb-page .katex-display {
+  margin: 0.35em 0;
+}
+
+.wb-stem .katex,
+.wb-detail-stem .katex,
+.wb-option-text .katex,
+.wb-answer-text .katex,
+.wb-explain .katex {
+  font-size: 1em;
 }
 
 .wb-options {
@@ -382,7 +408,8 @@
 .wb-option-text {
   min-width: 0;
   white-space: pre-wrap;
-  word-break: break-word;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 .wb-option.mine {
@@ -430,7 +457,9 @@
 }
 
 .wb-answer-text {
+  min-width: 0;
   color: var(--ink);
+  white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
 
