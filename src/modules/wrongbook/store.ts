@@ -1,5 +1,7 @@
 import type { WrongItem, WrongStore } from './model'
-import { extractItems, normalizeItem } from './model'
+import { dueOf, extractItems, normalizeItem } from './model'
+import type { MathQuestion } from '../math/model'
+import { answerAsText } from '../math/model'
 import { readJson, writeJson } from '../../core/store'
 
 const STORE_KEY = 'kynext_wrongbook_v1'
@@ -108,4 +110,61 @@ export function importFromText(
 
 export function exportItems(items: Record<string, WrongItem>): string {
   return JSON.stringify({ v: 1, items }, null, 2)
+}
+
+export type AddWrongQuestionOptions = {
+  /** 用户误选 / 自评作答文本 */
+  my?: string
+  /** 正确答案展示文本，缺省取题目标准答案 */
+  right?: string
+  causes?: string[]
+}
+
+/** 把一道数学题加入错题本（按题目 id 去重，重复添加时更新快照与我的作答）。 */
+export function addWrongQuestion(
+  question: MathQuestion,
+  options: AddWrongQuestionOptions = {}
+): { ok: boolean; added: boolean; id: string } {
+  const store = loadStore()
+  const id = `w-math-${question.id}`
+  const existing = store.items[id]
+  const now = Date.now()
+  const answer = answerAsText(question)
+  const explain =
+    question.explainSteps.map((step) => `${step.h ? `${step.h}：` : ''}${step.md}`).join('\n') ||
+    question.explanation
+  const item: WrongItem = {
+    id,
+    sub: 'math',
+    created: existing?.created || now,
+    ts: now,
+    mastered: existing?.mastered || false,
+    tries: existing?.tries || { n: 0, ok: 0 },
+    src: {
+      title: question.source || '数学题库',
+      articleId: '',
+      index: 0,
+      topic: question.topic,
+      chapter: question.chapter,
+      tag: '',
+      gene: '',
+      from: 'math',
+      photo: ''
+    },
+    snap: {
+      stem: question.stem,
+      options: question.options,
+      answer,
+      explain,
+      type: question.type,
+      raw: ''
+    },
+    my: options.my ?? existing?.my ?? '',
+    right: options.right ?? answer,
+    causes: options.causes ?? existing?.causes ?? [],
+    due: existing?.due || dueOf(0, now),
+    stage: existing?.stage ?? 0
+  }
+  store.items[id] = item
+  return { ok: saveStore(store), added: !existing, id }
 }

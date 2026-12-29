@@ -2,6 +2,8 @@ import type { ModuleMount } from '../../core/module'
 import { clear, downloadJson, el, showToast } from '../../core/dom'
 import { button, confirmAction, openPanel } from '../../core/ui'
 import { connectorChat, probeConnector } from '../../core/connector'
+import { leaveFocusMode, onFocusChange, toggleFocusMode } from '../../core/focus'
+import { quoteToVc } from '../../core/quote'
 import type { AnswerRecord, MathQuestion, MathSubject } from './model'
 import { answerAsText, extractQuestions, normalizeQuestion, subjectName, subjectShort, typeLabel } from './model'
 import {
@@ -18,14 +20,14 @@ import {
 } from './store'
 import { sampleQuestions } from './sample'
 import { mathNode, setMathText } from './tex'
+import { createScratchpad } from './scratchpad'
+import { addWrongQuestion } from '../wrongbook/store'
 import 'katex/dist/katex.min.css'
 import './style.css'
 
 const ANSWER_LETTERS = 'ABCDEFGH'
 
-function statBox(label: string, value: HTMLElement): HTMLElement {
-  return el('div', { class: 'stat' }, value, el('span', { text: label }))
-}
+type StatusFilter = '' | 'unanswered' | 'wrong' | 'noted'
 
 function stamp(ts: number): string {
   if (!ts) return '—'
@@ -37,6 +39,59 @@ function stamp(ts: number): string {
 function progressText(record: AnswerRecord | undefined): string {
   if (!record || !record.n) return '还未记录作答'
   return `本题作答 ${record.n} 次 · 最近一次${record.ok ? '答对' : '答错'}`
+}
+
+function expectedChoiceLetter(question: MathQuestion): string {
+  const raw = Array.isArray(question.answer) ? question.answer[0] : question.answer
+  const matched = String(raw ?? '')
+    .trim()
+    .toUpperCase()
+    .match(/^([A-H])(?:\s*[.．、,，:：)）])?$/)
+  return matched ? matched[1] : ''
+}
+
+function normalizeBlank(value: string): string {
+  return value
+    .trim()
+    .replace(/\s+/g, '')
+    .replace(/，/g, ',')
+    .replace(/；/g, ';')
+    .replace(/（/g, '(')
+    .replace(/）/g, ')')
+}
+
+function blankAccepted(question: MathQuestion): string[] {
+  if (Array.isArray(question.answer)) {
+    return question.answer.map((item) => normalizeBlank(String(item))).filter(Boolean)
+  }
+  const text = String(question.answer ?? '')
+  return [normalizeBlank(text), text ? normalizeBlank(answerAsText(question)) : ''].filter(Boolean)
+}
+
+function pickedDisplay(question: MathQuestion, picked: AnswerRecord['picked'] | null): string {
+  if (picked == null || picked === '') return ''
+  if (typeof picked === 'number') return String(picked)
+  const text = String(picked).trim()
+  if (question.type === 'choice') {
+    const letter = text.toUpperCase().match(/^([A-H])(?:\s*[.．、,，:：)）])?$/)?.[1]
+    if (letter) {
+      const index = ANSWER_LETTERS.indexOf(letter)
+      const option = question.options[index]
+      return option ? `${letter}. ${option}` : letter
+    }
+  }
+  return text
+}
+
+function isShortOption(text: string): boolean {
+  return text.trim().length <= 32 && !/[\n\r]|\\begin/.test(text)
+}
+
+function stepText(question: MathQuestion): string {
+  return (
+    question.explainSteps.map((step) => `${step.h ? `${step.h}：` : ''}${step.md}`).join('\n') ||
+    question.explanation
+  )
 }
 
 /* 模型偶尔带 Markdown 加粗 / 分隔线，去掉后再按公式排版 */
@@ -56,6 +111,17 @@ function jsonFromText(text: string): unknown {
   const end = Math.max(body.lastIndexOf('}'), body.lastIndexOf(']'))
   if (start < 0 || end <= start) throw new Error('模型返回里没有找到 JSON')
   return JSON.parse(body.slice(start, end + 1)) as unknown
+}
+
+function parseMathHashQuery(): { batch: string; focus: string } {
+  const hash = window.location.hash || ''
+  const question = hash.indexOf('?')
+  if (question < 0) return { batch: '', focus: '' }
+  const params = new URLSearchParams(hash.slice(question + 1))
+  return {
+    batch: (params.get('batch') || '').trim(),
+    focus: (params.get('focus') || '').trim()
+  }
 }
 
 /* 知识手册 / 框架速记：全屏面板内嵌 public 下的静态页 */
@@ -90,18 +156,21 @@ export const mount: ModuleMount = (root, ctx) => {
   let filterSubject: '' | MathSubject = ''
   let filterChapter = ''
   let filterPaper = 0
+  let filterStatus: StatusFilter = ''
+  let filterSource = ''
   let search = ''
   let limit = 100
   let selectedId = bank[0]?.id ?? ''
+  let focusMode = false
+  let showReviewCard = false
 
   let noteTimer = 0
   let pendingNote: { id: string; text: string } | null = null
 
   const page = el('div', { class: 'math-page' })
-
-  const totalEl = el('strong', { text: '0' })
-  const answeredEl = el('strong', { text: '0' })
-  const accuracyEl = el('strong', { text: '—' })
+  const progressPill = el('span', { class: 'math-progress-pill', text: '共 0 题 · 已答 0 · 正确率 —' })
+  let focusBtnEl: HTMLButtonElement | null = null
+  let scratchBtnEl: HTMLButtonElement | null = null
 
   const fileInput = el('input', {
     type: 'file',
@@ -114,37 +183,41 @@ export const mount: ModuleMount = (root, ctx) => {
     if (file) void importFile(file)
   })
 
+  const scratch = createScratchpad({
+    onOpenChange: () => {
+      syncScratchUi()
+    }
+  })
+
   const header = el(
     'header',
     { class: 'math-head' },
-    el(
-      'div',
-      { class: 'math-head-main' },
-      button('‹ 首页', {
-        variant: 'ghost',
-        onclick: () => {
-          flushNote()
-          ctx.home()
-        }
-      }),
-      el(
-        'div',
-        {},
-        el('h1', { class: 'math-title', text: '数学' }),
-        el('p', { class: 'math-sub', text: '题库 · 章节筛选 · 逐步解析 · 做题笔记' })
-      )
-    ),
-    el(
-      'div',
-      { class: 'math-stats' },
-      statBox('题库总数', totalEl),
-      statBox('已答', answeredEl),
-      statBox('正确率', accuracyEl)
-    ),
+    button('‹ 首页', {
+      variant: 'ghost',
+      size: 's',
+      onclick: () => {
+        flushNote()
+        ctx.home()
+      }
+    }),
+    el('h1', { class: 'math-title', text: '数学' }),
+    progressPill,
     el(
       'div',
       { class: 'math-actions' },
-      button('工具与资料', { variant: 'ghost', onclick: () => openToolsPanel() }),
+      (focusBtnEl = button('专注模式', {
+        size: 's',
+        variant: 'quiet',
+        className: 'math-focus-btn',
+        onclick: () => setFocusMode(!focusMode)
+      })),
+      (scratchBtnEl = button('演草纸', {
+        size: 's',
+        variant: 'quiet',
+        className: 'math-scratch-btn',
+        onclick: () => scratch.toggle()
+      })),
+      button('工具与资料', { variant: 'ghost', size: 's', onclick: () => openToolsPanel() }),
       fileInput
     )
   )
@@ -176,6 +249,35 @@ export const mount: ModuleMount = (root, ctx) => {
     chips.append(node)
   }
 
+  const statusDefs: Array<{ key: StatusFilter; label: string }> = [
+    { key: '', label: '全部' },
+    { key: 'unanswered', label: '未做' },
+    { key: 'wrong', label: '错题' },
+    { key: 'noted', label: '有笔记' }
+  ]
+  const statusButtons: Array<{ key: StatusFilter; node: HTMLButtonElement }> = []
+  const statusChips = el(
+    'div',
+    { class: 'math-chips' },
+    el('span', { class: 'math-filter-label', text: '作答' })
+  )
+  for (const def of statusDefs) {
+    const node = button(def.label, {
+      size: 's',
+      className: 'math-chip',
+      onclick: () => {
+        flushNote()
+        filterStatus = def.key
+        limit = 100
+        syncStatusButtons()
+        renderList()
+        renderDetail()
+      }
+    })
+    statusButtons.push({ key: def.key, node })
+    statusChips.append(node)
+  }
+
   const paperDefs: Array<{ key: number; label: string }> = [
     { key: 0, label: '全部' },
     { key: 1, label: '数学一' },
@@ -200,6 +302,9 @@ export const mount: ModuleMount = (root, ctx) => {
     paperButtons.push({ key: def.key, node })
     paperChips.append(node)
   }
+
+  const currentSourceBar = el('div', { class: 'math-current-batch', hidden: true })
+  const sourceChips = el('div', { class: 'math-chips math-source-chips' })
 
   const chapterSelect = el('select', { class: 'math-select', 'aria-label': '章节筛选' })
   chapterSelect.addEventListener('change', () => {
@@ -231,8 +336,7 @@ export const mount: ModuleMount = (root, ctx) => {
   const filters = el(
     'div',
     { class: 'math-filters' },
-    chips,
-    paperChips,
+    currentSourceBar,
     el(
       'div',
       { class: 'math-tools' },
@@ -243,30 +347,39 @@ export const mount: ModuleMount = (root, ctx) => {
         el('span', { class: 'math-filter-label', text: '搜索' }),
         searchInput
       )
-    )
+    ),
+    chips,
+    statusChips,
+    paperChips,
+    sourceChips
   )
 
   const listPane = el('section', { class: 'math-list-pane' })
   const detailPane = el('section', { class: 'math-detail-pane' })
-  const layout = el('div', { class: 'math-layout' }, listPane, detailPane)
+  const layout = el('div', { class: 'math-layout' }, listPane, detailPane, scratch.el)
 
   page.append(header, filters, layout)
   root.append(page)
 
-  function filteredQuestions(): MathQuestion[] {
-    const keyword = search.trim().toLowerCase()
-    return bank.filter((question) => {
-      if (filterSubject && question.subject !== filterSubject) return false
-      if (filterPaper && !question.papers.includes(filterPaper)) return false
-      if (filterChapter && question.chapter !== filterChapter) return false
-      if (keyword && !question.stem.toLowerCase().includes(keyword)) return false
-      return true
-    })
-  }
+  let detailActions: {
+    selectOption: (index: number) => void
+    check: () => void
+    hint: () => void
+    prev: () => void
+    next: () => void
+  } | null = null
 
   function syncFilterButtons(): void {
     for (const item of chipButtons) {
       const on = item.key === filterSubject
+      item.node.classList.toggle('on', on)
+      item.node.setAttribute('aria-pressed', on ? 'true' : 'false')
+    }
+  }
+
+  function syncStatusButtons(): void {
+    for (const item of statusButtons) {
+      const on = item.key === filterStatus
       item.node.classList.toggle('on', on)
       item.node.setAttribute('aria-pressed', on ? 'true' : 'false')
     }
@@ -280,14 +393,103 @@ export const mount: ModuleMount = (root, ctx) => {
     }
   }
 
+  function syncFocusUi(): void {
+    page.dataset.focus = focusMode ? '1' : '0'
+    if (focusBtnEl) {
+      focusBtnEl.textContent = focusMode ? '退出专注' : '专注模式'
+      focusBtnEl.classList.toggle('on', focusMode)
+      focusBtnEl.setAttribute('aria-pressed', focusMode ? 'true' : 'false')
+    }
+  }
+
+  function setFocusMode(next: boolean): void {
+    if (next === focusMode) return
+    toggleFocusMode()
+  }
+
+  function syncScratchUi(): void {
+    const open = scratch.isOpen()
+    page.dataset.scratch = open ? '1' : '0'
+    if (scratchBtnEl) {
+      scratchBtnEl.textContent = open ? '收起演草纸' : '演草纸'
+      scratchBtnEl.classList.toggle('on', open)
+      scratchBtnEl.setAttribute('aria-pressed', open ? 'true' : 'false')
+    }
+  }
+
+  function clearBatchQuery(): void {
+    if (!window.location.hash.includes('?')) return
+    try {
+      window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#/math`)
+    } catch {
+      /* 某些 WebView 环境不允许 replaceState，保留 hash 也不影响本地筛选 */
+    }
+  }
+
   function renderStats(): void {
     const records = bank
       .map((question) => state.answers[question.id])
       .filter((record): record is AnswerRecord => !!record && record.n > 0)
     const correct = records.filter((record) => record.ok).length
-    totalEl.textContent = String(bank.length)
-    answeredEl.textContent = String(records.length)
-    accuracyEl.textContent = records.length ? `${Math.round((correct / records.length) * 100)}%` : '—'
+    const accuracy = records.length ? `${Math.round((correct / records.length) * 100)}%` : '—'
+    progressPill.textContent = `共 ${bank.length} 题 · 已答 ${records.length} · 正确率 ${accuracy}`
+  }
+
+  function renderSources(): void {
+    clear(currentSourceBar)
+    currentSourceBar.hidden = !filterSource
+    if (filterSource) {
+      const count = bank.filter((question) => question.source === filterSource).length
+      currentSourceBar.append(
+        el('span', { class: 'math-current-batch-text', text: `当前套卷：${filterSource}（${count} 题）` }),
+        button('×', {
+          variant: 'quiet',
+          size: 's',
+          className: 'math-current-batch-close',
+          title: '关闭当前套卷筛选',
+          onclick: () => {
+            filterSource = ''
+            showReviewCard = false
+            clearBatchQuery()
+            renderSources()
+            renderList()
+            renderDetail()
+          }
+        })
+      )
+    }
+
+    clear(sourceChips)
+    const counts = new Map<string, number>()
+    for (const question of bank) {
+      const source = question.source.trim()
+      if (!source) continue
+      counts.set(source, (counts.get(source) || 0) + 1)
+    }
+    sourceChips.hidden = counts.size === 0
+    if (!counts.size) return
+    sourceChips.append(el('span', { class: 'math-filter-label', text: '来源' }))
+    for (const [source, count] of counts) {
+      const on = filterSource === source
+      sourceChips.append(
+        button(`${source}（${count}）`, {
+          size: 's',
+          className: `math-chip math-source-chip${on ? ' on' : ''}`,
+          variant: on ? 'primary' : 'quiet',
+          title: source,
+          onclick: () => {
+            flushNote()
+            filterSource = filterSource === source ? '' : source
+            showReviewCard = false
+            limit = 100
+            if (!filterSource) clearBatchQuery()
+            renderSources()
+            renderList()
+            renderDetail()
+          }
+        })
+      )
+    }
   }
 
   function renderChapters(): void {
@@ -306,6 +508,24 @@ export const mount: ModuleMount = (root, ctx) => {
       chapterSelect.append(el('option', { value: chapter, text: chapter }))
     }
     chapterSelect.value = filterChapter
+  }
+
+  function filteredQuestions(): MathQuestion[] {
+    const keyword = search.trim().toLowerCase()
+    return bank.filter((question) => {
+      if (filterSubject && question.subject !== filterSubject) return false
+      if (filterPaper && !question.papers.includes(filterPaper)) return false
+      if (filterChapter && question.chapter !== filterChapter) return false
+      if (filterSource && question.source !== filterSource) return false
+      if (filterStatus) {
+        const record = state.answers[question.id]
+        if (filterStatus === 'unanswered' && record && record.n > 0) return false
+        if (filterStatus === 'wrong' && !(record && record.n > 0 && !record.ok)) return false
+        if (filterStatus === 'noted' && !notes[question.id]) return false
+      }
+      if (keyword && !question.stem.toLowerCase().includes(keyword)) return false
+      return true
+    })
   }
 
   function renderList(): void {
@@ -335,7 +555,7 @@ export const mount: ModuleMount = (root, ctx) => {
           'div',
           { class: 'math-empty compact' },
           el('strong', { text: '没有符合条件的题目' }),
-          el('p', { text: '试试清空科目、试卷、章节，或换一个题干关键词。' })
+          el('p', { text: '试试清空科目、状态、试卷、来源、章节，或换一个题干关键词。' })
         )
       )
       return
@@ -362,39 +582,144 @@ export const mount: ModuleMount = (root, ctx) => {
   function renderCard(question: MathQuestion): HTMLElement {
     const record = state.answers[question.id]
     const note = notes[question.id]
+    const answered = !!record && record.n > 0
+    const dotClass = !answered ? 'todo' : record.ok ? 'ok' : 'bad'
+    const dotLabel = !answered ? '未作答' : record.ok ? '答对' : '答错'
     const card = el(
       'button',
       {
         class: `math-q-card${question.id === selectedId ? ' on' : ''}`,
         type: 'button'
       },
+      el('span', { class: `math-q-dot ${dotClass}`, title: dotLabel, 'aria-label': dotLabel }),
       el(
-        'div',
-        { class: 'math-q-top' },
-        el('span', { class: 'math-badge', text: subjectShort(question.subject) }),
-        el('span', { class: 'math-q-chapter', text: question.chapter || '未分类' }),
-        record
-          ? el('span', { class: `math-q-mark ${record.ok ? 'ok' : 'bad'}`, text: record.ok ? '答对' : '答错' })
-          : null,
-        note ? el('span', { class: 'math-q-note', text: '笔记' }) : null
-      ),
-      mathNode(question.stem, 'math-q-stem'),
-      el(
-        'div',
-        { class: 'math-q-foot' },
-        el('span', { text: typeLabel(question.type) + (question.topic ? ` · ${question.topic}` : '') }),
-        el('span', { text: record ? `作答 ${record.n} 次` : '未作答' })
+        'span',
+        { class: 'math-q-main' },
+        mathNode(question.stem, 'math-q-stem'),
+        el(
+          'span',
+          { class: 'math-q-foot' },
+          el('span', {
+            text: `${subjectShort(question.subject)} · ${typeLabel(question.type)} · 难度 ${question.difficulty}`
+          }),
+          note ? el('span', { class: 'math-q-note-tag', text: '笔记' }) : null
+        )
       )
     )
     card.addEventListener('click', () => select(question.id))
     return card
   }
 
+  function buildSetReviewCard(): HTMLElement | null {
+    if (!filterSource) return null
+    const questions = bank.filter((question) => question.source === filterSource)
+    if (!questions.length) return null
+    const answered = questions.filter((question) => (state.answers[question.id]?.n ?? 0) > 0)
+    const wrong = answered.filter((question) => state.answers[question.id]?.ok === false)
+    const correct = answered.length - wrong.length
+    const allDone = answered.length === questions.length
+    if (!allDone && !showReviewCard) {
+      return el(
+        'div',
+        { class: 'math-review-teaser' },
+        button(`本套复盘发给 VC（已答 ${answered.length}/${questions.length}）`, {
+          size: 's',
+          variant: 'quiet',
+          onclick: () => {
+            showReviewCard = true
+            renderDetail()
+          }
+        })
+      )
+    }
+    const accuracy = answered.length ? Math.round((correct / answered.length) * 100) : 0
+    const addAllWrong = (): void => {
+      let added = 0
+      let existing = 0
+      let failed = 0
+      for (const question of wrong) {
+        const result = addWrongQuestion(question, {
+          my: pickedDisplay(question, state.answers[question.id]?.picked ?? null)
+        })
+        if (!result.ok) failed += 1
+        else if (result.added) added += 1
+        else existing += 1
+      }
+      if (failed) showToast(`有 ${failed} 道错题保存失败：本机存储可能已满`)
+      else showToast(`已加入错题本 ${added} 道${existing ? `（${existing} 道已存在并更新）` : ''}`)
+    }
+    const sendReview = (): void => {
+      if (!wrong.length) {
+        showToast('本套没有错题，无需发给 VC')
+        return
+      }
+      const lines: string[] = [
+        '这是我刚做完的数学套卷错题，请逐题帮我讲清错因，并围绕相同考点再出 3 道变式题（带答案和分步解析）：',
+        `套卷：${filterSource}（共 ${questions.length} 题，对 ${correct} 题 / 错 ${wrong.length} 题，正确率 ${accuracy}%）`
+      ]
+      wrong.forEach((question, index) => {
+        const record = state.answers[question.id]
+        const options = question.options.length
+          ? `\n选项：${question.options
+              .map((option, optionIndex) => `${ANSWER_LETTERS[optionIndex] || optionIndex + 1}. ${option}`)
+              .join('；')}`
+          : ''
+        lines.push(
+          `\n【错题 ${index + 1}】${question.stem}${options}`,
+          `我的作答：${pickedDisplay(question, record?.picked ?? null) || '（未记录）'}`,
+          `标准答案：${answerAsText(question)}`
+        )
+        const steps = stepText(question)
+        if (steps.trim()) lines.push(`解析要点：${steps}`)
+        const note = notes[question.id]?.t?.trim()
+        if (note) lines.push(`我的笔记：${note}`)
+      })
+      void quoteToVc(lines.join('\n'), {
+        title: `数学套卷复盘 · ${filterSource}`,
+        successMessage: '已把本套错题发到 VC 输入框（未自动发送）'
+      })
+    }
+    return el(
+      'div',
+      { class: 'math-review-card' },
+      el(
+        'div',
+        { class: 'math-review-head' },
+        el('strong', { text: '本套练习复盘卡' }),
+        el('span', { text: `对 ${correct} / 错 ${wrong.length} / 正确率 ${accuracy}%` })
+      ),
+      el(
+        'div',
+        { class: 'math-review-actions' },
+        button('一键把错题全入错题本', {
+          size: 's',
+          variant: 'quiet',
+          disabled: !wrong.length,
+          onclick: addAllWrong
+        }),
+        button('把本套错题发给 VC 讲错因并再出 3 道变式题', {
+          size: 's',
+          variant: 'primary',
+          disabled: !wrong.length,
+          onclick: sendReview
+        })
+      )
+    )
+  }
+
   function renderDetail(): void {
     clear(detailPane)
+    detailActions = null
     const found = bank.find((item) => item.id === selectedId)
     if (!found) {
-      const filtered = !!filterSubject || !!filterChapter || !!filterPaper || !!search.trim()
+      scratch.setQuestion('')
+      const filtered =
+        !!filterSubject ||
+        !!filterChapter ||
+        !!filterPaper ||
+        !!filterStatus ||
+        !!filterSource ||
+        !!search.trim()
       detailPane.append(
         el(
           'div',
@@ -403,7 +728,7 @@ export const mount: ModuleMount = (root, ctx) => {
           el('p', {
             text: bank.length
               ? filtered
-                ? '调整科目、试卷、章节或搜索关键词后再试。'
+                ? '调整科目、状态、试卷、来源、章节或搜索关键词后再试。'
                 : '点左侧任意一道题，查看题干、选项、答案与逐步解析。'
               : '先导入旧版题库，或载入示例题，再开始做题。'
           })
@@ -412,113 +737,355 @@ export const mount: ModuleMount = (root, ctx) => {
       return
     }
     const question: MathQuestion = found
+    scratch.setQuestion(question.id)
 
     const list = filteredQuestions()
     const index = list.findIndex((item) => item.id === question.id)
-    const prev = index > 0 ? list[index - 1] : null
-    const next = index >= 0 && index < list.length - 1 ? list[index + 1] : null
+    const prevQ = index > 0 ? list[index - 1] : null
+    const nextQ = index >= 0 && index < list.length - 1 ? list[index + 1] : null
+
     let selectedOption = -1
+    let graded = false
+    let answerShown = false
+    let revealedSteps = 0
+    const optionNodes: HTMLButtonElement[] = []
+    let blankInput: HTMLInputElement | null = null
+    let noteInput: HTMLTextAreaElement | null = null
+
+    const meta = el(
+      'div',
+      { class: 'math-meta' },
+      el('span', { class: 'math-badge', text: subjectName(question.subject) }),
+      el('span', { text: question.chapter || '未分类' }),
+      question.topic ? el('span', { text: question.topic }) : null,
+      el('span', { text: typeLabel(question.type) }),
+      el('span', { text: `难度 ${question.difficulty}` }),
+      question.source ? el('span', { class: 'math-source-tag', text: question.source }) : null
+    )
 
     const body = el(
       'div',
       { class: 'math-detail-body' },
-      el(
-        'div',
-        { class: 'math-meta' },
-        el('span', { class: 'math-badge', text: subjectName(question.subject) }),
-        el('span', { text: question.chapter || '未分类' }),
-        question.topic ? el('span', { text: question.topic }) : null,
-        el('span', { text: typeLabel(question.type) }),
-        el('span', { text: `难度 ${question.difficulty}` }),
-        question.source ? el('span', { text: question.source }) : null
-      ),
+      meta,
       mathNode(question.stem, 'math-stem')
     )
 
     if (question.type === 'choice' && question.options.length) {
       const optionBox = el('div', { class: 'math-options' })
+      if (question.options.length === 4 && question.options.every(isShortOption)) {
+        optionBox.classList.add('grid-2')
+      }
       question.options.forEach((text, optionIndex) => {
+        const letter = ANSWER_LETTERS.charAt(optionIndex) || String(optionIndex + 1)
         const option = el(
           'button',
           { class: 'math-option', type: 'button' },
-          el('b', { text: ANSWER_LETTERS.charAt(optionIndex) || String(optionIndex + 1) }),
+          el('b', { class: 'math-option-letter', text: letter }),
           mathNode(text, 'math-option-text', { assumeMath: true })
         )
         option.addEventListener('click', () => {
+          if (graded) return
           selectedOption = optionIndex
-          Array.from(optionBox.children).forEach((child) => child.classList.remove('sel'))
+          optionNodes.forEach((node) => node.classList.remove('sel'))
           option.classList.add('sel')
         })
+        optionNodes.push(option)
         optionBox.append(option)
       })
       body.append(optionBox)
     }
 
+    if (question.type === 'blank') {
+      blankInput = el('input', {
+        type: 'text',
+        class: 'math-blank-input',
+        placeholder: '输入答案，回车核对',
+        'aria-label': '填空答案'
+      })
+      blankInput.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') {
+          event.preventDefault()
+          checkAnswer()
+        }
+      })
+      body.append(el('div', { class: 'math-blank-row' }, blankInput))
+    }
+
+    const steps = question.explainSteps.length
+      ? question.explainSteps
+      : question.explanation
+        ? [{ h: '解析', md: question.explanation }]
+        : []
+
+    const stepsPane = el('div', { class: 'math-steps' })
+    stepsPane.hidden = true
     const answerBox = el('div', { class: 'math-answer' })
     answerBox.hidden = true
+
     const answer = answerAsText(question)
     const answerText = el('p', { class: 'math-answer-text' })
     setMathText(answerText, answer || '（本题未设标准答案，请对照解析）', { assumeMath: true })
     answerBox.append(el('h4', { class: 'math-answer-title', text: '参考答案' }), answerText)
-    for (const step of question.explainSteps) {
-      answerBox.append(
-        el(
-          'div',
-          { class: 'math-step' },
-          step.h ? el('h4', { text: step.h }) : null,
-          el('p', { class: 'math-step-md' }, mathNode(step.md))
-        )
-      )
-    }
-    if (!question.explainSteps.length && question.explanation) {
-      answerBox.append(
-        el(
-          'div',
-          { class: 'math-step' },
-          el('h4', { text: '解析' }),
-          el('p', { class: 'math-step-md' }, mathNode(question.explanation))
-        )
-      )
-    }
 
     const progressEl = el('div', {
       class: 'math-progress',
       text: progressText(state.answers[question.id])
     })
+
+    function refreshReview(): void {
+      if (!reviewHost) return
+      clear(reviewHost)
+      const card = buildSetReviewCard()
+      if (card) reviewHost.append(card)
+    }
+
+    function recordAnswer(ok: boolean, picked?: AnswerRecord['picked'] | null): boolean {
+      const current = state.answers[question.id]
+      const fallbackPicked =
+        picked !== undefined
+          ? picked
+          : selectedOption >= 0
+            ? ANSWER_LETTERS.charAt(selectedOption)
+            : blankInput?.value.trim() || current?.picked || null
+      const nextRecord: AnswerRecord = {
+        n: (current?.n ?? 0) + 1,
+        ok,
+        picked: fallbackPicked,
+        ts: Date.now()
+      }
+      if (!saveState({ answers: { ...state.answers, [question.id]: nextRecord } })) {
+        showToast('保存进度失败：本机存储已满')
+        return false
+      }
+      state.answers[question.id] = nextRecord
+      progressEl.textContent = progressText(nextRecord)
+      renderStats()
+      renderList()
+      refreshReview()
+      if (ok) {
+        showToast('已记录：答对')
+      } else {
+        const added = addWrongQuestion(question, {
+          my: pickedDisplay(question, fallbackPicked)
+        })
+        if (!added.ok) showToast('已记录：答错 · 加入错题本失败：本机存储可能已满')
+        else showToast(added.added ? '已记录：答错 · 已加入错题本' : '已记录：答错 · 错题本已更新')
+      }
+      return true
+    }
+
     const recordRow = el(
       'div',
       { class: 'math-record' },
       progressEl,
-      button('答对', { variant: 'primary', size: 's', onclick: () => markAnswer(true) }),
-      button('答错', { variant: 'ghost', size: 's', onclick: () => markAnswer(false) })
+      button('答对', { variant: 'primary', size: 's', onclick: () => recordAnswer(true) }),
+      button('答错', { variant: 'ghost', size: 's', onclick: () => recordAnswer(false) })
     )
     answerBox.append(recordRow)
 
-    const revealBtn = button('显示答案', {
-      variant: 'primary',
+    function revealAnswer(): void {
+      answerBox.hidden = false
+      answerShown = true
+    }
+
+    function renderSteps(): void {
+      clear(stepsPane)
+      stepsPane.hidden = revealedSteps === 0
+      for (let i = 0; i < revealedSteps; i += 1) {
+        const step = steps[i]
+        if (!step) continue
+        stepsPane.append(
+          el(
+            'div',
+            { class: 'math-step' },
+            step.h ? el('h4', { text: step.h }) : null,
+            el('p', { class: 'math-step-md' }, mathNode(step.md))
+          )
+        )
+      }
+      if (hintBtn) {
+        const done = revealedSteps >= steps.length
+        hintBtn.disabled = done || !steps.length
+        hintBtn.textContent = done && steps.length
+          ? '已揭示全部步骤'
+          : `提示下一步 (${Math.min(revealedSteps + 1, Math.max(1, steps.length))}/${steps.length})`
+      }
+    }
+
+    function revealNextStep(): void {
+      if (revealedSteps >= steps.length) return
+      revealedSteps += 1
+      renderSteps()
+    }
+
+    function revealAll(): void {
+      revealedSteps = steps.length
+      renderSteps()
+      revealAnswer()
+    }
+
+    let checkBtn: HTMLButtonElement | null = null
+
+    function lockCheckUi(label = '已核对'): void {
+      if (checkBtn) {
+        checkBtn.disabled = true
+        checkBtn.classList.add('is-disabled')
+        checkBtn.textContent = label
+      }
+    }
+
+    function checkAnswer(): void {
+      if (graded) return
+      if (question.type === 'choice' && question.options.length) {
+        if (selectedOption < 0) {
+          showToast('先选择一个选项')
+          return
+        }
+        const expected = expectedChoiceLetter(question)
+        if (!expected) {
+          showToast('本题标准答案不是 A–H，请展开解析后手动判定')
+          graded = true
+          lockCheckUi('请手动判定')
+          revealAll()
+          return
+        }
+        const selectedLetter = ANSWER_LETTERS.charAt(selectedOption)
+        const ok = selectedLetter === expected
+        graded = true
+        optionNodes.forEach((node, optionIndex) => {
+          const letter = ANSWER_LETTERS.charAt(optionIndex)
+          node.classList.add('locked')
+          node.classList.remove('correct', 'wrong')
+          if (letter === expected) node.classList.add('correct')
+          if (optionIndex === selectedOption && !ok) node.classList.add('wrong')
+        })
+        lockCheckUi()
+        recordAnswer(ok, selectedLetter)
+        revealAnswer()
+        return
+      }
+      if (question.type === 'blank') {
+        const input = blankInput?.value.trim() || ''
+        if (!input) {
+          showToast('先填写答案')
+          return
+        }
+        const ok = blankAccepted(question).includes(normalizeBlank(input))
+        graded = true
+        if (blankInput) {
+          blankInput.disabled = true
+          blankInput.classList.add(ok ? 'correct' : 'wrong')
+        }
+        lockCheckUi()
+        recordAnswer(ok, input)
+        revealAnswer()
+        return
+      }
+      showToast('解答题请使用「会做 / 需复盘」自评')
+    }
+
+    function solveEval(ok: boolean): void {
+      if (graded) return
+      graded = true
+      recordAnswer(ok)
+      revealAll()
+    }
+
+    if (question.type === 'choice' || question.type === 'blank') {
+      checkBtn = button('核对答案', { variant: 'primary', size: 's', onclick: checkAnswer })
+    }
+
+    const actionRow = el('div', { class: 'math-answer-actions' })
+    if (question.type === 'solve') {
+      const solveDone = graded
+      actionRow.append(
+        button('会做', { variant: 'primary', size: 's', disabled: solveDone, onclick: () => solveEval(true) }),
+        button('需复盘', { variant: 'quiet', size: 's', disabled: solveDone, onclick: () => solveEval(false) })
+      )
+    } else if (checkBtn) {
+      actionRow.append(checkBtn)
+    }
+
+    const hintBtn = button('提示下一步 (1/1)', {
+      variant: 'quiet',
+      size: 's',
+      onclick: revealNextStep
+    })
+    if (steps.length) actionRow.append(hintBtn)
+    actionRow.append(
+      button('展开全部解析', {
+        variant: 'quiet',
+        size: 's',
+        onclick: () => revealAll()
+      })
+    )
+
+    const wrongBtn = button('加入错题本', {
+      variant: 'quiet',
       size: 's',
       onclick: () => {
-        answerBox.hidden = false
-        revealBtn.remove()
+        const my =
+          selectedOption >= 0
+            ? `${ANSWER_LETTERS.charAt(selectedOption)}. ${question.options[selectedOption] || ''}`
+            : blankInput?.value.trim() || pickedDisplay(question, state.answers[question.id]?.picked ?? null)
+        const result = addWrongQuestion(question, { my })
+        if (!result.ok) showToast('加入错题本失败：本机存储可能已满')
+        else showToast(result.added ? '已加入错题本' : '错题本中已有本题，已更新')
       }
     })
-    body.append(el('div', { class: 'math-answer-actions' }, revealBtn), answerBox)
+    const askBtn = button('问 VC', {
+      variant: 'quiet',
+      size: 's',
+      onclick: () => {
+        const options = question.options.length
+          ? question.options
+              .map((option, optionIndex) => `${ANSWER_LETTERS[optionIndex] || optionIndex + 1}. ${option}`)
+              .join('\n')
+          : ''
+        const record = state.answers[question.id]
+        const my =
+          selectedOption >= 0
+            ? `${ANSWER_LETTERS.charAt(selectedOption)}. ${question.options[selectedOption] || ''}`
+            : blankInput?.value.trim() || pickedDisplay(question, record?.picked ?? null)
+        const noteText = noteInput?.value.trim() || notes[question.id]?.t?.trim() || ''
+        const lines = [
+          '请帮我深度讲解这道数学题。',
+          `来源：${question.source || '数学题库'} · ${subjectName(question.subject)} · ${question.chapter || '未分类'}${question.topic ? ` · ${question.topic}` : ''}`,
+          `题干：${question.stem}`,
+          options ? `选项：\n${options}` : '',
+          my ? `我的选择/作答：${my}` : '',
+          answerShown
+            ? `标准答案：${answerAsText(question)}`
+            : '标准答案：我还没有核对，请先不要直接剧透答案，按提示引导我。',
+          noteText ? `我的笔记：${noteText}` : '',
+          '请按「考点 → 思路 → 关键步骤 → 易错点」讲清楚，并帮我总结同类题方法。'
+        ].filter(Boolean)
+        void quoteToVc(lines.join('\n'), {
+          title: `数学讲题 · ${question.source || question.chapter || 'KY 数学'}`,
+          successMessage: '已把本题发到 VC 输入框（未自动发送）'
+        })
+      }
+    })
+    actionRow.append(wrongBtn, askBtn)
+    body.append(actionRow, stepsPane, answerBox)
 
     const note = notes[question.id]
     const noteMeta = el('div', {
       class: 'math-note-meta',
       text: note ? `更新于 ${stamp(note.u)}` : '还没有笔记'
     })
-    const noteInput = el('textarea', {
+    noteInput = el('textarea', {
       class: 'math-note-input',
       rows: '4',
       placeholder: '写下这道题的思路、易错点或自己的推导…'
     })
     noteInput.value = note ? note.t : ''
-    noteInput.addEventListener('input', () => scheduleNote(question.id, noteInput.value))
+    noteInput.addEventListener('input', () => scheduleNote(question.id, noteInput?.value || ''))
     noteInput.addEventListener('blur', () => flushNote())
-    body.append(
-      el(
+    body.append(revealHostNote())
+
+    function revealHostNote(): HTMLElement {
+      return el(
         'section',
         { class: 'math-note' },
         el('div', { class: 'math-note-head' }, el('h4', { text: '做题笔记' }), noteMeta),
@@ -529,44 +1096,45 @@ export const mount: ModuleMount = (root, ctx) => {
           button('保存笔记', { variant: 'quiet', size: 's', onclick: () => flushNote() })
         )
       )
-    )
+    }
 
     body.append(
       el(
         'nav',
         { class: 'math-nav' },
-        prev
-          ? button('‹ 上一题', { size: 's', onclick: () => select(prev.id) })
+        prevQ
+          ? button('‹ 上一题', { size: 's', onclick: () => select(prevQ.id) })
           : el('span', { class: 'math-nav-sp' }),
         el('span', {
           class: 'math-nav-index',
           text: index >= 0 ? `第 ${index + 1} / ${list.length} 题` : ''
         }),
-        next
-          ? button('下一题 ›', { size: 's', onclick: () => select(next.id) })
+        nextQ
+          ? button('下一题 ›', { size: 's', onclick: () => select(nextQ.id) })
           : el('span', { class: 'math-nav-sp' })
       )
     )
 
-    detailPane.append(body)
+    const reviewHost = el('div', { class: 'math-review-host' })
+    body.append(reviewHost)
 
-    function markAnswer(ok: boolean): void {
-      const current = state.answers[question.id]
-      const nextRecord: AnswerRecord = {
-        n: (current?.n ?? 0) + 1,
-        ok,
-        picked: selectedOption >= 0 ? ANSWER_LETTERS.charAt(selectedOption) : (current?.picked ?? null),
-        ts: Date.now()
+    detailPane.append(body)
+    renderSteps()
+    refreshReview()
+
+    detailActions = {
+      selectOption: (optionIndex: number) => {
+        if (optionIndex < 0 || optionIndex >= optionNodes.length) return
+        optionNodes[optionIndex]?.click()
+      },
+      check: checkAnswer,
+      hint: revealNextStep,
+      prev: () => {
+        if (prevQ) select(prevQ.id)
+      },
+      next: () => {
+        if (nextQ) select(nextQ.id)
       }
-      if (!saveState({ answers: { ...state.answers, [question.id]: nextRecord } })) {
-        showToast('保存进度失败：本机存储已满')
-        return
-      }
-      state.answers[question.id] = nextRecord
-      progressEl.textContent = progressText(nextRecord)
-      renderStats()
-      renderList()
-      showToast(ok ? '已记录：答对' : '已记录：答错')
     }
   }
 
@@ -576,7 +1144,7 @@ export const mount: ModuleMount = (root, ctx) => {
       { class: 'math-empty' },
       el('strong', { text: '数学题库还是空的' }),
       el('p', {
-        text: '点右上角「导入旧版题库」选择旧版导出的 JSON；也可以先载入示例题，看看筛选、解析和笔记的效果。'
+        text: '点右上角「工具与资料 → 导入旧版题库」选择旧版导出的 JSON；也可以先载入示例题，看看筛选、解析和笔记的效果。'
       }),
       el(
         'div',
@@ -656,7 +1224,11 @@ export const mount: ModuleMount = (root, ctx) => {
     limit = 100
     renderAll()
     showToast(
-      result.added ? `新增 ${result.added} 道题，题库共 ${bank.length} 道` : '没有新增题目（题目可能已在题库中）'
+      result.added
+        ? `新增 ${result.added} 道题，题库共 ${bank.length} 道`
+        : result.updated
+          ? `已更新 ${result.updated} 道题的解析`
+          : '没有新增题目（题目可能已在题库中）'
     )
   }
 
@@ -921,7 +1493,7 @@ export const mount: ModuleMount = (root, ctx) => {
       ),
       el('p', {
         class: 'math-ai-hint',
-        text: '生成结果会直接加入题库，可在左侧按科目、试卷与章节查看。'
+        text: '生成结果会直接加入题库，可在左侧按科目、试卷、来源与章节查看。'
       })
     )
 
@@ -1167,16 +1739,111 @@ export const mount: ModuleMount = (root, ctx) => {
   function renderAll(): void {
     renderStats()
     syncFilterButtons()
+    syncStatusButtons()
     syncPaperButtons()
+    renderSources()
     renderChapters()
     renderList()
     renderDetail()
   }
 
-  renderAll()
+  function applyRouteQuery(): boolean {
+    const { batch, focus } = parseMathHashQuery()
+    if (!batch && !focus) return false
+    flushNote()
+    filterSubject = ''
+    filterChapter = ''
+    filterPaper = 0
+    filterStatus = ''
+    filterSource = batch
+    search = ''
+    searchInput.value = ''
+    limit = 100
+    showReviewCard = false
+    const exact = focus ? bank.find((question) => question.id === focus) : null
+    const inBatch = batch ? bank.find((question) => question.source === batch) : null
+    const target = exact ?? inBatch ?? bank[0] ?? null
+    selectedId = target?.id ?? ''
+    setFocusMode(true)
+    renderAll()
+    return true
+  }
+
+  const ac = new AbortController()
+  document.addEventListener(
+    'keydown',
+    (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey) return
+      const target = event.target instanceof Element ? event.target : null
+      if (
+        target &&
+        target.closest('input, textarea, select, [contenteditable="true"], [role="dialog"], .overlay')
+      ) {
+        return
+      }
+      if (document.querySelector('.overlay')) return
+      const key = event.key
+      if (key === 'f' || key === 'F') {
+        event.preventDefault()
+        setFocusMode(!focusMode)
+        return
+      }
+      if (key === 's' || key === 'S') {
+        event.preventDefault()
+        scratch.toggle()
+        return
+      }
+      const actions = detailActions
+      if (!actions) return
+      if (/^[1-4]$/.test(key)) {
+        actions.selectOption(Number(key) - 1)
+        return
+      }
+      const upper = key.toUpperCase()
+      if (/^[A-D]$/.test(upper)) {
+        actions.selectOption(upper.charCodeAt(0) - 65)
+        return
+      }
+      if (key === 'Enter') {
+        event.preventDefault()
+        actions.check()
+        return
+      }
+      if (key === ' ') {
+        event.preventDefault()
+        actions.hint()
+        return
+      }
+      if (key === 'ArrowLeft') {
+        event.preventDefault()
+        actions.prev()
+        return
+      }
+      if (key === 'ArrowRight') {
+        event.preventDefault()
+        actions.next()
+      }
+    },
+    { signal: ac.signal }
+  )
+  window.addEventListener('hashchange', () => {
+    if (page.isConnected) applyRouteQuery()
+  }, { signal: ac.signal })
+
+  const offFocus = onFocusChange((on) => {
+    focusMode = on
+    syncFocusUi()
+  })
+  syncScratchUi()
+  if (!applyRouteQuery()) renderAll()
 
   return () => {
     /* 卸载前落盘未满防抖窗口的笔记，否则最后一段编辑随页面切换丢失 */
     flushNote()
+    ac.abort()
+    scratch.dispose()
+    detailActions = null
+    leaveFocusMode()
+    offFocus()
   }
 }

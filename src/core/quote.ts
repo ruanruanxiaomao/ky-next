@@ -59,6 +59,44 @@ function positionPill(target: HTMLElement, rect: DOMRect): void {
   target.style.top = `${top}px`
 }
 
+export type QuoteToVcOptions = {
+  title?: string
+  fullText?: string
+  conversationId?: string
+  successMessage?: string
+}
+
+/** 把一段 Markdown 引用填入 VC 输入框（不自动发送）；VC 不可用时回退剪贴板。 */
+export async function quoteToVc(
+  markdown: string,
+  options: QuoteToVcOptions = {}
+): Promise<boolean> {
+  const conversationId = options.conversationId || ''
+  try {
+    await mcpQuote({
+      markdown,
+      title: options.title || undefined,
+      fullText: options.fullText,
+      conversationId: conversationId || undefined
+    })
+    showToast(
+      options.successMessage ||
+        (conversationId ? '已引用到 VC 原会话输入框' : '已引用到 VC 输入框（未自动发送）')
+    )
+    return true
+  } catch (error) {
+    /* VC 未打开或工具报错：保留原因并退回剪贴板，浏览器预览同样可用 */
+    const reason = error instanceof Error ? error.message : '引用到 VC-assistant 失败'
+    try {
+      await navigator.clipboard.writeText(markdown)
+      showToast(`${reason}；已复制引用到剪贴板`)
+    } catch {
+      showToast(`${reason}；请手动复制选中文本`)
+    }
+    return false
+  }
+}
+
 function quoteText(text: string): void {
   const doc = getQuoteDoc()
   const conversationId = doc?.vcConversationId || ''
@@ -74,26 +112,11 @@ function quoteText(text: string): void {
     !conversationId && doc?.text?.trim() ? `${head}\n\n全文如下：\n\n${doc.text.trim()}` : head
   const fullText = conversationId && doc?.text ? doc.text : undefined
   finishSelection()
-  void (async () => {
-    try {
-      await mcpQuote({
-        markdown,
-        title: doc?.title || undefined,
-        fullText,
-        conversationId: conversationId || undefined
-      })
-      showToast(conversationId ? '已引用到 VC 原会话输入框' : '已引用到 VC 输入框（未自动发送）')
-    } catch (error) {
-      /* VC 未打开或工具报错：保留原因并退回剪贴板，浏览器预览同样可用 */
-      const reason = error instanceof Error ? error.message : '引用到 VC-assistant 失败'
-      try {
-        await navigator.clipboard.writeText(markdown)
-        showToast(`${reason}；已复制引用到剪贴板`)
-      } catch {
-        showToast(`${reason}；请手动复制选中文本`)
-      }
-    }
-  })()
+  void quoteToVc(markdown, {
+    title: doc?.title || undefined,
+    fullText,
+    conversationId: conversationId || undefined
+  })
 }
 
 function addWord(word: string): void {

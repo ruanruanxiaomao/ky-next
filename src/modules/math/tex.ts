@@ -33,7 +33,18 @@ export function setMathText(target: HTMLElement, text: string, options: MathOpti
   const hasDelimited = parts.length > 1
 
   if (!hasDelimited && options.assumeMath) {
-    const looksLikeTex = /[\\^_{}]/.test(source) && !/[\u4e00-\u9fa5]/.test(source)
+    const trimmed = source.trim()
+    const hasCjk = /[\u3400-\u9fff]/.test(trimmed)
+    const looksLikeTex =
+      !hasCjk &&
+      trimmed.length <= 80 &&
+      (/[\\^_{}]/.test(trimmed) ||
+        /[A-Za-z]\s*\([^)]*\)/.test(trimmed) ||
+        /\|[^|\n]+\|/.test(trimmed) ||
+        /[=<>≤≥≠±×÷→⇒⇔]/.test(trimmed) ||
+        /[∞∪∩∈∉⊂⊆⊇∅]/.test(trimmed) ||
+        /[([]\s*[^()[\]\n]+\s*,\s*[^()[\]\n]+\s*[)\]]/.test(trimmed) ||
+        /[A-Za-z0-9]\s*[+\-*/]\s*[A-Za-z0-9]/.test(trimmed))
     if (looksLikeTex) {
       const rendered = renderTex(source, false)
       if (rendered) {

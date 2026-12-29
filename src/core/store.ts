@@ -1,5 +1,5 @@
 import {
-  Article,
+  type Article,
   articleKey,
   extractArticles,
   normalizeArticle

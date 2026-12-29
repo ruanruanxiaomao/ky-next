@@ -391,6 +391,7 @@ export type KyInboxReceipt = {
   status: 'imported' | 'rejected'
   targetModule?: string
   itemId?: string
+  batchSource?: string
   summary?: string
   error?: string
 }

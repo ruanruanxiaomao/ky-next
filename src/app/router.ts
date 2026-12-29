@@ -15,7 +15,9 @@ type Listener = (route: Route) => void
 const listeners: Listener[] = []
 
 export function parseHash(hash: string): Route {
-  const clean = hash.replace(/^#\/?/, '')
+  const raw = hash.replace(/^#\/?/, '')
+  const queryAt = raw.indexOf('?')
+  const clean = queryAt >= 0 ? raw.slice(0, queryAt) : raw
   if (clean.startsWith('read/')) {
     /* 畸形百分号编码（如 #/read/%E0%A4%A）会抛 URIError 打断整个路由，失败按无 id 落回首页 */
     let id = ''

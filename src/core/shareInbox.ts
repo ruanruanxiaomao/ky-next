@@ -58,6 +58,7 @@ type IngestOutcome = {
   targetHash?: string
   targetModule: string
   itemId?: string
+  batchSource?: string
   headline?: string
   error?: string
 }
@@ -208,7 +209,7 @@ function importOne(
   module: string,
   text: string,
   meta: EnvelopeMeta
-): { summary: string; targetHash: string; focusId?: string; headline?: string } {
+): { summary: string; targetHash: string; focusId?: string; batchSource?: string; headline?: string } {
   if (module === 'reader') {
     const result = importArticles(loadArticles(), text)
     if (result.error) throw new Error(result.error)
@@ -239,7 +240,17 @@ function importOne(
     const result = importMath(loadBank(), text)
     if (result.error) throw new Error(result.error)
     if (!saveBank(result.list)) throw new Error('保存失败：本机存储已满')
-    return { summary: `数学题 +${result.added}`, targetHash: '#/math' }
+    const query = result.batchSource
+      ? `?batch=${encodeURIComponent(result.batchSource)}&focus=${encodeURIComponent(result.firstId)}`
+      : result.firstId
+        ? `?focus=${encodeURIComponent(result.firstId)}`
+        : ''
+    return {
+      summary: `数学题 +${result.added}${result.batchSource ? ` · ${result.batchSource}` : ''}`,
+      targetHash: `#/math${query}`,
+      ...(result.firstId ? { focusId: result.firstId } : {}),
+      ...(result.batchSource ? { batchSource: result.batchSource } : {})
+    }
   }
   if (module === 'essay') {
     const result = importEssays(loadEssays(), text)
@@ -370,6 +381,7 @@ async function handleJsonShare(input: {
     const parts: string[] = []
     let firstHash = ''
     let firstFocusId = ''
+    let firstBatchSource = ''
     if (module === 'bundle' && isRecord(parsed)) {
       const data = (isRecord(parsed.data) ? parsed.data : parsed) as Record<string, unknown>
       for (const [name, payload] of Object.entries(data)) {
@@ -378,9 +390,10 @@ async function handleJsonShare(input: {
         parts.push(imported.summary)
         if (!firstHash) firstHash = imported.targetHash
         if (!firstFocusId && imported.focusId) firstFocusId = imported.focusId
+        if (!firstBatchSource && imported.batchSource) firstBatchSource = imported.batchSource
       }
       if (!parts.length) return { ok: false, summary: '', targetModule: 'bundle', error: '数据包内没有可导入的学习模块数据' }
-      return { ok: true, summary: parts.join('、'), targetModule: 'bundle', targetHash: firstHash || '#/library', ...(firstFocusId ? { itemId: firstFocusId } : {}) }
+      return { ok: true, summary: parts.join('、'), targetModule: 'bundle', targetHash: firstHash || '#/library', ...(firstFocusId ? { itemId: firstFocusId } : {}), ...(firstBatchSource ? { batchSource: firstBatchSource } : {}) }
     }
     if (isRecord(parsed) && parsed.spec === 'ky-next/import/v1') {
       const name = String(parsed.module ?? '')
@@ -401,11 +414,11 @@ async function handleJsonShare(input: {
                     : null
       if (!payload || !SIX_MODULES.has(name)) throw new Error(`不支持的模块：${name}`)
       const imported = importOne(name, JSON.stringify(payload), meta)
-      return { ok: true, summary: imported.summary, targetModule: name, targetHash: imported.targetHash, ...(imported.focusId ? { itemId: imported.focusId } : {}), ...(imported.headline ? { headline: imported.headline } : {}) }
+      return { ok: true, summary: imported.summary, targetModule: name, targetHash: imported.targetHash, ...(imported.focusId ? { itemId: imported.focusId } : {}), ...(imported.batchSource ? { batchSource: imported.batchSource } : {}), ...(imported.headline ? { headline: imported.headline } : {}) }
     }
     if (SIX_MODULES.has(module)) {
       const imported = importOne(module, JSON.stringify(payloadForModule(module, parsed)), meta)
-      return { ok: true, summary: imported.summary, targetModule: module, targetHash: imported.targetHash, ...(imported.focusId ? { itemId: imported.focusId } : {}), ...(imported.headline ? { headline: imported.headline } : {}) }
+      return { ok: true, summary: imported.summary, targetModule: module, targetHash: imported.targetHash, ...(imported.focusId ? { itemId: imported.focusId } : {}), ...(imported.batchSource ? { batchSource: imported.batchSource } : {}), ...(imported.headline ? { headline: imported.headline } : {}) }
     }
     return { ok: false, summary: '', targetModule: module, error: `不支持的模块：${module}` }
   } catch (error) {
@@ -540,6 +553,7 @@ function receiptFromOutcome(id: string, outcome: IngestOutcome): KyInboxReceipt 
         status: 'imported',
         ...(outcome.targetModule ? { targetModule: outcome.targetModule } : {}),
         ...(outcome.itemId ? { itemId: outcome.itemId } : {}),
+        ...(outcome.batchSource ? { batchSource: outcome.batchSource } : {}),
         ...(outcome.summary ? { summary: outcome.summary } : {}),
       }
     : {

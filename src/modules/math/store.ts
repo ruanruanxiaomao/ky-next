@@ -93,43 +93,133 @@ export function saveNote(id: string, text: string): boolean {
   return writeJson(NOTES_KEY, notes)
 }
 
+export type MergeQuestionsResult = {
+  added: number
+  updated: number
+  total: number
+  list: MathQuestion[]
+  /** 本次新入或命中的第一道题 ID（供 VC 投递后直达第一题） */
+  firstId: string
+  /** 本次入库题目的共同 source；不一致或为空时返回空串 */
+  batchSource: string
+}
+
+function stepWeight(question: MathQuestion): number {
+  return question.explainSteps.reduce((sum, step) => sum + step.h.length + step.md.length, 0)
+}
+
+function hasRicherSolution(incoming: MathQuestion, existing: MathQuestion): boolean {
+  const incomingSteps = incoming.explainSteps
+  const existingSteps = existing.explainSteps
+  if (
+    incomingSteps.length > existingSteps.length ||
+    stepWeight(incoming) > stepWeight(existing)
+  ) {
+    return true
+  }
+  return (
+    incoming.explanation.length > existing.explanation.length &&
+    incomingSteps.length >= existingSteps.length
+  )
+}
+
 export function mergeQuestions(
   current: MathQuestion[],
   incoming: MathQuestion[]
-): { added: number; total: number; list: MathQuestion[] } {
-  const ids = new Set(current.map((question) => question.id))
-  const stems = new Set(current.map((question) => stemKey(question.stem)).filter(Boolean))
+): MergeQuestionsResult {
+  const existingList = [...current]
+  const idIndex = new Map<string, number>()
+  const stemIndex = new Map<string, number>()
+  existingList.forEach((question, index) => {
+    idIndex.set(question.id, index)
+    const key = stemKey(question.stem)
+    if (key && !stemIndex.has(key)) stemIndex.set(key, index)
+  })
+
   const fresh: MathQuestion[] = []
+  const freshIds = new Map<string, number>()
+  const freshStems = new Map<string, number>()
+  const touchedIds: string[] = []
+  let updated = 0
 
   for (const question of incoming) {
     const key = stemKey(question.stem)
-    if (ids.has(question.id) || (key && stems.has(key))) continue
-    ids.add(question.id)
-    if (key) stems.add(key)
+    const hitIndex = idIndex.get(question.id) ?? (key ? stemIndex.get(key) : undefined)
+    if (hitIndex !== undefined) {
+      const existing = existingList[hitIndex]
+      touchedIds.push(existing.id)
+      if (hasRicherSolution(question, existing)) {
+        existingList[hitIndex] = {
+          ...existing,
+          explainSteps: question.explainSteps,
+          explanation: question.explanation,
+          ...(question.source ? { source: question.source } : {})
+        }
+        updated += 1
+      }
+      continue
+    }
+    const freshIndex = freshIds.get(question.id) ?? (key ? freshStems.get(key) : undefined)
+    if (freshIndex !== undefined) {
+      const existing = fresh[freshIndex]
+      touchedIds.push(existing.id)
+      if (hasRicherSolution(question, existing)) {
+        fresh[freshIndex] = {
+          ...existing,
+          explainSteps: question.explainSteps,
+          explanation: question.explanation,
+          ...(question.source ? { source: question.source } : {})
+        }
+        updated += 1
+      }
+      continue
+    }
+    const at = fresh.length
     fresh.push(question)
+    freshIds.set(question.id, at)
+    if (key) freshStems.set(key, at)
+    touchedIds.push(question.id)
   }
 
-  const list = [...fresh, ...current]
-  return { added: fresh.length, total: list.length, list }
+  const list = [...fresh, ...existingList]
+  const sources = incoming.map((question) => question.source.trim())
+  const batchSource =
+    sources.length > 0 && sources.every((source) => source && source === sources[0])
+      ? sources[0]
+      : ''
+  return {
+    added: fresh.length,
+    updated,
+    total: list.length,
+    list,
+    firstId: touchedIds[0] || '',
+    batchSource
+  }
 }
 
 export function importFromText(
   current: MathQuestion[],
   text: string
-): { added: number; total: number; list: MathQuestion[]; error: string } {
+): MergeQuestionsResult & { error: string } {
+  const empty = {
+    added: 0,
+    updated: 0,
+    total: current.length,
+    list: current,
+    firstId: '',
+    batchSource: ''
+  }
   let parsed: unknown
   try {
     parsed = JSON.parse(text) as unknown
   } catch {
-    return { added: 0, total: current.length, list: current, error: '不是合法的 JSON 文件' }
+    return { ...empty, error: '不是合法的 JSON 文件' }
   }
 
   const raw = extractQuestions(parsed)
   if (!raw.length) {
     return {
-      added: 0,
-      total: current.length,
-      list: current,
+      ...empty,
       error: '没识别到题目：支持数组、{math:[…]}、{questions:[…]} 或旧版 kyMathBank_v1 备份'
     }
   }
@@ -140,7 +230,7 @@ export function importFromText(
     if (question) incoming.push(question)
   }
   if (!incoming.length) {
-    return { added: 0, total: current.length, list: current, error: '题目都缺少题干，无法导入' }
+    return { ...empty, error: '题目都缺少题干，无法导入' }
   }
 
   const merged = mergeQuestions(current, incoming)
