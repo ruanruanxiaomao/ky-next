@@ -190,17 +190,13 @@ updated: 2026-10-24
 | `A and B differ.` | `whereas` 对比 | 对比论证 | `[A] differs in...[noun], whereas [B] is characterized by...[noun].` |
 | `A then B.` | 分号+`consequently` | 因果递进 | `[Event A occurred]; consequently, [result B].` |
 
-### 五大必用句式（每篇至少各1次）
+### 去显性连词：外刊「意合衔接」五法
 
-**1. 介词短语开头**：`In [context],` / `Against this backdrop,` / `Despite [obstacle],`
-
-**2. 分词短语开头**：`Recognizing [situation],` / `Faced with [challenge],` / `Building on [point],`
-
-**3. 倒装结构**：`Not until [event] did` / `Seldom has` / `Only after [event] can`
-
-**4. 分裂句**：`It is [element] that` / `It is not [A] but [B] that`
-
-**5. 虚拟语气**：`Were it not for [factor],` / `Had [event] not occurred,`
+1. **破折号/冒号直出解释或转折**：用 `—` / `:` 替代 `Because` / `In other words`。
+2. **抽象命题回指（Propositional Anaphora）**：用 `Such a verdict` / `This shift` / `That calculation` / `The catch` 承接上句整段判断，替代 `Therefore` / `However`。
+3. **分词/同位语隐含因果与让步**：用 `Left unchecked, ...` / `A triumph on paper, the policy...` 替代 `If it is not checked` / `Although it looks good`。
+4. **分号并置对比**：用 `A does X; B does Y` 替代 `On the one hand... On the other hand...`。
+5. **段首短评句承上启下**：如 `The trouble is simpler.` / `Yet the numbers tell a quieter story.`
 
 ---
 

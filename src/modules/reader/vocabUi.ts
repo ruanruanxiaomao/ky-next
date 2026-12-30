@@ -18,7 +18,8 @@ import {
   type MatchKind,
   type RelatedTrackedHint,
   type TextMatchSpan,
-  type VocabDetail
+  type VocabDetail,
+  type VocabFilterMode
 } from '../vocab/matcher'
 import { loadWordExample } from '../vocab/data/exampleLoader'
 
@@ -32,7 +33,11 @@ export type VocabPopoverContext = {
 const trackableWord = (lemma: string): boolean =>
   WORD_MAP.has(lemma) || WORD_MAP.has(lemma.toLowerCase()) || RELATION_WORD_MAP.has(lemma.toLowerCase())
 
-export function buildHighlightedSentence(text: string, spans: TextMatchSpan[]): DocumentFragment {
+export function buildHighlightedSentence(
+  text: string,
+  spans: TextMatchSpan[],
+  dismissed?: Set<string>
+): DocumentFragment {
   const fragment = document.createDocumentFragment()
   let cursor = 0
   for (const span of spans) {
@@ -47,6 +52,8 @@ export function buildHighlightedSentence(text: string, spans: TextMatchSpan[]): 
       'data-start': String(span.start),
       'data-end': String(span.end)
     }
+    if (span.fromArticle) attrs['data-article'] = '1'
+    if (dismissed?.has(span.lemma.toLowerCase())) attrs['data-dismissed'] = '1'
     if (span.relatedTracked?.length) attrs['data-related'] = 'true'
     if (span.altLemmas?.length) attrs['data-alt'] = span.altLemmas.join('|')
     fragment.append(el('mark', attrs, span.surface))
@@ -56,7 +63,7 @@ export function buildHighlightedSentence(text: string, spans: TextMatchSpan[]): 
   return fragment
 }
 
-function statusText(detail: VocabDetail): string {
+export function vocabStatusText(detail: VocabDetail): string {
   if (detail.tier === 'wrong') {
     return detail.lapses > 0
       ? `错词 · 遗忘 ${detail.lapses} 次`
@@ -289,7 +296,7 @@ function buildPopoverBody(
   const status = el('span', {
     class: 'vocab-pop-badge',
     'data-tier': detail.tier,
-    text: statusText(detail)
+    text: vocabStatusText(detail)
   })
   return el(
     'div',
@@ -413,24 +420,51 @@ function positionPopover(pop: HTMLElement, anchor: HTMLElement): void {
   pop.style.top = `${Math.round(top)}px`
 }
 
+export type BuiltinVocabOptions = {
+  mode: VocabFilterMode
+  dismissed: Set<string>
+  showHidden: boolean
+  onHide: (lemma: string, detail: VocabDetail) => void
+  onRestore: (lemma: string, detail: VocabDetail) => void
+}
+
 export function buildSentenceVocabSection(
   spans: TextMatchSpan[],
   existingWords: string[],
-  onChanged: (lemma: string) => void
-): HTMLElement | null {
+  onChanged: (lemma: string) => void,
+  options: BuiltinVocabOptions
+): { node: HTMLElement | null; hiddenCount: number } {
+  if (options.mode === 'article' || options.mode === 'off') {
+    return { node: null, hiddenCount: 0 }
+  }
   const seen = new Set(existingWords.map((word) => word.toLowerCase()))
-  const details: VocabDetail[] = []
+  const vocabData = loadVocabData()
+  const visible: VocabDetail[] = []
+  const hidden: VocabDetail[] = []
   for (const span of spans) {
     const lower = span.lemma.toLowerCase()
     if (seen.has(lower)) continue
     seen.add(lower)
-    const detail = getVocabDetail(span.lemma, loadVocabData())
-    if (detail) details.push(detail)
+    const detail = getVocabDetail(span.lemma, vocabData)
+    if (!detail) continue
+    if (options.mode === 'all') {
+      visible.push(detail)
+      continue
+    }
+    if (options.mode === 'weak') {
+      const weak = detail.tier === 'wrong' || detail.tier === 'fav' || detail.tier === 'due' || detail.fav
+      if (weak) visible.push(detail)
+      continue
+    }
+    if (detail.tier === 'mastered' || options.dismissed.has(lower)) hidden.push(detail)
+    else visible.push(detail)
   }
-  if (!details.length) return null
-  const list = el('ul', { class: 'reader-vocab-list' })
-  for (const detail of details) {
-    const actionBtn = button(detail.inVocab ? '标为不认识' : '+ 词库', {
+  if (!visible.length && !(options.showHidden && hidden.length)) {
+    return { node: null, hiddenCount: hidden.length }
+  }
+
+  const buildItem = (detail: VocabDetail, isHidden: boolean): HTMLElement => {
+    const actionBtn = button(detail.inVocab ? '错词' : '+ 词库', {
       variant: 'quiet',
       size: 's',
       className: 'reader-vocab-add',
@@ -452,38 +486,57 @@ export function buildSentenceVocabSection(
           onChanged(detail.lemma)
         }, '加入词库失败')
     })
-    const favBtn = button(detail.fav ? '★ 已收藏' : '★ 收藏', {
-      variant: 'quiet',
+    const hideBtn = button(isHidden ? '取消隐藏' : '✓ 熟词', {
+      variant: 'ghost',
       size: 's',
-      className: 'reader-vocab-add',
+      className: 'reader-vocab-hide',
+      title: isHidden ? '恢复显示这个词' : '标为已掌握并在精读中隐藏',
       onclick: () =>
         runWordAction(() => {
-          const liked = toggleWordFav(detail.lemma)
-          actionFeedback(liked ? `已收藏：${detail.lemma}` : `已取消收藏：${detail.lemma}`)
-          onChanged(detail.lemma)
-        }, '收藏失败')
+          if (isHidden) options.onRestore(detail.lemma, detail)
+          else options.onHide(detail.lemma, detail)
+        }, isHidden ? '恢复显示失败' : '隐藏熟词失败')
     })
-    list.append(
+    const favBtn =
+      !isHidden && trackableWord(detail.lemma)
+        ? button(detail.fav ? '★ 已收藏' : '★ 收藏', {
+            variant: 'quiet',
+            size: 's',
+            className: 'reader-vocab-add',
+            onclick: () =>
+              runWordAction(() => {
+                const liked = toggleWordFav(detail.lemma)
+                actionFeedback(liked ? `已收藏：${detail.lemma}` : `已取消收藏：${detail.lemma}`)
+                onChanged(detail.lemma)
+              }, '收藏失败')
+          })
+        : null
+    return el(
+      'li',
+      { class: isHidden ? 'reader-vocab-item reader-hidden-item' : 'reader-vocab-item' },
       el(
-        'li',
-        { class: 'reader-vocab-item' },
+        'div',
+        { class: 'reader-vocab-head' },
         el(
           'div',
-          { class: 'reader-vocab-head' },
-          el(
-            'div',
-            { class: 'reader-vocab-main' },
-            el('b', { text: detail.lemma }),
-            el('span', { class: 'gk', text: statusText(detail) }),
-            el('span', { class: 'pos', text: detail.freq > 0 ? `考频 ${detail.freq}` : '辨析词' })
-          ),
-          trackableWord(detail.lemma)
-            ? el('div', { class: 'reader-vocab-actions' }, actionBtn, favBtn)
-            : null
+          { class: 'reader-vocab-main' },
+          el('b', { text: detail.lemma }),
+          el('span', { class: 'gk', text: vocabStatusText(detail) }),
+          el('span', { class: 'pos', text: detail.freq > 0 ? `考频 ${detail.freq}` : '辨析词' })
         ),
-        el('div', { class: 'reader-vocab-cn', text: detail.cn })
-      )
+        el('div', { class: 'reader-vocab-actions' }, ...(isHidden ? [] : [actionBtn, favBtn].filter((b): b is HTMLButtonElement => !!b)), hideBtn)
+      ),
+      el('div', { class: 'reader-vocab-cn', text: detail.cn })
     )
   }
-  return el('div', { class: 'reader-vocab-inner' }, el('h4', { text: '本句命中内置词库' }), list)
+
+  const list = el('ul', { class: 'reader-vocab-list' })
+  for (const detail of visible) list.append(buildItem(detail, false))
+  if (options.showHidden) {
+    for (const detail of hidden) list.append(buildItem(detail, true))
+  }
+  return {
+    node: el('div', { class: 'reader-vocab-inner' }, el('h4', { text: '本句命中内置词库' }), list),
+    hiddenCount: hidden.length
+  }
 }

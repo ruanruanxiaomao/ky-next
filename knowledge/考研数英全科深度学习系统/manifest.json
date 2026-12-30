@@ -2,7 +2,7 @@
   "format": "ky-skill-pack/1",
   "id": "ky.kaoyan",
   "version": "1.2.0",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "subjects": [
     "eng1",
     "listening",
@@ -50,11 +50,11 @@
       "subject": "core",
       "mode": "constant",
       "weight": 1.0,
-      "sha1": "c3888f74f932ee0cf16e40488cc0a3712b1c88c8",
-      "size": 5278,
-      "chars": 2210,
+      "sha1": "be6ebea89b133fd4a5213d7e44f40ef7aa38c677",
+      "size": 5956,
+      "chars": 2569,
       "chunks": 11,
-      "chunkMax": 330
+      "chunkMax": 677
     },
     {
       "path": "core/20-contract.md",
@@ -89,9 +89,9 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.7,
-      "sha1": "439e83c92df2e29b5ab965c37143d8bbfeec1710",
-      "size": 15423,
-      "chars": 10105,
+      "sha1": "da8eb91dd6abfc897f8944a884c8acc91267e265",
+      "size": 15655,
+      "chars": 10231,
       "chunks": 22,
       "chunkMax": 1031
     },
@@ -102,11 +102,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "bfe15cf7456026d5cad71c962db6c89478fed5e2",
-      "size": 10574,
-      "chars": 5064,
-      "chunks": 12,
-      "chunkMax": 841
+      "sha1": "db2e111a9d7f5febf13e9cb6aaf19bcb53528871",
+      "size": 14198,
+      "chars": 6743,
+      "chunks": 14,
+      "chunkMax": 1077
     },
     {
       "path": "knowledge/eng1/exam-overview.md",
@@ -167,11 +167,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "b94bdca047b80f4e375d6cdc61a9b8666b4d18a1",
-      "size": 13774,
-      "chars": 7500,
-      "chunks": 16,
-      "chunkMax": 1041
+      "sha1": "7e9292eb9cc6d19bb78e6142b96a377da6d68aa4",
+      "size": 15627,
+      "chars": 8372,
+      "chunks": 18,
+      "chunkMax": 1102
     },
     {
       "path": "knowledge/eng1/mode-doc-processing.md",
@@ -180,11 +180,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "891628d960db8de6aa91df41862d78e941d64b1f",
-      "size": 13599,
-      "chars": 6885,
-      "chunks": 20,
-      "chunkMax": 1160
+      "sha1": "d32df7cdb6e03e6bb4c19dee0aa326c94b6ebcf2",
+      "size": 17575,
+      "chars": 9211,
+      "chunks": 23,
+      "chunkMax": 1166
     },
     {
       "path": "knowledge/eng1/mode-essay-review.md",
@@ -219,11 +219,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.8,
-      "sha1": "6b6308c80aa76b521e37034361f8a90233dc3850",
-      "size": 6923,
-      "chars": 3710,
+      "sha1": "474f2ba811f768b5ee333ad7cb09ed44b1e52320",
+      "size": 8779,
+      "chars": 4666,
       "chunks": 12,
-      "chunkMax": 501
+      "chunkMax": 1030
     },
     {
       "path": "knowledge/eng1/question-generation.md",
@@ -232,11 +232,11 @@
       "subject": "eng1",
       "mode": "retrieval",
       "weight": 0.9,
-      "sha1": "d58ad63863c67edc145e0a33a023f7e9e8961d89",
-      "size": 15450,
-      "chars": 7965,
-      "chunks": 22,
-      "chunkMax": 1155
+      "sha1": "61cdc2a661e3ddc0f74b545ea5f9fbb668b8c6ee",
+      "size": 22659,
+      "chars": 11336,
+      "chunks": 26,
+      "chunkMax": 1172
     },
     {
       "path": "knowledge/eng1/reading-structure.md",
@@ -869,9 +869,9 @@
       "subject": "shared",
       "mode": "retrieval",
       "weight": 0.96,
-      "sha1": "8fd6f5c29edda4aa32090cfc6edfa0ac6afada60",
-      "size": 5625,
-      "chars": 2338,
+      "sha1": "9acda220c242762f59eb1c77c37a4e1952c46664",
+      "size": 5873,
+      "chars": 2502,
       "chunks": 8,
       "chunkMax": 606
     },
@@ -898,9 +898,9 @@
   },
   "stats": {
     "files": 66,
-    "chars": 291049,
-    "coreChars": 6123,
+    "chars": 300902,
+    "coreChars": 6482,
     "personaChars": 891,
-    "chunks": 766
+    "chunks": 777
   }
 }

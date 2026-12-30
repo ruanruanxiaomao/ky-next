@@ -12,7 +12,7 @@ import type { VocabData } from './model'
 import type { Sentence } from '../reader/model'
 
 export type VocabTier = 'wrong' | 'fav' | 'due' | 'learning' | 'new' | 'mastered' | 'article'
-export type VocabFilterMode = 'smart' | 'weak' | 'unmastered' | 'all' | 'off'
+export type VocabFilterMode = 'article' | 'smart' | 'weak' | 'unmastered' | 'all' | 'off'
 
 /** 命中路径类型：决定浮卡展示文案与高亮权重 */
 export type MatchKind =
@@ -43,6 +43,8 @@ export type TextMatchSpan = {
   altLemmas?: string[]
   relatedTracked?: RelatedTrackedHint[]
   articleVocab?: ArticleVocab
+  /** 命中来自文章 sent.vocab（含与内置词库重合的 span） */
+  fromArticle?: boolean
 }
 
 export type MatchedVocabSummary = {

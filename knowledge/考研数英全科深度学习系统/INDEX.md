@@ -1,12 +1,12 @@
 # Skill Pack 索引（自动生成，勿手改）
 
-> 包 id：`ky.kaoyan`　版本：`1.2.0`　更新：`2026-12-28`　文件 66 个 / 正文 291049 字 / chunk 766 个
+> 包 id：`ky.kaoyan`　版本：`1.2.0`　更新：`2026-12-30`　文件 66 个 / 正文 300902 字 / chunk 777 个
 > 生成命令：`python -X utf8 tools/dev/pack_skill.py --manifest`
 
-## 一、常驻层（core，随每次请求注入，合计 6123 字 / 上限 8500，软警告 7000）
+## 一、常驻层（core，随每次请求注入，合计 6482 字 / 上限 8500，软警告 7000）
 
 - `core/00-route.md` — 科目识别、模式路由与参数解析（2380 字）
-- `core/10-rules.md` — 输出格式铁律、禁止项与长度约束（2210 字）
+- `core/10-rules.md` — 输出格式铁律、禁止项与长度约束（2569 字）
 - `core/20-contract.md` — 结构化输出契约与降级规则（1533 字）
 - `persona/coach.md` — 励志教练·常驻人格层（891 字）
 
@@ -20,7 +20,7 @@
 
 | 文件 | 标题 | id | 字 | chunk | 权重 |
 |---|---|---|---|---|---|
-| `shared/output-guardrails.md` | AI 输出护栏：事实边界、难度门禁与自检 | `kaoyan.shared.output-guardrails` | 2338 | 8 | 0.96 |
+| `shared/output-guardrails.md` | AI 输出护栏：事实边界、难度门禁与自检 | `kaoyan.shared.output-guardrails` | 2502 | 8 | 0.96 |
 | `shared/artifact-specs.md` | AI 学习产物规范：命名、结构、字段与交付清单 | `kaoyan.shared.artifact-specs` | 2223 | 6 | 0.95 |
 | `shared/coach-playbooks.md` | 教练话术与情绪应对手册 | `kaoyan.shared.coach-playbooks` | 1461 | 5 | 0.85 |
 
@@ -77,20 +77,20 @@
 
 | 文件 | 标题 | id | 字 | chunk | 权重 |
 |---|---|---|---|---|---|
-| `eng1/exam-analysis-framework.md` | 解析框架与评分标准 | `kaoyan.eng1.exam-analysis-framework` | 5064 | 12 | 0.9 |
+| `eng1/exam-analysis-framework.md` | 解析框架与评分标准 | `kaoyan.eng1.exam-analysis-framework` | 6743 | 14 | 0.9 |
 | `eng1/exam-overview.md` | 考研英语试卷结构总览 | `kaoyan.eng1.exam-overview` | 4018 | 10 | 0.9 |
 | `eng1/mode-essay-review.md` | 写作评估模式 —— 三稿进化、逐句批注与扣分明细 | `kaoyan.eng1.mode-essay-review` | 6689 | 30 | 0.9 |
-| `eng1/question-generation.md` | 各题型出题规范与模板 | `kaoyan.eng1.question-generation` | 7965 | 22 | 0.9 |
+| `eng1/question-generation.md` | 各题型出题规范与模板 | `kaoyan.eng1.question-generation` | 11336 | 26 | 0.9 |
 | `eng1/lexicon-rare-meanings.md` | 考研大纲高频熟词僻义映射数据库 | `kaoyan.eng1.lexicon-rare-meanings` | 25275 | 32 | 0.8 |
 | `eng1/mastery-variants.md` | 错题变异与免疫接种 —— 三级变体规则与判定 | `kaoyan.eng1.mastery-variants` | 3486 | 10 | 0.8 |
-| `eng1/mode-article-gen.md` | 分级文章生成模式 —— 难度参数、论证组织与生成后自检 | `kaoyan.eng1.mode-article-gen` | 7500 | 16 | 0.8 |
-| `eng1/mode-doc-processing.md` | 文献深度加工模式 —— 六步流水线与六板块输出 | `kaoyan.eng1.mode-doc-processing` | 6885 | 20 | 0.8 |
+| `eng1/mode-article-gen.md` | 分级文章生成模式 —— 难度参数、论证组织与生成后自检 | `kaoyan.eng1.mode-article-gen` | 8372 | 18 | 0.8 |
+| `eng1/mode-doc-processing.md` | 文献深度加工模式 —— 六步流水线与六板块输出 | `kaoyan.eng1.mode-doc-processing` | 9211 | 23 | 0.8 |
 | `eng1/mode-method-coach.md` | 方法教练模式 —— 病灶诊断、训练计划与每周复盘 | `kaoyan.eng1.mode-method-coach` | 5472 | 16 | 0.8 |
-| `eng1/quality-rubric.md` | 输出质量评估量表 | `kaoyan.eng1.quality-rubric` | 3710 | 12 | 0.8 |
+| `eng1/quality-rubric.md` | 输出质量评估量表 | `kaoyan.eng1.quality-rubric` | 4666 | 12 | 0.8 |
 | `eng1/reading-structure.md` | 考研英语一 —— 阅读文章六大行文结构全体系 | `kaoyan.eng1.reading-structure` | 4241 | 11 | 0.8 |
 | `eng1/sentence-dissection.md` | 长难句深度解剖 · 五步法完整规范 | `kaoyan.eng1.sentence-dissection` | 6658 | 15 | 0.8 |
 | `eng1/sentence-patterns.md` | 五大句式模板库 —— 含详细实例与语法拆解 | `kaoyan.eng1.sentence-patterns` | 8608 | 21 | 0.8 |
-| `eng1/connector-library.md` | 考研英语 —— 连接词精细化分级库 + 句式变换工具箱 | `kaoyan.eng1.connector-library` | 10105 | 22 | 0.7 |
+| `eng1/connector-library.md` | 考研英语 —— 连接词精细化分级库 + 句式变换工具箱 | `kaoyan.eng1.connector-library` | 10231 | 22 | 0.7 |
 | `eng1/learning-science.md` | 学习科学增强层 —— 五个补丁的触发条件与输出模板 | `kaoyan.eng1.learning-science` | 3592 | 8 | 0.7 |
 | `eng1/topic-corpus.md` | 选题语料库与话题分类 | `kaoyan.eng1.topic-corpus` | 4796 | 11 | 0.7 |
 | `eng1/topic-taxonomy.md` | 考研英语一命题话题分类体系 | `kaoyan.eng1.topic-taxonomy` | 4558 | 9 | 0.7 |

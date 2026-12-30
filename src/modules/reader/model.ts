@@ -1,4 +1,5 @@
 import { djb2 as hash } from '../../core/hash'
+import type { VocabFilterMode } from '../vocab/matcher'
 
 export type ArticleCategory = 'exam' | 'intensive' | 'extensive'
 
@@ -51,6 +52,7 @@ export type Article = {
   addedAt: number
   vcConversationId?: string
   vcSessionTitle?: string
+  vocabMode?: VocabFilterMode
 }
 
 type Raw = Record<string, unknown>
@@ -200,7 +202,10 @@ export function normalizeArticle(raw: unknown): Article | null {
     wordTotal: countWords(paragraphs),
     addedAt: typeof o.addedAt === 'number' ? o.addedAt : Date.now(),
     ...(str(o.vcConversationId) ? { vcConversationId: str(o.vcConversationId) } : {}),
-    ...(str(o.vcSessionTitle) ? { vcSessionTitle: str(o.vcSessionTitle) } : {})
+    ...(str(o.vcSessionTitle) ? { vcSessionTitle: str(o.vcSessionTitle) } : {}),
+    ...(['article', 'smart', 'weak', 'unmastered', 'all', 'off'].includes(str(o.vocabMode))
+      ? { vocabMode: str(o.vocabMode) as VocabFilterMode }
+      : {})
   }
 }
 

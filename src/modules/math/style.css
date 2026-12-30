@@ -23,7 +23,8 @@
   white-space: nowrap;
 }
 
-.math-progress-pill {
+.math-progress-pill,
+.math-focus-index {
   display: inline-flex;
   align-items: center;
   min-height: 30px;
@@ -36,46 +37,22 @@
   white-space: nowrap;
 }
 
-.math-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin-left: auto;
-}
-
-.math-focus-btn.on,
-.math-scratch-btn.on {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--on-ink);
-}
-
-/* ── 筛选 ───────────────────────────────────────── */
-
-.math-filters {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 7px 12px;
-  padding: 9px 0;
-  border-bottom: 1px solid var(--line);
+.math-progress-pill[hidden],
+.math-focus-index[hidden] {
+  display: none;
 }
 
 .math-current-batch {
-  flex: 1 1 260px;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  gap: 4px;
   min-width: 0;
   min-height: 30px;
-  max-width: 640px;
-  padding: 2px 5px 2px 9px;
-  border: 1px solid var(--accent);
-  border-radius: var(--radius-control);
+  max-width: min(46vw, 520px);
+  padding: 2px 4px 2px 11px;
+  border-radius: 999px;
   background: var(--accent-soft);
-  color: var(--ink);
+  color: var(--accent-ink);
   font-size: 12px;
 }
 
@@ -95,8 +72,135 @@
   min-width: 24px;
   min-height: 24px;
   padding: 1px 7px;
+  border: 0;
   font-size: 14px;
   line-height: 1;
+  color: var(--accent-ink);
+}
+
+.math-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.math-focus-btn.on,
+.math-scratch-btn.on {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+  color: var(--accent-ink);
+}
+
+/* ── 左侧控制区：搜索 + 4 态分段 + 折叠筛选抽屉 ── */
+
+.math-sidebar-controls {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 8px;
+}
+
+.math-sidebar-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.math-search {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card-solid);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+}
+
+.math-search::placeholder {
+  color: var(--sub);
+}
+
+.math-select:focus,
+.math-search:focus {
+  outline: 2px solid var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.math-filter-toggle {
+  flex: 0 0 auto;
+  min-height: 36px;
+}
+
+.math-filter-toggle.on {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+  color: var(--accent-ink);
+}
+
+.math-status-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2px;
+  padding: 2px;
+  border-radius: var(--radius-control);
+  background: var(--paper-deep);
+}
+
+.math-status-tab.btn {
+  min-width: 0;
+  min-height: 30px;
+  padding: 3px 6px;
+  border: 0;
+  border-radius: calc(var(--radius-control) - 3px);
+  background: transparent;
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+@media (hover: hover) {
+  .math-status-tab.btn:hover {
+    background: color-mix(in srgb, var(--card-solid) 55%, transparent);
+    color: var(--ink);
+  }
+}
+
+.math-status-tab.btn.on {
+  background: var(--card-solid);
+  color: var(--ink);
+  box-shadow: 0 1px 3px var(--shadow-tint);
+}
+
+.math-filter-drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--paper);
+}
+
+.math-filter-drawer[hidden] {
+  display: none;
+}
+
+.math-filter-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+
+.math-filter-group .math-chips {
+  flex: 1 1 auto;
 }
 
 .math-chips {
@@ -104,31 +208,6 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-}
-
-.math-source-chips {
-  flex: 1 1 100%;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding-bottom: 2px;
-  scrollbar-width: thin;
-  -webkit-overflow-scrolling: touch;
-}
-
-.math-source-chips .math-chip {
-  flex: 0 0 auto;
-}
-
-.math-source-chips[hidden] {
-  display: none !important;
-}
-
-.math-source-chip.btn {
-  max-width: 220px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .math-filter-label {
@@ -140,7 +219,7 @@
 }
 
 .math-chip.btn {
-  background: var(--card);
+  background: var(--card-solid);
   border-color: var(--line);
   color: var(--sub);
 }
@@ -169,22 +248,18 @@
   }
 }
 
-.math-tools {
+.math-filter-field {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 14px;
-  margin-left: auto;
+  flex-direction: column;
+  gap: 4px;
 }
 
-.math-field {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+.math-filter-field[hidden] {
+  display: none;
 }
 
-.math-select,
-.math-search {
+.math-select {
+  max-width: 220px;
   min-height: 38px;
   padding: 7px 10px;
   border: 1px solid var(--line);
@@ -195,40 +270,80 @@
   font-size: 16px;
 }
 
-.math-select {
-  max-width: 220px;
+.math-filter-field .math-select {
+  width: 100%;
+  max-width: none;
+  min-height: 34px;
+  padding: 5px 8px;
+  background: var(--card-solid);
+  font-size: 14px;
 }
 
-.math-search {
-  width: 190px;
+.math-filter-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 2px;
 }
 
-.math-search::placeholder {
+.math-filter-result {
+  font-size: 11.5px;
   color: var(--sub);
 }
 
-.math-select:focus,
-.math-search:focus {
-  outline: 2px solid var(--accent-soft);
-  border-color: var(--accent);
-}
-
-/* ── 30 / 70 专注双栏（含演草纸第三栏） ─────────── */
+/* ── 两栏布局：左栏题单独立滚动，右栏题面自然流 ─── */
 
 .math-layout {
   display: grid;
-  grid-template-columns: 310px minmax(0, 1fr);
-  gap: 20px;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 24px;
   align-items: start;
-  padding-top: 16px;
+  padding-top: 14px;
+}
+
+.math-list-pane,
+.math-detail-pane,
+.math-scratch-pane {
+  min-width: 0;
+}
+
+.math-list-pane {
+  position: sticky;
+  top: var(--sticky-top);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  max-height: calc(100vh - var(--sticky-top) - 20px);
+  max-height: calc(100dvh - var(--sticky-top) - 20px);
+}
+
+.math-list-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 4px;
+  overscroll-behavior: contain;
+}
+
+.math-detail-pane {
+  position: static;
+  padding: 28px 34px 32px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--card-solid);
+  box-shadow: var(--shadow-card);
 }
 
 .math-page[data-scratch="1"] .math-layout {
-  grid-template-columns: 310px minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-columns: 280px minmax(0, 1.12fr) minmax(320px, 0.88fr);
+  gap: 18px;
 }
 
 .math-page[data-focus="1"] .math-layout {
   grid-template-columns: minmax(0, 1fr);
+  padding-top: 4px;
 }
 
 .math-page[data-focus="1"] .math-list-pane {
@@ -237,12 +352,13 @@
 
 .math-page[data-focus="1"] .math-detail-pane {
   width: 100%;
-  max-width: 840px;
-  margin: 0 auto;
+  max-width: 780px;
+  margin: 4px auto 0;
 }
 
 .math-page[data-focus="1"][data-scratch="1"] .math-layout {
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.92fr);
+  gap: 22px;
 }
 
 .math-page[data-focus="1"][data-scratch="1"] .math-detail-pane {
@@ -250,46 +366,35 @@
   margin: 0;
 }
 
-.math-list-pane,
-.math-detail-pane {
-  min-width: 0;
+/* ── 专注模式：极简页眉 ─────────────────────────── */
+
+.math-page[data-focus="1"] .math-head {
+  min-height: 42px;
+  padding: 4px 0 8px;
+  border-bottom-color: transparent;
 }
 
-.math-detail-pane {
-  position: sticky;
-  top: var(--sticky-top);
-  padding: 18px 20px 22px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-panel);
-  background: var(--card);
+.math-page[data-focus="1"] .math-title,
+.math-page[data-focus="1"] .math-progress-pill {
+  display: none;
 }
 
-/* ── 高密度左侧题单 ─────────────────────────────── */
-
-.math-list-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 8px;
-  font-size: 11.5px;
-  color: var(--sub);
-}
+/* ── 左侧题单：书签目录式无框列表 ───────────────── */
 
 .math-q-list {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 2px;
 }
 
 .math-q-card {
   display: flex;
   align-items: flex-start;
   gap: 9px;
-  padding: 10px 11px;
-  border: 1px solid var(--line);
+  padding: 10px 12px;
+  border: 1px solid transparent;
   border-radius: var(--radius-control);
-  background: var(--card);
+  background: transparent;
   text-align: left;
   cursor: pointer;
   transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
@@ -297,7 +402,7 @@
 
 @media (hover: hover) {
   .math-q-card:hover {
-    background: var(--paper);
+    background: color-mix(in srgb, var(--card-solid) 65%, transparent);
   }
 }
 
@@ -307,8 +412,20 @@
 }
 
 .math-q-card.on {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
+  border-color: var(--line);
+  background: var(--card-solid);
+  box-shadow: inset 3px 0 0 var(--accent), 0 2px 8px var(--shadow-tint);
+}
+
+/* 覆盖全局 ui.css 的 #view .math-q-card 玻璃描边，保持目录式无框列表 */
+#view .math-page .math-q-card:not(:hover) {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+#view .math-page .math-q-card.on:not(:hover) {
+  border-color: var(--line);
+  box-shadow: inset 3px 0 0 var(--accent), 0 2px 8px var(--shadow-tint);
 }
 
 .math-q-dot {
@@ -317,11 +434,11 @@
   height: 8px;
   margin-top: 6px;
   border-radius: 50%;
-  background: #bbb3a4;
+  background: color-mix(in srgb, var(--ink) 18%, var(--card-solid));
 }
 
 .math-q-dot.ok {
-  background: #5c7a4d;
+  background: var(--success);
 }
 
 .math-q-dot.bad {
@@ -357,8 +474,7 @@
 
 .math-q-note-tag {
   padding: 1px 6px;
-  border: 1px dashed var(--line);
-  border-radius: 999px;
+  border-left: 2px solid var(--accent-line);
   white-space: nowrap;
 }
 
@@ -367,19 +483,23 @@
   margin-top: 4px;
 }
 
-/* ── 题目详情 ───────────────────────────────────── */
+/* ── 题面纸感排版 ───────────────────────────────── */
 
 .math-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 7px 12px;
-  font-size: 11.5px;
+  gap: 7px 10px;
+  font-size: 12px;
   color: var(--sub);
 }
 
+.math-meta-text {
+  min-width: 0;
+}
+
 .math-badge {
-  padding: 1px 7px;
+  padding: 1px 8px;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent);
@@ -388,34 +508,44 @@
 }
 
 .math-source-tag {
-  padding: 1px 7px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--paper);
+  max-width: 44%;
+  margin-left: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  color: var(--sub);
 }
 
 .math-stem {
   display: block;
-  margin-top: 16px;
-  font-size: 16px;
-  line-height: 1.9;
+  margin-top: 20px;
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.95;
   color: var(--ink);
   white-space: pre-wrap;
   word-break: break-word;
   overflow-wrap: anywhere;
 }
 
+.math-stem .katex {
+  font-size: 1.04em;
+}
+
+/* ── 选项格质感升级 ─────────────────────────────── */
+
 .math-options {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  margin-top: 16px;
+  gap: 10px;
+  margin-top: 20px;
 }
 
 .math-options.grid-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  gap: 12px;
 }
 
 .math-options.grid-2 .math-option {
@@ -436,20 +566,21 @@
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
+  padding: 13px 16px;
+  border: 1px solid transparent;
   border-radius: var(--radius-control);
-  background: var(--card);
+  background: var(--paper);
   text-align: left;
   font-size: 14px;
   line-height: 1.7;
   color: var(--ink);
   cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
 }
 
 @media (hover: hover) {
   .math-option:hover {
-    background: var(--paper);
+    background: var(--paper-deep);
   }
 }
 
@@ -468,7 +599,7 @@
   margin-top: 1px;
   border: 1px solid var(--line);
   border-radius: 50%;
-  background: var(--paper);
+  background: var(--card-solid);
   color: var(--sub);
   font-size: 12px;
   font-weight: 600;
@@ -481,25 +612,25 @@
 }
 
 .math-option.correct {
-  border-color: #5c7a4d;
-  background: color-mix(in srgb, #5c7a4d 12%, var(--card));
+  border-color: var(--success);
+  background: var(--success-soft);
 }
 
 .math-option.correct .math-option-letter {
-  border-color: #5c7a4d;
-  background: #5c7a4d;
-  color: #fffdf8;
+  border-color: var(--success);
+  background: var(--success);
+  color: var(--on-ink);
 }
 
 .math-option.wrong {
   border-color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 12%, var(--card));
+  background: color-mix(in srgb, var(--accent) 12%, var(--card-solid));
 }
 
 .math-option.wrong .math-option-letter {
   border-color: var(--accent);
   background: var(--accent);
-  color: #fffdf8;
+  color: var(--on-accent);
 }
 
 .math-option.correct::after,
@@ -514,7 +645,7 @@
 
 .math-option.correct::after {
   content: '✓';
-  color: #5c7a4d;
+  color: var(--success);
 }
 
 .math-option.wrong::after {
@@ -527,17 +658,17 @@
 }
 
 .math-blank-row {
-  margin-top: 14px;
+  margin-top: 18px;
 }
 
 .math-blank-input {
   width: 100%;
   max-width: 520px;
-  min-height: 42px;
-  padding: 8px 12px;
+  min-height: 44px;
+  padding: 8px 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
-  background: var(--card);
+  background: var(--paper);
   color: var(--ink);
   font: inherit;
   font-size: 16px;
@@ -550,13 +681,13 @@
 }
 
 .math-blank-input.correct {
-  border-color: #5c7a4d;
-  background: color-mix(in srgb, #5c7a4d 10%, var(--card));
+  border-color: var(--success);
+  background: var(--success-soft);
 }
 
 .math-blank-input.wrong {
   border-color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 10%, var(--card));
+  background: var(--accent-soft);
 }
 
 .math-blank-input:disabled {
@@ -564,23 +695,42 @@
   -webkit-text-fill-color: var(--ink);
 }
 
+/* ── 操作栏：左主右辅 ───────────────────────────── */
+
 .math-answer-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  margin-top: 18px;
+  justify-content: space-between;
+  gap: 10px 14px;
+  margin-top: 22px;
 }
 
-.math-answer {
-  margin-top: 16px;
-  padding: 14px 16px;
-  border: 1px dashed var(--line);
+.math-actions-primary,
+.math-actions-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.math-actions-secondary .btn {
+  font-size: 12.5px;
+}
+
+/* ── 参考答案 + 分步解析：单一暖纸色块 ─────────── */
+
+.math-solution-sheet {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--accent-line);
   border-radius: var(--radius-control);
   background: var(--paper);
 }
 
-.math-answer[hidden] {
+.math-solution-sheet[hidden],
+.math-answer-block[hidden],
+.math-steps-block[hidden] {
   display: none;
 }
 
@@ -600,26 +750,19 @@
   word-break: break-word;
 }
 
-.math-steps {
+.math-answer-block:not([hidden]) + .math-steps-block:not([hidden]) {
   margin-top: 14px;
-  padding: 12px 16px;
-  border: 1px dashed var(--line);
-  border-radius: var(--radius-control);
-  background: var(--paper);
-}
-
-.math-steps[hidden] {
-  display: none;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
 }
 
 .math-step {
-  margin-top: 12px;
-  padding-top: 10px;
-  border-top: 1px dashed var(--line);
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
 }
 
-.math-steps .math-step:first-child,
-.math-answer .math-step:first-of-type {
+.math-steps-block .math-step:first-child {
   margin-top: 0;
   padding-top: 0;
   border-top: 0;
@@ -648,7 +791,7 @@
   gap: 8px;
   margin-top: 14px;
   padding-top: 12px;
-  border-top: 1px dashed var(--line);
+  border-top: 1px solid var(--line);
 }
 
 .math-progress {
@@ -700,12 +843,36 @@
   gap: 8px;
 }
 
-/* ── 做题笔记 ───────────────────────────────────── */
+/* ── 做题笔记：默认折叠 ─────────────────────────── */
 
 .math-note {
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
+  margin-top: 18px;
+}
+
+.math-note-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+  padding: 2px 0;
+}
+
+.math-note-preview,
+.math-note-placeholder {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12.5px;
+}
+
+.math-note-preview {
+  color: var(--ink-soft);
+}
+
+.math-note-placeholder {
+  color: var(--sub);
 }
 
 .math-note-head {
@@ -723,18 +890,24 @@
 }
 
 .math-note-meta {
+  flex: 0 0 auto;
   font-size: 11px;
   color: var(--sub);
+  white-space: nowrap;
+}
+
+.math-note-toggle {
+  flex: 0 0 auto;
 }
 
 .math-note-input {
   width: 100%;
-  min-height: 92px;
+  min-height: 84px;
   margin-top: 10px;
   padding: 10px 12px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
-  background: var(--card);
+  background: var(--card-solid);
   color: var(--ink);
   font: inherit;
   font-size: 16px;
@@ -750,6 +923,7 @@
 .math-note-actions {
   display: flex;
   justify-content: flex-end;
+  gap: 8px;
   margin-top: 8px;
 }
 
@@ -760,8 +934,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-top: 22px;
-  padding-top: 16px;
+  margin-top: 18px;
+  padding-top: 14px;
   border-top: 1px solid var(--line);
 }
 
@@ -774,7 +948,7 @@
   flex: 1;
 }
 
-/* ── 内嵌压感演草纸 ─────────────────────────────── */
+/* ── 内嵌压感演草纸：撑满视口高度 ───────────────── */
 
 .math-scratch-pane {
   position: sticky;
@@ -782,12 +956,13 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
-  min-width: 0;
-  min-height: 420px;
-  padding: 12px;
+  height: calc(100vh - var(--sticky-top) - 20px);
+  height: calc(100dvh - var(--sticky-top) - 20px);
+  min-height: 460px;
+  padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
-  background: var(--card);
+  background: var(--card-solid);
 }
 
 .math-scratch-pane[hidden] {
@@ -824,7 +999,7 @@
   height: 26px;
   min-height: 26px;
   padding: 0;
-  border: 2px solid var(--card);
+  border: 2px solid var(--card-solid);
   border-radius: 50%;
   box-shadow: 0 0 0 1px var(--line);
 }
@@ -851,7 +1026,7 @@
 .math-scratch-board {
   position: relative;
   flex: 1 1 auto;
-  min-height: 320px;
+  min-height: 280px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
   background-color: var(--paper);
@@ -923,7 +1098,7 @@
   gap: 8px;
 }
 
-/* ── 窄屏：单列 + 演草纸底部抽屉 ────────────────── */
+/* ── 窄屏：单列 + 左栏限高 + 演草纸底部抽屉 ────── */
 
 @media (max-width: 980px) {
   .math-layout,
@@ -932,8 +1107,13 @@
     grid-template-columns: 1fr;
   }
 
-  .math-page[data-focus="1"] .math-detail-pane {
-    max-width: none;
+  .math-list-pane {
+    position: static;
+    max-height: none;
+  }
+
+  .math-list-scroll {
+    max-height: 320px;
   }
 
   .math-detail-pane {
@@ -949,22 +1129,12 @@
     margin-left: 0;
   }
 
-  .math-tools {
-    flex: 1 1 100%;
-    margin-left: 0;
-  }
-
   .math-field {
     flex: 1 1 150px;
   }
 
-  .math-select {
-    flex: 1;
-    max-width: none;
-  }
-
   .math-search {
-    width: 100%;
+    font-size: 16px;
   }
 
   .math-field-search {
@@ -977,12 +1147,13 @@
     right: 0;
     bottom: 0;
     top: auto;
-    z-index: 60;
+    z-index: var(--z-sheet);
+    height: auto;
     min-height: 0;
     max-height: 58vh;
     border-radius: 18px 18px 0 0;
     border-bottom: 0;
-    box-shadow: 0 -10px 30px rgba(40, 30, 18, 0.18);
+    box-shadow: var(--shadow-panel);
   }
 
   .math-scratch-board {
@@ -1000,8 +1171,12 @@
   }
 
   .math-detail-pane {
-    padding: 16px 15px 18px;
+    padding: 20px 16px 22px;
     border-radius: var(--radius);
+  }
+
+  .math-current-batch {
+    max-width: 70vw;
   }
 }
 

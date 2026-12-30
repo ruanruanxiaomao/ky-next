@@ -1,15 +1,16 @@
 .reader-top {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 12px;
-  padding: 14px 0;
+  gap: 10px;
+  padding: 10px 0;
   border-bottom: 1px solid var(--line);
 }
 
 .reader-meta {
   font-size: 12px;
   color: var(--sub);
+  white-space: nowrap;
 }
 
 .reader-top-sp {
@@ -75,26 +76,27 @@
 }
 
 .para {
-  margin: 0 0 24px;
-  font-size: 18px;
-  line-height: 2;
-  letter-spacing: 0.005em;
+  margin: 0 0 22px;
+  font-family: var(--serif);
+  font-size: 18.5px;
+  line-height: 1.95;
+  letter-spacing: 0.004em;
   color: var(--ink);
 }
 
 .sentence {
   display: inline;
   margin: 0;
-  padding: 1px 2px;
+  padding: 2px 3px;
   border: 0;
-  border-radius: 4px;
+  border-radius: 5px;
   background: transparent;
   color: inherit;
   font: inherit;
   line-height: inherit;
   text-align: left;
   cursor: pointer;
-  transition: background 0.12s, color 0.12s, box-shadow 0.12s;
+  transition: background 0.12s, color 0.12s;
 }
 
 @media (hover: hover) {
@@ -104,9 +106,9 @@
 }
 
 .sentence.on {
-  background: var(--accent-soft);
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 28%, transparent);
-  color: var(--accent-ink);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  box-shadow: none;
+  color: var(--ink);
 }
 
 /* 朗读中的句子：只用外框叠加，不覆盖用户选中的 .on */
@@ -176,8 +178,38 @@
   margin-bottom: 10px;
 }
 
+.detail-head-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
 .detail-head .detail-index {
   margin-bottom: 0;
+  white-space: nowrap;
+  font-size: 10.5px;
+}
+
+.detail-head-actions {
+  gap: 6px;
+}
+
+.btn.detail-ask-vc,
+.btn.detail-speak,
+.btn.detail-hide-cn {
+  min-height: 30px;
+  padding: 3px 8px;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.btn.detail-step {
+  min-width: 30px;
+  min-height: 30px;
+  padding: 2px 6px;
+  font-size: 16px;
+  line-height: 1;
 }
 
 .detail-speak {
@@ -193,11 +225,34 @@
 
 .detail-cn {
   margin: 0;
-  padding-top: 8px;
-  border-top: 1px dashed var(--line);
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
   color: var(--ink-soft);
   font-size: 14.5px;
   line-height: 1.85;
+}
+
+.detail-cn-masked {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-control);
+  background: var(--paper);
+  color: var(--sub);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.detail-cn-masked:hover {
+  background: var(--paper-deep);
+  color: var(--ink);
 }
 
 .detail-cn.muted {
@@ -235,7 +290,7 @@
 
 .reader-vocab-item {
   padding: 9px 0;
-  border-bottom: 1px dashed var(--line);
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
 }
 
 .reader-vocab-item:last-child {
@@ -298,11 +353,13 @@
 }
 
 .syntax-item {
-  margin-bottom: 9px;
-  padding-left: 10px;
-  border-left: 2px solid var(--line);
-  font-size: 12.8px;
-  line-height: 1.75;
+  margin-bottom: 10px;
+  padding: 9px 12px;
+  border-left: 2.5px solid var(--accent-line);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  background: var(--paper);
+  font-size: 13px;
+  line-height: 1.78;
   color: var(--ink-soft);
 }
 
@@ -587,4 +644,18 @@ body.quote-bar-open .reader-thumb {
     font-size: 17px;
     line-height: 1.95;
   }
+
+  .reader-top {
+    flex-wrap: wrap;
+  }
+}
+
+/* 专注模式：顶栏退为极简细条，隐藏字数/分钟 */
+html[data-focus='1'] .reader-meta {
+  display: none;
+}
+
+html[data-focus='1'] .reader-top {
+  padding: 6px 0;
+  border-bottom-color: transparent;
 }

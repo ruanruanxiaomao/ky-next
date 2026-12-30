@@ -75,11 +75,11 @@ export function createScratchpad(options: { onOpenChange?: (open: boolean) => vo
   svg.setAttribute('class', 'math-scratch-svg')
   svg.setAttribute('aria-hidden', 'true')
 
-  const board = el('div', { class: 'math-scratch-board' }, svg)
   const emptyHint = el('p', {
     class: 'math-scratch-hint',
     text: '手写笔或手指在纸上演算，笔迹仅保留在当前会话'
   })
+  const board = el('div', { class: 'math-scratch-board' }, svg, emptyHint)
 
   function syncActiveButtons(): void {
     for (const item of colorButtons) item.node.classList.toggle('on', item.value === color)
@@ -270,7 +270,7 @@ export function createScratchpad(options: { onOpenChange?: (open: boolean) => vo
   )
   const root = el('aside', { class: 'math-scratch-pane', 'aria-label': '演草纸' })
   root.hidden = true
-  root.append(head, toolRow, board, emptyHint)
+  root.append(head, toolRow, board)
   syncActiveButtons()
 
   function setOpen(next: boolean): void {

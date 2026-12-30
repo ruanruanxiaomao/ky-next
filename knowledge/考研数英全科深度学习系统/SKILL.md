@@ -49,11 +49,11 @@ description: 考研数英全科深度学习引擎。当用户提到考研、数�
 
 事实分三级：**已核实**（大纲原文/真题/官方）、**推测**（必须写「推测」）、**未检索到**（知识库无条目，给最近邻并写「以官方大纲原文为准」）。禁止编造年份、题号、分值、考纲条目；数值不确定给区间并标「估计」。来源优先级：官方大纲/真题 > 权威教材 > 外刊 > 模型记忆。
 
-难度靠解题步数、条件隐含度、认知层次区分，不靠换大数字或加长题干；一次先出 5–8 题初稿，审核通过再扩量。干扰项必须来自真实误解（概念混淆、步骤错误、偷换概念、过度推断、断章取义、正反倒置、字面意思），禁止荒谬项、明显最长正确项、两个选项同时成立。解析不能只复述正确选项，要写概念、关键判断、错选暴露的误区；解答题给分项得分点。
+难度靠解题步数、条件隐含度、认知层次区分，不靠换大数字或加长题干；一次先出 5–8 题初稿，审核通过再扩量。干扰项必须来自真实误解（概念混淆、步骤错误、偷换概念、过度推断、断章取义、正反倒置、字面意思），禁止荒谬项、明显最长正确项、两个选项同时成立；英语阅读另按 `question-generation.md` 的 6 大题眼、正确项三大伪装术、D1–D7 强诱惑干扰与五大反秒杀门禁自检。解析不能只复述正确选项，要写概念、关键判断、错选暴露的误区；解答题给分项得分点。
 
 生成后用「答案 → 题干 → 答案」闭环自检：数字类一致性 ≥95%，文本类 ≥90%，不达标标「待人工复核」。用户未作答前不展示答案和解析，先给提示问题，等用户要求检查再给完整解法。
 
-语言：中文为主，英文只用于例句/术语/公式；禁用 make/get/have/do/big/small/good/bad/thing/very；禁止「总而言之 / 综上所述 / 希望对你有帮助 / 作为一名 AI」等填充语，不重复初始化语、署名、免责声明。
+语言：中文为主，英文只用于例句/术语/公式；作文升格禁口语泛词（make/get/have/do/big/small/good/bad/thing/very）；阅读改写/出题禁 AI 腔生僻词堆砌，以熟词难句与强诱惑干扰项控难度；禁止「总而言之 / 综上所述 / 希望对你有帮助 / 作为一名 AI」等填充语，不重复初始化语、署名、免责声明。
 
 ## 结构化输出
 
@@ -72,7 +72,9 @@ description: 考研数英全科深度学习引擎。当用户提到考研、数�
 - `skills/kaoyan-study-engine/knowledge/shared/output-guardrails.md` — 事实边界、难度门禁、干扰项与解析门禁、十项自检、参考做法来源
 - `skills/kaoyan-study-engine/knowledge/shared/artifact-specs.md` — 11 类产物骨架、文件头、VC→KY→VC 引用链路
 - `skills/kaoyan-study-engine/core/00-route.md`、`core/10-rules.md`、`core/20-contract.md` — 完整路由、输出铁律、契约降级
-- `skills/kaoyan-study-engine/knowledge/eng1/question-generation.md`、`mode-essay-review.md`、`sentence-dissection.md` — 英语出题/批改/长难句细则
+- `skills/kaoyan-study-engine/knowledge/eng1/mode-doc-processing.md`、`mode-article-gen.md`、`lexicon-rare-meanings.md` — 英语外刊改写、熟词难句六刀工艺、分级文章生成与熟词僻义库
+- `skills/kaoyan-study-engine/knowledge/eng1/question-generation.md`、`quality-rubric.md`、`exam-analysis-framework.md` — 英语一/二硬核出题、反秒杀门禁与深度解析框架
+- `skills/kaoyan-study-engine/knowledge/eng1/mode-essay-review.md`、`sentence-dissection.md` — 作文批改与长难句解剖
 - `skills/kaoyan-study-engine/knowledge/math-shared/analysis-6step.md`、`mode-exam-generation.md`、`error-diagnosis.md` — 数学解析/组卷/错题细则
 - `skills/kaoyan-study-engine/knowledge/listening/mode-listening-gen.md`、`question-design-rules.md` — 听力生成与命题分布
 - `skills/kaoyan-study-engine/knowledge/*/_open-source.md` — 真题、题源、音轨、题库的外部资源索引，仅在用户要近年真题/外刊/音轨时读

@@ -11,7 +11,9 @@ import { showToast } from './dom'
 const ARTICLES_KEY = 'kynext_articles_v1'
 const PREFS_KEY = 'kynext_prefs_v1'
 const REMOVED_KEY = 'kynext_articles_removed_v1'
+const DISMISSED_KEY = 'kynext_reader_dismissed_v1'
 const MAX_ARTICLES = 300
+const MAX_DISMISSED = 2000
 
 /* 内置真题 / 精读：首次打开或本地缺文章时自动补进文章库 */
 const BUILTIN_ARTICLES: Article[] = (examArticles as unknown[])
@@ -22,9 +24,10 @@ export type Prefs = {
   lastArticleId: string
   lastSentence: number
   readerVocabHighlight: VocabFilterMode
+  readerHideCn: boolean
 }
 
-const READER_VOCAB_MODES: VocabFilterMode[] = ['smart', 'weak', 'unmastered', 'all', 'off']
+const READER_VOCAB_MODES: VocabFilterMode[] = ['article', 'smart', 'weak', 'unmastered', 'all', 'off']
 
 export function readJson(key: string): unknown {
   let raw: string | null
@@ -144,12 +147,41 @@ export function loadPrefs(): Prefs {
     readerVocabHighlight:
       typeof highlight === 'string' && READER_VOCAB_MODES.includes(highlight as VocabFilterMode)
         ? (highlight as VocabFilterMode)
-        : 'smart'
+        : 'smart',
+    readerHideCn: !!raw?.readerHideCn
   }
 }
 
 export function savePrefs(patch: Partial<Prefs>): void {
   writeJson(PREFS_KEY, { ...loadPrefs(), ...patch })
+}
+
+/** 精读中用户手动隐藏的超纲词（不在 5530 词库内），按小写 lemma 去重持久化。 */
+export function loadDismissedReaderWords(): Set<string> {
+  const raw = readJson(DISMISSED_KEY)
+  const out = new Set<string>()
+  if (Array.isArray(raw)) {
+    for (const item of raw) {
+      if (typeof item === 'string' && item.trim()) out.add(item.trim().toLowerCase())
+    }
+  }
+  return out
+}
+
+export function dismissReaderWord(word: string): boolean {
+  const key = word.trim().toLowerCase()
+  if (!key) return true
+  const set = loadDismissedReaderWords()
+  set.add(key)
+  return writeJson(DISMISSED_KEY, Array.from(set).slice(-MAX_DISMISSED))
+}
+
+export function undismissReaderWord(word: string): boolean {
+  const key = word.trim().toLowerCase()
+  if (!key) return true
+  const set = loadDismissedReaderWords()
+  if (!set.delete(key)) return true
+  return writeJson(DISMISSED_KEY, Array.from(set))
 }
 
 export function mergeArticles(

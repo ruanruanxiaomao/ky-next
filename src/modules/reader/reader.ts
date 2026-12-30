@@ -1,8 +1,14 @@
-import { loadPrefs, savePrefs } from '../../core/store'
+import {
+  dismissReaderWord,
+  loadDismissedReaderWords,
+  loadPrefs,
+  savePrefs,
+  undismissReaderWord
+} from '../../core/store'
 import { el, showToast } from '../../core/dom'
 import { button, closePanel } from '../../core/ui'
 import { setQuoteDoc } from '../../core/quoteDoc'
-import { addWordToVocab, loadVocabData } from '../vocab/model'
+import { addWordToVocab, loadVocabData, markWordMastered, markWordWrong, unmarkWordMastered } from '../vocab/model'
 import {
   getVocabDetail,
   matchArticleVocab,
@@ -19,7 +25,8 @@ import {
   buildHighlightedSentence,
   buildSentenceVocabSection,
   closeVocabPopover,
-  openVocabPopover
+  openVocabPopover,
+  vocabStatusText
 } from './vocabUi'
 import { createTTS, loadTTSSettings, openTtsSettingsPanel, ttsSupported } from './tts'
 import { leaveFocusMode, onFocusChange, toggleFocusMode } from '../../core/focus'
@@ -39,11 +46,12 @@ type FlatSentence = {
   spans: TextMatchSpan[]
 }
 
-const VOCAB_MODES: Array<{ mode: VocabFilterMode; label: string }> = [
-  { mode: 'smart', label: '重点词' },
-  { mode: 'weak', label: '薄弱/收藏' },
-  { mode: 'all', label: '全部词库' },
-  { mode: 'off', label: '关' }
+const VOCAB_MODES: Array<{ mode: VocabFilterMode; label: string; desc: string }> = [
+  { mode: 'article', label: '仅精标词', desc: '只看 VC/本文标注的重难点词' },
+  { mode: 'smart', label: '未掌握词', desc: '未掌握词库词 + 本文精标词' },
+  { mode: 'weak', label: '薄弱/收藏', desc: '错词、收藏与今日待复习' },
+  { mode: 'all', label: '全部词库', desc: '含已掌握与已隐藏词' },
+  { mode: 'off', label: '纯净阅读', desc: '关闭所有高亮与右侧词汇' }
 ]
 
 const ARTICLE_SEGMENTER = new Intl.Segmenter('en', { granularity: 'word' })
@@ -72,6 +80,7 @@ export function mergeSentenceArticleVocab(
       const overlap = spans.find((span) => start < span.end && end > span.start)
       if (overlap) {
         overlap.articleVocab = { ...info, ...overlap.articleVocab }
+        overlap.fromArticle = true
         continue
       }
       const key = v.w.toLowerCase()
@@ -85,6 +94,7 @@ export function mergeSentenceArticleVocab(
         tier: 'article',
         matchKind: 'article',
         isFirst,
+        fromArticle: true,
         articleVocab: info
       })
     }
@@ -92,12 +102,19 @@ export function mergeSentenceArticleVocab(
   return spans.sort((a, b) => a.start - b.start || a.end - b.end)
 }
 
-function tierVisible(mode: VocabFilterMode, tier: string, hasRelated = false): boolean {
+function tierVisible(
+  mode: VocabFilterMode,
+  tier: string,
+  hasRelated = false,
+  fromArticle = false,
+  isDismissed = false
+): boolean {
   if (mode === 'off') return false
-  if (tier === 'article') return mode !== 'weak'
-  if (mode === 'weak') return tier === 'wrong' || tier === 'fav' || tier === 'due' || hasRelated
   if (mode === 'all') return true
-  return tier !== 'mastered'
+  if (isDismissed || tier === 'mastered') return false
+  if (mode === 'article') return fromArticle || tier === 'article'
+  if (mode === 'weak') return tier === 'wrong' || tier === 'fav' || tier === 'due' || hasRelated
+  return true
 }
 
 const RICH_ALLOWED_TAGS = new Set([
@@ -138,99 +155,6 @@ function richText(target: HTMLElement, html: string): void {
   const fragment = document.createDocumentFragment()
   appendSanitized(fragment, parsed.body, 0)
   target.replaceChildren(fragment)
-}
-
-function renderSentence(
-  indexEl: HTMLElement,
-  body: HTMLElement,
-  item: FlatSentence | null,
-  onVocabChanged: (lemma: string) => void
-): void {
-  body.replaceChildren()
-  if (!item) {
-    indexEl.textContent = '精读'
-    body.append(
-      el(
-        'div',
-        { class: 'detail-empty' },
-        el('strong', { text: '点正文里的任意一句' }),
-        el('p', { text: '译文、考纲词汇与长难句会显示在这里，文章始终留在左侧。' })
-      )
-    )
-    return
-  }
-
-  const { p, s, sent } = item
-  indexEl.textContent = `第 ${p + 1} 段 · 第 ${s + 1} 句`
-  body.append(
-    el('p', { class: 'detail-en', text: sent.en }),
-    el('p', { class: sent.cn ? 'detail-cn' : 'detail-cn muted', text: sent.cn || '暂无译文' })
-  )
-
-  if (sent.vocab.length) {
-    const list = el('ul', { class: 'reader-vocab-list' })
-    for (const v of sent.vocab) {
-      const addBtn = button('+ 词库', {
-        variant: 'quiet',
-        size: 's',
-        className: 'reader-vocab-add',
-        onclick: () => {
-          try {
-            const result = addWordToVocab(v.w)
-            if (result === 'added') {
-              addBtn.textContent = '已加入'
-              showToast(`已加入词库：${v.w}`)
-            } else if (result === 'exists') {
-              addBtn.textContent = '已在词库'
-              showToast(`词库已在复习：${v.w}`)
-            } else {
-              showToast('词库暂未收录这个词')
-            }
-          } catch (error) {
-            showToast(error instanceof Error ? error.message : '加入词库失败')
-          }
-        }
-      })
-      list.append(
-        el(
-          'li',
-          { class: 'reader-vocab-item' },
-          el(
-            'div',
-            { class: 'reader-vocab-head' },
-            el(
-              'div',
-              { class: 'reader-vocab-main' },
-              el('b', { text: v.w }),
-              v.ipa ? el('span', { class: 'ipa', text: v.ipa }) : null,
-              v.pos ? el('span', { class: 'pos', text: v.pos }) : null,
-              v.gk ? el('span', { class: 'gk', text: '考纲' }) : null
-            ),
-            addBtn
-          ),
-          v.cn ? el('div', { class: 'reader-vocab-cn', text: v.cn }) : null
-        )
-      )
-    }
-    body.append(el('h4', { text: '词汇' }), list)
-  }
-
-  const builtin = buildSentenceVocabSection(
-    item.spans,
-    sent.vocab.map((v) => v.w),
-    onVocabChanged
-  )
-  if (builtin) body.append(builtin)
-
-  if (sent.syntax.length) {
-    const list = el('ul', { class: 'syntax-list' })
-    for (const note of sent.syntax) {
-      const li = el('li', { class: 'syntax-item' })
-      richText(li, note)
-      list.append(li)
-    }
-    body.append(el('h4', { text: '长难句' }), list)
-  }
 }
 
 function buildQuiz(article: Article): HTMLElement | null {
@@ -301,7 +225,11 @@ export function renderReader(
   const paper = el('article', { class: 'reader-paper' })
   const hasQuiz = !!article.quiz
   let vocabData = loadVocabData()
-  let vocabMode: VocabFilterMode = loadPrefs().readerVocabHighlight
+  let dismissed = loadDismissedReaderWords()
+  let vocabMode: VocabFilterMode = article.vocabMode || loadPrefs().readerVocabHighlight
+  let hideCn = loadPrefs().readerHideCn
+  let revealCnOnce = false
+  let showHiddenInSentence = false
   paper.dataset.vocabFilter = vocabMode
   const articleMatch = matchArticleVocab(article.paragraphs, vocabData, 'all')
 
@@ -403,7 +331,7 @@ export function renderReader(
         sent.vocab
       )
       const node = el('button', { class: 'sentence', type: 'button' })
-      node.append(buildHighlightedSentence(sent.en, spans))
+      node.append(buildHighlightedSentence(sent.en, spans, dismissed))
       const item: FlatSentence = { p, s, sent, node, spans }
       flat.push(item)
       node.addEventListener('click', () => select(flat.indexOf(item), true))
@@ -503,9 +431,39 @@ export function renderReader(
   const tabs = el('div', { class: 'rail-tabs' }, tabSentence, tabQuiz)
   const sentenceIndex = el('div', { class: 'detail-index' })
   const sentenceBody = el('div', { class: 'detail-body' })
+  const detailPrevBtn = button('‹', {
+    variant: 'ghost',
+    size: 's',
+    className: 'detail-step',
+    title: '上一句',
+    onclick: () => select(current - 1, true)
+  })
+  detailPrevBtn.setAttribute('aria-label', '上一句')
+  const detailNextBtn = button('›', {
+    variant: 'ghost',
+    size: 's',
+    className: 'detail-step',
+    title: '下一句',
+    onclick: () => select(current + 1, true)
+  })
+  detailNextBtn.setAttribute('aria-label', '下一句')
+  const hideCnBtn = button(hideCn ? '显译文' : '遮译文', {
+    variant: 'ghost',
+    size: 's',
+    className: 'detail-hide-cn',
+    title: hideCn ? '显示当前文章译文' : '遮住译文练盲读',
+    onclick: () => {
+      hideCn = !hideCn
+      revealCnOnce = !hideCn
+      hideCnBtn.textContent = hideCn ? '显译文' : '遮译文'
+      hideCnBtn.title = hideCn ? '显示当前文章译文' : '遮住译文练盲读'
+      savePrefs({ readerHideCn: hideCn })
+      if (current >= 0) renderSentence(sentenceIndex, sentenceBody, flat[current])
+    }
+  })
   const speakSentenceBtn = supported
-    ? button('朗读这句', {
-        variant: 'quiet',
+    ? button('朗读', {
+        variant: 'ghost',
         size: 's',
         className: 'detail-speak',
         onclick: () => speakSelected()
@@ -538,8 +496,20 @@ export function renderReader(
   const detailHead = el(
     'div',
     { class: 'detail-head' },
-    sentenceIndex,
-    el('div', { class: 'detail-head-actions' }, askVcBtn, speakSentenceBtn)
+    el(
+      'div',
+      { class: 'detail-head-nav' },
+      detailPrevBtn,
+      sentenceIndex,
+      detailNextBtn
+    ),
+    el(
+      'div',
+      { class: 'detail-head-actions' },
+      hideCnBtn,
+      askVcBtn,
+      speakSentenceBtn
+    )
   )
   const sentencePane = el('section', { class: 'rail-pane' }, detailHead, sentenceBody)
   const quizNode = buildQuiz(article)
@@ -588,61 +558,103 @@ export function renderReader(
     focusBtn.setAttribute('aria-pressed', String(on))
   })
 
-  const filterBtns = new Map<VocabFilterMode, HTMLButtonElement>()
-  const vocabBar = el('div', {
-    class: 'reader-vocab-filters',
-    role: 'group',
-    'aria-label': '内置词库标注筛选'
+  const vocabMenu = el('div', {
+    class: 'reader-vocab-menu',
+    role: 'menu',
+    'aria-label': '词标模式',
+    hidden: true
   })
+  const menuEntries = new Map<VocabFilterMode, { btn: HTMLButtonElement; count: HTMLElement }>()
   for (const def of VOCAB_MODES) {
-    const btn = button(def.label, {
-      variant: 'quiet',
-      size: 's',
-      className: 'reader-vocab-filter',
+    const count = el('span', { class: 'reader-vocab-menu-count', text: '' })
+    const btn = button('', {
+      variant: 'plain',
+      className: 'reader-vocab-menu-item',
       onclick: () => setVocabMode(def.mode)
     })
     btn.dataset.mode = def.mode
-    btn.setAttribute('aria-pressed', String(def.mode === vocabMode))
-    btn.classList.toggle('on', def.mode === vocabMode)
-    filterBtns.set(def.mode, btn)
-    vocabBar.append(btn)
+    btn.append(
+      el('span', { class: 'reader-vocab-menu-label', text: def.label }),
+      count,
+      el('small', { class: 'reader-vocab-menu-desc', text: def.desc })
+    )
+    menuEntries.set(def.mode, { btn, count })
+    vocabMenu.append(btn)
+  }
+  const vocabPickerBtn = button('', {
+    variant: 'quiet',
+    size: 's',
+    className: 'reader-vocab-picker',
+    onclick: () => {
+      vocabMenu.hidden = !vocabMenu.hidden
+      vocabPickerBtn.setAttribute('aria-expanded', String(!vocabMenu.hidden))
+    }
+  })
+  vocabPickerBtn.setAttribute('aria-expanded', 'false')
+  const pickerWrap = el('div', { class: 'reader-vocab-picker-wrap' }, vocabPickerBtn, vocabMenu)
+
+  function closeVocabMenu(): void {
+    vocabMenu.hidden = true
+    vocabPickerBtn.setAttribute('aria-expanded', 'false')
   }
 
+  const onMenuKey = (event: KeyboardEvent): void => {
+    if (event.key === 'Escape') closeVocabMenu()
+  }
+  const onMenuOutside = (event: MouseEvent): void => {
+    if (!(event.target instanceof Node) || !pickerWrap.contains(event.target)) closeVocabMenu()
+  }
+  document.addEventListener('keydown', onMenuKey)
+  document.addEventListener('click', onMenuOutside, true)
+
   function refreshVocabCounts(): void {
-    const tiers = new Map<string, VocabTier>()
-    for (const mark of paper.querySelectorAll<HTMLElement>('mark.ky-w')) {
-      const lemma = mark.dataset.lemma
-      if (!lemma) continue
-      tiers.set(lemma.toLowerCase(), (mark.dataset.tier as VocabTier) || 'new')
-    }
+    let article = 0
     let smart = 0
     let weak = 0
     let all = 0
-    for (const tier of tiers.values()) {
+    for (const mark of paper.querySelectorAll<HTMLElement>('mark.ky-w')) {
+      const lemma = mark.dataset.lemma
+      if (!lemma) continue
+      const tier = (mark.dataset.tier as VocabTier) || 'new'
+      const dismissedWord = mark.dataset.dismissed === '1'
+      const fromArticle = mark.dataset.article === '1'
       all += 1
-      if (tier !== 'mastered') smart += 1
+      if (!dismissedWord && tier !== 'mastered') {
+        smart += 1
+        if (fromArticle || tier === 'article') article += 1
+      }
       if (tier === 'wrong' || tier === 'fav' || tier === 'due') weak += 1
     }
-    const labels: Record<VocabFilterMode, string> = {
-      smart: `重点词 (${smart})`,
-      weak: `薄弱/收藏 (${weak})`,
-      all: `全部词库 (${all})`,
-      unmastered: `重点词 (${smart})`,
-      off: '关'
+    const counts: Record<VocabFilterMode, number> = {
+      article,
+      smart,
+      weak,
+      unmastered: smart,
+      all,
+      off: 0
     }
-    for (const [mode, btn] of filterBtns) btn.textContent = labels[mode]
+    for (const def of VOCAB_MODES) {
+      const entry = menuEntries.get(def.mode)
+      if (!entry) continue
+      const active = def.mode === vocabMode
+      entry.btn.classList.toggle('on', active)
+      entry.btn.setAttribute('aria-pressed', String(active))
+      entry.count.textContent = def.mode === 'off' ? '' : `(${counts[def.mode]})`
+    }
+    const currentLabel = VOCAB_MODES.find((def) => def.mode === vocabMode)?.label || '词标'
+    vocabPickerBtn.textContent =
+      vocabMode === 'off' ? '词标 · 关 ▾' : `词标 · ${currentLabel} (${counts[vocabMode]}) ▾`
   }
 
   function setVocabMode(next: VocabFilterMode): void {
     vocabMode = next
     paper.dataset.vocabFilter = next
-    for (const [mode, btn] of filterBtns) {
-      const active = mode === next
-      btn.classList.toggle('on', active)
-      btn.setAttribute('aria-pressed', String(active))
-    }
+    closeVocabMenu()
     closeVocabPopover()
     savePrefs({ readerVocabHighlight: next })
+    showHiddenInSentence = false
+    refreshVocabCounts()
+    if (current >= 0) renderSentence(sentenceIndex, sentenceBody, flat[current])
   }
 
   refreshVocabCounts()
@@ -655,7 +667,7 @@ export function renderReader(
       class: 'reader-meta',
       text: `${article.wordTotal} 词 · 约 ${article.readMin || Math.max(1, Math.round(article.wordTotal / 200))} 分钟`
     }),
-    vocabBar,
+    pickerWrap,
     el('span', { class: 'reader-top-sp' }),
     readBtn,
     ttsBtn,
@@ -716,32 +728,259 @@ export function renderReader(
     side.classList.remove('side-open')
   }
 
+  function syncMarkStates(): void {
+    for (const mark of paper.querySelectorAll<HTMLElement>('mark.ky-w')) {
+      const lower = (mark.dataset.lemma || '').toLowerCase()
+      if (!lower) continue
+      const detail = getVocabDetail(lower, vocabData)
+      if (detail) mark.dataset.tier = detail.tier
+      if (dismissed.has(lower)) mark.dataset.dismissed = '1'
+      else mark.removeAttribute('data-dismissed')
+    }
+    refreshVocabCounts()
+  }
+
+  function hideWord(word: string): void {
+    try {
+      if (!markWordMastered(word)) dismissReaderWord(word)
+    } catch (error) {
+      showToast(error instanceof Error ? error.message : '隐藏熟词失败')
+      return
+    }
+    vocabData = loadVocabData()
+    dismissed = loadDismissedReaderWords()
+    syncMarkStates()
+    showToast(`已隐藏熟词：${word}`)
+    if (current >= 0) renderSentence(sentenceIndex, sentenceBody, flat[current])
+  }
+
+  function restoreWord(word: string, detail?: { tier?: string; inVocab?: boolean; lemma?: string }): void {
+    const lower = word.toLowerCase()
+    try {
+      if (dismissed.has(lower)) undismissReaderWord(word)
+      else if (detail?.tier === 'mastered' && detail.inVocab) unmarkWordMastered(detail.lemma || word)
+      else undismissReaderWord(word)
+    } catch (error) {
+      showToast(error instanceof Error ? error.message : '恢复显示失败')
+      return
+    }
+    vocabData = loadVocabData()
+    dismissed = loadDismissedReaderWords()
+    syncMarkStates()
+    showToast(`已恢复显示：${word}`)
+    if (current >= 0) renderSentence(sentenceIndex, sentenceBody, flat[current])
+  }
+
+  function renderSentence(indexEl: HTMLElement, body: HTMLElement, item: FlatSentence | null): void {
+    body.replaceChildren()
+    if (!item) {
+      indexEl.textContent = '精读'
+      body.append(
+        el(
+          'div',
+          { class: 'detail-empty' },
+          el('strong', { text: '点正文里的任意一句' }),
+          el('p', { text: '译文、考纲词汇与长难句会显示在这里，文章始终留在左侧。' })
+        )
+      )
+      return
+    }
+    const { p, s, sent } = item
+    indexEl.textContent = `第 ${p + 1} 段 · 第 ${s + 1} 句`
+    body.append(el('p', { class: 'detail-en', text: sent.en }))
+
+    if (hideCn && !revealCnOnce && sent.cn) {
+      const masked = el('button', {
+        class: 'detail-cn-masked',
+        type: 'button',
+        text: '点击显示本句译文'
+      })
+      masked.addEventListener('click', () => {
+        revealCnOnce = true
+        renderSentence(indexEl, body, item)
+      })
+      body.append(masked)
+    } else {
+      body.append(
+        el('p', { class: sent.cn ? 'detail-cn' : 'detail-cn muted', text: sent.cn || '暂无译文' })
+      )
+    }
+
+    type VocabEntry = { w: string; ipa: string; pos: string; cn: string; gk: boolean; detail: ReturnType<typeof getVocabDetail> }
+    const entries: VocabEntry[] = sent.vocab.map((v) => ({
+      ...v,
+      detail: getVocabDetail(v.w, vocabData)
+    }))
+    const articleVisible: VocabEntry[] = []
+    const articleHidden: VocabEntry[] = []
+    for (const entry of entries) {
+      const lower = entry.w.toLowerCase()
+      const isDismissed = dismissed.has(lower)
+      const isMastered = entry.detail?.tier === 'mastered'
+      const weak =
+        entry.detail &&
+        (entry.detail.tier === 'wrong' ||
+          entry.detail.tier === 'fav' ||
+          entry.detail.tier === 'due' ||
+          entry.detail.fav)
+      if (vocabMode === 'article' || vocabMode === 'smart') {
+        if (isDismissed || isMastered) articleHidden.push(entry)
+        else articleVisible.push(entry)
+      } else if (vocabMode === 'weak') {
+        if (weak) articleVisible.push(entry)
+      } else if (vocabMode !== 'off') {
+        articleVisible.push(entry)
+      }
+    }
+
+    const buildArticleItem = (entry: VocabEntry, isHidden: boolean): HTMLElement => {
+      const detail = entry.detail
+      const actionBtn = button(detail?.inVocab ? '错词' : '+ 词库', {
+        variant: 'quiet',
+        size: 's',
+        className: 'reader-vocab-add',
+        onclick: () => {
+          try {
+            if (detail?.inVocab) {
+              markWordWrong(detail.lemma)
+              showToast(`已标为不认识：${detail.lemma}`)
+            } else {
+              const result = addWordToVocab(entry.w)
+              showToast(
+                result === 'added'
+                  ? `已加入词库：${entry.w}`
+                  : result === 'exists'
+                    ? `词库已在复习：${entry.w}`
+                    : '词库暂未收录这个词'
+              )
+            }
+            handleVocabChanged(entry.w)
+          } catch (error) {
+            showToast(error instanceof Error ? error.message : '加入词库失败')
+          }
+        }
+      })
+      const hideBtn = button(isHidden ? '取消隐藏' : '✓ 熟词', {
+        variant: 'ghost',
+        size: 's',
+        className: 'reader-vocab-hide',
+        title: isHidden ? '恢复显示这个词' : '标为已掌握并在精读中隐藏',
+        onclick: () => (isHidden ? restoreWord(entry.w, detail || undefined) : hideWord(entry.w))
+      })
+      return el(
+        'li',
+        { class: isHidden ? 'reader-vocab-item reader-hidden-item' : 'reader-vocab-item' },
+        el(
+          'div',
+          { class: 'reader-vocab-head' },
+          el(
+            'div',
+            { class: 'reader-vocab-main' },
+            el('b', { text: entry.w }),
+            entry.ipa ? el('span', { class: 'ipa', text: entry.ipa }) : null,
+            entry.pos ? el('span', { class: 'pos', text: entry.pos }) : null,
+            entry.gk ? el('span', { class: 'gk', text: '考纲' }) : null,
+            detail && detail.tier !== 'new' && detail.tier !== 'article'
+              ? el('span', { class: 'gk', text: vocabStatusText(detail) })
+              : null
+          ),
+          el(
+            'div',
+            { class: 'reader-vocab-actions' },
+            ...(isHidden ? [] : [actionBtn]),
+            hideBtn
+          )
+        ),
+        entry.cn ? el('div', { class: 'reader-vocab-cn', text: entry.cn }) : null
+      )
+    }
+
+    if (articleVisible.length || (showHiddenInSentence && articleHidden.length)) {
+      const list = el('ul', { class: 'reader-vocab-list' })
+      for (const entry of articleVisible) list.append(buildArticleItem(entry, false))
+      if (showHiddenInSentence) {
+        for (const entry of articleHidden) list.append(buildArticleItem(entry, true))
+      }
+      body.append(el('h4', { text: '词汇' }), list)
+    }
+
+    const builtin = buildSentenceVocabSection(
+      item.spans,
+      sent.vocab.map((v) => v.w),
+      handleVocabChanged,
+      {
+        mode: vocabMode,
+        dismissed,
+        showHidden: showHiddenInSentence,
+        onHide: (lemma) => hideWord(lemma),
+        onRestore: (lemma, detail) => restoreWord(lemma, detail)
+      }
+    )
+    if (builtin.node) body.append(builtin.node)
+
+    const hiddenCount = articleHidden.length + builtin.hiddenCount
+    if (hiddenCount > 0) {
+      body.append(
+        button(
+          showHiddenInSentence
+            ? `收起已隐藏词 (${hiddenCount})`
+            : `已隐藏 ${hiddenCount} 个已掌握词 · 点击查看`,
+          {
+            variant: 'ghost',
+            size: 's',
+            className: 'reader-hidden-bar',
+            onclick: () => {
+              showHiddenInSentence = !showHiddenInSentence
+              renderSentence(indexEl, body, item)
+            }
+          }
+        )
+      )
+    }
+
+    if (sent.syntax.length) {
+      const list = el('ul', { class: 'syntax-list' })
+      for (const note of sent.syntax) {
+        const li = el('li', { class: 'syntax-item' })
+        richText(li, note)
+        list.append(li)
+      }
+      body.append(el('h4', { text: '长难句' }), list)
+    }
+  }
+
   function select(i: number, scroll: boolean, openSide = true): void {
     if (!flat.length) return
     const idx = Math.max(0, Math.min(flat.length - 1, i))
     flat[current]?.node.classList.remove('on')
     current = idx
+    revealCnOnce = false
+    showHiddenInSentence = false
     const item = flat[idx]
     item.node.classList.add('on')
-    renderSentence(sentenceIndex, sentenceBody, item, handleVocabChanged)
+    renderSentence(sentenceIndex, sentenceBody, item)
     if (openSide) openRail('sentence')
     savePrefs({ lastArticleId: article.id, lastSentence: idx })
     thumbPrev.disabled = idx <= 0
     thumbNext.disabled = idx >= flat.length - 1
+    detailPrevBtn.disabled = idx <= 0
+    detailNextBtn.disabled = idx >= flat.length - 1
     if (scroll) item.node.scrollIntoView({ block: 'center', behavior: 'smooth' })
   }
 
   function handleVocabChanged(lemma: string): void {
     vocabData = loadVocabData()
+    dismissed = loadDismissedReaderWords()
     const detail = getVocabDetail(lemma, vocabData)
-    if (!detail) return
-    for (const mark of paper.querySelectorAll<HTMLElement>('mark.ky-w')) {
-      if ((mark.dataset.lemma || '').toLowerCase() === lemma.toLowerCase()) {
-        mark.dataset.tier = detail.tier
+    if (detail) {
+      for (const mark of paper.querySelectorAll<HTMLElement>('mark.ky-w')) {
+        if ((mark.dataset.lemma || '').toLowerCase() === lemma.toLowerCase()) {
+          mark.dataset.tier = detail.tier
+        }
       }
     }
     refreshVocabCounts()
-    if (current >= 0) renderSentence(sentenceIndex, sentenceBody, flat[current], handleVocabChanged)
+    if (current >= 0) renderSentence(sentenceIndex, sentenceBody, flat[current])
   }
 
   function onPaperClick(event: MouseEvent): void {
@@ -754,7 +993,18 @@ export function renderReader(
     const end = Number(mark.dataset.end)
     const span = idx >= 0 ? flat[idx].spans.find((s) => s.start === start && s.end === end) : undefined
     const hasRelated = Boolean(span?.relatedTracked?.length)
-    if (idx < 0 || !tierVisible(vocabMode, mark.dataset.tier || 'new', hasRelated)) return
+    if (
+      idx < 0 ||
+      !tierVisible(
+        vocabMode,
+        mark.dataset.tier || 'new',
+        hasRelated,
+        mark.dataset.article === '1',
+        mark.dataset.dismissed === '1'
+      )
+    ) {
+      return
+    }
     event.preventDefault()
     event.stopPropagation()
     select(idx, false, false)
@@ -804,6 +1054,8 @@ export function renderReader(
 
   return () => {
     document.removeEventListener('keydown', onKey)
+    document.removeEventListener('keydown', onMenuKey)
+    document.removeEventListener('click', onMenuOutside, true)
     paper.removeEventListener('click', onPaperClick, true)
     closeVocabPopover()
     offFocus()

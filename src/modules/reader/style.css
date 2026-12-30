@@ -90,9 +90,6 @@
 }
 
 @media (max-width: 980px) {
-  .btn.reader-vocab-filter {
-    min-height: 40px;
-  }
   .reader-side,
   .rail-panel {
     max-height: 45vh;
@@ -100,28 +97,90 @@
   }
 }
 
-/* ── 内置词库标注：筛选胶囊、分级下划线、词卡浮层 ── */
+/* ── 词标胶囊下拉菜单（实色暖纸，零 backdrop-filter） ── */
 
-.reader-vocab-filters {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
+.reader-vocab-picker-wrap {
+  position: relative;
+  flex: 0 0 auto;
 }
 
-.btn.reader-vocab-filter {
-  min-height: 36px;
-  padding: 4px 10px;
-  border-color: var(--line);
+.btn.reader-vocab-picker {
+  min-height: 34px;
+  padding: 4px 12px;
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.btn.reader-vocab-filter.on {
-  border-color: var(--accent);
+.reader-vocab-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 300px;
+  max-width: calc(100vw - 24px);
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--card-solid);
+  color: var(--ink);
+  box-shadow: var(--shadow-lift);
+}
+
+.reader-vocab-menu[hidden] {
+  display: none;
+}
+
+.btn.reader-vocab-menu-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 4px 8px;
+  min-height: 44px;
+  padding: 7px 10px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+@media (hover: hover) {
+  .btn.reader-vocab-menu-item:hover {
+    background: var(--paper);
+  }
+}
+
+.btn.reader-vocab-menu-item.on {
   background: var(--accent-soft);
   color: var(--accent-ink);
 }
+
+.reader-vocab-menu-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.reader-vocab-menu-count {
+  font-size: 12px;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+
+.reader-vocab-menu-desc {
+  flex: 1 1 100%;
+  font-size: 11.5px;
+  color: var(--sub);
+}
+
+/* ── 词库标注：分级下划线、词卡浮层 ── */
 
 .reader-paper .ky-w {
   background: transparent;
@@ -136,15 +195,15 @@
 }
 
 .reader-paper .ky-w[data-tier='wrong'] {
-  text-decoration-color: color-mix(in srgb, var(--danger, #d94b3d) 78%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--accent) 78%, transparent);
   text-decoration-thickness: 1.8px;
-  background: color-mix(in srgb, var(--danger, #d94b3d) 10%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
 }
 
 .reader-paper .ky-w[data-tier='fav'] {
-  text-decoration-color: color-mix(in srgb, var(--warn, #c98a1c) 76%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--accent-ink) 76%, transparent);
   text-decoration-thickness: 1.6px;
-  background: color-mix(in srgb, var(--warn, #c98a1c) 11%, transparent);
+  background: color-mix(in srgb, var(--highlight) 42%, transparent);
 }
 
 .reader-paper .ky-w[data-tier='due'],
@@ -155,7 +214,7 @@
 
 .reader-paper .ky-w[data-tier='new'] {
   text-decoration-style: dotted;
-  text-decoration-color: color-mix(in srgb, var(--ink) 42%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--ink) 26%, transparent);
   text-decoration-thickness: 1.3px;
 }
 
@@ -166,15 +225,15 @@
 }
 
 .reader-paper .ky-w[data-tier='article'] {
-  text-decoration-style: dashed;
-  text-decoration-color: color-mix(in srgb, var(--accent) 52%, transparent);
-  text-decoration-thickness: 1.4px;
-  background: color-mix(in srgb, var(--accent) 6%, transparent);
+  text-decoration-style: solid;
+  text-decoration-color: color-mix(in srgb, var(--accent) 58%, transparent);
+  text-decoration-thickness: 1.5px;
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
 }
 
 .reader-paper .ky-w[data-related='true']:not([data-tier='wrong']):not([data-tier='fav']):not([data-tier='due']) {
   text-decoration-style: dotted;
-  text-decoration-color: color-mix(in srgb, var(--warn, #c98a1c) 60%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--accent-ink) 60%, transparent);
   text-decoration-thickness: 1.2px;
 }
 
@@ -186,12 +245,46 @@
 
 /* 纯 CSS 筛选显隐：零重排切换；隐藏项不拦截点击，回落为普通点句 */
 .reader-paper[data-vocab-filter='off'] .ky-w,
+.reader-paper[data-vocab-filter='article'] .ky-w:not([data-article='1']),
+.reader-paper[data-vocab-filter='article'] .ky-w[data-tier='mastered'],
+.reader-paper[data-vocab-filter='article'] .ky-w[data-dismissed='1'],
 .reader-paper[data-vocab-filter='smart'] .ky-w[data-tier='mastered'],
+.reader-paper[data-vocab-filter='smart'] .ky-w[data-dismissed='1'],
 .reader-paper[data-vocab-filter='weak'] .ky-w:not([data-tier='wrong']):not([data-tier='fav']):not([data-tier='due']):not([data-related='true']) {
   background: transparent;
   text-decoration: none;
   cursor: inherit;
   pointer-events: none;
+}
+
+.btn.reader-vocab-hide {
+  flex: 0 0 auto;
+  min-height: 26px;
+  padding: 2px 8px;
+  border-color: transparent;
+  border-radius: 999px;
+  color: var(--sub);
+  font-size: 11px;
+}
+
+@media (hover: hover) {
+  .btn.reader-vocab-hide:hover {
+    border-color: var(--accent-line);
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+  }
+}
+
+.reader-hidden-item {
+  opacity: 0.65;
+}
+
+.btn.reader-hidden-bar {
+  margin-top: 10px;
+  border-color: transparent;
+  color: var(--sub);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
 }
 
 .reader-vocab-inner {
@@ -280,13 +373,13 @@
 }
 
 .vocab-pop-badge[data-tier='wrong'] {
-  border-color: color-mix(in srgb, var(--danger, #d94b3d) 45%, transparent);
-  color: var(--danger, #d94b3d);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
 }
 
 .vocab-pop-badge[data-tier='fav'] {
-  border-color: color-mix(in srgb, var(--warn, #c98a1c) 45%, transparent);
-  color: var(--warn, #c98a1c);
+  border-color: color-mix(in srgb, var(--accent-ink) 45%, transparent);
+  color: var(--accent-ink);
 }
 
 .vocab-pop-cn {
@@ -432,7 +525,7 @@
   font-size: 12px;
   line-height: 1.5;
   color: var(--ink);
-  background: color-mix(in srgb, var(--warn, #c98a1c) 12%, transparent);
+  background: color-mix(in srgb, var(--highlight) 38%, transparent);
 }
 
 .vocab-pop-alts {

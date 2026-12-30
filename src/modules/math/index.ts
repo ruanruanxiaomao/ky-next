@@ -169,6 +169,8 @@ export const mount: ModuleMount = (root, ctx) => {
 
   const page = el('div', { class: 'math-page' })
   const progressPill = el('span', { class: 'math-progress-pill', text: '共 0 题 · 已答 0 · 正确率 —' })
+  const batchPill = el('div', { class: 'math-current-batch', hidden: true })
+  const focusIndexPill = el('span', { class: 'math-focus-index', hidden: true })
   let focusBtnEl: HTMLButtonElement | null = null
   let scratchBtnEl: HTMLButtonElement | null = null
 
@@ -201,19 +203,21 @@ export const mount: ModuleMount = (root, ctx) => {
       }
     }),
     el('h1', { class: 'math-title', text: '数学' }),
+    batchPill,
+    focusIndexPill,
     progressPill,
     el(
       'div',
       { class: 'math-actions' },
       (focusBtnEl = button('专注模式', {
         size: 's',
-        variant: 'quiet',
+        variant: 'ghost',
         className: 'math-focus-btn',
         onclick: () => setFocusMode(!focusMode)
       })),
       (scratchBtnEl = button('演草纸', {
         size: 's',
-        variant: 'quiet',
+        variant: 'ghost',
         className: 'math-scratch-btn',
         onclick: () => scratch.toggle()
       })),
@@ -229,7 +233,7 @@ export const mount: ModuleMount = (root, ctx) => {
     { key: 'prob', label: '概率' }
   ]
   const chipButtons: Array<{ key: '' | MathSubject; node: HTMLButtonElement }> = []
-  const chips = el('div', { class: 'math-chips' }, el('span', { class: 'math-filter-label', text: '科目' }))
+  const chips = el('div', { class: 'math-chips' })
   for (const def of subjectDefs) {
     const node = button(def.label, {
       size: 's',
@@ -239,7 +243,6 @@ export const mount: ModuleMount = (root, ctx) => {
         filterSubject = def.key
         filterChapter = ''
         limit = 100
-        syncFilterButtons()
         renderChapters()
         renderList()
         renderDetail()
@@ -256,26 +259,22 @@ export const mount: ModuleMount = (root, ctx) => {
     { key: 'noted', label: '有笔记' }
   ]
   const statusButtons: Array<{ key: StatusFilter; node: HTMLButtonElement }> = []
-  const statusChips = el(
-    'div',
-    { class: 'math-chips' },
-    el('span', { class: 'math-filter-label', text: '作答' })
-  )
+  const statusTabs = el('div', { class: 'math-status-tabs', role: 'group', 'aria-label': '作答状态' })
   for (const def of statusDefs) {
     const node = button(def.label, {
       size: 's',
-      className: 'math-chip',
+      variant: 'quiet',
+      className: 'math-status-tab',
       onclick: () => {
         flushNote()
         filterStatus = def.key
         limit = 100
-        syncStatusButtons()
         renderList()
         renderDetail()
       }
     })
     statusButtons.push({ key: def.key, node })
-    statusChips.append(node)
+    statusTabs.append(node)
   }
 
   const paperDefs: Array<{ key: number; label: string }> = [
@@ -285,7 +284,7 @@ export const mount: ModuleMount = (root, ctx) => {
     { key: 3, label: '数学三' }
   ]
   const paperButtons: Array<{ key: number; node: HTMLButtonElement }> = []
-  const paperChips = el('div', { class: 'math-chips' }, el('span', { class: 'math-filter-label', text: '试卷' }))
+  const paperChips = el('div', { class: 'math-chips' })
   for (const def of paperDefs) {
     const node = button(def.label, {
       size: 's',
@@ -294,7 +293,6 @@ export const mount: ModuleMount = (root, ctx) => {
         flushNote()
         filterPaper = def.key
         limit = 100
-        syncPaperButtons()
         renderList()
         renderDetail()
       }
@@ -303,14 +301,29 @@ export const mount: ModuleMount = (root, ctx) => {
     paperChips.append(node)
   }
 
-  const currentSourceBar = el('div', { class: 'math-current-batch', hidden: true })
-  const sourceChips = el('div', { class: 'math-chips math-source-chips' })
-
   const chapterSelect = el('select', { class: 'math-select', 'aria-label': '章节筛选' })
   chapterSelect.addEventListener('change', () => {
     flushNote()
     filterChapter = chapterSelect.value
     limit = 100
+    renderList()
+    renderDetail()
+  })
+
+  const sourceSelect = el('select', { class: 'math-select math-source-select', 'aria-label': '来源/套卷筛选' })
+  const sourceField = el(
+    'label',
+    { class: 'math-filter-field', hidden: true },
+    el('span', { class: 'math-filter-label', text: '来源' }),
+    sourceSelect
+  )
+  sourceSelect.addEventListener('change', () => {
+    flushNote()
+    filterSource = sourceSelect.value
+    showReviewCard = false
+    limit = 100
+    if (!filterSource) clearBatchQuery()
+    renderSources()
     renderList()
     renderDetail()
   })
@@ -333,32 +346,61 @@ export const mount: ModuleMount = (root, ctx) => {
     }, 150)
   })
 
-  const filters = el(
+  const filterResultEl = el('span', { class: 'math-filter-result', text: '筛选结果 0 道' })
+  const resetBtn = button('重置筛选', {
+    variant: 'ghost',
+    size: 's',
+    disabled: true,
+    onclick: () => resetFilters()
+  })
+  const filterDrawer = el(
     'div',
-    { class: 'math-filters' },
-    currentSourceBar,
+    { class: 'math-filter-drawer', hidden: true },
     el(
       'div',
-      { class: 'math-tools' },
-      el('label', { class: 'math-field' }, el('span', { class: 'math-filter-label', text: '章节' }), chapterSelect),
-      el(
-        'label',
-        { class: 'math-field math-field-search' },
-        el('span', { class: 'math-filter-label', text: '搜索' }),
-        searchInput
-      )
+      { class: 'math-filter-group' },
+      el('span', { class: 'math-filter-label', text: '科目' }),
+      chips
     ),
-    chips,
-    statusChips,
-    paperChips,
-    sourceChips
+    el(
+      'div',
+      { class: 'math-filter-group' },
+      el('span', { class: 'math-filter-label', text: '试卷' }),
+      paperChips
+    ),
+    el(
+      'label',
+      { class: 'math-filter-field' },
+      el('span', { class: 'math-filter-label', text: '章节' }),
+      chapterSelect
+    ),
+    sourceField,
+    el('div', { class: 'math-filter-foot' }, filterResultEl, resetBtn)
+  )
+  const filterToggleBtn = button('筛选', {
+    size: 's',
+    variant: 'quiet',
+    className: 'math-filter-toggle',
+    onclick: () => {
+      filterDrawer.hidden = !filterDrawer.hidden
+      filterToggleBtn.setAttribute('aria-expanded', String(!filterDrawer.hidden))
+    }
+  })
+  filterToggleBtn.setAttribute('aria-expanded', 'false')
+  const sidebarControls = el(
+    'div',
+    { class: 'math-sidebar-controls' },
+    el('div', { class: 'math-sidebar-search' }, searchInput, filterToggleBtn),
+    statusTabs,
+    filterDrawer
   )
 
-  const listPane = el('section', { class: 'math-list-pane' })
+  const listScroll = el('div', { class: 'math-list-scroll' })
+  const listPane = el('aside', { class: 'math-list-pane' }, sidebarControls, listScroll)
   const detailPane = el('section', { class: 'math-detail-pane' })
   const layout = el('div', { class: 'math-layout' }, listPane, detailPane, scratch.el)
 
-  page.append(header, filters, layout)
+  page.append(header, layout)
   root.append(page)
 
   let detailActions: {
@@ -369,32 +411,53 @@ export const mount: ModuleMount = (root, ctx) => {
     next: () => void
   } | null = null
 
-  function syncFilterButtons(): void {
+  function activeAdvancedFilterCount(): number {
+    return [filterSubject, filterPaper, filterChapter, filterSource].filter(Boolean).length
+  }
+
+  function syncFilterUi(resultCount: number): void {
     for (const item of chipButtons) {
       const on = item.key === filterSubject
       item.node.classList.toggle('on', on)
       item.node.setAttribute('aria-pressed', on ? 'true' : 'false')
     }
-  }
-
-  function syncStatusButtons(): void {
     for (const item of statusButtons) {
       const on = item.key === filterStatus
       item.node.classList.toggle('on', on)
       item.node.setAttribute('aria-pressed', on ? 'true' : 'false')
     }
-  }
-
-  function syncPaperButtons(): void {
     for (const item of paperButtons) {
       const on = item.key === filterPaper
       item.node.classList.toggle('on', on)
       item.node.setAttribute('aria-pressed', on ? 'true' : 'false')
     }
+    const advanced = activeAdvancedFilterCount()
+    filterToggleBtn.textContent = advanced ? `筛选 · ${advanced}` : '筛选'
+    filterToggleBtn.classList.toggle('on', advanced > 0)
+    filterResultEl.textContent = `筛选结果 ${resultCount} 道`
+    const anyFilter = advanced > 0 || !!filterStatus || !!search.trim()
+    resetBtn.disabled = !anyFilter
+    resetBtn.classList.toggle('is-disabled', !anyFilter)
+  }
+
+  function resetFilters(): void {
+    flushNote()
+    filterSubject = ''
+    filterChapter = ''
+    filterPaper = 0
+    filterStatus = ''
+    filterSource = ''
+    search = ''
+    searchInput.value = ''
+    limit = 100
+    showReviewCard = false
+    clearBatchQuery()
+    renderAll()
   }
 
   function syncFocusUi(): void {
     page.dataset.focus = focusMode ? '1' : '0'
+    focusIndexPill.hidden = !(focusMode && !filterSource)
     if (focusBtnEl) {
       focusBtnEl.textContent = focusMode ? '退出专注' : '专注模式'
       focusBtnEl.classList.toggle('on', focusMode)
@@ -435,61 +498,51 @@ export const mount: ModuleMount = (root, ctx) => {
     progressPill.textContent = `共 ${bank.length} 题 · 已答 ${records.length} · 正确率 ${accuracy}`
   }
 
-  function renderSources(): void {
-    clear(currentSourceBar)
-    currentSourceBar.hidden = !filterSource
-    if (filterSource) {
-      const count = bank.filter((question) => question.source === filterSource).length
-      currentSourceBar.append(
-        el('span', { class: 'math-current-batch-text', text: `当前套卷：${filterSource}（${count} 题）` }),
-        button('×', {
-          variant: 'quiet',
-          size: 's',
-          className: 'math-current-batch-close',
-          title: '关闭当前套卷筛选',
-          onclick: () => {
-            filterSource = ''
-            showReviewCard = false
-            clearBatchQuery()
-            renderSources()
-            renderList()
-            renderDetail()
-          }
-        })
-      )
-    }
+  function renderBatchPill(): void {
+    clear(batchPill)
+    batchPill.hidden = !filterSource
+    focusIndexPill.hidden = !(focusMode && !filterSource)
+    if (!filterSource) return
+    const questions = bank.filter((question) => question.source === filterSource)
+    const done = questions.filter((question) => (state.answers[question.id]?.n ?? 0) > 0).length
+    batchPill.append(
+      el('span', {
+        class: 'math-current-batch-text',
+        text: `套卷：${filterSource}（${done}/${questions.length}）`
+      }),
+      button('×', {
+        variant: 'ghost',
+        size: 's',
+        className: 'math-current-batch-close',
+        title: '关闭当前套卷筛选',
+        onclick: () => {
+          filterSource = ''
+          showReviewCard = false
+          clearBatchQuery()
+          renderSources()
+          renderList()
+          renderDetail()
+        }
+      })
+    )
+  }
 
-    clear(sourceChips)
+  function renderSources(): void {
+    renderBatchPill()
     const counts = new Map<string, number>()
     for (const question of bank) {
       const source = question.source.trim()
       if (!source) continue
       counts.set(source, (counts.get(source) || 0) + 1)
     }
-    sourceChips.hidden = counts.size === 0
-    if (!counts.size) return
-    sourceChips.append(el('span', { class: 'math-filter-label', text: '来源' }))
+    if (filterSource && !counts.has(filterSource)) counts.set(filterSource, 0)
+    clear(sourceSelect)
+    sourceSelect.append(el('option', { value: '', text: '全部来源' }))
     for (const [source, count] of counts) {
-      const on = filterSource === source
-      sourceChips.append(
-        button(`${source}（${count}）`, {
-          size: 's',
-          className: `math-chip math-source-chip${on ? ' on' : ''}`,
-          variant: on ? 'primary' : 'quiet',
-          title: source,
-          onclick: () => {
-            flushNote()
-            filterSource = filterSource === source ? '' : source
-            showReviewCard = false
-            limit = 100
-            if (!filterSource) clearBatchQuery()
-            renderSources()
-            renderList()
-            renderDetail()
-          }
-        })
-      )
+      sourceSelect.append(el('option', { value: source, text: `${source}（${count}）` }))
     }
+    sourceSelect.value = filterSource
+    sourceField.hidden = counts.size === 0
   }
 
   function renderChapters(): void {
@@ -533,24 +586,16 @@ export const mount: ModuleMount = (root, ctx) => {
     if (!list.some((question) => question.id === selectedId)) {
       selectedId = list[0]?.id ?? ''
     }
+    syncFilterUi(list.length)
 
-    clear(listPane)
+    clear(listScroll)
     if (!bank.length) {
-      listPane.append(buildEmptyBank())
+      listScroll.append(buildEmptyBank())
       return
     }
 
-    listPane.append(
-      el(
-        'div',
-        { class: 'math-list-head' },
-        el('span', { text: `筛选结果 ${list.length} 道` }),
-        el('span', { text: `题库共 ${bank.length} 道 · 已加载 ${Math.min(limit, list.length)}` })
-      )
-    )
-
     if (!list.length) {
-      listPane.append(
+      listScroll.append(
         el(
           'div',
           { class: 'math-empty compact' },
@@ -563,7 +608,7 @@ export const mount: ModuleMount = (root, ctx) => {
 
     const box = el('div', { class: 'math-q-list' })
     for (const question of list.slice(0, limit)) box.append(renderCard(question))
-    listPane.append(box)
+    listScroll.append(box)
 
     if (list.length > limit) {
       box.append(
@@ -713,6 +758,8 @@ export const mount: ModuleMount = (root, ctx) => {
     const found = bank.find((item) => item.id === selectedId)
     if (!found) {
       scratch.setQuestion('')
+      focusIndexPill.textContent = ''
+      focusIndexPill.hidden = true
       const filtered =
         !!filterSubject ||
         !!filterChapter ||
@@ -743,23 +790,33 @@ export const mount: ModuleMount = (root, ctx) => {
     const index = list.findIndex((item) => item.id === question.id)
     const prevQ = index > 0 ? list[index - 1] : null
     const nextQ = index >= 0 && index < list.length - 1 ? list[index + 1] : null
+    focusIndexPill.textContent = index >= 0 ? `第 ${index + 1} / ${list.length} 题` : ''
+    focusIndexPill.hidden = !(focusMode && !filterSource)
 
     let selectedOption = -1
     let graded = false
     let answerShown = false
     let revealedSteps = 0
+    let noteOpen = false
     const optionNodes: HTMLButtonElement[] = []
+    const solveButtons: HTMLButtonElement[] = []
     let blankInput: HTMLInputElement | null = null
     let noteInput: HTMLTextAreaElement | null = null
+    let checkBtn: HTMLButtonElement | null = null
+    let hintBtn: HTMLButtonElement | null = null
+    let fullBtn: HTMLButtonElement | null = null
 
+    const metaParts = [
+      question.chapter || '未分类',
+      question.topic,
+      typeLabel(question.type),
+      `难度 ${question.difficulty}`
+    ].filter(Boolean)
     const meta = el(
       'div',
       { class: 'math-meta' },
       el('span', { class: 'math-badge', text: subjectName(question.subject) }),
-      el('span', { text: question.chapter || '未分类' }),
-      question.topic ? el('span', { text: question.topic }) : null,
-      el('span', { text: typeLabel(question.type) }),
-      el('span', { text: `难度 ${question.difficulty}` }),
+      el('span', { class: 'math-meta-text', text: metaParts.join(' · ') }),
       question.source ? el('span', { class: 'math-source-tag', text: question.source }) : null
     )
 
@@ -816,24 +873,36 @@ export const mount: ModuleMount = (root, ctx) => {
       : question.explanation
         ? [{ h: '解析', md: question.explanation }]
         : []
-
-    const stepsPane = el('div', { class: 'math-steps' })
-    stepsPane.hidden = true
-    const answerBox = el('div', { class: 'math-answer' })
-    answerBox.hidden = true
+    const solutionSheet = el('div', { class: 'math-solution-sheet', hidden: true })
+    const answerBlock = el('div', { class: 'math-answer-block', hidden: true })
+    const stepsBlock = el('div', { class: 'math-steps-block', hidden: true })
+    solutionSheet.append(answerBlock, stepsBlock)
 
     const answer = answerAsText(question)
     const answerText = el('p', { class: 'math-answer-text' })
     setMathText(answerText, answer || '（本题未设标准答案，请对照解析）', { assumeMath: true })
-    answerBox.append(el('h4', { class: 'math-answer-title', text: '参考答案' }), answerText)
+    answerBlock.append(el('h4', { class: 'math-answer-title', text: '参考答案' }), answerText)
 
     const progressEl = el('div', {
       class: 'math-progress',
       text: progressText(state.answers[question.id])
     })
+    const needsManualRecord =
+      question.type === 'solve' ||
+      (question.type === 'choice' && !expectedChoiceLetter(question))
+    const recordRow = el('div', { class: 'math-record' }, progressEl)
+    if (needsManualRecord) {
+      recordRow.append(
+        button('答对', { variant: 'primary', size: 's', onclick: () => recordAnswer(true) }),
+        button('答错', { variant: 'ghost', size: 's', onclick: () => recordAnswer(false) })
+      )
+    }
+    answerBlock.append(recordRow)
+
+    const reviewHost = el('div', { class: 'math-review-host' })
+    const noteSection = el('section', { class: 'math-note' })
 
     function refreshReview(): void {
-      if (!reviewHost) return
       clear(reviewHost)
       const card = buildSetReviewCard()
       if (card) reviewHost.append(card)
@@ -861,6 +930,7 @@ export const mount: ModuleMount = (root, ctx) => {
       progressEl.textContent = progressText(nextRecord)
       renderStats()
       renderList()
+      renderBatchPill()
       refreshReview()
       if (ok) {
         showToast('已记录：答对')
@@ -874,27 +944,27 @@ export const mount: ModuleMount = (root, ctx) => {
       return true
     }
 
-    const recordRow = el(
-      'div',
-      { class: 'math-record' },
-      progressEl,
-      button('答对', { variant: 'primary', size: 's', onclick: () => recordAnswer(true) }),
-      button('答错', { variant: 'ghost', size: 's', onclick: () => recordAnswer(false) })
-    )
-    answerBox.append(recordRow)
+    function syncFullBtn(): void {
+      if (!fullBtn) return
+      const done = answerShown && revealedSteps >= steps.length
+      fullBtn.disabled = done
+      fullBtn.classList.toggle('is-disabled', done)
+    }
 
     function revealAnswer(): void {
-      answerBox.hidden = false
+      answerBlock.hidden = false
       answerShown = true
+      solutionSheet.hidden = false
+      syncFullBtn()
     }
 
     function renderSteps(): void {
-      clear(stepsPane)
-      stepsPane.hidden = revealedSteps === 0
+      clear(stepsBlock)
+      stepsBlock.hidden = revealedSteps === 0
       for (let i = 0; i < revealedSteps; i += 1) {
         const step = steps[i]
         if (!step) continue
-        stepsPane.append(
+        stepsBlock.append(
           el(
             'div',
             { class: 'math-step' },
@@ -903,13 +973,17 @@ export const mount: ModuleMount = (root, ctx) => {
           )
         )
       }
+      solutionSheet.hidden = !answerShown && revealedSteps === 0
       if (hintBtn) {
         const done = revealedSteps >= steps.length
         hintBtn.disabled = done || !steps.length
-        hintBtn.textContent = done && steps.length
-          ? '已揭示全部步骤'
-          : `提示下一步 (${Math.min(revealedSteps + 1, Math.max(1, steps.length))}/${steps.length})`
+        hintBtn.classList.toggle('is-disabled', done || !steps.length)
+        hintBtn.textContent =
+          done && steps.length
+            ? '已揭示全部步骤'
+            : `提示下一步 (${Math.min(revealedSteps + 1, Math.max(1, steps.length))}/${steps.length})`
       }
+      syncFullBtn()
     }
 
     function revealNextStep(): void {
@@ -924,13 +998,18 @@ export const mount: ModuleMount = (root, ctx) => {
       revealAnswer()
     }
 
-    let checkBtn: HTMLButtonElement | null = null
-
     function lockCheckUi(label = '已核对'): void {
       if (checkBtn) {
         checkBtn.disabled = true
         checkBtn.classList.add('is-disabled')
         checkBtn.textContent = label
+      }
+    }
+
+    function lockSolveUi(): void {
+      for (const node of solveButtons) {
+        node.disabled = true
+        node.classList.add('is-disabled')
       }
     }
 
@@ -987,6 +1066,7 @@ export const mount: ModuleMount = (root, ctx) => {
     function solveEval(ok: boolean): void {
       if (graded) return
       graded = true
+      lockSolveUi()
       recordAnswer(ok)
       revealAll()
     }
@@ -995,33 +1075,27 @@ export const mount: ModuleMount = (root, ctx) => {
       checkBtn = button('核对答案', { variant: 'primary', size: 's', onclick: checkAnswer })
     }
 
-    const actionRow = el('div', { class: 'math-answer-actions' })
+    const primaryActions = el('div', { class: 'math-actions-primary' })
     if (question.type === 'solve') {
-      const solveDone = graded
-      actionRow.append(
-        button('会做', { variant: 'primary', size: 's', disabled: solveDone, onclick: () => solveEval(true) }),
-        button('需复盘', { variant: 'quiet', size: 's', disabled: solveDone, onclick: () => solveEval(false) })
-      )
+      const passBtn = button('会做', { variant: 'primary', size: 's', onclick: () => solveEval(true) })
+      const reviewBtn = button('需复盘', { variant: 'quiet', size: 's', onclick: () => solveEval(false) })
+      solveButtons.push(passBtn, reviewBtn)
+      primaryActions.append(passBtn, reviewBtn)
     } else if (checkBtn) {
-      actionRow.append(checkBtn)
+      primaryActions.append(checkBtn)
     }
-
-    const hintBtn = button('提示下一步 (1/1)', {
-      variant: 'quiet',
-      size: 's',
-      onclick: revealNextStep
-    })
-    if (steps.length) actionRow.append(hintBtn)
-    actionRow.append(
-      button('展开全部解析', {
+    if (steps.length) {
+      hintBtn = button(`提示下一步 (1/${steps.length})`, {
         variant: 'quiet',
         size: 's',
-        onclick: () => revealAll()
+        onclick: revealNextStep
       })
-    )
+      primaryActions.append(hintBtn)
+    }
 
-    const wrongBtn = button('加入错题本', {
-      variant: 'quiet',
+    fullBtn = button('全部解析', { variant: 'ghost', size: 's', onclick: revealAll })
+    const wrongBtn = button('入错题本', {
+      variant: 'ghost',
       size: 's',
       onclick: () => {
         const my =
@@ -1034,7 +1108,7 @@ export const mount: ModuleMount = (root, ctx) => {
       }
     })
     const askBtn = button('问 VC', {
-      variant: 'quiet',
+      variant: 'ghost',
       size: 's',
       onclick: () => {
         const options = question.options.length
@@ -1066,39 +1140,89 @@ export const mount: ModuleMount = (root, ctx) => {
         })
       }
     })
-    actionRow.append(wrongBtn, askBtn)
-    body.append(actionRow, stepsPane, answerBox)
+    const secondaryActions = el(
+      'div',
+      { class: 'math-actions-secondary' },
+      fullBtn,
+      wrongBtn,
+      askBtn
+    )
+    const actionRow = el(
+      'div',
+      { class: 'math-answer-actions' },
+      primaryActions,
+      secondaryActions
+    )
 
-    const note = notes[question.id]
-    const noteMeta = el('div', {
-      class: 'math-note-meta',
-      text: note ? `更新于 ${stamp(note.u)}` : '还没有笔记'
-    })
-    noteInput = el('textarea', {
-      class: 'math-note-input',
-      rows: '4',
-      placeholder: '写下这道题的思路、易错点或自己的推导…'
-    })
-    noteInput.value = note ? note.t : ''
-    noteInput.addEventListener('input', () => scheduleNote(question.id, noteInput?.value || ''))
-    noteInput.addEventListener('blur', () => flushNote())
-    body.append(revealHostNote())
-
-    function revealHostNote(): HTMLElement {
-      return el(
-        'section',
-        { class: 'math-note' },
+    function renderNoteSection(focusInput = false): void {
+      clear(noteSection)
+      const note = notes[question.id]
+      if (!noteOpen) {
+        noteInput = null
+        const hasNote = Boolean(note?.t.trim())
+        noteSection.append(
+          el(
+            'div',
+            { class: 'math-note-bar' },
+            el('span', {
+              class: hasNote ? 'math-note-preview' : 'math-note-placeholder',
+              text: hasNote && note ? `笔记：${note.t.replace(/\s+/g, ' ').slice(0, 48)}` : '做题笔记'
+            }),
+            hasNote && note ? el('span', { class: 'math-note-meta', text: `更新于 ${stamp(note.u)}` }) : null,
+            button(hasNote ? '编辑' : '+ 添加笔记', {
+              variant: 'ghost',
+              size: 's',
+              className: 'math-note-toggle',
+              onclick: () => {
+                noteOpen = true
+                renderNoteSection(true)
+              }
+            })
+          )
+        )
+        return
+      }
+      const noteMeta = el('div', {
+        class: 'math-note-meta',
+        text: note ? `更新于 ${stamp(note.u)}` : '还没有笔记'
+      })
+      noteInput = el('textarea', {
+        class: 'math-note-input',
+        rows: '3',
+        placeholder: '写下这道题的思路、易错点或自己的推导…'
+      })
+      noteInput.value = note ? note.t : ''
+      noteInput.addEventListener('input', () => scheduleNote(question.id, noteInput?.value || ''))
+      noteInput.addEventListener('blur', () => flushNote())
+      noteSection.append(
         el('div', { class: 'math-note-head' }, el('h4', { text: '做题笔记' }), noteMeta),
         noteInput,
         el(
           'div',
           { class: 'math-note-actions' },
+          button('收起', {
+            variant: 'ghost',
+            size: 's',
+            onclick: () => {
+              flushNote()
+              noteOpen = false
+              renderNoteSection(false)
+            }
+          }),
           button('保存笔记', { variant: 'quiet', size: 's', onclick: () => flushNote() })
         )
       )
+      if (focusInput) {
+        window.requestAnimationFrame(() => noteInput?.focus())
+      }
     }
 
+    renderNoteSection(false)
     body.append(
+      actionRow,
+      solutionSheet,
+      reviewHost,
+      noteSection,
       el(
         'nav',
         { class: 'math-nav' },
@@ -1114,9 +1238,6 @@ export const mount: ModuleMount = (root, ctx) => {
           : el('span', { class: 'math-nav-sp' })
       )
     )
-
-    const reviewHost = el('div', { class: 'math-review-host' })
-    body.append(reviewHost)
 
     detailPane.append(body)
     renderSteps()
@@ -1738,9 +1859,6 @@ export const mount: ModuleMount = (root, ctx) => {
 
   function renderAll(): void {
     renderStats()
-    syncFilterButtons()
-    syncStatusButtons()
-    syncPaperButtons()
     renderSources()
     renderChapters()
     renderList()
